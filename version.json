@@ -1,8 +1,8 @@
 {
-  "versionCode": 603,
-  "versionName": "0.4.0-core.332",
-  "url": "https://aka.doubaocdn.com/s/bH18ALG0gI",
-  "sha256": "8a1009315fc2e54728f5404178861e5f1122e9214abd950210ddee4039cbb07e",
-  "size": 8895460,
-  "notes": "332: 修开着WiFi再开热点起不来(杀wpa_supplicant+彻底复位wlan0)；开WiFi前先复位AP侧；5G默认信道149改36(手机3-10秒可见)；返键/触摸回归修复"
+  "versionCode": 604,
+  "versionName": "0.4.0-core.333",
+  "url": "https://aka.doubaocdn.com/s/kPCsJquHYM",
+  "sha256": "5552c00c75c94d4761d335977e6ffd5fb3f9e475e8bf280c1d01c3556bc90829",
+  "size": 8895789,
+  "notes": "333: 撤回332默认36信道(5G连不上的原因)，恢复149；框架热点开出后补DHCP(手机连上没IP)；修复位日志busybox tr缺失"
 }
