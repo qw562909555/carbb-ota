@@ -1,8 +1,8 @@
 {
-  "versionCode": 608,
-  "versionName": "0.4.0-core.337",
-  "url": "https://aka.doubaocdn.com/s/ueTr39pfnx",
-  "sha256": "3bff1325213268abb794c4bf436d6ff7e9510b297381cefceab33f7df5f79569",
-  "size": 8896937,
-  "notes": "337: CarLife找手机全自动。扫描改24线程池(避免4.2.2开254线程卡死)，兜底网段扩到43/50/192.168.1/192.168.0/10.0.0/172.20.10，车机开热点和手机开热点两种模式都不用管。其余同336(实测能连能出画)"
+  "versionCode": 609,
+  "versionName": "0.4.0-core.338",
+  "url": "https://aka.doubaocdn.com/s/NDekFST1ZZ",
+  "sha256": "7460ee946258cd75bcaea1f17b89dc7d10509fdf77dc18b85458ff7aaddb0e75",
+  "size": 8897071,
+  "notes": "338: 热点回到323的速度。hsr.sh恢复323原版(16次探活+完整5档信道)；每次开热点前的wlan0接口复位改成只在真卡AP模式时才做，不再无条件down/up(省1-3秒)。CarLife与其他功能不改"
 }
