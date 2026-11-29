@@ -1,8 +1,8 @@
 {
-  "versionCode": 599,
-  "versionName": "0.4.0-core.328",
-  "url": "https://aka.doubaocdn.com/s/6r4C4Y4Jkp",
-  "sha256": "358fde91cb628ba6a7b102bd3d195820603fe0654326526f838a2f3277cd6fbd",
-  "size": 8892882,
-  "notes": "core.328: 删透明首页层(等待期不拦触摸/按键)+圆盘秒数从0重算(不再140)+85s无会话直接收场+热点再点即关+第二次开热点先复位wlan0+更新多源取最新(新增无缓存代理)"
+  "versionCode": 600,
+  "versionName": "0.4.0-core.329",
+  "url": "https://aka.doubaocdn.com/s/3EFw8ySeGd",
+  "sha256": "70974088e58039e25ecf591a0fe8164ac8bd5bb16d9685ffa0d785aed34be20a",
+  "size": 8893039,
+  "notes": "329: 去掉透明叠层只留触摸穿透(返回键恢复给CarLife)、等待85s收敛、圆盘秒数从0算并封顶99、热点脚本去掉固定盲等(提速)、WiFi开关轮询120ms"
 }
