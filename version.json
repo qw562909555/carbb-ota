@@ -1,1 +1,1 @@
-{"versionCode": 587, "versionName": "0.4.0-core.316", "url": "https://aka.doubaocdn.com/s/phC4vev1IO", "sha256": "b440312bd46cb1e356eb300084e61ca5de55cca00b8c2d3e9dab229d678acae9", "size": 8890562, "notes": "core.316: WiFi无IP自愈 + 框架热点失败回落5G + CarLife车机侧7999邀请广播 + OTA地址改jsDelivr"}
+{"versionCode": 588, "versionName": "0.4.0-core.317", "url": "https://aka.doubaocdn.com/s/SAGt7zlx8B", "sha256": "3c30261ff61f9f9a9197079d43a93aacbd661bd15d9f4a85efab77ec18d7c5fd", "size": 8891281, "notes": "core.317: WiFi有IP判定修回归/返回键两层/按键音Effect_Tick+去抖180ms/假连接判定/框架热点真修"}
