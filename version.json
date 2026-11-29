@@ -1,8 +1,8 @@
 {
-  "versionCode": 601,
-  "versionName": "0.4.0-core.330",
-  "url": "https://aka.doubaocdn.com/s/FLtTxtnPdV",
-  "sha256": "2c1950b0a5e4a59aec23a04d95a544f5bb05f07c3bcc895e6ac6992a0c00f179",
-  "size": 8893456,
-  "notes": "330: 修框架热点第二次打开失败(状态归零+wlan0复位+实证判定+同名hostapd兜底)；返回键不再乒乓；热点/WiFi提速；圆盘秒数归零"
+  "versionCode": 602,
+  "versionName": "0.4.0-core.331",
+  "url": "https://aka.doubaocdn.com/s/LrfFQ4vZFP",
+  "sha256": "fc58f05b97bbaa0411c770305e3b35bff4ca6b868dab985a310db442a1cd8854",
+  "size": 8893782,
+  "notes": "331: 修开机点不动/触摸失效 —— 安静等待期窗口改 1x1 小窗，不再整屏 NOT_TOUCHABLE；会话未建立 30 秒收场；含框架热点第二次打开修复+提速"
 }
