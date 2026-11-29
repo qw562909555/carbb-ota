@@ -1,1 +1,8 @@
-{"versionCode": 597, "versionName": "0.4.0-core.326", "url": "https://aka.doubaocdn.com/s/LVJImznIHu", "sha256": "52ed4363db3aa27f811d7161fe0f44feeb79a4e33115c6422f5b9ac5b43a430b", "size": 8892930, "notes": "core.326: 热点时WiFi灯不再闪/热点中点WiFi直接开(不必先关)/开WiFi主动reconnect提速/更新源改GitHub API(发布即见)"}
+{
+  "versionCode": 599,
+  "versionName": "0.4.0-core.328",
+  "url": "https://aka.doubaocdn.com/s/H9ouDAedBd",
+  "sha256": "7a221fe72596257d798965b858b527df5abee790f8183963f6bb9e6becf0b1ee",
+  "size": 8892988,
+  "notes": "core.328: 删掉透明首页层(等待期不拦触摸/按键,不再按不动)+圆盘秒数从0重算不再接着上次(140)+85秒没会话直接收场+5G/车载热点再点即关+第二次开热点先复位wlan0(修卡在正在打开)+更新多源取最新"
+}
