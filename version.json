@@ -1,8 +1,8 @@
 {
-  "versionCode": 600,
-  "versionName": "0.4.0-core.329",
-  "url": "https://aka.doubaocdn.com/s/3EFw8ySeGd",
-  "sha256": "70974088e58039e25ecf591a0fe8164ac8bd5bb16d9685ffa0d785aed34be20a",
-  "size": 8893039,
-  "notes": "329: 去掉透明叠层只留触摸穿透(返回键恢复给CarLife)、等待85s收敛、圆盘秒数从0算并封顶99、热点脚本去掉固定盲等(提速)、WiFi开关轮询120ms"
+  "versionCode": 601,
+  "versionName": "0.4.0-core.330",
+  "url": "https://aka.doubaocdn.com/s/FLtTxtnPdV",
+  "sha256": "2c1950b0a5e4a59aec23a04d95a544f5bb05f07c3bcc895e6ac6992a0c00f179",
+  "size": 8893456,
+  "notes": "330: 修框架热点第二次打开失败(状态归零+wlan0复位+实证判定+同名hostapd兜底)；返回键不再乒乓；热点/WiFi提速；圆盘秒数归零"
 }
