@@ -1,8 +1,8 @@
 {
-  "versionCode": 605,
-  "versionName": "0.4.0-core.334",
-  "url": "https://aka.doubaocdn.com/s/GjYWzkg4Kd",
-  "sha256": "ba022e0bc6d2b1e55062fc4c3938c1807503f445d0159eb95db3395d0817c452",
-  "size": 8895511,
-  "notes": "334: 把 CarLife 画面层还原(撤销1x1小窗,恢复全屏窗口+等待期HUD层)；热点回到326的三步简单实现,撤掉330-333所有杀进程/复位/实证改动"
+  "versionCode": 606,
+  "versionName": "0.4.0-core.335",
+  "url": "https://aka.doubaocdn.com/s/Vrv23Fo3zH",
+  "sha256": "9fc1f3eb781810ef52f862f16f57be08d9e457dd44d6588e0af23b675f1b21cc",
+  "size": 8896113,
+  "notes": "335: 只加网络体检不改功能。连不上CarLife时自动打印 wlan0模式/IP/默认路由/hostapd-dnsmasq-wpa进程/ping手机/7240与8240与9340端口open-or-closed，用来判定是车机侧还是手机侧"
 }
