@@ -1,1 +1,1 @@
-{"versionCode": 589, "versionName": "0.4.0-core.318", "url": "https://aka.doubaocdn.com/s/Dq9qAcoJdV", "sha256": "378ad0b8ed7c0a428ee4f2d2ad090ab62939a8c30d40ecfa5a07ee97c880c880", "size": 8891569, "notes": "core.318: 按键音改走系统FX_KEY_CLICK(与设置页同源) / root热点时WiFi灯不再呼吸 / 开WiFi明确提示并断开旧网络"}
+{"versionCode": 590, "versionName": "0.4.0-core.319", "url": "https://aka.doubaocdn.com/s/0s4UiuWDWk", "sha256": "1d503f18776d6cff3f1e447afb78210cce60a15ac3d136d5d0ac1bb63cae4363", "size": 8890802, "notes": "core.319: 撤掉WiFi自动断开重连/开热点真关WiFi开关/剔除一键启动前网络引导页"}
