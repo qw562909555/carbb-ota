@@ -1,1 +1,1 @@
-{"versionCode": 594, "versionName": "0.4.0-core.323", "url": "https://aka.doubaocdn.com/s/CbDMb9pBvn", "sha256": "1a39ba478d244d38f5cfdd966e0d0179ebcfbe16d86b218dcab1081738b016c7", "size": 8892340, "notes": "core.323: 点WiFi=停热点+真重启无线电(关再开)+等DHCP拿到IP才算连上"}
+{"versionCode": 595, "versionName": "0.4.0-core.324", "url": "https://aka.doubaocdn.com/s/CUSAgeG9vd", "sha256": "ee9d3e396cb9c30a6271d6781331d2854b254a5ac1e3554a608cdc170ed9c87c", "size": 8892901, "notes": "core.324: 更新源改gcore/ghproxy优先(发布即见,不再等12h缓存)+含323全部修复"}
