@@ -1,8 +1,8 @@
 {
-  "versionCode": 609,
-  "versionName": "0.4.0-core.338",
-  "url": "https://aka.doubaocdn.com/s/NDekFST1ZZ",
-  "sha256": "7460ee946258cd75bcaea1f17b89dc7d10509fdf77dc18b85458ff7aaddb0e75",
-  "size": 8897071,
-  "notes": "338: 热点回到323的速度。hsr.sh恢复323原版(16次探活+完整5档信道)；每次开热点前的wlan0接口复位改成只在真卡AP模式时才做，不再无条件down/up(省1-3秒)。CarLife与其他功能不改"
+  "versionCode": 610,
+  "versionName": "0.4.0-core.339",
+  "url": "https://aka.doubaocdn.com/s/Ykolso7iIh",
+  "sha256": "bac3d4e50440e9dc5321743b5faaec84edce4386ecd5368f34762a4e43127825",
+  "size": 8896912,
+  "notes": "339: 修337/338连不上。扫描线程池24改回128(24线程扫1778点要11秒而超时8秒,扫不完就放弃)；兜底网段回到336的43/50两个。热点保持338的323速度改动"
 }
