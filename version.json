@@ -1,8 +1,8 @@
 {
-  "versionCode": 606,
-  "versionName": "0.4.0-core.335",
-  "url": "https://aka.doubaocdn.com/s/Vrv23Fo3zH",
-  "sha256": "9fc1f3eb781810ef52f862f16f57be08d9e457dd44d6588e0af23b675f1b21cc",
-  "size": 8896113,
-  "notes": "335: 只加网络体检不改功能。连不上CarLife时自动打印 wlan0模式/IP/默认路由/hostapd-dnsmasq-wpa进程/ping手机/7240与8240与9340端口open-or-closed，用来判定是车机侧还是手机侧"
+  "versionCode": 607,
+  "versionName": "0.4.0-core.336",
+  "url": "https://aka.doubaocdn.com/s/DhYrYYtoCI",
+  "sha256": "c4d4e46ce465c56b1faebd9d403ac1aa8d96bb448db6bc91254225e06cc5eb0c",
+  "size": 8896827,
+  "notes": "336: 修找手机的逻辑。以前直接拨记住的旧IP，手机换网段就永远ECONNREFUSED。现在先250ms验证旧IP通不通，不通就全网段扫7240谁开就连谁。另含335的失败体检日志"
 }
