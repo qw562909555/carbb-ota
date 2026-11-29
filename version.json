@@ -1,1 +1,1 @@
-{"versionCode": 595, "versionName": "0.4.0-core.324", "url": "https://aka.doubaocdn.com/s/CUSAgeG9vd", "sha256": "ee9d3e396cb9c30a6271d6781331d2854b254a5ac1e3554a608cdc170ed9c87c", "size": 8892901, "notes": "core.324: 更新源改gcore/ghproxy优先(发布即见,不再等12h缓存)+含323全部修复"}
+{"versionCode": 597, "versionName": "0.4.0-core.326", "url": "https://aka.doubaocdn.com/s/LVJImznIHu", "sha256": "52ed4363db3aa27f811d7161fe0f44feeb79a4e33115c6422f5b9ac5b43a430b", "size": 8892930, "notes": "core.326: 热点时WiFi灯不再闪/热点中点WiFi直接开(不必先关)/开WiFi主动reconnect提速/更新源改GitHub API(发布即见)"}
