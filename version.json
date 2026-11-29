@@ -1,1 +1,1 @@
-{"versionCode": 592, "versionName": "0.4.0-core.321", "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.0-core.321.apk", "sha256": "7ca7992b49a39f775f851eb02794b46be8cbd8f9f108bac2b132aa31d4eb5d02", "size": 8892323, "notes": "core.321: 开热点自动关WiFi(回读校验)/WiFi呼吸灯挪右侧/装完自动重启进程(不用重启车机)/返回键不跳电话"}
+{"versionCode": 592, "versionName": "0.4.0-core.321", "url": "https://aka.doubaocdn.com/s/Lhb0c9yBPW", "sha256": "7ca7992b49a39f775f851eb02794b46be8cbd8f9f108bac2b132aa31d4eb5d02", "size": 8892323, "notes": "core.321: 开热点不再乱关WiFi保住wlan0/底部WiFi只做入口/返回键退设置页上一步/装完自动重启"}
