@@ -1,1 +1,1 @@
-{"versionCode": 588, "versionName": "0.4.0-core.317", "url": "https://aka.doubaocdn.com/s/SAGt7zlx8B", "sha256": "3c30261ff61f9f9a9197079d43a93aacbd661bd15d9f4a85efab77ec18d7c5fd", "size": 8891281, "notes": "core.317: WiFi有IP判定修回归/返回键两层/按键音Effect_Tick+去抖180ms/假连接判定/框架热点真修"}
+{"versionCode": 589, "versionName": "0.4.0-core.318", "url": "https://aka.doubaocdn.com/s/Dq9qAcoJdV", "sha256": "378ad0b8ed7c0a428ee4f2d2ad090ab62939a8c30d40ecfa5a07ee97c880c880", "size": 8891569, "notes": "core.318: 按键音改走系统FX_KEY_CLICK(与设置页同源) / root热点时WiFi灯不再呼吸 / 开WiFi明确提示并断开旧网络"}
