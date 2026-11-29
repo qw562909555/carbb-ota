@@ -1,1 +1,1 @@
-{"versionCode": 593, "versionName": "0.4.0-core.322", "url": "https://aka.doubaocdn.com/s/cWKx88oWER", "sha256": "674223239335e45fa069a0b8319e87f9054646929f741d588a9993330da97f87", "size": 8891570, "notes": "core.322: 热点不再乱关WiFi(保住wlan0,修70秒)/底部WiFi只做入口/设置页返回上一页"}
+{"versionCode": 594, "versionName": "0.4.0-core.323", "url": "https://aka.doubaocdn.com/s/CbDMb9pBvn", "sha256": "1a39ba478d244d38f5cfdd966e0d0179ebcfbe16d86b218dcab1081738b016c7", "size": 8892340, "notes": "core.323: 点WiFi=停热点+真重启无线电(关再开)+等DHCP拿到IP才算连上"}
