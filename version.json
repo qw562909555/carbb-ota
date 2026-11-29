@@ -1,8 +1,9 @@
 {
-  "versionCode": 610,
-  "versionName": "0.4.0-core.339",
-  "url": "https://aka.doubaocdn.com/s/Ykolso7iIh",
-  "sha256": "bac3d4e50440e9dc5321743b5faaec84edce4386ecd5368f34762a4e43127825",
-  "size": 8896912,
-  "notes": "339: 修337/338连不上。扫描线程池24改回128(24线程扫1778点要11秒而超时8秒,扫不完就放弃)；兜底网段回到336的43/50两个。热点保持338的323速度改动"
+  "versionCode": 611,
+  "versionName": "0.4.0-core.340",
+  "apkUrl": "https://aka.doubaocdn.com/s/J7U5ZKkuQQ",
+  "apkMd5": "",
+  "apkSha256": "52dee381a7588102172ffcb49b9d343d22b2626669adf4ed1e4acb557023d8c3",
+  "size": 13273628,
+  "notes": "core.340 首页合并第一版：CarLife 画面层搬进首页，不再叠透明窗口（不闪退、不切画面、不吃触摸）；保留旧 CarLifeActivity 做 30 秒无画面的安全出口"
 }
