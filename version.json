@@ -1,8 +1,8 @@
 {
-  "versionCode": 604,
-  "versionName": "0.4.0-core.333",
-  "url": "https://aka.doubaocdn.com/s/kPCsJquHYM",
-  "sha256": "5552c00c75c94d4761d335977e6ffd5fb3f9e475e8bf280c1d01c3556bc90829",
-  "size": 8895789,
-  "notes": "333: 撤回332默认36信道(5G连不上的原因)，恢复149；框架热点开出后补DHCP(手机连上没IP)；修复位日志busybox tr缺失"
+  "versionCode": 605,
+  "versionName": "0.4.0-core.334",
+  "url": "https://aka.doubaocdn.com/s/GjYWzkg4Kd",
+  "sha256": "ba022e0bc6d2b1e55062fc4c3938c1807503f445d0159eb95db3395d0817c452",
+  "size": 8895511,
+  "notes": "334: 把 CarLife 画面层还原(撤销1x1小窗,恢复全屏窗口+等待期HUD层)；热点回到326的三步简单实现,撤掉330-333所有杀进程/复位/实证改动"
 }
