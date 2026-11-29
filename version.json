@@ -1,1 +1,1 @@
-{"versionCode": 592, "versionName": "0.4.0-core.321", "url": "https://aka.doubaocdn.com/s/Lhb0c9yBPW", "sha256": "7ca7992b49a39f775f851eb02794b46be8cbd8f9f108bac2b132aa31d4eb5d02", "size": 8892323, "notes": "core.321: 开热点不再乱关WiFi保住wlan0/底部WiFi只做入口/返回键退设置页上一步/装完自动重启"}
+{"versionCode": 593, "versionName": "0.4.0-core.322", "url": "https://aka.doubaocdn.com/s/cWKx88oWER", "sha256": "674223239335e45fa069a0b8319e87f9054646929f741d588a9993330da97f87", "size": 8891570, "notes": "core.322: 热点不再乱关WiFi(保住wlan0,修70秒)/底部WiFi只做入口/设置页返回上一页"}
