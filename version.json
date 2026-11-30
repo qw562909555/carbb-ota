@@ -1,8 +1,8 @@
 {
-  "versionCode": 615,
-  "versionName": "0.4.0-core.344",
-  "url": "https://aka.doubaocdn.com/s/YMFw7BBh94",
-  "sha256": "26722bf6fc2e31be91edc2e26e1ea48c3bdcd80a92faaa3c01e9c5edebdf455e",
-  "size": 13269087,
-  "notes": "core.344 修 CarLife 无声：合并首页的新路径补上音频焦点（PCM 到达才抢）、前台会话服务、音量诊断与系统重置自愈；343 的画面居中/触摸/BACK 同版"
+  "versionCode": 616,
+  "versionName": "0.4.0-core.345",
+  "url": "https://aka.doubaocdn.com/s/dr2xYG7LfK",
+  "sha256": "685647886af12d1da17d92e9116cc21e9f31315299dbecbbe0dd8bb4247a6da3",
+  "size": 13269576,
+  "notes": "core.345 合并首页补齐必备能力：自动重连3次(1.5/2.5/5s)、音频统计日志、手机退出自动回首页、屏幕常亮、诊断会话记录"
 }
