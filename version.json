@@ -1,9 +1,9 @@
 {
-  "versionCode": 611,
-  "versionName": "0.4.0-core.340",
-  "apkUrl": "https://aka.doubaocdn.com/s/J7U5ZKkuQQ",
+  "versionCode": 612,
+  "versionName": "0.4.0-core.341",
+  "apkUrl": "https://aka.doubaocdn.com/s/eHUqIadJ9N",
   "apkMd5": "",
-  "apkSha256": "52dee381a7588102172ffcb49b9d343d22b2626669adf4ed1e4acb557023d8c3",
-  "size": 13273628,
-  "notes": "core.340 首页合并第一版：CarLife 画面层搬进首页，不再叠透明窗口（不闪退、不切画面、不吃触摸）；保留旧 CarLifeActivity 做 30 秒无画面的安全出口"
+  "apkSha256": "7829b485bf6a58756e24f52d126709190962da06415152708357233fac05aa36",
+  "size": 13277067,
+  "notes": "core.341：方控接入（方向盘按键走 MEDIA_BUTTON，与亿连6.7同入口，转百度硬键通道）；回连前探活，地址不通自动重扫"
 }
