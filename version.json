@@ -1,8 +1,8 @@
 {
-  "versionCode": 618,
-  "versionName": "0.4.0-core.347",
-  "url": "https://aka.doubaocdn.com/s/qila62CNhL",
-  "sha256": "51ec08a79631caf9caabd2fd3a9b4ea5f5f7ebd45bb258a7fbefd70fc50b516e",
-  "size": 13275715,
-  "notes": "core.347：画面满屏不缩边；日志按钮只在进软件的首页；重连不再发invite广播（避免刚连上被踢）；音量只读不改"
+  "versionCode": 620,
+  "versionName": "0.4.0-core.349",
+  "url": "https://aka.doubaocdn.com/s/65OnHSHVbv",
+  "sha256": "2458c84555fc28b19e646146bc7fb636fd9d8d94af28a3fcf57c6cafbfef4287",
+  "size": 13276712,
+  "notes": "core.349 重新开始：会话只留一份 CarLifeCore，首页布局不动，画面挂系统 content 容器"
 }
