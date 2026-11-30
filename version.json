@@ -1,8 +1,8 @@
 {
-  "versionCode": 612,
-  "versionName": "0.4.0-core.341",
-  "url": "https://aka.doubaocdn.com/s/eHUqIadJ9N",
-  "sha256": "7829b485bf6a58756e24f52d126709190962da06415152708357233fac05aa36",
-  "size": 13277067,
-  "notes": "core.341：方控接入（方向盘按键走 MEDIA_BUTTON，与亿连6.7同入口，转百度硬键通道）；回连前探活，地址不通自动重扫"
+  "versionCode": 613,
+  "versionName": "0.4.0-core.342",
+  "url": "https://aka.doubaocdn.com/s/CfZIvuc2eC",
+  "sha256": "501a792759cf2ead0085f8e2c4b8d0fad418c92ba8f477f1793ea11cff86e7a5",
+  "size": 13277030,
+  "notes": "core.342：修在线更新（清单哈希兼容 sha256/apkSha256 两种写法；缓存里格式错的源自动跳过，不再整体失败）；方控 + 回连重扫同 341"
 }
