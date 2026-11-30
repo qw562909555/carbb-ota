@@ -1,8 +1,8 @@
 {
-  "versionCode": 613,
-  "versionName": "0.4.0-core.342",
-  "url": "https://aka.doubaocdn.com/s/CfZIvuc2eC",
-  "sha256": "501a792759cf2ead0085f8e2c4b8d0fad418c92ba8f477f1793ea11cff86e7a5",
-  "size": 13277030,
-  "notes": "core.342：修在线更新（清单哈希兼容 sha256/apkSha256 两种写法；缓存里格式错的源自动跳过，不再整体失败）；方控 + 回连重扫同 341"
+  "versionCode": 614,
+  "versionName": "0.4.0-core.343",
+  "url": "https://aka.doubaocdn.com/s/Bz8MyFnASp",
+  "sha256": "38136615a2ddbde878f2c27f442c259840115fe35c619e957c3e20330925a33d",
+  "size": 13268149,
+  "notes": "core.343 首页合并第二版：CarLife 画面按原始比例居中不拉伸（两侧黑边）、触摸按真实画面矩形换算、BACK 单按退出投射回首页"
 }
