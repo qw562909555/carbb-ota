@@ -1,8 +1,8 @@
 {
-  "versionCode": 614,
-  "versionName": "0.4.0-core.343",
-  "url": "https://aka.doubaocdn.com/s/Bz8MyFnASp",
-  "sha256": "38136615a2ddbde878f2c27f442c259840115fe35c619e957c3e20330925a33d",
-  "size": 13268149,
-  "notes": "core.343 首页合并第二版：CarLife 画面按原始比例居中不拉伸（两侧黑边）、触摸按真实画面矩形换算、BACK 单按退出投射回首页"
+  "versionCode": 615,
+  "versionName": "0.4.0-core.344",
+  "url": "https://aka.doubaocdn.com/s/YMFw7BBh94",
+  "sha256": "26722bf6fc2e31be91edc2e26e1ea48c3bdcd80a92faaa3c01e9c5edebdf455e",
+  "size": 13269087,
+  "notes": "core.344 修 CarLife 无声：合并首页的新路径补上音频焦点（PCM 到达才抢）、前台会话服务、音量诊断与系统重置自愈；343 的画面居中/触摸/BACK 同版"
 }
