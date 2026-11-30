@@ -1,8 +1,8 @@
 {
-  "versionCode": 620,
-  "versionName": "0.4.0-core.349",
-  "url": "https://aka.doubaocdn.com/s/65OnHSHVbv",
-  "sha256": "2458c84555fc28b19e646146bc7fb636fd9d8d94af28a3fcf57c6cafbfef4287",
-  "size": 13276712,
-  "notes": "core.349 重新开始：会话只留一份 CarLifeCore，首页布局不动，画面挂系统 content 容器"
+  "versionCode": 621,
+  "versionName": "0.4.0-core.350",
+  "url": "https://aka.doubaocdn.com/s/HErO2me1Cc",
+  "sha256": "b27d35780361c3138b25376a1e5f9cc4122dd542a8760b1cabf7da7656a9efad",
+  "size": 13314539,
+  "notes": "core.350 按底图重做首页：一层底图+一层文字+一个焦点框；删掉假首页图与第二窗口"
 }
