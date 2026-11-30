@@ -1,8 +1,8 @@
 {
-  "versionCode": 616,
-  "versionName": "0.4.0-core.345",
-  "url": "https://aka.doubaocdn.com/s/dr2xYG7LfK",
-  "sha256": "685647886af12d1da17d92e9116cc21e9f31315299dbecbbe0dd8bb4247a6da3",
-  "size": 13269576,
-  "notes": "core.345 合并首页补齐必备能力：自动重连3次(1.5/2.5/5s)、音频统计日志、手机退出自动回首页、屏幕常亮、诊断会话记录"
+  "versionCode": 617,
+  "versionName": "0.4.0-core.346",
+  "url": "https://aka.doubaocdn.com/s/JHJESv4N7Z",
+  "sha256": "2e6a7ffa9163c0e93383f2b6e9cf1e5a9f77d445c999e25ce9c2d7c440080780",
+  "size": 13275737,
+  "notes": "core.346：加MODIFY_AUDIO_SETTINGS权限并放宽音量自愈(低于30%→一半)；遥控器方向键=画面光标+确定=点击；首页与CarLife画面右上角一键上传云端日志"
 }
