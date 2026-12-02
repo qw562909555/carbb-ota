@@ -1,8 +1,8 @@
 {
-  "versionCode": 762,
-  "versionName": "0.4.5-core.62",
-  "url": "https://aka.doubaocdn.com/s/NVryPw8DM7",
-  "sha256": "1a326155ac0eb1badb403c04eaac9e9945eb1f009ca3802bed1e478a6b37738e",
-  "size": 7763067,
-  "notes": "首页状态词再右移、左下 IP 下移并弱化；含 61 的实时更新源、告警卡删除、左栏图标缩放"
+  "versionCode": 763,
+  "versionName": "0.4.5-core.63",
+  "url": "https://aka.doubaocdn.com/s/DcMZkkmUIT",
+  "sha256": "3b5f12037b4b7211b3e8ff5ea8ffe9a18d1972a111d11410d469debf61125540",
+  "size": 7763087,
+  "notes": "首页与设置页强制全屏（隐藏系统状态栏和 dock，画面按整屏尺寸重排）；设置页在车机尺寸下固定走左侧分类栏"
 }
