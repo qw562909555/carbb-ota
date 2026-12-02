@@ -1,8 +1,8 @@
 {
-  "versionCode": 752,
-  "versionName": "0.4.5-core.52",
-  "url": "https://aka.doubaocdn.com/s/LUkpamu6iS",
-  "sha256": "89d77aef959509d4751aa3c5ab92ffd82d4b82ba1e4761a370cd4f271932c575",
-  "size": 22011673,
-  "notes": "圆环改呼吸灯（待机蓝/连接中青弧/已连接绿/失败红）；标题居中；左下显示联网方式+IP；进度词下移；右侧WiFi按钮改为开关（文字固定WiFi连接，呼吸灯表示状态，读真实开关不乐观刷新）；删除选平台引导页；设置页回旧版紧凑左栏布局"
+  "versionCode": 753,
+  "versionName": "0.4.5-core.53",
+  "url": "https://aka.doubaocdn.com/s/1pTLGmyzyL",
+  "sha256": "254462eea59db833a2225f849e59486fea6007e3ec54d1c9b270beaee0d83c88",
+  "size": 22015768,
+  "notes": "首页按钮改「连接苹果/连接安卓」、Carbb 标题上移居中；设置页加回七个分类胶囊导航；选手机弹窗改为主题圆角卡片"
 }
