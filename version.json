@@ -1,8 +1,8 @@
 {
-  "versionCode": 622,
-  "versionName": "0.4.0-core.351",
-  "url": "https://aka.doubaocdn.com/s/VgLnemNzZZ",
-  "sha256": "b7951d5284d45c1720081f35c2d4afd5b47ccc85ac2def83686d74ed56ce1cf9",
-  "size": 13315162,
-  "notes": "core.351 底部六钮按真实功能重排（WiFi/蓝牙/热点/USB/CarLife设置/Carbb设置）；左右字对齐、5G 热点加空格、焦点框对齐实测圆心"
+  "versionCode": 752,
+  "versionName": "0.4.5-core.52",
+  "url": "https://aka.doubaocdn.com/s/LUkpamu6iS",
+  "sha256": "89d77aef959509d4751aa3c5ab92ffd82d4b82ba1e4761a370cd4f271932c575",
+  "size": 22011673,
+  "notes": "圆环改呼吸灯（待机蓝/连接中青弧/已连接绿/失败红）；标题居中；左下显示联网方式+IP；进度词下移；右侧WiFi按钮改为开关（文字固定WiFi连接，呼吸灯表示状态，读真实开关不乐观刷新）；删除选平台引导页；设置页回旧版紧凑左栏布局"
 }
