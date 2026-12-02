@@ -1,8 +1,8 @@
 {
-  "versionCode": 755,
-  "versionName": "0.4.5-core.55",
-  "url": "https://aka.doubaocdn.com/s/B35Mjb0t5X",
-  "sha256": "cc6b667fe151d023435be354f360de9a276895fd7ed1653a9121cebaae57ca7b",
-  "size": 7764298,
-  "notes": "更新检查改为读本机固件自有清单，不再跳官方0.4.8；设置页左栏分类恢复；摘除AA，7.4MB"
+  "versionCode": 756,
+  "versionName": "0.4.5-core.56",
+  "url": "https://aka.doubaocdn.com/s/APspsmjUGz",
+  "sha256": "0cdda6169cc1c79077f8e5fe665b7d79852c498180461670df51104b3d3dcba2",
+  "size": 7760878,
+  "notes": "软件升级页按常规设置排布：去掉与连接/诊断/高级重复的入口，语言在关于之上，关于收尾"
 }
