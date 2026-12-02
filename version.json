@@ -1,8 +1,8 @@
 {
-  "versionCode": 763,
-  "versionName": "0.4.5-core.63",
-  "url": "https://aka.doubaocdn.com/s/DcMZkkmUIT",
-  "sha256": "3b5f12037b4b7211b3e8ff5ea8ffe9a18d1972a111d11410d469debf61125540",
-  "size": 7763087,
-  "notes": "首页与设置页强制全屏（隐藏系统状态栏和 dock，画面按整屏尺寸重排）；设置页在车机尺寸下固定走左侧分类栏"
+  "versionCode": 764,
+  "versionName": "0.4.5-core.64",
+  "url": "https://aka.doubaocdn.com/s/tI3EOuNlTE",
+  "sha256": "c31da54e8cef839b1c9d84c2d95e116940a0d003c368d1852f21fe4078b73479",
+  "size": 7763089,
+  "notes": "设置页左栏收窄到 128dp，图标字号同步缩小，右侧内容区多留一截；含 63 的全屏与固定左栏"
 }
