@@ -1,8 +1,8 @@
 {
-  "versionCode": 757,
-  "versionName": "0.4.5-core.57",
-  "url": "https://aka.doubaocdn.com/s/TB3r2wnK4p",
-  "sha256": "e36aed609c2fc484d1670e8eb9d90ccf84bd476b7dfd2bc3e1df5649696ea96a",
-  "size": 7762242,
-  "notes": "软件升级页去掉重复的打开连接设置入口；左栏导航按车机高度均分不再留空；首页选择手机弹窗改为主题圆角卡片"
+  "versionCode": 758,
+  "versionName": "0.4.5-core.58",
+  "url": "https://aka.doubaocdn.com/s/jv4xxFTayA",
+  "sha256": "cd937d4eafa1230ce8755705341243507ed58aa325b8e4619a50ea4392cec92e",
+  "size": 7761996,
+  "notes": "更新检查改多镜像取最新（fastly/cdn/gcore），不再被单个 CDN 节点旧缓存卡住；含 57 的设置页与弹窗改动"
 }
