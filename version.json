@@ -1,8 +1,8 @@
 {
-  "versionCode": 765,
-  "versionName": "0.4.5-core.65",
-  "url": "https://aka.doubaocdn.com/s/YkazFY07YW",
-  "sha256": "7bb567c0da74a5d739a5f97926835d49939c4b1be33380e889b7b05a227673cb",
-  "size": 7765095,
-  "notes": "1. 进设置页不再断开 CarLife（去掉离开首页时的 stop）\n2. 开热点与 CarLife 互斥：连接中按热点会给提示，不再拆 WiFi 链路\n3. 首页字号加粗放大；底部第六颗改「系统设置」直达车机设置\n4. 设置页新增 CarLife 分类（状态+入口）\n5. 左栏再往左移并放大，右侧内容整体上提\n6. 更新只提示，不再自动下载"
+  "versionCode": 766,
+  "versionName": "0.4.5-core.66",
+  "url": "https://aka.doubaocdn.com/s/5yA2uMTdHo",
+  "sha256": "65a020219fc3e2b0b55c18e814acf21f6f0a9c5c2c573990f0353a5b045aa66d",
+  "size": 7765059,
+  "notes": "1. 检查更新改成：首选实时源读不到时，把 jsDelivr 各节点都读一遍取版本最大，不再被旧缓存骗成「已是最新」\n2. 上一版内容：进设置页不断线、热点与 CarLife 互斥、首页字加粗、第六颗改系统设置、左栏左移放大、右侧上提"
 }
