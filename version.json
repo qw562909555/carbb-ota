@@ -1,8 +1,8 @@
 {
-  "versionCode": 781,
-  "versionName": "0.4.5-core.81",
-  "url": "https://aka.doubaocdn.com/s/e0jMmeVgK6",
-  "sha256": "04868502909af53f8733caf13c9c1150a1c9f138a9677c18d606c27485c2e468",
-  "size": 7768784,
-  "notes": "返回键不再转发手机：画面层一次提醒两次回软件首页，页面逐级退，首页两次退桌面"
+  "versionCode": 785,
+  "versionName": "0.4.5-core.85",
+  "url": "https://aka.doubaocdn.com/s/otUnWjr1Wk",
+  "sha256": "426fc98849af2f5a2c445e8425598be5b3a2cf9e21fd6d27a2c784da55e1c14e",
+  "size": 7769332,
+  "notes": "返回键逐级退+补抬起帧；方控补抬起帧；滑屏不再出点击音"
 }
