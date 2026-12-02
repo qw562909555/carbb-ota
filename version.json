@@ -1,8 +1,8 @@
 {
-  "versionCode": 764,
-  "versionName": "0.4.5-core.64",
-  "url": "https://aka.doubaocdn.com/s/tI3EOuNlTE",
-  "sha256": "c31da54e8cef839b1c9d84c2d95e116940a0d003c368d1852f21fe4078b73479",
-  "size": 7763089,
-  "notes": "设置页左栏收窄到 128dp，图标字号同步缩小，右侧内容区多留一截；含 63 的全屏与固定左栏"
+  "versionCode": 765,
+  "versionName": "0.4.5-core.65",
+  "url": "https://aka.doubaocdn.com/s/YkazFY07YW",
+  "sha256": "7bb567c0da74a5d739a5f97926835d49939c4b1be33380e889b7b05a227673cb",
+  "size": 7765095,
+  "notes": "1. 进设置页不再断开 CarLife（去掉离开首页时的 stop）\n2. 开热点与 CarLife 互斥：连接中按热点会给提示，不再拆 WiFi 链路\n3. 首页字号加粗放大；底部第六颗改「系统设置」直达车机设置\n4. 设置页新增 CarLife 分类（状态+入口）\n5. 左栏再往左移并放大，右侧内容整体上提\n6. 更新只提示，不再自动下载"
 }
