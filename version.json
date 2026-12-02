@@ -1,8 +1,8 @@
 {
-  "versionCode": 773,
-  "versionName": "0.4.5-core.73",
-  "url": "https://aka.doubaocdn.com/s/x3HlSrFEAf",
-  "sha256": "ba13619028d777f9cf4376dcdce52e36152fec0a22cd7fc9a0fc84abd6cb4684",
-  "size": 7768071,
-  "notes": "撤销媒体键独占（车机按键失灵元凶）；改可访问性服务抓方控+全键探针；装完自动重启程序"
+  "versionCode": 775,
+  "versionName": "0.4.5-core.75",
+  "url": "https://aka.doubaocdn.com/s/TBTFG47TVO",
+  "sha256": "97799452f26d519c755efb868d040188fe6e6156a31c932c3c6553b192b08bd9",
+  "size": 7768777,
+  "notes": "首页返回静默（对齐337）；方控探针改写入会话日志（原来写logcat传不上云端）"
 }
