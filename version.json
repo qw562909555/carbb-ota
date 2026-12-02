@@ -1,8 +1,8 @@
 {
-  "versionCode": 768,
-  "versionName": "0.4.5-core.68",
-  "url": "https://aka.doubaocdn.com/s/PiDwOSxwQj",
-  "sha256": "57437e797547ba0347b6cf6e8c2ad4d0ff542b71239c5b5ef83e1fc83ca486e0",
-  "size": 7765661,
-  "notes": "1. 黑屏自救加强：进门后 1.2s 起多轮自查（催关键帧→重绑→彻底重建解码器实例），门被拉开但没画面也会继续救\n2. 左栏字和图标再放大，装不下可上下滚动（软件升级掉到下面能滑到）\n3. CarLife 移到软件升级上面并改名 CarLife\n4. 检查更新有新版直接弹更新窗口\n5. 恢复按键音：系统触摸提示音开关被关时自动写回 1，点击/返回键都有声"
+  "versionCode": 769,
+  "versionName": "0.4.5-core.69",
+  "url": "https://aka.doubaocdn.com/s/kw6BqjPXgH",
+  "sha256": "b81183fd708905c0d3a0161eb0d1390f0231567dde90c1ebb22245bb6ab63e74",
+  "size": 7766109,
+  "notes": "1. 返回键按旧版语义：任何界面一次返回上一页；首页/CarLife画面/CarPlay画面一次提醒、两次才回软件首页；首页按返回不再退出到桌面\n2. 方控：方向盘媒体键接收器常开，CarPlay 没收的键在 CarLife 画面里转给手机；按键日志带 scanCode/deviceId 便于定位\n3. 保留 768 的黑屏多轮自救"
 }
