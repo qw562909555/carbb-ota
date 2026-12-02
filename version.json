@@ -1,8 +1,8 @@
 {
-  "versionCode": 772,
-  "versionName": "0.4.5-core.72",
-  "url": "https://aka.doubaocdn.com/s/VDyQ82OdwI",
-  "sha256": "b79ceac54f546d49d295f7827d78f01eca60dbb41ce5773f341b34d60e44bcfa",
-  "size": 7767493,
-  "notes": "OTA 源改为四个实时镜像逐个试（gh-proxy/ghfast/ghproxy/raw），jsDelivr 仅兜底并打日志"
+  "versionCode": 773,
+  "versionName": "0.4.5-core.73",
+  "url": "https://aka.doubaocdn.com/s/x3HlSrFEAf",
+  "sha256": "ba13619028d777f9cf4376dcdce52e36152fec0a22cd7fc9a0fc84abd6cb4684",
+  "size": 7768071,
+  "notes": "撤销媒体键独占（车机按键失灵元凶）；改可访问性服务抓方控+全键探针；装完自动重启程序"
 }
