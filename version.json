@@ -1,8 +1,8 @@
 {
-  "versionCode": 759,
-  "versionName": "0.4.5-core.59",
-  "url": "https://aka.doubaocdn.com/s/ORkETyXQoB",
-  "sha256": "092d1a0106b91c674e3310a1a946f65ecdcd449d150e36f75a509ebc9d48695d",
-  "size": 7762963,
-  "notes": "软件升级页去掉设置需要处理告警整卡；左栏图标字号随行高放大；首页状态词按圆环圆心居中"
+  "versionCode": 760,
+  "versionName": "0.4.5-core.60",
+  "url": "https://aka.doubaocdn.com/s/A1vkgiPRTx",
+  "sha256": "27259f128f55f57f2aff00660e7b7e772ed0c004f3948139ca966996d07922bc",
+  "size": 7763073,
+  "notes": "更新检查每次带时间戳回源 GitHub，绕开 jsDelivr 各节点不同步的旧缓存；含 59 的告警卡删除、左栏图标缩放、首页状态词居中"
 }
