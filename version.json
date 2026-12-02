@@ -1,8 +1,8 @@
 {
-  "versionCode": 754,
-  "versionName": "0.4.5-core.54",
-  "url": "https://aka.doubaocdn.com/s/5luT29H9TM",
-  "sha256": "9d67a3e4b6fde5f63a341f5afbc2b75414afcf96eb40a344886c0f3edc46496b",
-  "size": 7766630,
-  "notes": "设置页恢复左栏图标分类；摘除Android Auto减小体积至7.4MB；仅保留中英繁三语言"
+  "versionCode": 755,
+  "versionName": "0.4.5-core.55",
+  "url": "https://aka.doubaocdn.com/s/B35Mjb0t5X",
+  "sha256": "cc6b667fe151d023435be354f360de9a276895fd7ed1653a9121cebaae57ca7b",
+  "size": 7764298,
+  "notes": "更新检查改为读本机固件自有清单，不再跳官方0.4.8；设置页左栏分类恢复；摘除AA，7.4MB"
 }
