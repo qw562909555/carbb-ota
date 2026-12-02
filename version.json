@@ -1,8 +1,8 @@
 {
-  "versionCode": 760,
-  "versionName": "0.4.5-core.60",
-  "url": "https://aka.doubaocdn.com/s/A1vkgiPRTx",
-  "sha256": "27259f128f55f57f2aff00660e7b7e772ed0c004f3948139ca966996d07922bc",
-  "size": 7763073,
-  "notes": "更新检查每次带时间戳回源 GitHub，绕开 jsDelivr 各节点不同步的旧缓存；含 59 的告警卡删除、左栏图标缩放、首页状态词居中"
+  "versionCode": 761,
+  "versionName": "0.4.5-core.61",
+  "url": "https://aka.doubaocdn.com/s/Qbs3r885k4",
+  "sha256": "88d2773079fd5f3b8cb8ab705b2d9ed2422ea44e7132aa03a4c178bcbda3e733",
+  "size": 7763058,
+  "notes": "更新清单改走 GitHub 实时代理，绕开 jsDelivr 各节点旧缓存；含 60 的告警卡删除、左栏图标缩放、首页状态词居中"
 }
