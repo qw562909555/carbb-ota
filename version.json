@@ -1,8 +1,8 @@
 {
-  "versionCode": 769,
-  "versionName": "0.4.5-core.69",
-  "url": "https://aka.doubaocdn.com/s/kw6BqjPXgH",
-  "sha256": "b81183fd708905c0d3a0161eb0d1390f0231567dde90c1ebb22245bb6ab63e74",
-  "size": 7766109,
-  "notes": "1. 返回键按旧版语义：任何界面一次返回上一页；首页/CarLife画面/CarPlay画面一次提醒、两次才回软件首页；首页按返回不再退出到桌面\n2. 方控：方向盘媒体键接收器常开，CarPlay 没收的键在 CarLife 画面里转给手机；按键日志带 scanCode/deviceId 便于定位\n3. 保留 768 的黑屏多轮自救"
+  "versionCode": 770,
+  "versionName": "0.4.5-core.70",
+  "url": "https://aka.doubaocdn.com/s/MOpKE5EeU1",
+  "sha256": "e105e7880367eba8f06fb3dac2e6abcc3febb23e21b32fc06560755fd5df50a5",
+  "size": 7766602,
+  "notes": "CarLife 画面触摸补点击音；返回键旧版语义；方控媒体键常开转发"
 }
