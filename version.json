@@ -1,8 +1,8 @@
 {
-  "versionCode": 758,
-  "versionName": "0.4.5-core.58",
-  "url": "https://aka.doubaocdn.com/s/jv4xxFTayA",
-  "sha256": "cd937d4eafa1230ce8755705341243507ed58aa325b8e4619a50ea4392cec92e",
-  "size": 7761996,
-  "notes": "更新检查改多镜像取最新（fastly/cdn/gcore），不再被单个 CDN 节点旧缓存卡住；含 57 的设置页与弹窗改动"
+  "versionCode": 759,
+  "versionName": "0.4.5-core.59",
+  "url": "https://aka.doubaocdn.com/s/ORkETyXQoB",
+  "sha256": "092d1a0106b91c674e3310a1a946f65ecdcd449d150e36f75a509ebc9d48695d",
+  "size": 7762963,
+  "notes": "软件升级页去掉设置需要处理告警整卡；左栏图标字号随行高放大；首页状态词按圆环圆心居中"
 }
