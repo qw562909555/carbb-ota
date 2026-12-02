@@ -1,8 +1,8 @@
 {
-  "versionCode": 785,
-  "versionName": "0.4.5-core.85",
-  "url": "https://aka.doubaocdn.com/s/otUnWjr1Wk",
-  "sha256": "426fc98849af2f5a2c445e8425598be5b3a2cf9e21fd6d27a2c784da55e1c14e",
-  "size": 7769332,
-  "notes": "返回键逐级退+补抬起帧；方控补抬起帧；滑屏不再出点击音"
+  "versionCode": 786,
+  "versionName": "0.4.5-core.86",
+  "url": "https://aka.doubaocdn.com/s/jTmwzuxnDD",
+  "sha256": "b3304a21f410a227627efda4d1be913c56e5ab1074ef502199f733542ec33097",
+  "size": 7769580,
+  "notes": "返回键协议试探版：连按试探键码，弹窗显示编号，用它定真值"
 }
