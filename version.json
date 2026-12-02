@@ -1,8 +1,8 @@
 {
-  "versionCode": 771,
-  "versionName": "0.4.5-core.71",
-  "url": "https://aka.doubaocdn.com/s/7dm4XXPY3Y",
-  "sha256": "508dd045fd506541508f2d4648dd32bf8aa92133bf0bd7c90dac65249f70566d",
-  "size": 7767215,
-  "notes": "画面内返回键单击=真返回转发手机/CarPlay，双击退出画面；方控登记媒体键接收权（对齐亿联）"
+  "versionCode": 772,
+  "versionName": "0.4.5-core.72",
+  "url": "https://aka.doubaocdn.com/s/VDyQ82OdwI",
+  "sha256": "b79ceac54f546d49d295f7827d78f01eca60dbb41ce5773f341b34d60e44bcfa",
+  "size": 7767493,
+  "notes": "OTA 源改为四个实时镜像逐个试（gh-proxy/ghfast/ghproxy/raw），jsDelivr 仅兜底并打日志"
 }
