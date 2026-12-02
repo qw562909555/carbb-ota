@@ -1,8 +1,8 @@
 {
-  "versionCode": 779,
-  "versionName": "0.4.5-core.79",
-  "url": "https://aka.doubaocdn.com/s/R71VmUdc4n",
-  "sha256": "f55b0bbaf8253772470ec85130d59eca9b7dd71d3ae2809d8ef5936b1f408058",
-  "size": 7768418,
-  "notes": "画面内返回一次=纯转发上一页(不再双击退画面/不弹提示)；首页双击退桌面；方控媒体键连接即转发"
+  "versionCode": 780,
+  "versionName": "0.4.5-core.80",
+  "url": "https://aka.doubaocdn.com/s/48AtZ5Llhr",
+  "sha256": "7dea8070012425aa03f88d930f7b74222e7d5cd53014d8b417a79ed7e989ea2b",
+  "size": 7768814,
+  "notes": "返回键三层：页面逐级退、画面层两次回软件首页、首页两次退桌面"
 }
