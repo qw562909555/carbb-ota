@@ -1,8 +1,8 @@
 {
-  "versionCode": 766,
-  "versionName": "0.4.5-core.66",
-  "url": "https://aka.doubaocdn.com/s/5yA2uMTdHo",
-  "sha256": "65a020219fc3e2b0b55c18e814acf21f6f0a9c5c2c573990f0353a5b045aa66d",
-  "size": 7765059,
-  "notes": "1. 检查更新改成：首选实时源读不到时，把 jsDelivr 各节点都读一遍取版本最大，不再被旧缓存骗成「已是最新」\n2. 上一版内容：进设置页不断线、热点与 CarLife 互斥、首页字加粗、第六颗改系统设置、左栏左移放大、右侧上提"
+  "versionCode": 768,
+  "versionName": "0.4.5-core.68",
+  "url": "https://aka.doubaocdn.com/s/PiDwOSxwQj",
+  "sha256": "57437e797547ba0347b6cf6e8c2ad4d0ff542b71239c5b5ef83e1fc83ca486e0",
+  "size": 7765661,
+  "notes": "1. 黑屏自救加强：进门后 1.2s 起多轮自查（催关键帧→重绑→彻底重建解码器实例），门被拉开但没画面也会继续救\n2. 左栏字和图标再放大，装不下可上下滚动（软件升级掉到下面能滑到）\n3. CarLife 移到软件升级上面并改名 CarLife\n4. 检查更新有新版直接弹更新窗口\n5. 恢复按键音：系统触摸提示音开关被关时自动写回 1，点击/返回键都有声"
 }
