@@ -1,8 +1,8 @@
 {
-  "versionCode": 753,
-  "versionName": "0.4.5-core.53",
-  "url": "https://aka.doubaocdn.com/s/1pTLGmyzyL",
-  "sha256": "254462eea59db833a2225f849e59486fea6007e3ec54d1c9b270beaee0d83c88",
-  "size": 22015768,
-  "notes": "首页按钮改「连接苹果/连接安卓」、Carbb 标题上移居中；设置页加回七个分类胶囊导航；选手机弹窗改为主题圆角卡片"
+  "versionCode": 754,
+  "versionName": "0.4.5-core.54",
+  "url": "https://aka.doubaocdn.com/s/5luT29H9TM",
+  "sha256": "9d67a3e4b6fde5f63a341f5afbc2b75414afcf96eb40a344886c0f3edc46496b",
+  "size": 7766630,
+  "notes": "设置页恢复左栏图标分类；摘除Android Auto减小体积至7.4MB；仅保留中英繁三语言"
 }
