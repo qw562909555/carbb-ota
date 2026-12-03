@@ -1,8 +1,8 @@
 {
-  "versionCode": 787,
-  "versionName": "0.4.5-core.87",
-  "url": "https://aka.doubaocdn.com/s/OQCUFnEKdI",
-  "sha256": "d499bfccf601013909ca0903767ae52172c29d528f2ed74294e855ab0ef4b3aa",
-  "size": 7776730,
-  "notes": "vc787：热点合入323的5G版本（HostapdConfig 5G/ch149+country_code、HostapdHotspotManager 5G优先失败回退2.4G、FrameworkSoftAp清框架热点、stopPersistent关热点）；首页三颗灯各自独立（左一root 5G热点/左三框架车载热点/右一WiFi开关，关掉即消失）；CarPlay起热点不重置蓝牙栈；返回键17候选试探清除，画面BACK不再转手机"
+  "versionCode": 788,
+  "versionName": "0.4.5-core.88",
+  "url": "https://aka.doubaocdn.com/s/BrqHPPoWVm",
+  "sha256": "218c0a8b9ee41ed90a9743e2fc5080f44d66d7af1346b97baeb74917aa77c8be",
+  "size": 7794943,
+  "notes": "CarLife 升 2.0（老手机 4s 自动降级 1.x）；5G 热点改 323 方案；首页三灯语义修正；时钟跳变容错+熔断；热点探针单调时钟"
 }
