@@ -1,8 +1,8 @@
 {
-  "versionCode": 788,
-  "versionName": "0.4.5-core.88",
-  "url": "https://aka.doubaocdn.com/s/BrqHPPoWVm",
-  "sha256": "218c0a8b9ee41ed90a9743e2fc5080f44d66d7af1346b97baeb74917aa77c8be",
-  "size": 7794943,
-  "notes": "CarLife 升 2.0（老手机 4s 自动降级 1.x）；5G 热点改 323 方案；首页三灯语义修正；时钟跳变容错+熔断；热点探针单调时钟"
+  "versionCode": 789,
+  "versionName": "0.4.5-core.89",
+  "url": "https://aka.doubaocdn.com/s/4EdkuFMZgd",
+  "sha256": "a2b41c8459d926fa4766ed4dbec84aa6c21b473695c0e7a79d7211d7f34819fa",
+  "size": 7802055,
+  "notes": "CarPlay 改为首页内嵌：配对成功直接出画面，不切窗口；CarLife 2.0 离线适配与热点/调优修复"
 }
