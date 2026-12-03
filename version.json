@@ -1,8 +1,8 @@
 {
-  "versionCode": 789,
-  "versionName": "0.4.5-core.89",
-  "url": "https://aka.doubaocdn.com/s/4EdkuFMZgd",
-  "sha256": "a2b41c8459d926fa4766ed4dbec84aa6c21b473695c0e7a79d7211d7f34819fa",
-  "size": 7802055,
-  "notes": "CarPlay 改为首页内嵌：配对成功直接出画面，不切窗口；CarLife 2.0 离线适配与热点/调优修复"
+  "versionCode": 790,
+  "versionName": "0.4.5-core.90",
+  "url": "https://aka.doubaocdn.com/s/bxEjTLqb60",
+  "sha256": "76a279635e3b47201a82c4308a385c28edc9c63acffdff15e9628f218ff9f2ef",
+  "size": 7806870,
+  "notes": "CarPlay 首页内嵌可用（修 MFi/联网方式/蓝牙认人）；CarPlay 与 CarLife 链路独占不互抢；首次连接引导 + 连成后按蓝牙 MAC 自动连"
 }
