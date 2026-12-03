@@ -1,8 +1,8 @@
 {
-  "versionCode": 786,
-  "versionName": "0.4.5-core.86",
-  "url": "https://aka.doubaocdn.com/s/jTmwzuxnDD",
-  "sha256": "b3304a21f410a227627efda4d1be913c56e5ab1074ef502199f733542ec33097",
-  "size": 7769580,
-  "notes": "返回键协议试探版：连按试探键码，弹窗显示编号，用它定真值"
+  "versionCode": 787,
+  "versionName": "0.4.5-core.87",
+  "url": "https://aka.doubaocdn.com/s/OQCUFnEKdI",
+  "sha256": "d499bfccf601013909ca0903767ae52172c29d528f2ed74294e855ab0ef4b3aa",
+  "size": 7776730,
+  "notes": "vc787：热点合入323的5G版本（HostapdConfig 5G/ch149+country_code、HostapdHotspotManager 5G优先失败回退2.4G、FrameworkSoftAp清框架热点、stopPersistent关热点）；首页三颗灯各自独立（左一root 5G热点/左三框架车载热点/右一WiFi开关，关掉即消失）；CarPlay起热点不重置蓝牙栈；返回键17候选试探清除，画面BACK不再转手机"
 }
