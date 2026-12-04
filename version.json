@@ -1,8 +1,8 @@
 {
-  "versionCode": 806,
-  "versionName": "0.4.5-core.106",
-  "url": "https://aka.doubaocdn.com/s/MzWz2zzR6E",
-  "sha256": "1286c1d70c19c25ef085097c226500444bb1ec4d3aba5e2e840f2512e52bff0b",
-  "size": 7821018,
-  "notes": "806: 局域网模式改为读取车机当前真实WiFi名称与密码发给iPhone(不再依赖设置页空值)；读不到时明确报错不装作在连；启动卡死可自动重来；首页显示构建号"
+  "versionCode": 807,
+  "versionName": "0.4.5-core.107",
+  "url": "https://aka.doubaocdn.com/s/L3UHlTlyTV",
+  "sha256": "469398b084ccf1ed56b97224ce39c1665a3a4782d68d12da4d624b335d213e51",
+  "size": 12382475,
+  "notes": "b807：日志不再丢行（按片读不跳行，按键/触摸噪音不上云）；新增 boot_trace.log 独立打点；启动失败原因不再静默；首页状态行改为只由阶段回调写，卡在哪层显示哪层；版本号现取不再写死；R8 关闭便于读类名"
 }
