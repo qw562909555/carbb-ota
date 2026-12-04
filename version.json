@@ -1,8 +1,8 @@
 {
-  "versionCode": 791,
-  "versionName": "0.4.5-core.91",
-  "url": "https://aka.doubaocdn.com/s/tySgts2iTH",
-  "sha256": "7188f7ed0b8c23a9dedcc62ba6497585d66e63543dec20f6881d44f9b646be03",
-  "size": 7807846,
-  "notes": "补回 assets/offline-mfi 认证（之前缺失导致 setupError 拦截、CarPlay 永远不启动）；蓝牙 MAC 认人+首次引导+连通后自动连"
+  "versionCode": 792,
+  "versionName": "0.4.5-core.92",
+  "url": "https://aka.doubaocdn.com/s/cTwKzDkT2k",
+  "sha256": "1983fd77d7bd7dc8c2410e884e05fd3efd0bf85a6cc5d930cbf4fe31f337dedc",
+  "size": 7808675,
+  "notes": "画面层改为嵌在首页下面（首页不动、不切窗口），首帧到达首页让位直接露画面；CarPlay 失败原因完整入库（status 打印 message）"
 }
