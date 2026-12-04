@@ -1,8 +1,8 @@
 {
-  "versionCode": 815,
-  "versionName": "0.4.5-core.115",
-  "url": "https://aka.doubaocdn.com/s/X7N3jn6BuV",
-  "sha256": "5a45852c024aec1f9229f585dcb1047d03a893586e78d792c71d83aaf16760db",
-  "size": 12386910,
-  "notes": "815：放开音频日志并加 25 秒音频判定（iPhone 有没开音频流）"
+  "versionCode": 816,
+  "versionName": "0.4.5-core.116",
+  "url": "https://aka.doubaocdn.com/s/iUNJf4Vtr2",
+  "sha256": "611c2680a6f840237d69ef241318501b9a60a4d5c48d0022a135a7bdd44d4db7",
+  "size": 12388574,
+  "notes": "816：修返回键不再误退后台、桌面重进黑屏（重绑 surface / 回前台兜底）"
 }
