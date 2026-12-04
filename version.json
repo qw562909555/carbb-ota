@@ -1,8 +1,8 @@
 {
-  "versionCode": 816,
-  "versionName": "0.4.5-core.116",
-  "url": "https://aka.doubaocdn.com/s/iUNJf4Vtr2",
-  "sha256": "611c2680a6f840237d69ef241318501b9a60a4d5c48d0022a135a7bdd44d4db7",
-  "size": 12388574,
-  "notes": "816：修返回键不再误退后台、桌面重进黑屏（重绑 surface / 回前台兜底）"
+  "versionCode": 818,
+  "versionName": "0.4.5-core.118",
+  "url": "https://aka.doubaocdn.com/s/ahNzulV2Ax",
+  "sha256": "a1ffc8a78a4076a695654d354b0dfe9340e41f8d9551a929e135daf750ad66f7",
+  "size": 12391045,
+  "notes": "818：修复退出画面层黑屏；无线会话主动 Take MainAudio；显式 fullSensor 防系统强制旋转"
 }
