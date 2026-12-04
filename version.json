@@ -1,8 +1,8 @@
 {
-  "versionCode": 804,
-  "versionName": "0.4.5-core.104",
-  "url": "https://aka.doubaocdn.com/s/UnkWxxBNna",
-  "sha256": "26df05c50e39a2642c074fce98f1daaabacefa0115de7f0ee7145bd2d6270462",
-  "size": 7818273,
-  "notes": "804: 联网方式开什么连什么(已连WiFi=局域网/热点开着=热点)；记住上次成功的方式，手改后按手改的；未选且无网络不自动开热点；状态行实时分层提示卡在蓝牙/WiFi/热点/AirPlay哪一步"
+  "versionCode": 805,
+  "versionName": "0.4.5-core.105",
+  "url": "https://aka.doubaocdn.com/s/xf6HOx5fxg",
+  "sha256": "6ec0cbe48509342dd1ca98b1017ce465ff2959da72654541b2a0dcb0fc6ee1fe",
+  "size": 7818095,
+  "notes": "805: 修正状态行被'待连接'覆盖，CarPlay启动时直接显示卡在蓝牙/WiFi/热点/AirPlay哪一层；90秒未出画面自动报出卡点并收尾"
 }
