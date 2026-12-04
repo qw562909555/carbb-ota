@@ -1,8 +1,8 @@
 {
-  "versionCode": 794,
-  "versionName": "0.4.5-core.94",
-  "url": "https://aka.doubaocdn.com/s/ciNGeLB3Ri",
-  "sha256": "f699c523d7f3ca476071547111f47de483991c84c5da99b1a6dd1abc7a003f3b",
-  "size": 7808777,
-  "notes": "联网方式与启动解耦：首页选热点就开热点、选WiFi就是局域网模式，不再限制谁连谁；修首页被画面层压住导致的黑屏；状态行显示①②③步骤；强制横向尺寸"
+  "versionCode": 795,
+  "versionName": "0.4.5-core.95",
+  "url": "https://aka.doubaocdn.com/s/nY0DaLr53s",
+  "sha256": "4fc53873e02826a36bc00dede173953a5e7781ad5523d1ba10490ac262133a89",
+  "size": 7809317,
+  "notes": "修触摸被画面层抢走（点连接苹果/断开无反应）、圆环误报已连接、断开无条件停止两套并回待连接"
 }
