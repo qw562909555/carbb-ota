@@ -1,8 +1,8 @@
 {
-  "versionCode": 818,
-  "versionName": "0.4.5-core.118",
-  "url": "https://aka.doubaocdn.com/s/ahNzulV2Ax",
-  "sha256": "a1ffc8a78a4076a695654d354b0dfe9340e41f8d9551a929e135daf750ad66f7",
-  "size": 12391045,
-  "notes": "818：修复退出画面层黑屏；无线会话主动 Take MainAudio；显式 fullSensor 防系统强制旋转"
+  "versionCode": 819,
+  "versionName": "0.4.5-core.119",
+  "url": "https://aka.doubaocdn.com/s/U1pLBAUYLr",
+  "sha256": "b840ff9e5357cbcf31cee9b39f30fd2f27f4c51f40dd5eeb51e8597c99d69486",
+  "size": 12391345,
+  "notes": "819: 修联网方式被「WiFi连接」按钮冲成局域网（上次能连、这次连不上的根因）；读不到WiFi名时自动回落本机热点；横屏窗口强制重排"
 }
