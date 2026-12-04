@@ -1,8 +1,8 @@
 {
-  "versionCode": 808,
-  "versionName": "0.4.5-core.108",
-  "url": "https://aka.doubaocdn.com/s/YNHXcXf2CQ",
-  "sha256": "c87f4669fee754a1f75a28fcaf5bb01f27c39fb4c9fa7e2f80d3707830c317d4",
-  "size": 12385366,
-  "notes": "b808：修根因——局域网模式下读不到当前 WiFi 名称导致 CarPlayRuntimeConfig 构造抛异常（被超时掩盖）。现在四路读 SSID（iwgetid/dumpsys wifi/WifiManager/wpa_supplicant.conf），密码按当前 SSID 自动匹配，换网络无需重填；shell 先普通后提权并各自带超时；缺 SSID/密码时提前在首页明说而不是抛异常"
+  "versionCode": 809,
+  "versionName": "0.4.5-core.109",
+  "url": "https://aka.doubaocdn.com/s/hn7KGNupVb",
+  "sha256": "c6198327735a21797699d6e0430906f4c11fe42c07e70218525278aecd05918f",
+  "size": 12383010,
+  "notes": "b809：修提权通道——b808 用 su -c 读 WiFi，这台 ROM 的 su 不认 -c，196ms 就空手返回；改走 RootShell（喂 su stdin，hostapd 一直用这条）。现在 root 是否可用、SSID 从哪读到、配置文件多长，全打点到 boot_trace 并显示在状态行"
 }
