@@ -1,8 +1,8 @@
 {
-  "versionCode": 795,
-  "versionName": "0.4.5-core.95",
-  "url": "https://aka.doubaocdn.com/s/nY0DaLr53s",
-  "sha256": "4fc53873e02826a36bc00dede173953a5e7781ad5523d1ba10490ac262133a89",
-  "size": 7809317,
-  "notes": "修触摸被画面层抢走（点连接苹果/断开无反应）、圆环误报已连接、断开无条件停止两套并回待连接"
+  "versionCode": 796,
+  "versionName": "0.4.5-core.96",
+  "url": "https://aka.doubaocdn.com/s/dUJRtr0HiE",
+  "sha256": "694f6e9c93a3c9a1aff4cf63242ceb75a534053da503e937bd75c031539dc512",
+  "size": 7809456,
+  "notes": "残占用不再挡另一套；手动点击不再被重试冷却吞掉；stop 清 screenMode/冷却；断开后20秒抑制蓝牙自动拉起"
 }
