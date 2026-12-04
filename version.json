@@ -1,8 +1,8 @@
 {
-  "versionCode": 809,
-  "versionName": "0.4.5-core.109",
-  "url": "https://aka.doubaocdn.com/s/hn7KGNupVb",
-  "sha256": "c6198327735a21797699d6e0430906f4c11fe42c07e70218525278aecd05918f",
-  "size": 12383010,
-  "notes": "b809：修提权通道——b808 用 su -c 读 WiFi，这台 ROM 的 su 不认 -c，196ms 就空手返回；改走 RootShell（喂 su stdin，hostapd 一直用这条）。现在 root 是否可用、SSID 从哪读到、配置文件多长，全打点到 boot_trace 并显示在状态行"
+  "versionCode": 810,
+  "versionName": "0.4.5-core.110",
+  "url": "https://aka.doubaocdn.com/s/LHV0fF1NVD",
+  "sha256": "19f4cb746ab6caa84dff0271afc650e93e6b39a5bd3c020ccbb63bbb557cdf9e",
+  "size": 12386061,
+  "notes": "b810：安卓8以后读WiFi名需要定位权限+定位开关，冷启动时自动申请一次；新增 getConfiguredNetworks（公开API，无需root）作为SSID来源；没读到密码时不再直接放弃，改按「手机已在同一网络」只发SSID试一次；诊断写入 boot_trace（note=need-location/unknown-ssid）"
 }
