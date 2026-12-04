@@ -1,8 +1,8 @@
 {
-  "versionCode": 813,
-  "versionName": "0.4.5-core.113",
-  "url": "https://aka.doubaocdn.com/s/UH4FuJ95PT",
-  "sha256": "2df9b763735367e4bcaee5860a0fa8dab0c9fd7e60913f9e41fd2cdef65853d8",
-  "size": 12388305,
-  "notes": "修复Android13+开本机热点被拒：补NEARBY_WIFI_DEVICES权限并启动时申请，允许后LocalOnlyHotspot才能起来"
+  "versionCode": 814,
+  "versionName": "0.4.5-core.114",
+  "url": "https://aka.doubaocdn.com/s/VumkgwVUpd",
+  "sha256": "248ce17e2abbad6f99f6ce86dd0e7f00e8cd82d04d5aef82ea058e84d22e22f8",
+  "size": 12390498,
+  "notes": "画面自适应：CarPlay按面板真实分辨率(2400x1080)开流，不再被窗口压成1920x1080；修复连接苹果按钮在上一轮结束后点不动"
 }
