@@ -1,8 +1,8 @@
 {
-  "versionCode": 792,
-  "versionName": "0.4.5-core.92",
-  "url": "https://aka.doubaocdn.com/s/cTwKzDkT2k",
-  "sha256": "1983fd77d7bd7dc8c2410e884e05fd3efd0bf85a6cc5d930cbf4fe31f337dedc",
-  "size": 7808675,
-  "notes": "画面层改为嵌在首页下面（首页不动、不切窗口），首帧到达首页让位直接露画面；CarPlay 失败原因完整入库（status 打印 message）"
+  "versionCode": 793,
+  "versionName": "0.4.5-core.93",
+  "url": "https://aka.doubaocdn.com/s/ZYfVLKZHWB",
+  "sha256": "d4a38b808c82e2e3b39ae3283641e0c6da5c3f29c148bf736f652dbddaaa1cbe",
+  "size": 7808391,
+  "notes": "点连接黑屏修复：删掉 connect 里两道把页面跳去配置页的老拦截，连接时强制留在首页；画面仍嵌在首页下面，出帧才露"
 }
