@@ -1,8 +1,8 @@
 {
-  "versionCode": 807,
-  "versionName": "0.4.5-core.107",
-  "url": "https://aka.doubaocdn.com/s/L3UHlTlyTV",
-  "sha256": "469398b084ccf1ed56b97224ce39c1665a3a4782d68d12da4d624b335d213e51",
-  "size": 12382475,
-  "notes": "b807：日志不再丢行（按片读不跳行，按键/触摸噪音不上云）；新增 boot_trace.log 独立打点；启动失败原因不再静默；首页状态行改为只由阶段回调写，卡在哪层显示哪层；版本号现取不再写死；R8 关闭便于读类名"
+  "versionCode": 808,
+  "versionName": "0.4.5-core.108",
+  "url": "https://aka.doubaocdn.com/s/YNHXcXf2CQ",
+  "sha256": "c87f4669fee754a1f75a28fcaf5bb01f27c39fb4c9fa7e2f80d3707830c317d4",
+  "size": 12385366,
+  "notes": "b808：修根因——局域网模式下读不到当前 WiFi 名称导致 CarPlayRuntimeConfig 构造抛异常（被超时掩盖）。现在四路读 SSID（iwgetid/dumpsys wifi/WifiManager/wpa_supplicant.conf），密码按当前 SSID 自动匹配，换网络无需重填；shell 先普通后提权并各自带超时；缺 SSID/密码时提前在首页明说而不是抛异常"
 }
