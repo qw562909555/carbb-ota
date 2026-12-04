@@ -1,8 +1,8 @@
 {
-  "versionCode": 803,
-  "versionName": "0.4.5-core.103",
-  "url": "https://aka.doubaocdn.com/s/yV8DnZjanB",
-  "sha256": "a2aa02e4854a59364dd8325be83b56b248fbf85e519bc90b60d6432f86001a5e",
-  "size": 7816585,
-  "notes": "803: 5G热点补Apple专属IE(…0021)/2G(…0022)；联网方式未手选时按网卡实际自动认(局域网/热点)；WiFi连接按钮改为选局域网不再关WiFi；boot日志改异步不再卡死"
+  "versionCode": 804,
+  "versionName": "0.4.5-core.104",
+  "url": "https://aka.doubaocdn.com/s/UnkWxxBNna",
+  "sha256": "26df05c50e39a2642c074fce98f1daaabacefa0115de7f0ee7145bd2d6270462",
+  "size": 7818273,
+  "notes": "804: 联网方式开什么连什么(已连WiFi=局域网/热点开着=热点)；记住上次成功的方式，手改后按手改的；未选且无网络不自动开热点；状态行实时分层提示卡在蓝牙/WiFi/热点/AirPlay哪一步"
 }
