@@ -1,8 +1,8 @@
 {
-  "versionCode": 800,
-  "versionName": "0.4.5-core.100",
-  "url": "https://aka.doubaocdn.com/s/WlpSWUYONy",
-  "sha256": "b8d326931f1254b6ae9d42692252eb0e7cd9f100a15d4149fdcca86ff0ea19ce",
-  "size": 7810633,
-  "notes": "修 boot 线程卡死：删掉 boot 里 WifiManager.getConnectionInfo（4.2.2 冷启动会挂住，导致点连接苹果后什么都没有）；新增 wifi skip / stage1 mode / sink ok 分步日志"
+  "versionCode": 801,
+  "versionName": "0.4.5-core.101",
+  "url": "https://aka.doubaocdn.com/s/dGtk6E7aU2",
+  "sha256": "892a5148b2feafec5b47b14c69c9e99c04bdd8416f4706e3dcc07c1c4fab4532",
+  "size": 7810927,
+  "notes": "boot 加看门狗与阶段标记：卡住 6 秒打印 stalled stage + boot 线程 16 层栈，直接定位静默卡死点"
 }
