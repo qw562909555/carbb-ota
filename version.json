@@ -1,8 +1,8 @@
 {
-  "versionCode": 793,
-  "versionName": "0.4.5-core.93",
-  "url": "https://aka.doubaocdn.com/s/ZYfVLKZHWB",
-  "sha256": "d4a38b808c82e2e3b39ae3283641e0c6da5c3f29c148bf736f652dbddaaa1cbe",
-  "size": 7808391,
-  "notes": "点连接黑屏修复：删掉 connect 里两道把页面跳去配置页的老拦截，连接时强制留在首页；画面仍嵌在首页下面，出帧才露"
+  "versionCode": 794,
+  "versionName": "0.4.5-core.94",
+  "url": "https://aka.doubaocdn.com/s/ciNGeLB3Ri",
+  "sha256": "f699c523d7f3ca476071547111f47de483991c84c5da99b1a6dd1abc7a003f3b",
+  "size": 7808777,
+  "notes": "联网方式与启动解耦：首页选热点就开热点、选WiFi就是局域网模式，不再限制谁连谁；修首页被画面层压住导致的黑屏；状态行显示①②③步骤；强制横向尺寸"
 }
