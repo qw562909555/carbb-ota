@@ -1,8 +1,8 @@
 {
-  "versionCode": 801,
-  "versionName": "0.4.5-core.101",
-  "url": "https://aka.doubaocdn.com/s/dGtk6E7aU2",
-  "sha256": "892a5148b2feafec5b47b14c69c9e99c04bdd8416f4706e3dcc07c1c4fab4532",
-  "size": 7810927,
-  "notes": "boot 加看门狗与阶段标记：卡住 6 秒打印 stalled stage + boot 线程 16 层栈，直接定位静默卡死点"
+  "versionCode": 802,
+  "versionName": "0.4.5-core.102",
+  "url": "https://aka.doubaocdn.com/s/zn1TPxpxb5",
+  "sha256": "0b1633997104664125dbe800e9ea43b84354cdcb53092eb14f7df6cf14947a97",
+  "size": 7812562,
+  "notes": "boot 每步加超时隔离：mode/ssid/pass/mfi/runtime/sink/controller 各步独立线程 1.5-8s，超时记 TIMEOUT 并继续，不再被一次 SharedPreferences 卡死拖停"
 }
