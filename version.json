@@ -1,8 +1,8 @@
 {
-  "versionCode": 790,
-  "versionName": "0.4.5-core.90",
-  "url": "https://aka.doubaocdn.com/s/bxEjTLqb60",
-  "sha256": "76a279635e3b47201a82c4308a385c28edc9c63acffdff15e9628f218ff9f2ef",
-  "size": 7806870,
-  "notes": "CarPlay 首页内嵌可用（修 MFi/联网方式/蓝牙认人）；CarPlay 与 CarLife 链路独占不互抢；首次连接引导 + 连成后按蓝牙 MAC 自动连"
+  "versionCode": 791,
+  "versionName": "0.4.5-core.91",
+  "url": "https://aka.doubaocdn.com/s/tySgts2iTH",
+  "sha256": "7188f7ed0b8c23a9dedcc62ba6497585d66e63543dec20f6881d44f9b646be03",
+  "size": 7807846,
+  "notes": "补回 assets/offline-mfi 认证（之前缺失导致 setupError 拦截、CarPlay 永远不启动）；蓝牙 MAC 认人+首次引导+连通后自动连"
 }
