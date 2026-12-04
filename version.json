@@ -1,8 +1,8 @@
 {
-  "versionCode": 802,
-  "versionName": "0.4.5-core.102",
-  "url": "https://aka.doubaocdn.com/s/zn1TPxpxb5",
-  "sha256": "0b1633997104664125dbe800e9ea43b84354cdcb53092eb14f7df6cf14947a97",
-  "size": 7812562,
-  "notes": "boot 每步加超时隔离：mode/ssid/pass/mfi/runtime/sink/controller 各步独立线程 1.5-8s，超时记 TIMEOUT 并继续，不再被一次 SharedPreferences 卡死拖停"
+  "versionCode": 803,
+  "versionName": "0.4.5-core.103",
+  "url": "https://aka.doubaocdn.com/s/yV8DnZjanB",
+  "sha256": "a2aa02e4854a59364dd8325be83b56b248fbf85e519bc90b60d6432f86001a5e",
+  "size": 7816585,
+  "notes": "803: 5G热点补Apple专属IE(…0021)/2G(…0022)；联网方式未手选时按网卡实际自动认(局域网/热点)；WiFi连接按钮改为选局域网不再关WiFi；boot日志改异步不再卡死"
 }
