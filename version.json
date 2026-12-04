@@ -1,8 +1,8 @@
 {
-  "versionCode": 820,
-  "versionName": "0.4.5-core.120",
-  "url": "https://aka.doubaocdn.com/s/0vi4wx0Irx",
-  "sha256": "f5bcf1e8fdad275d4bd9bc8f150aaaa1c1b1cb813b32a6506eefd101d90e7bcd",
-  "size": 12391265,
-  "notes": "820: 修 surface 销毁时没把解码器摘下来导致 MediaCodec 崩溃、整条会话被判死（连上就断开）；surface 回来自动要关键帧；联网方式不再被WiFi按钮冲掉"
+  "versionCode": 821,
+  "versionName": "0.4.5-core.121",
+  "url": "https://aka.doubaocdn.com/s/WOxrVwQvQb",
+  "sha256": "269b3037436505c65f378b16414307216074718eedc1e86cea94033bf4bf30f3",
+  "size": 12392775,
+  "notes": "821: 事件通道写失败不再 close() 整条会话（连上就断开的直接原因）；视频空闲看门狗不再误杀会话；MainAudio Take 等事件通道就绪再发；日志不再按关键字过滤"
 }
