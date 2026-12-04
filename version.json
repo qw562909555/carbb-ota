@@ -1,8 +1,8 @@
 {
-  "versionCode": 805,
-  "versionName": "0.4.5-core.105",
-  "url": "https://aka.doubaocdn.com/s/xf6HOx5fxg",
-  "sha256": "6ec0cbe48509342dd1ca98b1017ce465ff2959da72654541b2a0dcb0fc6ee1fe",
-  "size": 7818095,
-  "notes": "805: 修正状态行被'待连接'覆盖，CarPlay启动时直接显示卡在蓝牙/WiFi/热点/AirPlay哪一层；90秒未出画面自动报出卡点并收尾"
+  "versionCode": 806,
+  "versionName": "0.4.5-core.106",
+  "url": "https://aka.doubaocdn.com/s/MzWz2zzR6E",
+  "sha256": "1286c1d70c19c25ef085097c226500444bb1ec4d3aba5e2e840f2512e52bff0b",
+  "size": 7821018,
+  "notes": "806: 局域网模式改为读取车机当前真实WiFi名称与密码发给iPhone(不再依赖设置页空值)；读不到时明确报错不装作在连；启动卡死可自动重来；首页显示构建号"
 }
