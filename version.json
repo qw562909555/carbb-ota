@@ -1,8 +1,8 @@
 {
-  "versionCode": 812,
-  "versionName": "0.4.5-core.112",
-  "url": "https://aka.doubaocdn.com/s/QHMe2bvVXD",
-  "sha256": "226ed1729d4622b0d9ba3199dd972ff7bce15545544afb86cab3f9bb8559ce1c",
-  "size": 12388364,
-  "notes": "恢复无需root的本机热点(LocalOnlyHotspot)：车机自己开热点，密码系统生成后直接推给iPhone；设置里联网方式新增该选项；启动日志打印Android版本"
+  "versionCode": 813,
+  "versionName": "0.4.5-core.113",
+  "url": "https://aka.doubaocdn.com/s/UH4FuJ95PT",
+  "sha256": "2df9b763735367e4bcaee5860a0fa8dab0c9fd7e60913f9e41fd2cdef65853d8",
+  "size": 12388305,
+  "notes": "修复Android13+开本机热点被拒：补NEARBY_WIFI_DEVICES权限并启动时申请，允许后LocalOnlyHotspot才能起来"
 }
