@@ -1,8 +1,8 @@
 {
-  "versionCode": 819,
-  "versionName": "0.4.5-core.119",
-  "url": "https://aka.doubaocdn.com/s/U1pLBAUYLr",
-  "sha256": "b840ff9e5357cbcf31cee9b39f30fd2f27f4c51f40dd5eeb51e8597c99d69486",
-  "size": 12391345,
-  "notes": "819: 修联网方式被「WiFi连接」按钮冲成局域网（上次能连、这次连不上的根因）；读不到WiFi名时自动回落本机热点；横屏窗口强制重排"
+  "versionCode": 820,
+  "versionName": "0.4.5-core.120",
+  "url": "https://aka.doubaocdn.com/s/0vi4wx0Irx",
+  "sha256": "f5bcf1e8fdad275d4bd9bc8f150aaaa1c1b1cb813b32a6506eefd101d90e7bcd",
+  "size": 12391265,
+  "notes": "820: 修 surface 销毁时没把解码器摘下来导致 MediaCodec 崩溃、整条会话被判死（连上就断开）；surface 回来自动要关键帧；联网方式不再被WiFi按钮冲掉"
 }
