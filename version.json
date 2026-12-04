@@ -1,8 +1,8 @@
 {
-  "versionCode": 810,
-  "versionName": "0.4.5-core.110",
-  "url": "https://aka.doubaocdn.com/s/LHV0fF1NVD",
-  "sha256": "19f4cb746ab6caa84dff0271afc650e93e6b39a5bd3c020ccbb63bbb557cdf9e",
-  "size": 12386061,
-  "notes": "b810：安卓8以后读WiFi名需要定位权限+定位开关，冷启动时自动申请一次；新增 getConfiguredNetworks（公开API，无需root）作为SSID来源；没读到密码时不再直接放弃，改按「手机已在同一网络」只发SSID试一次；诊断写入 boot_trace（note=need-location/unknown-ssid）"
+  "versionCode": 811,
+  "versionName": "0.4.5-core.111",
+  "url": "https://aka.doubaocdn.com/s/gpZbvQGDAD",
+  "sha256": "52211b1a51a5efb202c7cb049cc70f9f1455547079e9c20db6f1f20ba639ea1f",
+  "size": 12387763,
+  "notes": "局域网不填任何东西：手机已在同一网络就直接连；不再推送SSID/密码(避免iOS弹无法加入网络)；无root自动回落系统框架热点"
 }
