@@ -1,8 +1,8 @@
 {
-  "versionCode": 828,
-  "versionName": "0.4.5-core.128",
-  "url": "https://aka.doubaocdn.com/s/KWV2lcU9Zp",
-  "sha256": "9bd9fe793327b7a9a9d33e09b4aaf090e758fdfd18a760ec93ca11f7f156c36a",
-  "size": 12397794,
-  "notes": "引导版式重排：序号收进圆形徽标、标题/副标题/内容统一间距与左右基线；步骤三每行加行内进度条（进行中滚动、等待空轨、完成填满）"
+  "versionCode": 829,
+  "versionName": "0.4.5-core.129",
+  "url": "https://aka.doubaocdn.com/s/faHiaVIlk7",
+  "sha256": "7bd4865a559cbd2ddb67620a2b43c659a94bd0e1f8210bc4e313cbdfa8df44f1",
+  "size": 12398112,
+  "notes": "引导卡片整体放大 1.2 倍（字随卡片等比放大）；③手机热点说明改为「手机开热点，车机和 iPhone 连」，长文案自动缩字不出框"
 }
