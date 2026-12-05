@@ -1,8 +1,8 @@
 {
-  "versionCode": 826,
-  "versionName": "0.4.5-core.126",
-  "url": "https://aka.doubaocdn.com/s/INwbUfWEsv",
-  "sha256": "591b8e19cfdc20f409eaa3155feeb5e7601127d28ea4e127a580f8c24ee4b3f1",
-  "size": 12394363,
-  "notes": "MainAudio Take 改后台线程发送（修 NetworkOnMainThreadException 导致的连上就断）；引导跳过全页可点；联网方式不再回落显示热点；入口胶囊放大右移"
+  "versionCode": 827,
+  "versionName": "0.4.5-core.127",
+  "url": "https://aka.doubaocdn.com/s/p6oBPRrkbl",
+  "sha256": "eb7056fa32e0921294a7504f871f881fc8c38c92eb1fb0cdca88f57d54131faa",
+  "size": 12397441,
+  "notes": "引导第一步改四项（5G热点/2.4G热点/手机热点/局域网）；线加粗；第三步接真实阶段不再假进行中；局域网连不上弹名称密码"
 }
