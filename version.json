@@ -1,8 +1,8 @@
 {
-  "versionCode": 823,
-  "versionName": "0.4.5-core.123",
-  "url": "https://aka.doubaocdn.com/s/1r36qDviBA",
-  "sha256": "d4669db5fc13e864cc4301a28c193e0ebbe8be3befb9b80c1b33c8272d5b30a7",
-  "size": 12392517,
-  "notes": "首页左上角新增「新手引导」：首次进首页自动弹说明，三步走完（联网方式/权限/配对启动），日夜两套跟随界面主题；媒体层不再自行关闭 CarPlay 会话；地图嵌入服务消息分发加兜底"
+  "versionCode": 824,
+  "versionName": "0.4.5-core.124",
+  "url": "https://aka.doubaocdn.com/s/xAIU5a2i3X",
+  "sha256": "cf3e1c87a4b8ac3b9dfb90236a30efcc7cbd4cd8f31cdfd7757c31ef4ab155e3",
+  "size": 12393693,
+  "notes": "修复 823 分包后左上角「新手引导」被首页置顶盖住、完全看不见的问题；首页/回前台两处置顶后都把引导层重新压回去"
 }
