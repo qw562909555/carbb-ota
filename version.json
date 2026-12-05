@@ -1,8 +1,8 @@
 {
-  "versionCode": 825,
-  "versionName": "0.4.5-core.125",
-  "url": "https://aka.doubaocdn.com/s/qE0W72T8uE",
-  "sha256": "bb1b8d2b41e1f754e581060b55770a333cf9e649c293373c7abae88963446530",
-  "size": 12392921,
-  "notes": "引导层配色跟首页走不再错配深色；字全部按字体度量居中；开始引导/先不用/上一步/跳过点击修好"
+  "versionCode": 826,
+  "versionName": "0.4.5-core.126",
+  "url": "https://aka.doubaocdn.com/s/INwbUfWEsv",
+  "sha256": "591b8e19cfdc20f409eaa3155feeb5e7601127d28ea4e127a580f8c24ee4b3f1",
+  "size": 12394363,
+  "notes": "MainAudio Take 改后台线程发送（修 NetworkOnMainThreadException 导致的连上就断）；引导跳过全页可点；联网方式不再回落显示热点；入口胶囊放大右移"
 }
