@@ -1,8 +1,8 @@
 {
-  "versionCode": 822,
-  "versionName": "0.4.5-core.122",
-  "url": "https://aka.doubaocdn.com/s/EuUSP9fXdW",
-  "sha256": "ea577de0ff2c9e95902a9a8175c5945d0e3a92a39ddbba6eb178b54afb69187b",
-  "size": 12392635,
-  "notes": "822: 内嵌接收端强制声明 CarPlay 主音频能力（mainBuffered=true、不再被车机蓝牙音频开关关掉），解决画面有声音一直在手机；boot 日志打印音频能力"
+  "versionCode": 823,
+  "versionName": "0.4.5-core.123",
+  "url": "https://aka.doubaocdn.com/s/1r36qDviBA",
+  "sha256": "d4669db5fc13e864cc4301a28c193e0ebbe8be3befb9b80c1b33c8272d5b30a7",
+  "size": 12392517,
+  "notes": "首页左上角新增「新手引导」：首次进首页自动弹说明，三步走完（联网方式/权限/配对启动），日夜两套跟随界面主题；媒体层不再自行关闭 CarPlay 会话；地图嵌入服务消息分发加兜底"
 }
