@@ -1,8 +1,8 @@
 {
-  "versionCode": 824,
-  "versionName": "0.4.5-core.124",
-  "url": "https://aka.doubaocdn.com/s/xAIU5a2i3X",
-  "sha256": "cf3e1c87a4b8ac3b9dfb90236a30efcc7cbd4cd8f31cdfd7757c31ef4ab155e3",
-  "size": 12393693,
-  "notes": "修复 823 分包后左上角「新手引导」被首页置顶盖住、完全看不见的问题；首页/回前台两处置顶后都把引导层重新压回去"
+  "versionCode": 825,
+  "versionName": "0.4.5-core.125",
+  "url": "https://aka.doubaocdn.com/s/qE0W72T8uE",
+  "sha256": "bb1b8d2b41e1f754e581060b55770a333cf9e649c293373c7abae88963446530",
+  "size": 12392921,
+  "notes": "引导层配色跟首页走不再错配深色；字全部按字体度量居中；开始引导/先不用/上一步/跳过点击修好"
 }
