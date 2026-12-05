@@ -1,8 +1,8 @@
 {
-  "versionCode": 821,
-  "versionName": "0.4.5-core.121",
-  "url": "https://aka.doubaocdn.com/s/WOxrVwQvQb",
-  "sha256": "269b3037436505c65f378b16414307216074718eedc1e86cea94033bf4bf30f3",
-  "size": 12392775,
-  "notes": "821: 事件通道写失败不再 close() 整条会话（连上就断开的直接原因）；视频空闲看门狗不再误杀会话；MainAudio Take 等事件通道就绪再发；日志不再按关键字过滤"
+  "versionCode": 822,
+  "versionName": "0.4.5-core.122",
+  "url": "https://aka.doubaocdn.com/s/EuUSP9fXdW",
+  "sha256": "ea577de0ff2c9e95902a9a8175c5945d0e3a92a39ddbba6eb178b54afb69187b",
+  "size": 12392635,
+  "notes": "822: 内嵌接收端强制声明 CarPlay 主音频能力（mainBuffered=true、不再被车机蓝牙音频开关关掉），解决画面有声音一直在手机；boot 日志打印音频能力"
 }
