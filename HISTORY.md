@@ -1,4 +1,15 @@
 # Carbb OTA 变更记录（存档）
+## 2026-12-12 · 0.4.21-crv.323 (vc 1023)
+
+无线 CarPlay 三处断链修复
+
+- **删掉 late bootstrap 整块**（`CarPlayController.pollLateBluetoothBootstrap`，约 200 行）
+  - 它在主 bootstrap 失败后 30 秒窗口里每 2 秒去开一次同一条 RFCOMM，而 iPhone 只接受一条 iAP2 链路
+  - 两条线程互踢的表现：`read failed, socket might closed or timeout, read ret: -1` 紧跟 `Timed out connecting AOSP RFCOMM`
+  - 手机已加入热点时的 90 秒等待循环里也不再多开通道，只等 AirPlay TCP
+- 固定通道兜底先试 channel 3（iPhone 的 iAP2 SPP server channel 一般是 3，原来只试 1）
+- Android 33+ 首次点「连接苹果」会弹通知权限：回调里的重连被自己 3 秒去抖拦住，现象是「点了没反应」；请求前清零去抖时间戳
+
 ## 2026-12-12 · 0.4.21-crv.320 (vc 1020)
 
 回退机型标识 + 清掉装样子的 HEVC 开关

@@ -1,8 +1,8 @@
 {
-  "versionCode": 1020,
-  "versionName": "0.4.21-crv.320",
-  "url": "https://aka.doubaocdn.com/s/VNjsWXqIIr",
-  "sha256": "fc32cc78ee574d33b1b5b61a877f52f385c5e25f5c3683c35509591a2596850c",
-  "size": 7104083,
- "notes": "回退机型标识到 DiPlay：报 Honda/HMCTBA 会让 iPhone 走原厂硬认证（我们只有本地离线认证），iAP2 链路被搁置导致连不上；车机设置页不再显示装样子的 HEVC 开关"
+  "versionCode": 1023,
+  "versionName": "0.4.21-crv.323",
+  "url": "https://aka.doubaocdn.com/s/ZsZWgeq8lo",
+  "sha256": "b148f941f544f8053d7e9fbe382adb425b43413d3103807d975989af9fe2039f",
+  "size": 7100727,
+  "notes": "无线连接三处修复：删掉会抢 RFCOMM 的 late bootstrap（它把唯一 iAP2 链路反复踢掉）；固定通道兜底先试 channel 3；Android 33+ 通知权限回调不再被 3 秒去抖吞掉"
 }
