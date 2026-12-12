@@ -1,8 +1,8 @@
 {
-  "versionCode": 1019,
-  "versionName": "0.4.21-crv.319",
-  "url": "https://aka.doubaocdn.com/s/mrZiI8hMbM",
-  "sha256": "47bc4fc1c4024fb37274137fd42dab07b26c4e901d4f40f55b27446afa6c4a1f",
-  "size": 7104056,
-  "notes": "原厂参数对齐：机型报 Honda/HMCTBA；CarPlay 与 CarLife 帧率按分辨率档（800x480→60，720p→30）；车机禁 HEVC；iAP2 身份与 AirPlay 统一"
+  "versionCode": 1020,
+  "versionName": "0.4.21-crv.320",
+  "url": "https://aka.doubaocdn.com/s/VNjsWXqIIr",
+  "sha256": "fc32cc78ee574d33b1b5b61a877f52f385c5e25f5c3683c35509591a2596850c",
+  "size": 7104083,
+ "notes": "回退机型标识到 DiPlay：报 Honda/HMCTBA 会让 iPhone 走原厂硬认证（我们只有本地离线认证），iAP2 链路被搁置导致连不上；车机设置页不再显示装样子的 HEVC 开关"
 }

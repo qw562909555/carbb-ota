@@ -1,4 +1,15 @@
 # Carbb OTA 变更记录（存档）
+## 2026-12-12 · 0.4.21-crv.320 (vc 1020)
+
+回退机型标识 + 清掉装样子的 HEVC 开关
+
+- 机型/厂商回到 `DiPlay`（vc1019 曾改成原厂 `Honda` / `HMCTBA`）
+  - 原厂能报这对值是因为车里有 MFi 协处理器 + 认证证书，我们只有 `LocalOffline` 软认证
+  - 报原厂身份 → iPhone 走硬认证 → iAP2 链路被搁置 → RFCOMM 每轮 12s 超时、TCP 7000 一次都不进来
+  - 日志指纹：`tcpAccepted=0 startRequests=0 bonjourResolved=0 waitingFor=Bluetooth_iAP2_authentication`
+- 车机上不再显示 HEVC 开关（Tegra3 无解码器，存了也不生效）
+- `hevcEnabled` 字段初值由 true 改为 false，与持久化默认一致
+
 ## 2026-12-12 · 0.4.21-crv.319 (vc 1019)
 
 原厂参数对齐 + 两链路帧率档位
