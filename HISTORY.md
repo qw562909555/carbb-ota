@@ -239,3 +239,7 @@ RFCOMM 直连 channel 3 优先
 ## 0.4.21-crv.349 (vc1049)
 - 断开(disconnect-worker)后 removeView(cp)+清 holder+renderHudHome, 重连等价第一次
 - onFirstFrame 让路时序回退 346(首帧+700ms), 撤 347/348 立即让路
+
+## 0.4.21-crv.351 (vc1051)
+- 回 345: refreshHudStatus bringToFront 恢复, HomeCoverView 底色改动撤销, 首帧 700ms 时序原样
+- 保留: 断开后 removeView(cp)+清 holder+renderHudHome

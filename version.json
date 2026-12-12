@@ -1,8 +1,8 @@
 {
-  "versionCode": 1049,
-  "versionName": "0.4.21-crv.349",
-  "url": "https://aka.doubaocdn.com/s/KCZdh8IqS5",
-  "sha256": "b3193eecb80cd5cf904e5d328aa3fcd8ddc994260548554a8310e7f005bce630",
-  "size": 7105371,
-  "notes": "把第一次连接定死: 断开后是否就已把画面层彻底摘掉并 renderHudHome 重建, 下次点击=第一次连接原样(新View/新Surface/固定层级)。首帧让路时序回退到 346 那条实测最干净的"
+  "versionCode": 1051,
+  "versionName": "0.4.21-crv.351",
+  "url": "https://aka.doubaocdn.com/s/UR6OcATwKP",
+  "sha256": "bcfe0be88977fdc4bb9acbae3d93489f814a2f3e9e225d78464bdf47b1323113",
+  "size": 7105337,
+  "notes": "回 345 基线: 347/348 的立即让路、GONE、深色底、HomeCoverView 透明底全部撤销; 只加一条: 断开后摘掉画面层并 renderHudHome 重建, 让重连跑第一次那条路径"
 }
