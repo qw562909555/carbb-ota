@@ -1,8 +1,8 @@
 {
-  "versionCode": 1072,
-  "versionName": "0.4.21-crv.372",
-  "url": "https://aka.doubaocdn.com/s/USyWFygBeo",
-  "sha256": "a1cab98fbfe67c9425a0cdd9dd965de46b16872c579265dc39dbb37d9cbaabad",
-  "size": 7107543,
+  "versionCode": 1073,
+  "versionName": "0.4.21-crv.373",
+  "url": "https://aka.doubaocdn.com/s/VG2TVV4eeR",
+  "sha256": "2d9679c70eed53878c73a6b4d1eebdd8b40fcdcacdb61f8caa17778b85273e5b",
+  "size": 7107797,
   "notes": "CarLife 画面改 TextureView(与CarPlay同款): 退到桌面纹理不销毁, 回来直接贴上一帧, 不再是首页"
 }
