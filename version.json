@@ -1,8 +1,8 @@
 {
-  "versionCode": 1063,
-  "versionName": "0.4.21-crv.363",
-  "url": "https://aka.doubaocdn.com/s/BSdnDOx8Zz",
-  "sha256": "e0ad0cf73ada6e3c22be2613da4fa2b08243367ba4d41093230d46249254545c",
-  "size": 7106196,
-  "notes": "中间整屏白一下的真凶: 首页GONE 后, CarLife 那个 session kept 的空层与引导层还留在同一 FrameLayout 里, 浅色底盖住画面。让路改为按容器遍历只留画面层, 回首页全部还原"
+  "versionCode": 1064,
+  "versionName": "0.4.22-crv.364",
+  "url": "https://aka.doubaocdn.com/s/m0gRuiONwa",
+  "sha256": "14f2c938afb8367afdf5aab2784138a9c1f45ceba194af4f256c9fe131c325e1",
+  "size": 7110559,
+  "notes": "CarLife 换 GL 新架构: 解码器改绑自持 SurfaceTexture(屏幕Surface收走也不重建), 窗口回来立刻重画压着的最后一帧(重连秒显), 揭幕等GL真画上屏; EGL起不来自动回退直连窗口面"
 }

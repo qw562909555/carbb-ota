@@ -1,3 +1,14 @@
+## 2026-12-13 · 0.4.22-crv.364 (vc 1064)
+
+CarLife 换 GL sink 新架构（针对「重连慢、退画面再进黑一下」）
+
+- 渲染新架构：解码器不再绑 SurfaceView 的窗口 Surface，改绑 `CarLifeGlSink` 自持的 SurfaceTexture（EGL 建在 pbuffer 上）
+  - 退画面（INVISIBLE）、切桌面、系统收 Surface 都不再牵连解码器：帧一直在进、一直在取，不重建 OMX
+- 窗口一回来立刻 `attachWindow` + `updateTexImage` + `swapBuffers`，先贴压着的最新一帧，不等手机再送帧 → 重连秒显
+- 揭幕判据由「解码器出了 3 帧」改为「GL 真画到屏上」（`onFirstDraw`），门不会再开在没内容的面上
+- 退场不再停解码，90 秒后才 park；断开也不再清 `decoderSurfaceAttached`，重连复用同一个 codec
+- EGL 初始化失败自动回退直连窗口面（最坏等于老路，不会整块黑）
+
 # Carbb OTA 变更记录（存档）
 ## 2026-12-12 · 0.4.21-crv.324 (vc 1024)
 
