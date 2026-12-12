@@ -1,8 +1,8 @@
 {
-  "versionCode": 1036,
-  "versionName": "0.4.21-crv.336",
-  "url": "https://aka.doubaocdn.com/s/NEypmZqf6Q",
-  "sha256": "fd451bf62cba10bcd14305db081b03d5d62530b20a13efcc65daf15b005dad53",
-  "size": 7104078,
-  "notes": "进屏时不再无谓重排 z 序：层级已是 index 0 就完全不碰 View 树，避免 SurfaceView 触发窗口 relayout 那一帧黑（946 每次都重排，所以它也闪）"
+  "versionCode": 1038,
+  "versionName": "0.4.21-crv.338",
+  "url": "https://aka.doubaocdn.com/s/nfXtCvaNZt",
+  "sha256": "3ab844cce089e3a9b60e5bc789964b1790ed828b915bea0022cb6be0b89f0a18",
+  "size": 7104237,
+  "notes": "画面层 SurfaceView→TextureView：空时透明、alpha 真生效，首帧前不再露黑；删除 350ms 延迟揭幕兜底；解码器改绑 SurfaceTexture"
 }

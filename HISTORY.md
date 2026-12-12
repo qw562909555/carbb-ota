@@ -196,3 +196,8 @@ RFCOMM 直连 channel 3 优先
 ## 0.4.21-crv.336 (vc1036) 2026-12-13
 - armScreen 增加 alreadyBottom 判断：index==0 时跳过 bringChildToFront 循环，消除一次无谓 View 树重排（窗口 relayout = 闪黑来源）
 - visibility 仅在非 VISIBLE 时才设置
+
+## 0.4.21-crv.338 (vc1038) 2026-12-13
+- 画面层换成 TextureView（SurfaceTexture 包 Surface 交给解码器；destroy 时 beginSurfaceDetach parkMain 保解码状态）
+- 删除 350ms 延迟揭幕兜底（TextureView 自带透明，不再需要）
+- armScreen/exitScreen 的 alpha 逻辑保留
