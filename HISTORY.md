@@ -1,4 +1,11 @@
 # Carbb OTA 变更记录（存档）
+## 2026-12-12 · 0.4.21-crv.314 (vc 1014)
+
+- 屏幕互斥门：新增 ScreenOwner.claim/release
+  - CarPlay / CarLife 的 enterScreen 必须先申请所有权，另一路占屏则直接 return（不重试）
+  - exitScreen 只允许持屏方释放，非持有者调用丢弃并打 release DENIED
+- 针对现象：进门后屏幕被另一路收走 → 黑一下然后退出（日志中 door open 反复 7 次）
+
 
 - **0.4.12-crv.232** (vc932): 932 复查修复: 蓝牙行文案/状态与门禁一致; 删死代码(720p兜底/bt stub); 重建SPS/PPS抓取复用AnnexB; 首帧日志一次会话只打一次; hotspot watchdog 4min->30min; START 双节流合并; rescue死分支删除; 蓝牙监听去重; 5G频率换算按信道
 - **0.4.12-crv.233** (vc933): 933 复查收尾: lastPeerIp 只在本网段优先(热点/USB 切段不白等); hotspot 重启上限 4->6; 去冗余 import; 932 已含蓝牙行状态回正/死代码清理/首帧日志去重/START 双节流合并/5G 频率按信道

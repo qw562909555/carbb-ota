@@ -1,8 +1,8 @@
 {
-  "versionCode": 1013,
-  "versionName": "0.4.21-crv.313",
-  "url": "https://aka.doubaocdn.com/s/e2ZrppSVUk",
-  "sha256": "e530d976fbc5795d370c9c953b61b48bd962b0d10a1ef0beee615778751b2753",
-  "size": 7101677,
-  "notes": "接312：删312的late蓝牙bootstrap补偿/150ms延迟揭幕/stillView贴图/2.5s重连兜底/自动切热点存盘；有会话在跑时不再重启蓝牙射频；CarPlay与CarLife不再互相打断。本版APK内嵌版本号1013/313，与清单一致"
+  "versionCode": 1014,
+  "versionName": "0.4.21-crv.314",
+  "url": "https://aka.doubaocdn.com/s/7gnn7U5rV1",
+  "sha256": "136f6adbf5a4c9c442fc779e4adbdde3abd1a367ecba54e8467430b60e61d43c",
+  "size": 7102330,
+  "notes": "屏幕互斥门：ScreenOwner.claim/release。两路 enterScreen 先申请所有权，另一路占屏则直接放弃(不重试)；exitScreen 只由持屏方释放，非持有者调用丢弃并打 release DENIED。修掉进门后屏幕被另一路收走导致的黑屏/闪退"
 }
