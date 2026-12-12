@@ -1,8 +1,8 @@
 {
-  "versionCode": 1029,
-  "versionName": "0.4.21-crv.329",
-  "url": "https://aka.doubaocdn.com/s/o2CaMfagBM",
-  "sha256": "6e358e416d29822021d42508bdd4a1012434adb9ea50445155813421b35d46be",
-  "size": 7104092,
-  "notes": "自动识别当前网络：解析 iPhone 在 0x5702 里上报的 SSID/地址，与车机 IPv4+前缀做同网段判定，同网/跨网立刻写进首页日志；局域网按实测 SSID 发 0x5703"
+  "versionCode": 1030,
+  "versionName": "0.4.21-crv.330",
+  "url": "https://aka.doubaocdn.com/s/XM95iFxvu7",
+  "sha256": "fa4d0958d33e956d45c94bd091d8a736af783dcd60a197c6b80fb3f0535941f1",
+  "size": 7104382,
+  "notes": "连上之后的两处修：1) 手动点连接时先把画面层拉进屏（Surface 建好、解码器绑上），首帧到了自动揭幕，不再黑屏等第二次点击 2) iPhone 已连 7000 时状态行不再误报“卡在 WiFi”"
 }
