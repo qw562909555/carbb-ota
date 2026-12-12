@@ -1,8 +1,8 @@
 {
-  "versionCode": 1024,
-  "versionName": "0.4.21-crv.324",
-  "url": "https://aka.doubaocdn.com/s/7csPaKtGtN",
-  "sha256": "3a58c4985cd3cba12659c970ce458cca797e6ed498fffa73f4a308868dc8f591",
-  "size": 7100648,
-  "notes": "RFCOMM 改为先直连 channel 3（不经 SDP），预算放宽到 18 秒，避免前两条 UUID 策略吃光时间导致兜底轮不到"
+  "versionCode": 1026,
+  "versionName": "0.4.21-crv.326",
+  "url": "https://aka.doubaocdn.com/s/Ub2Q2s1ysO",
+  "sha256": "4c034af8871125dd79f1b8c546bb44780717fb673ce9880c8e96930611b29f06",
+  "size": 7101511,
+  "notes": "连接过程可视化 + 目标排序修复：首页日志直接显示每条 RFCOMM 策略的结果；设置里选的那台 iPhone 排到第一顺位（此前 knownPhones 里的旧地址会抢在前面，车机可能一直在对不存在的设备 page）"
 }
