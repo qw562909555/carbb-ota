@@ -1,8 +1,8 @@
 {
-  "versionCode": 1047,
-  "versionName": "0.4.21-crv.347",
-  "url": "https://aka.doubaocdn.com/s/lmW6HHeXsC",
-  "sha256": "176ef38fd55dc118cd9346b6608d8b4a34c8351cd4cf70dc54deefa6a35a12fd",
-  "size": 7105119,
-  "notes": "断开重连后进画面最后一帧白闪: 首帧回调立即让路(不再等700ms/1秒tick), 首页GONE 与 reveal 同帧完成; 容器底色压深, Surface 重建的空隙不再露白"
+  "versionCode": 1049,
+  "versionName": "0.4.21-crv.349",
+  "url": "https://aka.doubaocdn.com/s/KCZdh8IqS5",
+  "sha256": "b3193eecb80cd5cf904e5d328aa3fcd8ddc994260548554a8310e7f005bce630",
+  "size": 7105371,
+  "notes": "把第一次连接定死: 断开后是否就已把画面层彻底摘掉并 renderHudHome 重建, 下次点击=第一次连接原样(新View/新Surface/固定层级)。首帧让路时序回退到 346 那条实测最干净的"
 }

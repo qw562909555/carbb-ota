@@ -235,3 +235,7 @@ RFCOMM 直连 channel 3 优先
 ## 0.4.21-crv.347 (vc1047)
 - onFirstFrame 立即让路(去 700ms 延迟, 同步设 projTarget/projVideoOn 幂等)
 - container 底色 #0C111B: Surface 重建空隙不再白闪
+
+## 0.4.21-crv.349 (vc1049)
+- 断开(disconnect-worker)后 removeView(cp)+清 holder+renderHudHome, 重连等价第一次
+- onFirstFrame 让路时序回退 346(首帧+700ms), 撤 347/348 立即让路
