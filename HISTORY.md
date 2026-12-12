@@ -262,3 +262,4 @@ RFCOMM 直连 channel 3 优先
 - 359 (vc1059): CarLife 缺 SPS/PPS 时 250ms 内直接 INIT(不再等 2s+先发无效 START)；退出画面/会话结束不再逐 child 重排（Surface 不再被反复拆）
 - 360 (vc1060): CarLife 握手后编码器等待 3.5s→1.5s、v2 路径 12s→3s（注释与常量不符）、legacy 探测 4s→1.2s，第一次连接省掉最长一段纯等待
 - 362 (vc1062): CarLife 阶段时间戳日志（version match / INIT / encoder READY / 首帧）；holding 日志 1s 节流；2.5s 无帧不再强拉门；手机断开复用分支强制回首页
+- 363 (vc1063): CarLife 退画面改 INVISIBLE（透明层不再吃触摸）；restoreHomeLayers 不再把非在屏 CarLife 层拉回 VISIBLE
