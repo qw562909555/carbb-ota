@@ -1,4 +1,13 @@
 # Carbb OTA 变更记录（存档）
+## 2026-12-12 · 0.4.21-crv.315 (vc 1015)
+
+- CarLife 进画面回到 946 形态
+  - 2.5s 仍无首帧：直接 revealStage() 拉门（946:1410 原文）
+  - 删除 312 的 6s「re-attaching decoder」与 12s「exitScreen 退回首页」两条定时器
+- 依据：手机端 carlife_273 源码证实 —— RESET(0x1800B) 会让手机释放硬件编码器，
+  第二次进画面再也收不到流（旧线注释已记录同一现场）；946 的 exitScreen 全程不动视频，
+  只切 alpha，所以它不黑。断流/detach 类改动一律不要
+
 ## 2026-12-12 · 0.4.21-crv.314 (vc 1014)
 
 - 屏幕互斥门：新增 ScreenOwner.claim/release

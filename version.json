@@ -1,8 +1,8 @@
 {
-  "versionCode": 1014,
-  "versionName": "0.4.21-crv.314",
-  "url": "https://aka.doubaocdn.com/s/7gnn7U5rV1",
-  "sha256": "136f6adbf5a4c9c442fc779e4adbdde3abd1a367ecba54e8467430b60e61d43c",
-  "size": 7102330,
-  "notes": "屏幕互斥门：ScreenOwner.claim/release。两路 enterScreen 先申请所有权，另一路占屏则直接放弃(不重试)；exitScreen 只由持屏方释放，非持有者调用丢弃并打 release DENIED。修掉进门后屏幕被另一路收走导致的黑屏/闪退"
+  "versionCode": 1015,
+  "versionName": "0.4.21-crv.315",
+  "url": "https://aka.doubaocdn.com/s/PimwduSWYj",
+  "sha256": "f7d1ad722340f79d397313893453488702eb7d38ce8c95eb6b2c90788c1367d1",
+  "size": 7101717,
+  "notes": "回到946的永不断流模型：进画面2.5s只拉门revealStage，删掉312的6s/12s重绑与断流回落。修CarLife连续进出三次必黑"
 }
