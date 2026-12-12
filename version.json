@@ -1,8 +1,8 @@
 {
-  "versionCode": 1041,
-  "versionName": "0.4.21-crv.341",
-  "url": "https://aka.doubaocdn.com/s/ZqsMYPp9tO",
-  "sha256": "c338275163f83a4928cc59d0ae7f7b62dd60b09c2ad19cd8929341b768638a84",
-  "size": 7104462,
-  "notes": "修『中间黑一下、画面被拖慢』：把 reveal（bringChildToFront 引发的 Surface 重建）提前到点击后 120ms，黑从前面开始；reveal 增加已在顶层则不重排，去掉首帧时那次多余的 Surface 重建"
+  "versionCode": 1042,
+  "versionName": "0.4.21-crv.342",
+  "url": "https://aka.doubaocdn.com/s/cvekU1CGhh",
+  "sha256": "3723696c6085bf176fcd7404a87d460e46f60f5776228bf08023390623d882ba",
+  "size": 7104805,
+  "notes": "修车机侧更新缓存：清单/包请求加 Cache-Control no-cache 回源；下载校验后清掉 cache 里旧版 APK，只留本次这份"
 }
