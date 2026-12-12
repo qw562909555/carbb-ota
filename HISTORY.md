@@ -228,3 +228,6 @@ RFCOMM 直连 channel 3 优先
 ## 0.4.21-crv.345 (vc1045)
 - 撤掉 344 的点击即置顶(会盖掉首页启动页)
 - armScreen/reveal 去掉 bringChildToFront: 零 View 树重排 => Surface 不重建 => 中途黑消失
+
+## 0.4.21-crv.346 (vc1046)
+- 删 refreshHudStatus 里的 cover.bringToFront/targetNow.bringToFront(Z序重排 => Surface重建 => 中途黑)

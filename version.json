@@ -1,8 +1,8 @@
 {
-  "versionCode": 1045,
-  "versionName": "0.4.21-crv.345",
-  "url": "https://aka.doubaocdn.com/s/cj5Db5ZJOW",
-  "sha256": "65da8bea66a89eb0d93a5bfd79585d222b73333be491b85399e2340c3ce7a61f",
-  "size": 7105316,
-  "notes": "黑根因在换序：armScreen/reveal 的 bringChildToFront 会让 SurfaceView detach/attach、Surface 就地重建。两处改为完全不重排，画面层一直嵌在首页下面，首帧到首页 GONE 直接透出；首页不再被盖，状态/进度/日志全程可见"
+  "versionCode": 1046,
+  "versionName": "0.4.21-crv.346",
+  "url": "https://aka.doubaocdn.com/s/U4JjA5Ak9L",
+  "sha256": "0c09b2048261be791bdae1a48dcb706bb4a088214ce3f299b44a0b463ea152c3",
+  "size": 7105074,
+  "notes": "找到中途黑的真凶: refreshHudStatus 出画面时 cover.bringToFront()+cp.bringToFront() 把画面层摘了又挂回, Surface 就地重建。改为只让首页 GONE、绝不动 z 序; 首页这一页就是载体, 黑层不存在"
 }
