@@ -224,3 +224,7 @@ RFCOMM 直连 channel 3 优先
 ## 0.4.21-crv.344 (vc1044)
 - preRevealOnTap: 点击即置顶揭幕(带 parent 挂载重试)，冷启动第一次连同样生效
 - armScreen: revealedOnTap 时只补可见性/surface，不再重排压回底部(去掉中途那次黑)
+
+## 0.4.21-crv.345 (vc1045)
+- 撤掉 344 的点击即置顶(会盖掉首页启动页)
+- armScreen/reveal 去掉 bringChildToFront: 零 View 树重排 => Surface 不重建 => 中途黑消失

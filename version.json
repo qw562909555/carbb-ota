@@ -1,8 +1,8 @@
 {
-  "versionCode": 1044,
-  "versionName": "0.4.21-crv.344",
-  "url": "https://aka.doubaocdn.com/s/sDPBy1IeRB",
-  "sha256": "d04832fb658735e60d5aaf354f42b46714f386fc0bd2afc19b7fe7028b66dd35",
-  "size": 7105997,
-  "notes": "黑从点击起：点击即前置揭幕(冷启动等挂载,120ms×25重试)，armScreen 不再把画面层压回底部；黑上带『正在连接 iPhone…』，真帧才收"
+  "versionCode": 1045,
+  "versionName": "0.4.21-crv.345",
+  "url": "https://aka.doubaocdn.com/s/cj5Db5ZJOW",
+  "sha256": "65da8bea66a89eb0d93a5bfd79585d222b73333be491b85399e2340c3ce7a61f",
+  "size": 7105316,
+  "notes": "黑根因在换序：armScreen/reveal 的 bringChildToFront 会让 SurfaceView detach/attach、Surface 就地重建。两处改为完全不重排，画面层一直嵌在首页下面，首帧到首页 GONE 直接透出；首页不再被盖，状态/进度/日志全程可见"
 }
