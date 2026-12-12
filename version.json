@@ -1,8 +1,8 @@
 {
-  "versionCode": 1035,
-  "versionName": "0.4.21-crv.335",
-  "url": "https://aka.doubaocdn.com/s/fqf9uTcdkb",
-  "sha256": "2d5d831895edef6f877758215065cd2d227f2c88135286e40016916c3680b89d",
-  "size": 7104063,
-  "notes": "进屏时机改回 946：点启动时不动屏幕，AirPlay 会话建立那一刻才把画面层拉进窗口（离首帧约几百毫秒）；返回首页沿用 946 的 exitScreen（translationX=0/alpha=0 + 恢复首页绘制）"
+  "versionCode": 1036,
+  "versionName": "0.4.21-crv.336",
+  "url": "https://aka.doubaocdn.com/s/NEypmZqf6Q",
+  "sha256": "fd451bf62cba10bcd14305db081b03d5d62530b20a13efcc65daf15b005dad53",
+  "size": 7104078,
+  "notes": "进屏时不再无谓重排 z 序：层级已是 index 0 就完全不碰 View 树，避免 SurfaceView 触发窗口 relayout 那一帧黑（946 每次都重排，所以它也闪）"
 }

@@ -192,3 +192,7 @@ RFCOMM 直连 channel 3 优先
 - REVERT 330 的『点击即进屏』：删除 openProjection 里的 cp.enterScreen()
 - 进屏改到 CarPlayStage.onSessionStarted（946 的时机），点击时不产生任何绘制变化
 - 回首页 exitScreen 已是 946 原本实现（translationX=0/alpha=0 + onScreenExited 恢复首页）
+
+## 0.4.21-crv.336 (vc1036) 2026-12-13
+- armScreen 增加 alreadyBottom 判断：index==0 时跳过 bringChildToFront 循环，消除一次无谓 View 树重排（窗口 relayout = 闪黑来源）
+- visibility 仅在非 VISIBLE 时才设置
