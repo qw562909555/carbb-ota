@@ -1,8 +1,8 @@
 {
-  "versionCode": 1069,
-  "versionName": "0.4.21-crv.369",
-  "url": "https://aka.doubaocdn.com/s/C8m6X5YXCR",
-  "sha256": "931381dc2b2df78ab9e55172dc5fa68d809c3d19709d20adcb7ca7cce2280322",
-  "size": 7106871,
-  "notes": "唯一入口 showScreenNow: 人在画面里出去的(跳窗/门开着), 回来直接让路露画面, 不等帧不重建; 首页出去的回来仍停首页"
+  "versionCode": 1071,
+  "versionName": "0.4.21-crv.371",
+  "url": "https://aka.doubaocdn.com/s/fmMqKn7V6u",
+  "sha256": "f2b0bcd895003e1f5cf73ee07c8bf206830c63a843926647d70450d2585765e8",
+  "size": 7107492,
+  "notes": "治「跳窗出来首页跳出来拦人」: render 挂载幂等(不再把画面层摘下重挂), 出口标记 screen/home, 回来按标记直达画面"
 }

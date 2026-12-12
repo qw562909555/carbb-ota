@@ -1,3 +1,10 @@
+## 2026-12-13 · 0.4.21-crv.371 (vc 1071)
+
+- `renderHudHome` 挂载幂等：不再 `removeViewAt` 掉画面层，`stage` 已在容器就一个动作都不做（index 0 保持）
+  —— 以前每 render 一次就 detach/attach 一次 SurfaceView，4.2 顺手销毁 Surface，首页趁机冒出来
+- 新增 `exit_target` 持久标记（screen/home）：`setHomeCoverProjecting` 切换时写；跳窗不改，按返回改 home
+- `onResume` 后 400ms 按标记兜一次：标记=screen 且仍在画面 → 再让一次路（首页后建也盖不回去）
+
 ## 2026-12-13 · 0.4.21-crv.369 (vc 1069) — 收敛成唯一入口
 
 - 新增 `showScreenNow()`：首页 GONE + 画面 VISIBLE + alpha=1，一帧不等、不重挂解码器、不发视频命令
