@@ -182,3 +182,8 @@ RFCOMM 直连 channel 3 优先
 - 首页停留 1.5s 后预建 CarPlay Surface（首页盖着，无感），点启动不再现建面/黑一下
 - 首帧回调后延迟 450ms 才撤首页揭幕，避开 Surface 尚未上屏的一两帧黑
 - CarPlay 层背景由黑改透明
+
+## 0.4.21-crv.334 (vc1034) 2026-12-12
+- REVERT：332/333 的界面改动全部回退（windowBackground #E9EEF6、preArmForHome、450ms 延迟揭幕、CarPlay 层透明背景）
+- armScreen alpha 回到 946 基线 1f
+- 保留：boot 线程被 interrupt 时静默退出，不再误报『CarPlay 启动失败：InterruptedException』

@@ -1,8 +1,8 @@
 {
-  "versionCode": 1033,
-  "versionName": "0.4.21-crv.333",
-  "url": "https://aka.doubaocdn.com/s/QVVP6YGVw5",
-  "sha256": "a6300cedf4f7652d22b626959b32ee1f04e98b18d1d1890a88a0ee4b0f53d18e",
-  "size": 7104423,
-  "notes": "去掉连接瞬间的闪黑：画面层进屏时无帧保持透明，首帧到了才亮；状态行不再误报“iPhone 没找到车机”"
+  "versionCode": 1034,
+  "versionName": "0.4.21-crv.334",
+  "url": "https://aka.doubaocdn.com/s/Vvf7hdpp9q",
+  "sha256": "80fb443d77cc2e61abb8dae098ce6dee7821711b9fdd7903b302274dbca52137",
+  "size": 7104390,
+  "notes": "撤回 332/333 两版无效改动（窗口背景、预建 Surface、450ms 延迟揭幕、画面层透明化），armScreen 回到 946 基线；只保留『断开→重连时旧线程被中断不再误报启动失败』这一项"
 }
