@@ -1,8 +1,8 @@
 {
   "versionCode": 1013,
   "versionName": "0.4.21-crv.313",
-  "url": "https://aka.doubaocdn.com/s/f9oU7BauVe",
-  "sha256": "ea588f3b78840073d80589b5c658a71bbf1a02a7cdd3a0360a4bb2e3033c6af9",
+  "url": "https://aka.doubaocdn.com/s/e2ZrppSVUk",
+  "sha256": "e530d976fbc5795d370c9c953b61b48bd962b0d10a1ef0beee615778751b2753",
   "size": 7101677,
-  "notes": "接0.4.21-crv.312：删312的late蓝牙bootstrap补偿/150ms延迟揭幕/stillView贴图/2.5s重连兜底/自动切热点存盘；有会话在跑时不再重启蓝牙射频；CarPlay与CarLife连上不再互相打断"
+  "notes": "接312：删312的late蓝牙bootstrap补偿/150ms延迟揭幕/stillView贴图/2.5s重连兜底/自动切热点存盘；有会话在跑时不再重启蓝牙射频；CarPlay与CarLife不再互相打断。本版APK内嵌版本号1013/313，与清单一致"
 }
