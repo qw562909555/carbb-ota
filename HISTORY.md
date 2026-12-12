@@ -177,3 +177,8 @@ RFCOMM 直连 channel 3 优先
 ## 0.4.21-crv.332 (vc1032) 2026-12-12
 - 窗口背景 #0C111B → #E9EEF6，与白天主题底色一致，点启动/重绘空档不再闪黑
 - boot 线程被 interrupt（断开→手动重连）时静默退出，不再误报『CarPlay 启动失败：InterruptedException』
+
+## 0.4.21-crv.333 (vc1032+) 2026-12-12
+- 首页停留 1.5s 后预建 CarPlay Surface（首页盖着，无感），点启动不再现建面/黑一下
+- 首帧回调后延迟 450ms 才撤首页揭幕，避开 Surface 尚未上屏的一两帧黑
+- CarPlay 层背景由黑改透明
