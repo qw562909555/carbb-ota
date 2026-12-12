@@ -255,3 +255,4 @@ RFCOMM 直连 channel 3 优先
 ## 0.4.21-crv.354 (vc1054)
 - yieldHomeLayers: 首帧让路时除画面层外全部 GONE
 - restoreHomeLayers: onScreenExited 全量还原
+- 355 (vc1055): 清掉每秒 tick 里 guide/cover 的 bringToFront 重排（这是 Surface 被反复销毁重建的真凶），Surface 挂载后常驻不再被 relayout 打断
