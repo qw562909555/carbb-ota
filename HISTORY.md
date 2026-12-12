@@ -243,3 +243,6 @@ RFCOMM 直连 channel 3 优先
 ## 0.4.21-crv.351 (vc1051)
 - 回 345: refreshHudStatus bringToFront 恢复, HomeCoverView 底色改动撤销, 首帧 700ms 时序原样
 - 保留: 断开后 removeView(cp)+清 holder+renderHudHome
+
+## 0.4.21-crv.352 (vc1052)
+- renderHudHome 收尾: hudCover 非投屏态时强制 VISIBLE + 复位 projTarget/projVideoOn

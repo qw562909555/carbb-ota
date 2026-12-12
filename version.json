@@ -1,8 +1,8 @@
 {
-  "versionCode": 1051,
-  "versionName": "0.4.21-crv.351",
-  "url": "https://aka.doubaocdn.com/s/UR6OcATwKP",
-  "sha256": "bcfe0be88977fdc4bb9acbae3d93489f814a2f3e9e225d78464bdf47b1323113",
-  "size": 7105337,
-  "notes": "回 345 基线: 347/348 的立即让路、GONE、深色底、HomeCoverView 透明底全部撤销; 只加一条: 断开后摘掉画面层并 renderHudHome 重建, 让重连跑第一次那条路径"
+  "versionCode": 1052,
+  "versionName": "0.4.21-crv.352",
+  "url": "https://aka.doubaocdn.com/s/86TOrwled9",
+  "sha256": "222d28f708aebcccc5c063f43069de447b0157dc45238844e7166b5297f9c865",
+  "size": 7105537,
+  "notes": "修第二次连接只剩黑底+『正在建画面』: renderHudHome 重建 stage 时首页还停在上一轮 GONE, 幂等判据不复位就再没人拉它回来。重建收尾无条件把首页 VISIBLE 并复位 projTarget/projVideoOn"
 }
