@@ -1,8 +1,8 @@
 {
-  "versionCode": 1067,
-  "versionName": "0.4.21-crv.367",
-  "url": "https://aka.doubaocdn.com/s/eukIQRUc7M",
-  "sha256": "018ee0e4d28c437343e349c4466dd80a81b67b305599cd23fb6d0acc5af5a7f8",
-  "size": 7106697,
-  "notes": "363基线重做(内容同1064, 抬号避免与旧GL版1064撞号): 退画面再进 400ms 无新帧则亮出保留的最后一帧并催关键帧; 未揭幕不转触摸; 被遮/失焦不吞事件"
+  "versionCode": 1068,
+  "versionName": "0.4.21-crv.368",
+  "url": "https://aka.doubaocdn.com/s/pSzka06Zhf",
+  "sha256": "c9c2e301fb066c2274253ef1ba5b7f0a148111a870118b709d3717d083ee069f",
+  "size": 7106939,
+  "notes": "按门语义重做: 画面层钉在首页下面(index 0), 首页让路改 GONE, 退画面不再 INVISIBLE/不再停渲染, Home 键跳窗回来不再重跑 enterScreen"
 }

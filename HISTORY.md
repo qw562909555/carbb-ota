@@ -1,3 +1,11 @@
+## 2026-12-13 · 0.4.21-crv.368 (vc 1068) — 按门语义（跳窗/敲门）重做
+
+- 画面层 `addView(stage, 0)` 钉在首页下面：首页可见天然遮挡，Surface 全程保活
+- 首页让路由 alpha=0 改 **GONE**（对齐 CarPlay `yieldHomeLayers`），不再每帧全屏混叠
+- `exitScreen`（按返回＝敲门）不再 `INVISIBLE`、不再 `rendering=false`：Surface/解码/会话全留
+- Home 键跳窗回来（`screenMode` 仍为真）不再重跑 `enterScreen`，只记日志
+- 进门不再 `alpha=0`（4.2 SurfaceView 不支持 alpha，设了只让第一帧黑）
+
 ## 2026-12-13 · 0.4.21-crv.367 (vc 1067) — 同 1064 内容，抬号避开撞号
 
 - 1064 与旧 GL 版 1064 撞号 + jsDelivr 缓存旧清单，车机看不到更新；本版内容与 1064 一致，versionCode 抬到 1067
