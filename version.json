@@ -1,8 +1,8 @@
 {
-  "versionCode": 1028,
-  "versionName": "0.4.21-crv.328",
-  "url": "https://aka.doubaocdn.com/s/xNfhwoeWIu",
-  "sha256": "13afa915e266ad3f52492cb8cb6f023adeae1cf51d26afd431aba9124341ebf9",
-  "size": 7101482,
-  "notes": "局域网链路修复：1) 主动地址强制 IPv4（此前往 0x4301 报 IPv6、监听也只在 IPv6 上，iPhone 一个 TCP 都连不进）2) IPv4 存在时只报 IPv4 地址 3) 局域网模式不再跳过 0x5703，真 SSID 不带密码照发 4) 蓝牙侧 RFCOMM 每条策略结果进首页日志"
+  "versionCode": 1029,
+  "versionName": "0.4.21-crv.329",
+  "url": "https://aka.doubaocdn.com/s/o2CaMfagBM",
+  "sha256": "6e358e416d29822021d42508bdd4a1012434adb9ea50445155813421b35d46be",
+  "size": 7104092,
+  "notes": "自动识别当前网络：解析 iPhone 在 0x5702 里上报的 SSID/地址，与车机 IPv4+前缀做同网段判定，同网/跨网立刻写进首页日志；局域网按实测 SSID 发 0x5703"
 }
