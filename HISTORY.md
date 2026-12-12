@@ -1,3 +1,10 @@
+## 2026-12-13 · 0.4.21-crv.369 (vc 1069) — 收敛成唯一入口
+
+- 新增 `showScreenNow()`：首页 GONE + 画面 VISIBLE + alpha=1，一帧不等、不重挂解码器、不发视频命令
+- `onResume` / 挂载处：`screenMode=true` 一律走 `showScreenNow()`（离开时人在画面里 → 回来还是画面）
+- `screenMode=false`（从首页出去的）→ 走 `enterScreen()`，停在首页
+- `enterScreen` 若 `projected` 已为真（已出过画面）→ 直接转 `showScreenNow()`
+
 ## 2026-12-13 · 0.4.21-crv.368 (vc 1068) — 按门语义（跳窗/敲门）重做
 
 - 画面层 `addView(stage, 0)` 钉在首页下面：首页可见天然遮挡，Surface 全程保活

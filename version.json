@@ -1,8 +1,8 @@
 {
-  "versionCode": 1068,
-  "versionName": "0.4.21-crv.368",
-  "url": "https://aka.doubaocdn.com/s/pSzka06Zhf",
-  "sha256": "c9c2e301fb066c2274253ef1ba5b7f0a148111a870118b709d3717d083ee069f",
-  "size": 7106939,
-  "notes": "按门语义重做: 画面层钉在首页下面(index 0), 首页让路改 GONE, 退画面不再 INVISIBLE/不再停渲染, Home 键跳窗回来不再重跑 enterScreen"
+  "versionCode": 1069,
+  "versionName": "0.4.21-crv.369",
+  "url": "https://aka.doubaocdn.com/s/C8m6X5YXCR",
+  "sha256": "931381dc2b2df78ab9e55172dc5fa68d809c3d19709d20adcb7ca7cce2280322",
+  "size": 7106871,
+  "notes": "唯一入口 showScreenNow: 人在画面里出去的(跳窗/门开着), 回来直接让路露画面, 不等帧不重建; 首页出去的回来仍停首页"
 }
