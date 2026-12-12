@@ -257,3 +257,4 @@ RFCOMM 直连 channel 3 优先
 - restoreHomeLayers: onScreenExited 全量还原
 - 355 (vc1055): 清掉每秒 tick 里 guide/cover 的 bringToFront 重排（这是 Surface 被反复销毁重建的真凶），Surface 挂载后常驻不再被 relayout 打断
 - 356 (vc1056): 首帧让路时 videoMode 与 GONE 一次到位（不再等 1 秒 tick）；投屏态背景强制透明，堵死"整屏白一下"
+- 357 (vc1057): 会话建立时不再抢跑 reveal（无帧揭幕是黑底+正在建画面的源头）；让路改由 renderedFrames>=3 驱动，同帧完成 alpha=1 与首页 GONE

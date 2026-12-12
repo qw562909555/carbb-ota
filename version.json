@@ -1,8 +1,8 @@
 {
-  "versionCode": 1056,
-  "versionName": "0.4.21-crv.356",
-  "url": "https://aka.doubaocdn.com/s/YSv84L58q6",
-  "sha256": "197f44c26de7ef0c84b9d4f6080f568f953297a72cb1fbd63a694c5bfd6220f5",
-  "size": 7105510,
+  "versionCode": 1057,
+  "versionName": "0.4.21-crv.357",
+  "url": "https://aka.doubaocdn.com/s/40AlrUeKn3",
+  "sha256": "76e02ccc3507357cdbbecd984f26dd423b2eb68beba74746b8007a6126f87dce",
+  "size": 7105705,
   "notes": "中间整屏白一下的真凶: 首页GONE 后, CarLife 那个 session kept 的空层与引导层还留在同一 FrameLayout 里, 浅色底盖住画面。让路改为按容器遍历只留画面层, 回首页全部还原"
 }
