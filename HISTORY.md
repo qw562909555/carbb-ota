@@ -1,5 +1,5 @@
 # Carbb OTA 变更记录（存档）
-## 2026-12-12 · 0.4.21-carv.317 (vc 1017)
+## 2026-12-12 · 0.4.21-crv.317 (vc 1017)
 
 - RFCOMM 连接加 12 秒总预算（AndroidBluetoothAdapter.openRfcommStream）
   - 以前三条策略各等 10 秒、上层 watchdog 39 秒才掐掉，现场「点连接干等半分钟」
