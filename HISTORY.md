@@ -187,3 +187,8 @@ RFCOMM 直连 channel 3 优先
 - REVERT：332/333 的界面改动全部回退（windowBackground #E9EEF6、preArmForHome、450ms 延迟揭幕、CarPlay 层透明背景）
 - armScreen alpha 回到 946 基线 1f
 - 保留：boot 线程被 interrupt 时静默退出，不再误报『CarPlay 启动失败：InterruptedException』
+
+## 0.4.21-crv.335 (vc1035) 2026-12-13
+- REVERT 330 的『点击即进屏』：删除 openProjection 里的 cp.enterScreen()
+- 进屏改到 CarPlayStage.onSessionStarted（946 的时机），点击时不产生任何绘制变化
+- 回首页 exitScreen 已是 946 原本实现（translationX=0/alpha=0 + onScreenExited 恢复首页）

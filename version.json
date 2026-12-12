@@ -1,8 +1,8 @@
 {
-  "versionCode": 1034,
-  "versionName": "0.4.21-crv.334",
-  "url": "https://aka.doubaocdn.com/s/Vvf7hdpp9q",
-  "sha256": "80fb443d77cc2e61abb8dae098ce6dee7821711b9fdd7903b302274dbca52137",
-  "size": 7104390,
-  "notes": "撤回 332/333 两版无效改动（窗口背景、预建 Surface、450ms 延迟揭幕、画面层透明化），armScreen 回到 946 基线；只保留『断开→重连时旧线程被中断不再误报启动失败』这一项"
+  "versionCode": 1035,
+  "versionName": "0.4.21-crv.335",
+  "url": "https://aka.doubaocdn.com/s/fqf9uTcdkb",
+  "sha256": "2d5d831895edef6f877758215065cd2d227f2c88135286e40016916c3680b89d",
+  "size": 7104063,
+  "notes": "进屏时机改回 946：点启动时不动屏幕，AirPlay 会话建立那一刻才把画面层拉进窗口（离首帧约几百毫秒）；返回首页沿用 946 的 exitScreen（translationX=0/alpha=0 + 恢复首页绘制）"
 }
