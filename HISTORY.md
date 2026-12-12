@@ -231,3 +231,7 @@ RFCOMM 直连 channel 3 优先
 
 ## 0.4.21-crv.346 (vc1046)
 - 删 refreshHudStatus 里的 cover.bringToFront/targetNow.bringToFront(Z序重排 => Surface重建 => 中途黑)
+
+## 0.4.21-crv.347 (vc1047)
+- onFirstFrame 立即让路(去 700ms 延迟, 同步设 projTarget/projVideoOn 幂等)
+- container 底色 #0C111B: Surface 重建空隙不再白闪

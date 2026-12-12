@@ -1,8 +1,8 @@
 {
-  "versionCode": 1046,
-  "versionName": "0.4.21-crv.346",
-  "url": "https://aka.doubaocdn.com/s/U4JjA5Ak9L",
-  "sha256": "0c09b2048261be791bdae1a48dcb706bb4a088214ce3f299b44a0b463ea152c3",
-  "size": 7105074,
-  "notes": "找到中途黑的真凶: refreshHudStatus 出画面时 cover.bringToFront()+cp.bringToFront() 把画面层摘了又挂回, Surface 就地重建。改为只让首页 GONE、绝不动 z 序; 首页这一页就是载体, 黑层不存在"
+  "versionCode": 1047,
+  "versionName": "0.4.21-crv.347",
+  "url": "https://aka.doubaocdn.com/s/lmW6HHeXsC",
+  "sha256": "176ef38fd55dc118cd9346b6608d8b4a34c8351cd4cf70dc54deefa6a35a12fd",
+  "size": 7105119,
+  "notes": "断开重连后进画面最后一帧白闪: 首帧回调立即让路(不再等700ms/1秒tick), 首页GONE 与 reveal 同帧完成; 容器底色压深, Surface 重建的空隙不再露白"
 }
