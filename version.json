@@ -1,8 +1,8 @@
 {
-  "versionCode": 1042,
-  "versionName": "0.4.21-crv.342",
-  "url": "https://aka.doubaocdn.com/s/cvekU1CGhh",
-  "sha256": "3723696c6085bf176fcd7404a87d460e46f60f5776228bf08023390623d882ba",
-  "size": 7104805,
-  "notes": "修车机侧更新缓存：清单/包请求加 Cache-Control no-cache 回源；下载校验后清掉 cache 里旧版 APK，只留本次这份"
+  "versionCode": 1043,
+  "versionName": "0.4.21-crv.343",
+  "url": "https://aka.doubaocdn.com/s/2XTsDBVDNl",
+  "sha256": "bbdef6d9c988e5b958618eca8f2fe802daf8dc4e4d55745dcb0998157454d815",
+  "size": 7105219,
+  "notes": "黑屏与进度提示合一：揭幕即点亮『正在连接 iPhone…』，真帧到才收；升级 versionCode 变化时清掉上次网络/上次成功模式/失败计数，身份密钥与音量显示设置保留"
 }

@@ -214,3 +214,9 @@ RFCOMM 直连 channel 3 优先
 ## 0.4.21-crv.342 (vc1042)
 - 清单与 APK 请求加 no-cache/no-store + Pragma，避免车机拿到旧清单
 - pruneUpdateCache: cache/diplay-updates 与 cache/updates 只保留本次包
+
+## 0.4.21-crv.343 (vc1043)
+- reveal 揭幕时点亮『正在连接 iPhone…』，黑屏上有字；hideBootingHint 在首帧时收
+- UpgradeStateReset: versionCode 变化时清 wireless_link_failures/last_ok_mode/hotspot_mode/wifi_p2p 成功缓存
+- pruneUpdateCache + 清单 no-cache(342)
+- 黑提前到点击 + reveal 不重复重排(341)
