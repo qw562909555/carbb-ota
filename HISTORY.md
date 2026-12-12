@@ -220,3 +220,7 @@ RFCOMM 直连 channel 3 优先
 - UpgradeStateReset: versionCode 变化时清 wireless_link_failures/last_ok_mode/hotspot_mode/wifi_p2p 成功缓存
 - pruneUpdateCache + 清单 no-cache(342)
 - 黑提前到点击 + reveal 不重复重排(341)
+
+## 0.4.21-crv.344 (vc1044)
+- preRevealOnTap: 点击即置顶揭幕(带 parent 挂载重试)，冷启动第一次连同样生效
+- armScreen: revealedOnTap 时只补可见性/surface，不再重排压回底部(去掉中途那次黑)

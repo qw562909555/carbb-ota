@@ -1,8 +1,8 @@
 {
-  "versionCode": 1043,
-  "versionName": "0.4.21-crv.343",
-  "url": "https://aka.doubaocdn.com/s/2XTsDBVDNl",
-  "sha256": "bbdef6d9c988e5b958618eca8f2fe802daf8dc4e4d55745dcb0998157454d815",
-  "size": 7105219,
-  "notes": "黑屏与进度提示合一：揭幕即点亮『正在连接 iPhone…』，真帧到才收；升级 versionCode 变化时清掉上次网络/上次成功模式/失败计数，身份密钥与音量显示设置保留"
+  "versionCode": 1044,
+  "versionName": "0.4.21-crv.344",
+  "url": "https://aka.doubaocdn.com/s/sDPBy1IeRB",
+  "sha256": "d04832fb658735e60d5aaf354f42b46714f386fc0bd2afc19b7fe7028b66dd35",
+  "size": 7105997,
+  "notes": "黑从点击起：点击即前置揭幕(冷启动等挂载,120ms×25重试)，armScreen 不再把画面层压回底部；黑上带『正在连接 iPhone…』，真帧才收"
 }
