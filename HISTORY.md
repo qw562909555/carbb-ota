@@ -205,3 +205,8 @@ RFCOMM 直连 channel 3 优先
 ## 0.4.21-crv.340 (vc1040) 2026-12-13
 - REVERT 338 TextureView（现场更严重：黑到按返回），回 SurfaceView + 946 进屏时机
 - FIX 连接被自己杀：openProjection 的 stop-stale 加 8s 年龄门，connect 二次调用不再拆掉刚起的这一轮
+
+## 0.4.21-crv.341 (vc1041)
+- 把黑提前到点击: cp.start() 后 120ms 即 reveal,居中黑移除
+- reveal 增加"已在顶层不重排": 去掉首帧那次多余的 Surface 重建(解码器重绑/等IDR)
+- sha256 c338275163f83a4928cc59d0ae7f7b62dd60b09c2ad19cd8929341b768638a84 size 7104462

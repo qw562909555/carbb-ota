@@ -1,8 +1,8 @@
 {
-  "versionCode": 1040,
-  "versionName": "0.4.21-crv.340",
-  "url": "https://aka.doubaocdn.com/s/Y7UbUGfIU4",
-  "sha256": "f79e82c2ce93bbe6545ddfaf7124ab2a13c5ef24451935e52bbfbd3ebc1c281f",
-  "size": 7104154,
-  "notes": "修『闪一下又重新连、11 秒才出画面』：openProjection 不再把刚起 0.3 秒的这一轮当残留 stop 掉（connect 主路径与权限回调各调一次导致自杀）；TextureView 已回退到 SurfaceView"
+  "versionCode": 1041,
+  "versionName": "0.4.21-crv.341",
+  "url": "https://aka.doubaocdn.com/s/ZqsMYPp9tO",
+  "sha256": "c338275163f83a4928cc59d0ae7f7b62dd60b09c2ad19cd8929341b768638a84",
+  "size": 7104462,
+  "notes": "修『中间黑一下、画面被拖慢』：把 reveal（bringChildToFront 引发的 Surface 重建）提前到点击后 120ms，黑从前面开始；reveal 增加已在顶层则不重排，去掉首帧时那次多余的 Surface 重建"
 }
