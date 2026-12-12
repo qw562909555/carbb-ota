@@ -1,8 +1,8 @@
 {
-  "versionCode": 1064,
-  "versionName": "0.4.21-crv.364",
-  "url": "https://aka.doubaocdn.com/s/OAcPdPC2Qx",
-  "sha256": "027e46b3a20cc234e57ec5386699fb0472c4e1bd9e9a8537802ebb89f6cbc661",
-  "size": 7106699,
-  "notes": "从 363 干净基线重做。退画面再进: 400ms 内无新帧但 Surface 还有效, 直接亮出保留的最后一帧并催关键帧; 未揭幕一律不把触摸转给手机; 被遮/失焦不再吞事件"
+  "versionCode": 1067,
+  "versionName": "0.4.21-crv.367",
+  "url": "https://aka.doubaocdn.com/s/eukIQRUc7M",
+  "sha256": "018ee0e4d28c437343e349c4466dd80a81b67b305599cd23fb6d0acc5af5a7f8",
+  "size": 7106697,
+  "notes": "363基线重做(内容同1064, 抬号避免与旧GL版1064撞号): 退画面再进 400ms 无新帧则亮出保留的最后一帧并催关键帧; 未揭幕不转触摸; 被遮/失焦不吞事件"
 }
