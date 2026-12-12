@@ -1,8 +1,8 @@
 {
-  "versionCode": 1065,
-  "versionName": "0.4.21-crv.365",
-  "url": "https://aka.doubaocdn.com/s/nc4v5MuVpf",
-  "sha256": "62e9ae6f5981de65e7b1cac30e5b9b0edeac1b42720bbb62b15fcca2a5b21e8a",
-  "size": 7106192,
-  "notes": "回到 r68-363 基线(CarPlay定案 + CarLife首连提速), 去掉 364 的 GL sink 新架构; 先恢复可用, 再分步重做新架构"
+  "versionCode": 1066,
+  "versionName": "0.4.21-crv.366",
+  "url": "https://aka.doubaocdn.com/s/UsFqQZ6yPJ",
+  "sha256": "95ae17b90b4fd44f40123360ab835ecd767d5cf379defec9647eb4b425d6e3f8",
+  "size": 7106290,
+  "notes": "修「从桌面回来显示已连接但点不动」: 门没拉开(revealed=false)一律不接触摸; 会话还在时不再预设 projected=true（等真出帧再置）"
 }

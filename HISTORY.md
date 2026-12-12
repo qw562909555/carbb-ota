@@ -1,3 +1,11 @@
+## 2026-12-13 · 0.4.21-crv.366 (vc 1066)
+
+修「从桌面回应用，显示已连接但点不动，按返回才恢复」
+
+- `onVideoTouch` 增加揭幕门：`!screenMode || !revealed` 一律 return false，事件原样交给首页
+- `startWireless` 复用会话分支不再预设 `projected=true`（会话在 ≠ 有画面），进门到揭幕这段时间触摸不会再被转给手机
+- 不含 364 的 GL sink，纯两处判断
+
 ## 2026-12-13 · 0.4.21-crv.365 (vc 1065)
 
 回退到 r68-363 基线（CarPlay 出画定案 + CarLife 首连提速）
