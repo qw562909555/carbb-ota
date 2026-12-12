@@ -1,3 +1,11 @@
+## 2026-12-13 · 0.4.21-crv.364 (vc 1064) — 从 363 干净基线重做
+
+只动 CarLife 进门/触摸，不含 GL sink
+
+- 新增 `revealFromKeptFrame()`：进门 400ms 内没有新帧、但 Surface 仍有效且进来前出过画面 → 直接亮出 Surface 里保留的最后一帧，并 `requestVideoStart()` 催关键帧。不再等 3 秒后放弃停在首页
+- `onVideoTouch`：`!screenMode || !revealed` 一律 return false，未揭幕期间事件原样交回首页
+- `!isShown || !hasWindowFocus()` 分支由 return true 改为 return false，不再吞掉首页的触摸
+
 ## 2026-12-13 · 0.4.21-crv.366 (vc 1066)
 
 修「从桌面回应用，显示已连接但点不动，按返回才恢复」

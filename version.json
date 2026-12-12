@@ -1,8 +1,8 @@
 {
-  "versionCode": 1066,
-  "versionName": "0.4.21-crv.366",
-  "url": "https://aka.doubaocdn.com/s/UsFqQZ6yPJ",
-  "sha256": "95ae17b90b4fd44f40123360ab835ecd767d5cf379defec9647eb4b425d6e3f8",
-  "size": 7106290,
-  "notes": "修「从桌面回来显示已连接但点不动」: 门没拉开(revealed=false)一律不接触摸; 会话还在时不再预设 projected=true（等真出帧再置）"
+  "versionCode": 1064,
+  "versionName": "0.4.21-crv.364",
+  "url": "https://aka.doubaocdn.com/s/OAcPdPC2Qx",
+  "sha256": "027e46b3a20cc234e57ec5386699fb0472c4e1bd9e9a8537802ebb89f6cbc661",
+  "size": 7106699,
+  "notes": "从 363 干净基线重做。退画面再进: 400ms 内无新帧但 Surface 还有效, 直接亮出保留的最后一帧并催关键帧; 未揭幕一律不把触摸转给手机; 被遮/失焦不再吞事件"
 }
