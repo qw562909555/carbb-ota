@@ -1,8 +1,8 @@
 {
-  "versionCode": 1030,
-  "versionName": "0.4.21-crv.330",
-  "url": "https://aka.doubaocdn.com/s/XM95iFxvu7",
-  "sha256": "fa4d0958d33e956d45c94bd091d8a736af783dcd60a197c6b80fb3f0535941f1",
-  "size": 7104382,
-  "notes": "连上之后的两处修：1) 手动点连接时先把画面层拉进屏（Surface 建好、解码器绑上），首帧到了自动揭幕，不再黑屏等第二次点击 2) iPhone 已连 7000 时状态行不再误报“卡在 WiFi”"
+  "versionCode": 1031,
+  "versionName": "0.4.21-crv.331",
+  "url": "https://aka.doubaocdn.com/s/0PXawAUcKV",
+  "sha256": "65cf2dc8ec8dd0a344ee746ebb1e606d031cb5a81535c9578d8b55fd77afa4d4",
+  "size": 7104374,
+  "notes": "去掉连接瞬间的闪黑：画面层进屏时无帧保持透明，首帧到了才亮；状态行不再误报“iPhone 没找到车机”"
 }
