@@ -1,4 +1,11 @@
 # Carbb OTA 变更记录（存档）
+## 2026-12-12 · 0.4.21-crv.324 (vc 1024)
+
+RFCOMM 直连 channel 3 优先
+
+- iPhone 的 iAP2 SPP 通道固定在 channel 3；走 SDP 拿到的记录在这代栈上会连到别的服务，连上即被对面关闭（`read failed, socket may closed, read ret: -1`）
+- 323 里 channel 3 排在 UUID 策略之后，12 秒预算被两条 secure 各 10 秒吃光，兜底从未真正执行 → 现在第一步直连 channel 3（6 秒），再走 UUID 路径
+- 连接总预算 12s → 18s
 ## 2026-12-12 · 0.4.21-crv.323 (vc 1023)
 
 无线 CarPlay 三处断链修复
