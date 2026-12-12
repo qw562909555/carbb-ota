@@ -1,4 +1,12 @@
 # Carbb OTA 变更记录（存档）
+## 2026-12-12 · 0.4.21-crv.316 (vc 1016)
+
+- CarPlay 连不上（僵尸存活判定）
+  - 新增 CarPlayController.hasLiveSession（只看 activeSession 是否存在）
+  - CarPlayStage.hasLiveSession 转发
+  - connect()/openProjection() 三处 isAlive 判断收紧：必须同时 hasLiveSession 才贴画面
+  - 残留 stage 走 stop() 清干净再 start()，不再空转在「等待 iPhone 连接…」
+
 ## 2026-12-12 · 0.4.21-crv.315 (vc 1015)
 
 - CarLife 进画面回到 946 形态
