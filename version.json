@@ -1,8 +1,8 @@
 {
-  "versionCode": 1064,
-  "versionName": "0.4.22-crv.364",
-  "url": "https://aka.doubaocdn.com/s/m0gRuiONwa",
-  "sha256": "14f2c938afb8367afdf5aab2784138a9c1f45ceba194af4f256c9fe131c325e1",
-  "size": 7110559,
-  "notes": "CarLife 换 GL 新架构: 解码器改绑自持 SurfaceTexture(屏幕Surface收走也不重建), 窗口回来立刻重画压着的最后一帧(重连秒显), 揭幕等GL真画上屏; EGL起不来自动回退直连窗口面"
+  "versionCode": 1065,
+  "versionName": "0.4.21-crv.365",
+  "url": "https://aka.doubaocdn.com/s/nc4v5MuVpf",
+  "sha256": "62e9ae6f5981de65e7b1cac30e5b9b0edeac1b42720bbb62b15fcca2a5b21e8a",
+  "size": 7106192,
+  "notes": "回到 r68-363 基线(CarPlay定案 + CarLife首连提速), 去掉 364 的 GL sink 新架构; 先恢复可用, 再分步重做新架构"
 }
