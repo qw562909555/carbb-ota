@@ -1,4 +1,13 @@
 # Carbb OTA 变更记录（存档）
+## 2026-12-12 · 0.4.21-crv.318 (vc 1018)
+
+- 通道租约 ChannelLease（RFCOMM 同一时刻只给一个消费者）
+  - 新增 ChannelLease.acquire/release/holderOf，120s 泄漏自动接管
+  - HybridBluetoothAdapter.openRfcommStreamFor(owner,...)：拿不到租约抛 RFCOMM channel busy
+  - 主循环用 CARPLAY、late bootstrap 用 CARPLAY_LATE_BOOTSTRAP
+  - late 拿不到即结束窗口，不再每 2 秒打开一次干扰主通道
+  - channel busy 不触发射频重启（那是自己人占着，重启只会打断对方）
+
 ## 2026-12-12 · 0.4.21-crv.317 (vc 1017)
 
 - RFCOMM 连接加 12 秒总预算（AndroidBluetoothAdapter.openRfcommStream）
