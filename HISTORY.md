@@ -251,3 +251,7 @@ RFCOMM 直连 channel 3 优先
 - 撤 351/352 的断开重建
 - 删 refreshHudStatus 里 cover/cp 的 bringToFront: Surface 不再重建
 - 首帧: videoMode+GONE 同步
+
+## 0.4.21-crv.354 (vc1054)
+- yieldHomeLayers: 首帧让路时除画面层外全部 GONE
+- restoreHomeLayers: onScreenExited 全量还原

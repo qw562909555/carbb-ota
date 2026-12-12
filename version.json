@@ -1,8 +1,8 @@
 {
-  "versionCode": 1053,
-  "versionName": "0.4.21-crv.353",
-  "url": "https://aka.doubaocdn.com/s/UEvvXVZyuT",
-  "sha256": "a88ec7889af2664bcd7f42e02ea7874cbbbdbaff2ad3c6f7b695848dfe207a04",
-  "size": 7104889,
-  "notes": "Surface 常驻: 撤掉[断开摘层+重建]与所有 cp.bringToFront(唯一会让 SurfaceView detach/attach 的入口)。层级钉死(画面层index0/首页在上), 切换只做首页GONE/VISIBLE; 首帧同时 GONE+videoMode, 画面直接透出"
+  "versionCode": 1054,
+  "versionName": "0.4.21-crv.354",
+  "url": "https://aka.doubaocdn.com/s/CM06U0MUUl",
+  "sha256": "ca6ce70b9e4bc2dbb852452e282d293cf35e59f48154d7a39a5baa97fa30dccc",
+  "size": 7105374,
+  "notes": "中间整屏白一下的真凶: 首页GONE 后, CarLife 那个 session kept 的空层与引导层还留在同一 FrameLayout 里, 浅色底盖住画面。让路改为按容器遍历只留画面层, 回首页全部还原"
 }
