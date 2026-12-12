@@ -246,3 +246,8 @@ RFCOMM 直连 channel 3 优先
 
 ## 0.4.21-crv.352 (vc1052)
 - renderHudHome 收尾: hudCover 非投屏态时强制 VISIBLE + 复位 projTarget/projVideoOn
+
+## 0.4.21-crv.353 (vc1053)
+- 撤 351/352 的断开重建
+- 删 refreshHudStatus 里 cover/cp 的 bringToFront: Surface 不再重建
+- 首帧: videoMode+GONE 同步

@@ -1,8 +1,8 @@
 {
-  "versionCode": 1052,
-  "versionName": "0.4.21-crv.352",
-  "url": "https://aka.doubaocdn.com/s/86TOrwled9",
-  "sha256": "222d28f708aebcccc5c063f43069de447b0157dc45238844e7166b5297f9c865",
-  "size": 7105537,
-  "notes": "修第二次连接只剩黑底+『正在建画面』: renderHudHome 重建 stage 时首页还停在上一轮 GONE, 幂等判据不复位就再没人拉它回来。重建收尾无条件把首页 VISIBLE 并复位 projTarget/projVideoOn"
+  "versionCode": 1053,
+  "versionName": "0.4.21-crv.353",
+  "url": "https://aka.doubaocdn.com/s/UEvvXVZyuT",
+  "sha256": "a88ec7889af2664bcd7f42e02ea7874cbbbdbaff2ad3c6f7b695848dfe207a04",
+  "size": 7104889,
+  "notes": "Surface 常驻: 撤掉[断开摘层+重建]与所有 cp.bringToFront(唯一会让 SurfaceView detach/attach 的入口)。层级钉死(画面层index0/首页在上), 切换只做首页GONE/VISIBLE; 首帧同时 GONE+videoMode, 画面直接透出"
 }
