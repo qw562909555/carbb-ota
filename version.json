@@ -1,8 +1,8 @@
 {
-  "versionCode": 1071,
-  "versionName": "0.4.21-crv.371",
-  "url": "https://aka.doubaocdn.com/s/fmMqKn7V6u",
-  "sha256": "f2b0bcd895003e1f5cf73ee07c8bf206830c63a843926647d70450d2585765e8",
-  "size": 7107492,
-  "notes": "治「跳窗出来首页跳出来拦人」: render 挂载幂等(不再把画面层摘下重挂), 出口标记 screen/home, 回来按标记直达画面"
+  "versionCode": 1072,
+  "versionName": "0.4.21-crv.372",
+  "url": "https://aka.doubaocdn.com/s/USyWFygBeo",
+  "sha256": "a1cab98fbfe67c9425a0cdd9dd965de46b16872c579265dc39dbb37d9cbaabad",
+  "size": 7107543,
+  "notes": "CarLife 画面改 TextureView(与CarPlay同款): 退到桌面纹理不销毁, 回来直接贴上一帧, 不再是首页"
 }

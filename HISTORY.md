@@ -1,3 +1,11 @@
+## 2026-12-13 · 0.4.21-crv.372 (vc 1072) — CarLife 画面换 TextureView
+
+根因（日志实证）：按 Home 进后台时 4.2 把 SurfaceView 的 Surface 销毁（`carlife surface: destroyed`），回来只能重建 → 黑一下、等 GOP → 首页露出
+
+- `CarLifeStage` 画面组件 SurfaceView → **TextureView**，解码器输出面改由 `SurfaceTexture` 包出的 `Surface` 提供（`texSurface`）
+- View 活着纹理就在，退后台只停合成、不销毁；回来直接显示上一帧
+- 与 CarPlay 的 CarPlayVideoSurface 同一条路子
+
 ## 2026-12-13 · 0.4.21-crv.371 (vc 1071)
 
 - `renderHudHome` 挂载幂等：不再 `removeViewAt` 掉画面层，`stage` 已在容器就一个动作都不做（index 0 保持）
