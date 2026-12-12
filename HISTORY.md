@@ -260,3 +260,4 @@ RFCOMM 直连 channel 3 优先
 - 357 (vc1057): 会话建立时不再抢跑 reveal（无帧揭幕是黑底+正在建画面的源头）；让路改由 renderedFrames>=3 驱动，同帧完成 alpha=1 与首页 GONE
 - 358 (vc1058): CarLife 对齐 CarPlay 定案——无帧不上屏(alpha=0)、解码器>=3帧才拉门、同帧 alpha=1+首页藏起、删 bringChildToFront 重排
 - 359 (vc1059): CarLife 缺 SPS/PPS 时 250ms 内直接 INIT(不再等 2s+先发无效 START)；退出画面/会话结束不再逐 child 重排（Surface 不再被反复拆）
+- 360 (vc1060): CarLife 握手后编码器等待 3.5s→1.5s、v2 路径 12s→3s（注释与常量不符）、legacy 探测 4s→1.2s，第一次连接省掉最长一段纯等待
