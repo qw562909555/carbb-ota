@@ -1,8 +1,8 @@
 {
-  "versionCode": 1016,
-  "versionName": "0.4.21-crv.316",
-  "url": "https://aka.doubaocdn.com/s/Z660VVvVBb",
-  "sha256": "a08b2bc93463a9e2d1d39d32d1c572f9ee859242185d72a0d90a13d5dddb61fb",
-  "size": 7102173,
-  "notes": "iPhone断线后再点连接能真重连：isAlive不再把残留controller当活，新增hasLiveSession；残留stage先stop再start"
+  "versionCode": 1017,
+  "versionName": "0.4.21-crv.317",
+  "url": "https://aka.doubaocdn.com/s/CCSwmMIoGU",
+  "sha256": "2ddb2a4bbb7f8e91b0e31510084e01f51b2812ebfb083b0276cbdd5214e42960",
+  "size": 7102061,
+  "notes": "RFCOMM连接加12秒总预算：蓝牙栈占死时不再干等39秒；Timed out 也当栈卡死处理，自动重启蓝牙射频一次"
 }
