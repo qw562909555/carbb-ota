@@ -173,3 +173,7 @@ RFCOMM 直连 channel 3 优先
 - 读不到 WiFi 名不再自动切热点并存盘，尊重用户选择的连接方式
 - late bootstrap EBUSY 时若有会话在跑，拒绝重启蓝牙射频（不再打断正在跑的那一路）
 
+
+## 0.4.21-crv.332 (vc1032) 2026-12-12
+- 窗口背景 #0C111B → #E9EEF6，与白天主题底色一致，点启动/重绘空档不再闪黑
+- boot 线程被 interrupt（断开→手动重连）时静默退出，不再误报『CarPlay 启动失败：InterruptedException』

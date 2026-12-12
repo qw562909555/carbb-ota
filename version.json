@@ -1,8 +1,8 @@
 {
-  "versionCode": 1031,
-  "versionName": "0.4.21-crv.331",
-  "url": "https://aka.doubaocdn.com/s/0PXawAUcKV",
-  "sha256": "65cf2dc8ec8dd0a344ee746ebb1e606d031cb5a81535c9578d8b55fd77afa4d4",
-  "size": 7104374,
+  "versionCode": 1032,
+  "versionName": "0.4.21-crv.332",
+  "url": "https://aka.doubaocdn.com/s/fQECgQZipc",
+  "sha256": "0014f4bcfd2d0020881273bec102614b0954461b85dcab988c5e28a07dccb6d0",
+  "size": 7104286,
   "notes": "去掉连接瞬间的闪黑：画面层进屏时无帧保持透明，首帧到了才亮；状态行不再误报“iPhone 没找到车机”"
 }
