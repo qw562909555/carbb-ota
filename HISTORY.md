@@ -259,3 +259,4 @@ RFCOMM 直连 channel 3 优先
 - 356 (vc1056): 首帧让路时 videoMode 与 GONE 一次到位（不再等 1 秒 tick）；投屏态背景强制透明，堵死"整屏白一下"
 - 357 (vc1057): 会话建立时不再抢跑 reveal（无帧揭幕是黑底+正在建画面的源头）；让路改由 renderedFrames>=3 驱动，同帧完成 alpha=1 与首页 GONE
 - 358 (vc1058): CarLife 对齐 CarPlay 定案——无帧不上屏(alpha=0)、解码器>=3帧才拉门、同帧 alpha=1+首页藏起、删 bringChildToFront 重排
+- 359 (vc1059): CarLife 缺 SPS/PPS 时 250ms 内直接 INIT(不再等 2s+先发无效 START)；退出画面/会话结束不再逐 child 重排（Surface 不再被反复拆）
