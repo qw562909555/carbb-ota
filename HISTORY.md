@@ -201,3 +201,7 @@ RFCOMM 直连 channel 3 优先
 - 画面层换成 TextureView（SurfaceTexture 包 Surface 交给解码器；destroy 时 beginSurfaceDetach parkMain 保解码状态）
 - 删除 350ms 延迟揭幕兜底（TextureView 自带透明，不再需要）
 - armScreen/exitScreen 的 alpha 逻辑保留
+
+## 0.4.21-crv.340 (vc1040) 2026-12-13
+- REVERT 338 TextureView（现场更严重：黑到按返回），回 SurfaceView + 946 进屏时机
+- FIX 连接被自己杀：openProjection 的 stop-stale 加 8s 年龄门，connect 二次调用不再拆掉刚起的这一轮
