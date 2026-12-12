@@ -1,8 +1,8 @@
 {
-  "versionCode": 1018,
-  "versionName": "0.4.21-crv.318",
-  "url": "https://aka.doubaocdn.com/s/ZQcbEpE2MQ",
-  "sha256": "fd3252d48c07e9dcabe79873d08ddb81fe5e82d4a60b8602c129e3adf24e589d",
-  "size": 7104281,
-  "notes": "通道租约：主循环与late bootstrap不再同时抢同一条RFCOMM；late拿不到直接结束窗口，不再每2秒开一次把蓝牙栈拖死"
+  "versionCode": 1019,
+  "versionName": "0.4.21-crv.319",
+  "url": "https://aka.doubaocdn.com/s/mrZiI8hMbM",
+  "sha256": "47bc4fc1c4024fb37274137fd42dab07b26c4e901d4f40f55b27446afa6c4a1f",
+  "size": 7104056,
+  "notes": "原厂参数对齐：机型报 Honda/HMCTBA；CarPlay 与 CarLife 帧率按分辨率档（800x480→60，720p→30）；车机禁 HEVC；iAP2 身份与 AirPlay 统一"
 }

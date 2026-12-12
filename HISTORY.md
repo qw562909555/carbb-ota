@@ -1,4 +1,18 @@
 # Carbb OTA 变更记录（存档）
+## 2026-12-12 · 0.4.21-crv.319 (vc 1019)
+
+原厂参数对齐 + 两链路帧率档位
+
+- 机型标识对齐原厂 `system/etc/airplay.conf`：`manufacturer=Honda`、`model=HMCTBA`
+  - iOS 走已验证的原厂协商路径，不再按陌生配件走兼容兜底
+- 帧率按分辨率档，不是一刀切
+  - CarPlay：`loadFps` 默认 60；车机 800×480 的像素吞吐 23.0M px/s，低于 720p30 的 27.6M px/s
+  - CarLife：`highRes`(1280×720) 档仍申请 30；800×480 档申请 60
+  - `minFeedGapNs` 随帧率自动从 33ms 降到 15ms
+- HEVC：`vcm30t30` 强制关闭（Tegra3 无 HEVC 硬解，软解掉到个位数帧率；原厂也只走 H.264）
+- iAP2 身份统一：`CarPlayStage` 不再硬编码 `DiPlay`，与 `/info` 读同一份持久化值
+- 内嵌 CarPlay 补传 `hevc` 开关（此前漏传，设置里开了也无效）
+
 ## 2026-12-12 · 0.4.21-crv.318 (vc 1018)
 
 - 通道租约 ChannelLease（RFCOMM 同一时刻只给一个消费者）
