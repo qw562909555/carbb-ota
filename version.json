@@ -1,8 +1,8 @@
 {
-  "versionCode": 1086,
-  "versionName": "0.4.21-crv.386-cut3",
-  "url": "https://aka.doubaocdn.com/s/TqspbMUgqE",
-  "sha256": "ec2a6815f83d59dacb3b2761d02e27b48dcafc2ec556775c4a4db0fcbe991f32",
-  "size": 7106696,
-  "notes": "插回位置修正：CarLife 层回到最上层，不再把首页压到画面层下面（主页点不动）"
+  "versionCode": 1089,
+  "versionName": "0.4.21-crv.389-cut5",
+  "url": "https://aka.doubaocdn.com/s/UAD4v3oFWf",
+  "sha256": "61cf4d1b825c208b405a11d528c9d8cbfed87335780c6c76502c902bde616483",
+  "size": 7106307,
+  "notes": "回到1077原样，只加3处CarLife隔断：挂载GONE、退出GONE、占屏时收掉CarPlay空壳层；外壳与CarPlay零改动"
 }
