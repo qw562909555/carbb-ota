@@ -1,8 +1,9 @@
 {
-  "versionCode": 1114,
-  "versionName": "0.4.21-crv.366-1112back",
-  "url": "https://aka.doubaocdn.com/s/gCPA2vLeOX",
-  "sha256": "dc1acecda31f6f66b863fbb37943fd4692c4599d203784ed2f311131065ea1ef",
-  "size": 7106628,
-  "notes": "撤回1113的CarLife GL改动，回到1112基线（CarLife/CarPlay 各自 SurfaceView + 三处互斥修正）"
+  "versionCode": 1115,
+  "versionName": "0.4.21-crv.367-glcanvas",
+  "url": "https://aka.doubaocdn.com/s/aQeRlXRakH",
+  "sha256": "bff20f84ab1237164e663004b9f80f22ff6c3b123d5898c3e0025ea2038cfaa3",
+  "size": 7108516,
+  "notes": "撤回1113的CarLife GL改动，回到1112基线（CarLife/CarPlay 各自 SurfaceView + 三处互斥修正）",
+  "note": "整体单画布 GL：两路共一块 GLSurfaceView，画面焦点独占"
 }
