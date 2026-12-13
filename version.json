@@ -1,8 +1,8 @@
 {
-  "versionCode": 1106,
-  "versionName": "0.4.21-crv.406-gl5",
-  "url": "https://aka.doubaocdn.com/s/odRWOGMtWH",
-  "sha256": "20e96e539f2f9b4f08ee3521b239f5e74e7b9a4eec971e92e60d7e3966d11899",
-  "size": 7108582,
-  "notes": "1077基础上第1步：显示端换自写GL(连续渲染/重建新建纹理)，其它逻辑零改动"
+  "versionCode": 1108,
+  "versionName": "0.4.21-crv.408-tex1",
+  "url": "https://aka.doubaocdn.com/s/Ar0nWIUFU3",
+  "sha256": "ad1650605aed256c53c0532954a53bd43382478cbb5b3d073756c7f44b4941a3",
+  "size": 7107795,
+  "notes": "CarLife 显示端换自写 TextureView：画面画在窗口内不占独立图层，CarPlay 不再被压黑；进出两次不黑屏。"
 }
