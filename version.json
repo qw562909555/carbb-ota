@@ -1,8 +1,8 @@
 {
-  "versionCode": 1101,
-  "versionName": "0.4.21-crv.401-tag1",
-  "url": "https://aka.doubaocdn.com/s/yU28pbD0cN",
-  "sha256": "c15f0d65b82e5920d075e682bffce8db24cd895eb964fe80e3d9f2d74f651aa8",
-  "size": 7109549,
-  "note": "连苹果不再误弹CarLife切换窗(判据收紧到真会话/真在屏/真出帧)；[1][2]探针日志"
+  "versionCode": 1103,
+  "versionName": "0.4.21-crv.403-gl3",
+  "url": "https://aka.doubaocdn.com/s/H8MRAV2fyP",
+  "sha256": "6f57002b91eccc44d71f3ccf89b538572976679061258f4c23e44b2949729fa3",
+  "size": 7109118,
+  "note": "GL渲染真正接上：渲染线程随挂载启停、上下文重建主动画帧、推帧不再因glReady=false丢弃重绘"
 }
