@@ -1,8 +1,8 @@
 {
   "versionCode": 1106,
   "versionName": "0.4.21-crv.406-gl5",
-  "url": "https://aka.doubaocdn.com/s/40Eh5iN7TV",
-  "sha256": "7ffbe5546ca54c9dec0bc205cd0385669fb942524555e1f7837dd95a0384267c",
-  "size": 7108580,
-  "note": "1077基础上第1步：显示端换自写GL(连续渲染/重建新建纹理)，其它逻辑零改动"
+  "url": "https://aka.doubaocdn.com/s/odRWOGMtWH",
+  "sha256": "20e96e539f2f9b4f08ee3521b239f5e74e7b9a4eec971e92e60d7e3966d11899",
+  "size": 7108582,
+  "notes": "1077基础上第1步：显示端换自写GL(连续渲染/重建新建纹理)，其它逻辑零改动"
 }
