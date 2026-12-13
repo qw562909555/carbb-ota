@@ -1,8 +1,8 @@
 {
-  "versionCode": 1112,
-  "versionName": "0.4.21-crv.364-1077base",
-  "url": "https://aka.doubaocdn.com/s/0MmiIAYFwK",
-  "sha256": "386697768b97c08cf5bde733480105ca54648dded37e7c62931f1f8ac23cf125",
-  "size": 7106649,
-  "notes": "回到1077原结构（两路各自 SurfaceView，恢复原秒显），仅加三处互斥修正：首帧不许强夺屏权、对方连着但不在屏即让权"
+  "versionCode": 1113,
+  "versionName": "0.4.21-crv.365-carlife-gl",
+  "url": "https://aka.doubaocdn.com/s/41PWQvi6RS",
+  "sha256": "079f44a900375e45c1665c52306e3532d4a4736296175a017fdd4619c7b2ea67",
+  "size": 7108653,
+  "notes": "CarLife 改 GL 画布：解码器绑 SurfaceTexture 不再随窗口重建，纹理里留上一帧，返回画面直接上屏"
 }
