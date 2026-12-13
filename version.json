@@ -1,9 +1,9 @@
 {
-  "versionCode": 1157,
-  "versionName": "0.4.21-crv.409-1077glkeep-desktop",
-  "url": "https://aka.doubaocdn.com/s/0GF5ko9Ol6",
-  "sha256": "4ecde904be0eb91ded807cbc310ae9a5876c1cc6a63ccb96d17ff142db9454e8",
-  "size": 7123294,
-  "note": "1077+GL常驻；修桌面点图标回来闪首页",
-  "notes": "显示层那条路一行未动，只补桌面回来这一环：纹理里还留着上一帧时，抬 alpha 的同一帧就把首页藏掉，不再先露首页再等 3 帧。首连（还没帧）仍旧走等帧路径，不会把空 Surface 抬上来。日志新增 carlife screen: last frame straight on (enter / GL ready, frames=N)。"
+  "versionCode": 1159,
+  "versionName": "0.4.21-crv.412-1156plus1119door",
+  "url": "https://aka.doubaocdn.com/s/PVpJyfCsLH",
+  "sha256": "180a97b2053d051c9bf3aa874a2a564b6c242d8a9805b597b63458e21d03823b",
+  "size": 7123226,
+  "note": "1156 基底 + 1119 的进门修复（上一帧立刻上屏）；1157 作废",
+  "notes": "1156 那套一个字没动：1077 的画面逻辑 + 自持 EGL 常驻。这次只补 1119 修过的那一环——进画面层时 GL 纹理里本来就留着上一帧（等价 1119 的 canvas holds last carlife frame），于是把 1077 的 alpha=0 拿掉换成 alpha=1，首页让路从 alpha=0 改成 GONE：4.2.2 的 SurfaceView 不认 alpha，设 0 只会让窗口面 created 完立刻 destroyed，回来就是黑的。另补一条：返回键的收尾是 post 出去的，人手快时它会在进门之后才执行，把刚上来的画面用首页盖回去——现在收尾先看 screenMode，已经回到画面里就跳过。1157 的 revealIfLastFrameAlive 已整个删掉。"
 }
