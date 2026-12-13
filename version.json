@@ -1,9 +1,9 @@
 {
-  "versionCode": 1130,
-  "versionName": "0.4.21-crv.382-revealfix",
-  "url": "https://aka.doubaocdn.com/s/ju74Fd7NwU",
-  "sha256": "0c2fe8257e4f069e196be61aa56ed3ba12b39142e46c2a7a1faa472d0c873ad9",
-  "size": 7107791,
-  "note": "揭幕门槛改为表面已有 1 帧即进画面；帧计数每轮清零，不再被历史值骗",
-  "notes": "修复第一次连上后停在“⑨ 已连上，正在出画面”不自动进画面"
+  "versionCode": 1131,
+  "versionName": "0.4.21-crv.383-cleanstop",
+  "url": "https://aka.doubaocdn.com/s/znHdIDxSdW",
+  "sha256": "fa2006d258fcd1deb35cd0191010a4dfc649c3a79a974cb156e65284adadee38",
+  "size": 7108350,
+  "note": "无线栈退场改成无条件放开（不再依赖 listener 身份比对）；attach 遇到 AlreadyStarted 先强清再重试",
+  "notes": "修复“连过百度、断开后再连苹果连不上”：CarPlay 无线 listener 残留导致 AlreadyStarted"
 }
