@@ -1,8 +1,8 @@
 {
-  "versionCode": 1090,
-  "versionName": "0.4.21-crv.390-gl6",
-  "url": "https://aka.doubaocdn.com/s/D9NcPQNM4h",
-  "sha256": "81eb67769bbb941ddcc36ea95796c6b53405a281b0df0443ff294458fd1bfcc4",
-  "size": 7110798,
-  "notes": "CarLife 走 GL：解码器永久贴离屏纹理，窗口只当画布；来回切不重解码，进门直接贴现成帧"
+  "versionCode": 1091,
+  "versionName": "0.4.21-crv.391-gl7",
+  "url": "https://aka.doubaocdn.com/s/nydSIVoWvw",
+  "sha256": "1025a90facef06c354393dad010341c29c273ed9a1204bad2c29d339e6f71b6d",
+  "size": 7110796,
+  "notes": "修 CarPlay 被 CarLife 抢链路：启动中也算占链路，且 CarPlay 在跑时 CarLife 不进可被发现/不发 BLE 广告"
 }
