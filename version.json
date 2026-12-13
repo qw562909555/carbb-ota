@@ -1,8 +1,8 @@
 {
-  "versionCode": 1079,
-  "versionName": "0.4.21-crv.379-gl3",
-  "url": "https://aka.doubaocdn.com/s/roW1VskbMH",
-  "sha256": "78010963fec619ef98cf274220a5e6f7f8b7f07c60dde63b0faedfe60f865310",
-  "size": 7110683,
-  "notes": "CarLife 画面层重写：TextureView + 离屏 GL，无帧不露绿、不露黑；切回直接贴现成帧"
+  "versionCode": 1080,
+  "versionName": "0.4.21-crv.380-gl3",
+  "url": "https://aka.doubaocdn.com/s/IjW62l8jhC",
+  "sha256": "aa989e9088e272c8d28d37bfd2c85c8b483bfd7f08e0cf5e34b929aacae93dfc",
+  "size": 7111023,
+  "notes": "CarLife 画面层重写②：TextureView 参与合成(不再有独立图层绿/黑)，离屏 GL 贴帧秒显，尺寸跟随码流"
 }
