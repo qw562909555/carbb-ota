@@ -1,8 +1,8 @@
 {
-  "versionCode": 1109,
-  "versionName": "0.4.21-crv.409-tex2",
-  "url": "https://aka.doubaocdn.com/s/FwaUHuAjTB",
-  "sha256": "9d23e3e05be94201e3c293cc6fb28491bb26a1ce6784ac2213cf64c25d490e3c",
-  "size": 7108517,
-  "notes": "查清串源并断开：CarLife 的 hide/restore 不再改写 CarPlay 层的 alpha；CarLife 退画面时若 CarPlay 占屏不抬封面；CarPlay 蓝牙台账清理误存安卓 MAC；解码线程不再因表面收走崩溃，同比例画面不设变换。"
+  "versionCode": 1110,
+  "versionName": "0.4.21-crv.410-single",
+  "url": "https://aka.doubaocdn.com/s/hnAx2mQj2V",
+  "sha256": "2db7bfd48a1fd46d1aea5a0a088ec94d5392eec5eaae512df19bd4ac581a9129",
+  "size": 7107719,
+  "notes": "回到干净 1077 重写：全窗口只留一块 Surface，CarLife 与 CarPlay 谁占屏谁往它画，切换只换喂帧的人。不再有第二块 Surface 互压、互收，串屏与进出黑屏失去物理条件。"
 }
