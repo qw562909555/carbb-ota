@@ -1,13 +1,13 @@
 {
-  "versionCode": 1167,
-  "versionName": "0.4.21-crv.419-window-onepath",
-  "url": "https://aka.doubaocdn.com/s/bS4JVdTF0o",
-  "sha256": "3cdb1b0313816ba148bf23ba77ec1937d5e8fd10711699a1eafa44ea7e5fa9f2",
-  "size": 7122469,
-  "note": "1156 从头做：桌面回来只走首页那条进入路",
+  "versionCode": 1168,
+  "versionName": "0.4.21-crv.420-no-black-block",
+  "url": "https://aka.doubaocdn.com/s/L03OdBNim3",
+  "sha256": "6301f6466fcf43f58e1db210111fea9982cb843ab5454c0e3523361d80731cc0",
+  "size": 7122880,
+  "note": "抓到黑块：窗口面重建后是一块空面，等它真画出帧才抬层",
   "notes": [
-    "CarLifeStage 从 1077 原样重做，只加 GL 常驻 + 退场不 INVISIBLE",
-    "enterScreen 支持重入：已在里面就不清 alpha、保持上一帧，窗口面重建后重绘一帧",
-    "回前台只调 openCarLifeViewer()，与一键启动同一函数，不再先退后进"
+    "GlVideoView 每次窗口面新建时清零绘制计数",
+    "回来不再直接 alpha=1：先让首页顶着，等窗口面画出第一帧再抬",
+    "等不到就停在首页，绝不露黑"
   ]
 }
