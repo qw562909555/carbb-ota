@@ -1,9 +1,9 @@
 {
-  "versionCode": 1134,
-  "versionName": "0.4.21-crv.386-settle",
-  "url": "https://aka.doubaocdn.com/s/ZdBnWKhmfl",
-  "sha256": "156ebf27cd92df8b0a0191448ffaacf376642590ad6510aa385a9576126db853",
-  "size": 7108327,
-  "note": "断开后重连：boot 前等蓝牙把上一轮 ACL 拆完（2.5 秒）",
-  "notes": ["连百度→断开→连苹果：上一轮 ACL 在 1.2 秒后还没拆完就拨号，RFCOMM 首次 attempt 直接 read failed；现在 boot 开头按上次 stop 时刻等满 2.5 秒再开工", "硬断开仍为毫秒级：只放 listener（releaseWirelessListenerNow），不碰 TUN/bridge/会话", "CarPlay 丢包软断联 20 秒内 CarLife 不收包（holding the link）", "首帧≥1 帧即揭幕，每轮清零"]
+  "versionCode": 1135,
+  "versionName": "0.4.21-crv.387-lockland",
+  "url": "https://aka.doubaocdn.com/s/HyzqCNX5Hp",
+  "sha256": "8d1dff62e73238d94e525ab2cb3778f76753b9bc2c0302af607c52e4fad1ae30",
+  "size": 7108880,
+  "note": "方向锁横屏 + 揭幕必须真 Surface",
+  "notes": ["根因：Activity 是 fullSensor，去过 CarLife（竖屏 1080x2400）后窗口被切成竖屏，回来 CarPlay 的画面层在错尺寸容器里，Surface 建不出来（日志：first frame 35.776、揭幕 36.125、surface created 51.227）", "方向改为 landscape：窗口尺寸只由车机屏决定，永不被哪一路手机带走", "揭幕判据加 surfaceReady：帧只统计真到屏上的，离屏 consumer 出的帧不再算数，黑屏时保持首页“连接中”", "断开仍是毫秒级放 listener，boot 前等 2.5 秒蓝牙拆链"]
 }
