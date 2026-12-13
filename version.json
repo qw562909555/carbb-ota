@@ -1,8 +1,8 @@
 {
-  "versionCode": 1119,
-  "versionName": "0.4.21-crv.371-glreside",
-  "url": "https://aka.doubaocdn.com/s/UofKorr57U",
-  "sha256": "e6471a5bd6c4d6217475efe6b5f5be668bf37da91dcb769a973de3df47db9323",
-  "size": 7109442,
-  "note": "常驻GL：EGL/纹理/SurfaceTexture 由进程持有，窗口只挂一层 EGLSurface；解码器永不变，挂后台继续出帧、回来不重建"
+  "versionCode": 1120,
+  "versionName": "0.4.21-crv.372-glreside2",
+  "url": "https://aka.doubaocdn.com/s/LckuE8D8i1",
+  "sha256": "464b59d761818a3f84e0b742cd6f3d7de0135f905352e65a3e12b804bf2ac1be",
+  "size": 7109081,
+  "note": "CarPlay 回 1077 自持 SurfaceView（修 1119 boot 等 surface 超时连不上）；CarLife 独用常驻 GL 画布"
 }
