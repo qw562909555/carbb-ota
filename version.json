@@ -1,9 +1,9 @@
 {
-  "versionCode": 1156,
-  "versionName": "0.4.21-crv.408-1077glkeep",
-  "url": "https://aka.doubaocdn.com/s/kLz8P5kcyl",
-  "sha256": "e3c2a97969fa036947c777f52bbc5d71c7aa96d7fb2e8ccf5af1d657dfac84da",
-  "size": 7123091,
-  "note": "1077 原样 + GL 常驻秒显（只改显示承载层）",
-  "notes": "以 1077（a4acf82）为底，CarLife 逻辑一行未动：进门/出门、判据、重绑、rescue 全是 1077 的。唯一改动是把承载面换成自持 EGL 的 GL 显示端——上下文和纹理挂后台不销毁，窗口面重建后第一帧直接上是画面，因此进出不再黑屏。蓝牙三处补丁已全部撤掉。"
+  "versionCode": 1157,
+  "versionName": "0.4.21-crv.409-1077glkeep-desktop",
+  "url": "https://aka.doubaocdn.com/s/0GF5ko9Ol6",
+  "sha256": "4ecde904be0eb91ded807cbc310ae9a5876c1cc6a63ccb96d17ff142db9454e8",
+  "size": 7123294,
+  "note": "1077+GL常驻；修桌面点图标回来闪首页",
+  "notes": "显示层那条路一行未动，只补桌面回来这一环：纹理里还留着上一帧时，抬 alpha 的同一帧就把首页藏掉，不再先露首页再等 3 帧。首连（还没帧）仍旧走等帧路径，不会把空 Surface 抬上来。日志新增 carlife screen: last frame straight on (enter / GL ready, frames=N)。"
 }
