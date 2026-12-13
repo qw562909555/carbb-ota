@@ -1,8 +1,8 @@
 {
-  "versionCode": 1100,
-  "versionName": "0.4.21-crv.400-gl2",
-  "url": "https://aka.doubaocdn.com/s/QzR2KbHBCw",
-  "sha256": "11cedbc026e4007c65459b22a890ceb8d565cbee304dcfa30985cc37581f5861",
-  "size": 7109138,
-  "note": "CarLife 改走 GL 显示端(解码器绑自持 SurfaceTexture)；日志带 [1]苹果/[2]百度 标识"
+  "versionCode": 1101,
+  "versionName": "0.4.21-crv.401-tag1",
+  "url": "https://aka.doubaocdn.com/s/yU28pbD0cN",
+  "sha256": "c15f0d65b82e5920d075e682bffce8db24cd895eb964fe80e3d9f2d74f651aa8",
+  "size": 7109549,
+  "note": "连苹果不再误弹CarLife切换窗(判据收紧到真会话/真在屏/真出帧)；[1][2]探针日志"
 }
