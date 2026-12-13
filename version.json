@@ -1,9 +1,9 @@
 {
-  "versionCode": 1129,
-  "versionName": "0.4.21-crv.381-fastselect",
-  "url": "https://aka.doubaocdn.com/s/JpfmVphu25",
-  "sha256": "d8410d66daaa4390afc42b4883a9c703582182b828a91bbed228a32cc94980a7",
-  "size": 7107918,
-  "note": "断开后重连提速：已配对 iPhone 只有一台时跳过 profile 连接探测，直接拨",
-  "notes": "修复第二次连接卡 19 秒：bt/select 里 isBluetoothDeviceConnected 在 ACL 刚断时每次 5-10s"
+  "versionCode": 1130,
+  "versionName": "0.4.21-crv.382-revealfix",
+  "url": "https://aka.doubaocdn.com/s/ju74Fd7NwU",
+  "sha256": "0c2fe8257e4f069e196be61aa56ed3ba12b39142e46c2a7a1faa472d0c873ad9",
+  "size": 7107791,
+  "note": "揭幕门槛改为表面已有 1 帧即进画面；帧计数每轮清零，不再被历史值骗",
+  "notes": "修复第一次连上后停在“⑨ 已连上，正在出画面”不自动进画面"
 }
