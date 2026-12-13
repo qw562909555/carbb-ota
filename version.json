@@ -1,8 +1,8 @@
 {
-  "versionCode": 1093,
-  "versionName": "0.4.21-crv.393-tree",
-  "url": "https://aka.doubaocdn.com/s/bhdbl87xrF",
-  "sha256": "b920d9294a9b0c1aae3383f237a1f9b8c5e8386dc3e16abf408af7c6cd64bead",
-  "size": 7106483,
-  "notes": "视图树只挂一次(幂等)；门只认在屏，不再被 projected 抖动盖回；CarLife 层全链路 GONE"
+  "versionCode": 1094,
+  "versionName": "0.4.21-crv.394-life",
+  "url": "https://aka.doubaocdn.com/s/OhV42EOJZr",
+  "sha256": "fea9a915fa2ca95d1ef2023afbaf85ab0f1a188699f0baa86fe5016b53ea0191",
+  "size": 7107525,
+  "notes": "CarLife 迁到独立窗口（透明壳+自己的门），CarPlay 保持首页内嵌、一行未动"
 }
