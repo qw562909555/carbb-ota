@@ -1,8 +1,8 @@
 {
-  "versionCode": 1089,
-  "versionName": "0.4.21-crv.389-cut5",
-  "url": "https://aka.doubaocdn.com/s/UAD4v3oFWf",
-  "sha256": "61cf4d1b825c208b405a11d528c9d8cbfed87335780c6c76502c902bde616483",
-  "size": 7106307,
-  "notes": "回到1077原样，只加3处CarLife隔断：挂载GONE、退出GONE、占屏时收掉CarPlay空壳层；外壳与CarPlay零改动"
+  "versionCode": 1090,
+  "versionName": "0.4.21-crv.390-gl6",
+  "url": "https://aka.doubaocdn.com/s/D9NcPQNM4h",
+  "sha256": "81eb67769bbb941ddcc36ea95796c6b53405a281b0df0443ff294458fd1bfcc4",
+  "size": 7110798,
+  "notes": "CarLife 走 GL：解码器永久贴离屏纹理，窗口只当画布；来回切不重解码，进门直接贴现成帧"
 }
