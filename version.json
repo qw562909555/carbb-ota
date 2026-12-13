@@ -1,13 +1,13 @@
 {
-  "versionCode": 1168,
-  "versionName": "0.4.21-crv.420-no-black-block",
-  "url": "https://aka.doubaocdn.com/s/L03OdBNim3",
-  "sha256": "6301f6466fcf43f58e1db210111fea9982cb843ab5454c0e3523361d80731cc0",
-  "size": 7122880,
-  "note": "抓到黑块：窗口面重建后是一块空面，等它真画出帧才抬层",
+  "versionCode": 1169,
+  "versionName": "0.4.21-crv.421-egl-retry",
+  "url": "https://aka.doubaocdn.com/s/GoHjtbdwxf",
+  "sha256": "24ef689413abb1d070216465693ae1a650792f65ceaf1c81947bf094748230c8",
+  "size": 7122938,
+  "note": "按门事件规范：EGL_BAD_WINDOW 只重试绑定，不断会话、不停解码",
   "notes": [
-    "GlVideoView 每次窗口面新建时清零绘制计数",
-    "回来不再直接 alpha=1：先让首页顶着，等窗口面画出第一帧再抬",
-    "等不到就停在首页，绝不露黑"
+    "窗口面创建失败按 50ms 间隔重试 24 次，成功即清零",
+    "重试期间不销毁上下文、不动解码器",
+    "回来只在窗口面真画出帧后才抬层"
   ]
 }
