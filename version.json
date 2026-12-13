@@ -1,9 +1,9 @@
 {
-  "versionCode": 1161,
-  "versionName": "0.4.21-crv.414-1156plus1119draw",
-  "url": "https://aka.doubaocdn.com/s/SR4j8ydFHx",
-  "sha256": "c2eb1968b3a1f667f2b66d5d7b23e255c2e86a948c9ac75ba9aed9da19637704",
-  "size": 7123911,
-  "note": "进入画面层重写判据：屏幕上真画出一帧才拉开首页",
-  "notes": "把进画面层这一环收成一句话：不是看解码器吐了多少帧，而是看这块窗口面上真的画出去过一帧（hasDrawnOnWindow），画过才同帧抬 alpha、首页 GONE；没画过就继续让首页站着，绝不留一块空 Surface。窗口面创建失败(0x300b)或 swap 失败(0x300d)现在会自动 120ms 后重挂，不再一次失败就永久黑。揭幕时打一行 layers(...)：每层的 index/类名/visibility/alpha/translationX/drawn，谁压着谁一眼能看出来。"
+  "versionCode": 1162,
+  "versionName": "0.4.21-crv.415-doorrewrite",
+  "url": "https://aka.doubaocdn.com/s/cz8VoPbaNx",
+  "sha256": "5d58d37282e653fdced3f67974bd1a6f3ecedd462123a3aad7102d6d546d1d16",
+  "size": 7122943,
+  "note": "从 1156 重写桌面进画面层",
+  "notes": "1156 那一版为底，只重写进门这一环：窗口面上真画出去过一帧才拉门，桌面回来/退出再进就是同一帧立刻上屏；画不出来就一直让首页挡着，绝不空拉。1157~1161 的改动全部撤掉，代码从 a4acf82 重做。"
 }
