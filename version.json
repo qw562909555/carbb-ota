@@ -1,13 +1,13 @@
 {
-  "versionCode": 1165,
-  "versionName": "0.4.21-crv.418-door-entry",
-  "url": "https://aka.doubaocdn.com/s/rylpCdHryR",
-  "sha256": "0e27e799bb07e9ffc40cd158e2a9867a32b17a702e188342747801831f4f01ce",
-  "size": 7122784,
-  "note": "1156 复原 + 桌面返回画面层重写成入口：屋/窗不分家",
+  "versionCode": 1167,
+  "versionName": "0.4.21-crv.419-window-onepath",
+  "url": "https://aka.doubaocdn.com/s/bS4JVdTF0o",
+  "sha256": "3cdb1b0313816ba148bf23ba77ec1937d5e8fd10711699a1eafa44ea7e5fa9f2",
+  "size": 7122469,
+  "note": "1156 从头做：桌面回来只走首页那条进入路",
   "notes": [
-    "画面层是房子、桌面是窗户：回来只把房子贴回窗口，不再 exitScreen+enterScreen 一出一进",
-    "ensureDoorOpen 在人还在画面层时不再收层（黑屏老根）",
-    "首页一键启动/右二连接安卓入口保持原样"
+    "CarLifeStage 从 1077 原样重做，只加 GL 常驻 + 退场不 INVISIBLE",
+    "enterScreen 支持重入：已在里面就不清 alpha、保持上一帧，窗口面重建后重绘一帧",
+    "回前台只调 openCarLifeViewer()，与一键启动同一函数，不再先退后进"
   ]
 }
