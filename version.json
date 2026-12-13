@@ -1,9 +1,9 @@
 {
-  "versionCode": 1150,
-  "versionName": "0.4.21-crv.402-noodstale",
-  "url": "https://aka.doubaocdn.com/s/BMhR4FSCwJ",
-  "sha256": "0af02f5bfd76f077d1760652c3b0190cb2069fdd0c6228b242e8de3d5c2d8c6a",
-  "size": 7121417,
-  "note": "首次进入黑屏根因：新会话拿上一会话的 SPS/PPS 配 codec 导致 4.2.2 OMX 假活；另修 surface 重绑线程风暴",
-  "notes": ["新会话不再复用存储 SPS/PPS，等本会话真参数集（否则 OMX configure 成功但不出帧）", "rebuild 也不再拿旧参数集顶上", "surface 已绑同面同尺寸时不再起线程/不再打日志（现场一秒几十条刷屏）", "视频尺寸未知时先用 1280x720 绑面，不再空等 6 秒"]
+  "versionCode": 1152,
+  "versionName": "0.4.21-crv.404-eglown",
+  "url": "https://aka.doubaocdn.com/s/upE0wfq0yx",
+  "sha256": "b435d398fb584da68762baa16ad4f0266b366f5df8bee062250ea27a3760ebce",
+  "size": 7123703,
+  "note": "画面层改成自持 EGL：上下文和纹理挂在后台，窗口来去只换 EGLSurface，进出画面不再黑",
+  "notes": ["GlVideoView 从 GLSurfaceView 换成自建 EGL14 + 1x1 pbuffer 钉住上下文", "SurfaceTexture/输入面只建一次，解码器全程绑同一块面", "退到首页只销毁窗口 EGLSurface，上下文与纹理保留，画面继续解", "回来直接 attach 窗口 surface，第一眼就是最新帧"]
 }
