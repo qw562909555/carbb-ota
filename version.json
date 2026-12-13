@@ -1,8 +1,8 @@
 {
-  "versionCode": 1082,
-  "versionName": "0.4.21-crv.382-gl5",
-  "url": "https://aka.doubaocdn.com/s/UcpMzJIN5s",
-  "sha256": "1414e8d66de7beb0408cbf5dc0ea99b10246276c1c1c208b86498cb70b53a41d",
-  "size": 7111453,
-  "notes": "两路隔离：CarLife 不在屏就整层 GONE+摘窗口，不参与合成；清屏透明；视口按窗口真实尺寸；僵尸占屏自清"
+  "versionCode": 1084,
+  "versionName": "0.4.21-crv.384-cut",
+  "url": "https://aka.doubaocdn.com/s/DGUQMVMFWk",
+  "sha256": "2c0d3fd0eb00f17f15a120f6fa9b500a814332d4470bdcfc874c78e0504a93f0",
+  "size": 7106652,
+  "notes": "从1077重建：CarLife 不在画面就整棵从容器摘除，两路物理不共存；CarPlay 代码零改动"
 }
