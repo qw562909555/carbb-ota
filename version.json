@@ -1,8 +1,8 @@
 {
-  "versionCode": 1108,
-  "versionName": "0.4.21-crv.408-tex1",
-  "url": "https://aka.doubaocdn.com/s/Ar0nWIUFU3",
-  "sha256": "ad1650605aed256c53c0532954a53bd43382478cbb5b3d073756c7f44b4941a3",
-  "size": 7107795,
-  "notes": "CarLife 显示端换自写 TextureView：画面画在窗口内不占独立图层，CarPlay 不再被压黑；进出两次不黑屏。"
+  "versionCode": 1109,
+  "versionName": "0.4.21-crv.409-tex2",
+  "url": "https://aka.doubaocdn.com/s/FwaUHuAjTB",
+  "sha256": "9d23e3e05be94201e3c293cc6fb28491bb26a1ce6784ac2213cf64c25d490e3c",
+  "size": 7108517,
+  "notes": "查清串源并断开：CarLife 的 hide/restore 不再改写 CarPlay 层的 alpha；CarLife 退画面时若 CarPlay 占屏不抬封面；CarPlay 蓝牙台账清理误存安卓 MAC；解码线程不再因表面收走崩溃，同比例画面不设变换。"
 }
