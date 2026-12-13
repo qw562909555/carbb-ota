@@ -1,9 +1,9 @@
 {
-  "versionCode": 1159,
-  "versionName": "0.4.21-crv.411-1077glkeep-door368",
-  "url": "https://aka.doubaocdn.com/s/PVpJyfCsLH",
-  "sha256": "180a97b2053d051c9bf3aa874a2a564b6c242d8a9805b597b63458e21d03823b",
-  "size": 7123226,
-  "note": "1156 基底 + 1119 的进门修复（上一帧立刻上屏）；1157 作废",
-  "notes": "1156 那套一个字没动：1077 的画面逻辑 + 自持 EGL 常驻。这次只补 1119 修过的那一环——进画面层时 GL 纹理里本来就留着上一帧（等价 1119 的 canvas holds last carlife frame），于是把 1077 的 alpha=0 拿掉换成 alpha=1，首页让路从 alpha=0 改成 GONE：4.2.2 的 SurfaceView 不认 alpha，设 0 只会让窗口面 created 完立刻 destroyed，回来就是黑的。另补一条：返回键的收尾是 post 出去的，人手快时它会在进门之后才执行，把刚上来的画面用首页盖回去——现在收尾先看 screenMode，已经回到画面里就跳过。1157 的 revealIfLastFrameAlive 已整个删掉。"
+  "versionCode": 1160,
+  "versionName": "0.4.21-crv.413-1156plus1119door",
+  "url": "https://aka.doubaocdn.com/s/KElEc66AcM",
+  "sha256": "8b7d6d1bf3a8bd73c42ec98794147eaab33b557d4de09efc8ce3116a660f4778",
+  "size": 7123032,
+  "note": "1156 + 1119 进门修复；这次版本号与包内一致",
+  "notes": "1156 的显示层原样：1077 直出 + 自持 EGL 常驻。只补 1119 修过的那一环：进门时纹理里还留着上一帧，抬 alpha 立刻是画面；alpha 由 0 改 1、首页让路由 alpha=0 改 GONE（4.2.2 的 SurfaceView 不认 alpha，设 0 会让窗口面 created 完立刻 destroyed，回来即黑）。另加退出收尾的 screenMode 判断，避免返回后再进被首页盖回。1157 作废未推。"
 }
