@@ -1,8 +1,8 @@
 {
-  "versionCode": 1103,
-  "versionName": "0.4.21-crv.403-gl3",
-  "url": "https://aka.doubaocdn.com/s/H8MRAV2fyP",
-  "sha256": "6f57002b91eccc44d71f3ccf89b538572976679061258f4c23e44b2949729fa3",
-  "size": 7109118,
-  "note": "GL渲染真正接上：渲染线程随挂载启停、上下文重建主动画帧、推帧不再因glReady=false丢弃重绘"
+  "versionCode": 1106,
+  "versionName": "0.4.21-crv.406-gl5",
+  "url": "https://aka.doubaocdn.com/s/40Eh5iN7TV",
+  "sha256": "7ffbe5546ca54c9dec0bc205cd0385669fb942524555e1f7837dd95a0384267c",
+  "size": 7108580,
+  "note": "1077基础上第1步：显示端换自写GL(连续渲染/重建新建纹理)，其它逻辑零改动"
 }
