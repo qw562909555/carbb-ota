@@ -1,8 +1,8 @@
 {
-  "versionCode": 1113,
-  "versionName": "0.4.21-crv.365-carlife-gl",
-  "url": "https://aka.doubaocdn.com/s/41PWQvi6RS",
-  "sha256": "079f44a900375e45c1665c52306e3532d4a4736296175a017fdd4619c7b2ea67",
-  "size": 7108653,
-  "notes": "CarLife 改 GL 画布：解码器绑 SurfaceTexture 不再随窗口重建，纹理里留上一帧，返回画面直接上屏"
+  "versionCode": 1114,
+  "versionName": "0.4.21-crv.366-1112back",
+  "url": "https://aka.doubaocdn.com/s/gCPA2vLeOX",
+  "sha256": "dc1acecda31f6f66b863fbb37943fd4692c4599d203784ed2f311131065ea1ef",
+  "size": 7106628,
+  "notes": "撤回1113的CarLife GL改动，回到1112基线（CarLife/CarPlay 各自 SurfaceView + 三处互斥修正）"
 }
