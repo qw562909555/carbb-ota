@@ -1,7 +1,7 @@
 {
   "versionCode": 1111,
   "versionName": "0.4.21-crv.411-single",
-  "apkUrl": "https://aka.doubaocdn.com/s/Fa4dUc2kWL",
+  "url": "https://aka.doubaocdn.com/s/Fa4dUc2kWL",
   "sha256": "bbca4733bde5c8b681ccf10f5ccfb8bf932c3c33bde4ead897fb5e63348651ff",
   "size": 7108043,
   "notes": "单 Surface 独占修复：CarLife 切换线程崩溃、CarPlay 空屏不绑不渲染、占屏权误占"
