@@ -1,9 +1,9 @@
 {
-  "versionCode": 1148,
-  "versionName": "0.4.21-crv.400-carlifefix",
-  "url": "https://aka.doubaocdn.com/s/iauRiLJK2x",
-  "sha256": "e3724700c7517ab0eed5aa34f81bf09b316df1dd9c88d8ff7b1864cd44120190",
-  "size": 7121297,
-  "note": "百度这一边先修到底：进出画面不再拆 codec（rebind 幂等）、rescue 不再盲换解码器实例",
-  "notes": ["同一块面且 codec 活着时 rebind 直接返回，不再 release", "挂载判据改看 decoder 自身状态，不再用跨会话布尔", "rescue 只在确认假活（帧在进、output 不出）才换实例", "CarPlay 标准档同比例时取最大（1920x1080 不再降到 960x540）"]
+  "versionCode": 1150,
+  "versionName": "0.4.21-crv.402-noodstale",
+  "url": "https://aka.doubaocdn.com/s/BMhR4FSCwJ",
+  "sha256": "0af02f5bfd76f077d1760652c3b0190cb2069fdd0c6228b242e8de3d5c2d8c6a",
+  "size": 7121417,
+  "note": "首次进入黑屏根因：新会话拿上一会话的 SPS/PPS 配 codec 导致 4.2.2 OMX 假活；另修 surface 重绑线程风暴",
+  "notes": ["新会话不再复用存储 SPS/PPS，等本会话真参数集（否则 OMX configure 成功但不出帧）", "rebuild 也不再拿旧参数集顶上", "surface 已绑同面同尺寸时不再起线程/不再打日志（现场一秒几十条刷屏）", "视频尺寸未知时先用 1280x720 绑面，不再空等 6 秒"]
 }
