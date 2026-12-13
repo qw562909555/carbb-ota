@@ -1,15 +1,9 @@
 {
-  "versionCode": 1145,
-  "versionName": "0.4.21-crv.397-videofit",
-  "url": "https://aka.doubaocdn.com/s/Oj2xjNDpSi",
-  "sha256": "d3a9023e6fe542c641d5bcfde05fe671c1821d3b7ad93fe01db8bef43a061234",
-  "size": 7119589,
-  "note": "CarLife 切到与 CarPlay 同一套 GlVideoView（修进画面黑屏）；显示页新增铺满/留边开关",
-  "notes": [
-    "CarLife 画面层从 SurfaceView 直绑改为 GlVideoView：解码器绑自持纹理，窗口被首页盖住/被另一路接管只丢 EGLSurface，不再 rebind 掉 SPS/PPS 导致 codec=off 黑屏",
-    "挂载统一走 attachSurfaceAndWake：缺参数集先用存下的 SPS/PPS，再补 INIT 逼手机重发",
-    "开机日志可核对：carlife surface: GL ready / GL window lost (decoder untouched) / first GL draw on screen",
-    "显示页新增「铺满屏幕（可能裁边）」开关，两路共用；默认留边保证内容完整，开则按比例放大盖满整屏",
-    "CarPlay 画面尺寸仍按屏幕真实分辨率（getRealMetrics）请求，换 800×480 车机或 1080p 电视都不用另设"
-  ]
+  "versionCode": 1147,
+  "versionName": "0.4.21-crv.399-logclean",
+  "url": "https://aka.doubaocdn.com/s/8dxBvQhNAa",
+  "sha256": "a8ca0d14e965fe17aeaee39e10d956991ead66b6eae5357bf09098c3f8d54c5b",
+  "size": 7120336,
+  "note": "日志降噪（去掉刷屏把证据挤掉）、CarPlay 只出标准分辨率档、GL 随窗口可见性恢复、CarLife 只认真上屏帧才拉门",
+  "notes": ["无线快照/主音频/进入画面等重复日志去重", "CarPlay 显示尺寸吸附 800x480~1920x1080 标准档", "GlVideoView 按窗口可见性 onPause/onResume，surface 收了能自己回来", "CarLife 揭幕判据改为 GL 真上屏帧，去掉黑底过渡"]
 }
