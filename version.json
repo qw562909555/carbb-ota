@@ -1,9 +1,9 @@
 {
-  "versionCode": 1132,
-  "versionName": "0.4.21-crv.384-backto1130",
-  "url": "https://aka.doubaocdn.com/s/HRBKsxURSD",
-  "sha256": "b4d0f8991c7c4192455838d2a627d957b9a4e6aa3cdb603e598a914a0af6ce54",
-  "size": 7107800,
-  "note": "回退 1131 的拆栈改动，回到 1130 行为（苹果连接速度、断开再连画面恢复正常）",
-  "notes": "1131 的 force detach 进入热路径导致连接变慢/重连黑屏，已撤回"
+  "versionCode": 1133,
+  "versionName": "0.4.21-crv.385-hardstop",
+  "url": "https://aka.doubaocdn.com/s/hBhlIkxwk3",
+  "sha256": "361763fcc15b0a9eb1d6ef25ec1ac65567d82f6b2805b822b2a08cdfec5f583b",
+  "size": 7108553,
+  "note": "断开=硬恢复到初始态（先毫秒级放 listener）；苹果波动掉线 20 秒内百度不许接广播",
+  "notes": "修复“断开后回苹果连不了”：teardown 卡 3 秒被放弃导致 listener 残留"
 }
