@@ -1,9 +1,9 @@
 {
-  "versionCode": 1163,
-  "versionName": "0.4.21-crv.416-directkeep",
-  "url": "https://aka.doubaocdn.com/s/B30x3YctJS",
-  "sha256": "7d271c8a0c7692d821ee3720067dbec9daed6c1657c14947058ad60f40141591",
-  "size": 7122596,
-  "note": "1077 直绑 + Surface 常驻（去掉 GL 中转）",
-  "notes": "CarLife 显示层回到 1077 的 SurfaceView 直绑，解码器直接贴窗口面，中间没有 GL 环节。唯一的改动是让这块 Surface 常驻：退场不再 INVISIBLE（不再销毁）、进门 alpha 恒 1、首页让路改 GONE、有帧就立刻拉门。落地判据是'解码器出过帧'，不是'等满三帧'。"
+  "versionCode": 1164,
+  "versionName": "0.4.21-crv.417-glrestore",
+  "url": "https://aka.doubaocdn.com/s/55qkAiZM54",
+  "sha256": "ddc956fe35346f3d395568b5a43479c60938df57bb2501cf6ccb2a9dd9607c3d",
+  "size": 7122631,
+  "note": "复原 1156（GL 常驻），一字不多",
+  "notes": "CarLifeStage/decoder 从 a4acf82 重做，只做 1156 的两件事：承载面换 GL 常驻（上下文纹理挂后台）、退场不设 INVISIBLE。进出判据、alpha、首页让路、日志全部是 1077 原样，没有 1157~1163 的任何改动。"
 }
