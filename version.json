@@ -1,8 +1,8 @@
 {
-  "versionCode": 1117,
-  "versionName": "0.4.21-crv.369-keepdecode",
-  "url": "https://aka.doubaocdn.com/s/ZxPp4M6SoA",
-  "sha256": "d89755a9e5e4d52976e3bdee28a6f2847b11ef9317cb15ed05787328fe9f012c",
-  "size": 7109764,
-  "note": "退画面不再摘解码器（1077 行为），回来纹理里已是最新帧，秒显；另修 attach 线程改 View 崩溃"
+  "versionCode": 1118,
+  "versionName": "0.4.21-crv.370-backto1112",
+  "url": "https://aka.doubaocdn.com/s/4GfxnjSXR6",
+  "sha256": "341f1cfb15a3a3c995aa97425652043eb2ffa21a44eed4b73031fe26cac1487d",
+  "size": 7106375,
+  "note": "回滚到已验证可用的 1112 结构（两路各自 SurfaceView + 三处互斥），单画布 GL 实验全部撤掉"
 }
