@@ -1,9 +1,9 @@
 {
-  "versionCode": 1152,
-  "versionName": "0.4.21-crv.404-eglown",
-  "url": "https://aka.doubaocdn.com/s/upE0wfq0yx",
-  "sha256": "b435d398fb584da68762baa16ad4f0266b366f5df8bee062250ea27a3760ebce",
-  "size": 7123703,
-  "note": "画面层改成自持 EGL：上下文和纹理挂在后台，窗口来去只换 EGLSurface，进出画面不再黑",
-  "notes": ["GlVideoView 从 GLSurfaceView 换成自建 EGL14 + 1x1 pbuffer 钉住上下文", "SurfaceTexture/输入面只建一次，解码器全程绑同一块面", "退到首页只销毁窗口 EGLSurface，上下文与纹理保留，画面继续解", "回来直接 attach 窗口 surface，第一眼就是最新帧"]
+  "versionCode": 1154,
+  "versionName": "0.4.21-crv.406-surfacelive",
+  "url": "https://aka.doubaocdn.com/s/D6kp4wDj1z",
+  "sha256": "52f82f17a097306e0ca306a95000db625649ed36d6229b8da1ba1a3a03247433",
+  "size": 7123642,
+  "note": "百度改回 1077 直绑出画；退出画面不再销毁 Surface（秒显靠 Surface 常驻，不靠 GL）",
+  "notes": ["CarLife 解码器直接贴窗口 Surface，去掉 GL 中转", "进出画面不再改可见性/位移，Surface 与码流全程不动", "触摸由 screenMode 门禁挡，不再靠 INVISIBLE", "揭幕判据在直绑模式用解码帧数"]
 }
