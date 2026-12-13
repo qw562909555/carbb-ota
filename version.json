@@ -1,8 +1,8 @@
 {
-  "versionCode": 1096,
-  "versionName": "0.4.21-crv.396-life3",
-  "url": "https://aka.doubaocdn.com/s/Xoz4pDjs0F",
-  "sha256": "2a9956cc667a3a9240fb42886d293bebd686f91d1d37fed000c5af6b05c808fa",
-  "size": 7107938,
-  "notes": "CarLife 独立窗口(无窗口时回调宿主开壳)；门只在两边都不在画面时才还；视图树只挂一次"
+  "versionCode": 1097,
+  "versionName": "0.4.21-crv.397-life4",
+  "url": "https://aka.doubaocdn.com/s/YFP5Xax3fq",
+  "sha256": "a52ba264111a35ddbe3125a0bee09e8382ccc0651d4d21d0edf249ed36e9ce3c",
+  "size": 7107789,
+  "note": "CarLife 独立窗口：首页不再碰那一层；绑表面自激循环已掐断"
 }
