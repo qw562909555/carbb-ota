@@ -1,8 +1,8 @@
 {
-  "versionCode": 1110,
-  "versionName": "0.4.21-crv.410-single",
-  "url": "https://aka.doubaocdn.com/s/hnAx2mQj2V",
-  "sha256": "2db7bfd48a1fd46d1aea5a0a088ec94d5392eec5eaae512df19bd4ac581a9129",
-  "size": 7107719,
-  "notes": "回到干净 1077 重写：全窗口只留一块 Surface，CarLife 与 CarPlay 谁占屏谁往它画，切换只换喂帧的人。不再有第二块 Surface 互压、互收，串屏与进出黑屏失去物理条件。"
+  "versionCode": 1111,
+  "versionName": "0.4.21-crv.411-single",
+  "apkUrl": "https://aka.doubaocdn.com/s/Fa4dUc2kWL",
+  "sha256": "bbca4733bde5c8b681ccf10f5ccfb8bf932c3c33bde4ead897fb5e63348651ff",
+  "size": 7108043,
+  "notes": "单 Surface 独占修复：CarLife 切换线程崩溃、CarPlay 空屏不绑不渲染、占屏权误占"
 }
