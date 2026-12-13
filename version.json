@@ -1,13 +1,12 @@
 {
-  "versionCode": 1171,
-  "versionName": "0.4.21-crv.423-door-pause",
-  "url": "https://aka.doubaocdn.com/s/UfHVuSeklJ",
-  "sha256": "23762f1b4badcd03568be1942fb82bd2cb7ff1bcbb46e5a822c74c3d03b3b0c6",
-  "size": 7122891,
-  "note": "门事件：回首页只隐藏+暂停提交，保住最后一帧",
+  "versionCode": 1172,
+  "versionName": "0.4.21-crv.424-pass-fallback",
+  "url": "https://aka.doubaocdn.com/s/IV7oykIZPG",
+  "sha256": "a865c6c43ed2f6a741798f40efbf5d467f43a43a9d54377bac9155b957bca129",
+  "size": 7122935,
+  "note": "修 CarPlay 连不上：热点口令空/非法时回落到 carbb2026",
   "notes": [
-    "退场 GONE + onPause：surface/EGL/解码/音频一个不动，纹理保留最后真帧",
-    "回来 onResume + VISIBLE，直接画保住的帧",
-    "EGL_BAD_WINDOW 50ms 重试 16 次，不断会话"
+    "CarLife 门事件修复保持 1171 不变",
+    "loadHostapdPassphrase 兜底：8~63 字节、无控制字符，否则用 carbb2026 并落盘"
   ]
 }
