@@ -1,8 +1,8 @@
 {
-  "versionCode": 1115,
-  "versionName": "0.4.21-crv.367-glcanvas",
-  "url": "https://aka.doubaocdn.com/s/aQeRlXRakH",
-  "sha256": "bff20f84ab1237164e663004b9f80f22ff6c3b123d5898c3e0025ea2038cfaa3",
-  "size": 7108516,
-  "note": "单画布 GL：CarLife 与 CarPlay 共用一块 GLSurfaceView，占屏权独占，切画面不重建纹理"
+  "versionCode": 1116,
+  "versionName": "0.4.21-crv.368-glcanvas2",
+  "url": "https://aka.doubaocdn.com/s/udi1S8B63s",
+  "sha256": "6a91d6a531f11d9ac7984904a3552cc2d4deb0210d360f213856dcd60644efe8",
+  "size": 7109519,
+  "note": "单画布 GL 修正：修 attach 线程改 View 崩溃、无画面不再透明吃点击、绑画布等对端摘完、画布有自己帧才秒显"
 }
