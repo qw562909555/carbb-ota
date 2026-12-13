@@ -1,0 +1,10 @@
+{
+  "versionCode": 1108,
+  "versionName": "0.4.21-crv.408-tex1",
+  "tag": "v0.4.21-crv.408-tex1",
+  "apkUrl": "https://aka.doubaocdn.com/s/y5KMDrqGSV",
+  "sha256": "ad1650605aed256c53c0532954a53bd43382478cbb5b3d073756c7f44b4941a3",
+  "size": 7107795,
+  "notes": "CarLife 显示端改为 TextureView，画面画在窗口内不占独立图层；CarPlay 不再被压黑；进出画面不销毁 EGL 第二次进黑屏修复。",
+  "publishedAt": "2026-12-13T14:03:24+08:00"
+}
