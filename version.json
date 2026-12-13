@@ -1,8 +1,8 @@
 {
-  "versionCode": 1084,
-  "versionName": "0.4.21-crv.384-cut",
-  "url": "https://aka.doubaocdn.com/s/DGUQMVMFWk",
-  "sha256": "2c0d3fd0eb00f17f15a120f6fa9b500a814332d4470bdcfc874c78e0504a93f0",
-  "size": 7106652,
-  "notes": "从1077重建：CarLife 不在画面就整棵从容器摘除，两路物理不共存；CarPlay 代码零改动"
+  "versionCode": 1085,
+  "versionName": "0.4.21-crv.385-cut2",
+  "url": "https://aka.doubaocdn.com/s/F4EWgSC30o",
+  "sha256": "f70fe5012a0072be5e1803ba5af321ff1fbb66713388486922f9eafeb5e1b721",
+  "size": 7106803,
+  "notes": "真凶已改：回前台不再整树拆装(CarPlay surface 不再销毁重建)；CarLife 不在画面就整棵摘除；藏首页不碰另一路"
 }
