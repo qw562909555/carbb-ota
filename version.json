@@ -4,10 +4,10 @@
   "url": "https://aka.doubaocdn.com/s/GoHjtbdwxf",
   "sha256": "24ef689413abb1d070216465693ae1a650792f65ceaf1c81947bf094748230c8",
   "size": 7122938,
-  "note": "EGL 窗口面瞬态重试 + 等真画出一帧才抬层",
+  "note": "按门事件规范：EGL 窗口面瞬态失败只重试绑定，不杀会话",
   "notes": [
-    "eglCreateWindowSurface 0x300b 不再一次就放弃：50ms 重试，最多 24 次，会话/解码器不动",
-    "每次窗口面新建清零绘制计数，回来必须等这块面真画出帧",
-    "等不到就停在首页，不露黑"
+    "切回画面时窗口面建不起来按 50ms 重试，最多 24 次，EGL_BAD_WINDOW 不触发断开",
+    "层只在窗口面真画出帧后才抬到前面，等不到就停在首页",
+    "退场保持 alpha=0 且不 INVISIBLE，Surface/EGL/解码/音频都不动"
   ]
 }
