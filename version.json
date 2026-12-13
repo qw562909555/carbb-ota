@@ -1,8 +1,8 @@
 {
-  "versionCode": 1123,
-  "versionName": "0.4.21-crv.375-lanspwd",
-  "url": "https://aka.doubaocdn.com/s/vo1YNF0ACU",
-  "sha256": "75e9ecc66d8b5ddea51abf32857bbb0f51c4a031bdba449f36594f839df2ccdf",
-  "size": 7107050,
-  "note": "不自动切网：只识别当前连的网/用户选的网；密码可自动取就取，取不到点连接苹果即弹输入框，存下后推给 iPhone"
+  "versionCode": 1124,
+  "versionName": "0.4.21-crv.376-lanspwd2",
+  "url": "https://aka.doubaocdn.com/s/QJTzRBW0XQ",
+  "sha256": "e5d2a65a347e717b44571e193e7304504e751dd3f18993296e1718eeaf41fef0",
+  "size": 7107388,
+  "note": "密码框判据认 MANUAL；点连接苹果先停掉还在搜的 CarLife（不再抢蓝牙/端口/状态行）"
 }
