@@ -1,8 +1,8 @@
 {
-  "versionCode": 1085,
-  "versionName": "0.4.21-crv.385-cut2",
-  "url": "https://aka.doubaocdn.com/s/F4EWgSC30o",
-  "sha256": "f70fe5012a0072be5e1803ba5af321ff1fbb66713388486922f9eafeb5e1b721",
-  "size": 7106803,
-  "notes": "真凶已改：回前台不再整树拆装(CarPlay surface 不再销毁重建)；CarLife 不在画面就整棵摘除；藏首页不碰另一路"
+  "versionCode": 1086,
+  "versionName": "0.4.21-crv.386-cut3",
+  "url": "https://aka.doubaocdn.com/s/TqspbMUgqE",
+  "sha256": "ec2a6815f83d59dacb3b2761d02e27b48dcafc2ec556775c4a4db0fcbe991f32",
+  "size": 7106696,
+  "notes": "插回位置修正：CarLife 层回到最上层，不再把首页压到画面层下面（主页点不动）"
 }
