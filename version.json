@@ -1,8 +1,8 @@
 {
-  "versionCode": 1097,
-  "versionName": "0.4.21-crv.397-life4",
-  "url": "https://aka.doubaocdn.com/s/YFP5Xax3fq",
-  "sha256": "a52ba264111a35ddbe3125a0bee09e8382ccc0651d4d21d0edf249ed36e9ce3c",
-  "size": 7107789,
-  "note": "CarLife 独立窗口：首页不再碰那一层；绑表面自激循环已掐断"
+  "versionCode": 1098,
+  "versionName": "0.4.21-crv.398-home",
+  "url": "https://aka.doubaocdn.com/s/BY9YxBm8Y8",
+  "sha256": "de9cf7504c6c8af5e41e45d246c8b5e70b1bb4b8acb20eeff19ae120885d8dcf",
+  "size": 7106288,
+  "note": "回到 1077 单窗口合并版；CarLife 不再单独开窗，第二层问题消失"
 }
