@@ -1,8 +1,8 @@
 {
-  "versionCode": 1091,
-  "versionName": "0.4.21-crv.391-gl7",
-  "url": "https://aka.doubaocdn.com/s/nydSIVoWvw",
-  "sha256": "1025a90facef06c354393dad010341c29c273ed9a1204bad2c29d339e6f71b6d",
-  "size": 7110796,
-  "notes": "修 CarPlay 被 CarLife 抢链路：启动中也算占链路，且 CarPlay 在跑时 CarLife 不进可被发现/不发 BLE 广告"
+  "versionCode": 1093,
+  "versionName": "0.4.21-crv.393-tree",
+  "url": "https://aka.doubaocdn.com/s/bhdbl87xrF",
+  "sha256": "b920d9294a9b0c1aae3383f237a1f9b8c5e8386dc3e16abf408af7c6cd64bead",
+  "size": 7106483,
+  "notes": "视图树只挂一次(幂等)；门只认在屏，不再被 projected 抖动盖回；CarLife 层全链路 GONE"
 }
