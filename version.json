@@ -1,9 +1,9 @@
 {
-  "versionCode": 1137,
-  "versionName": "0.4.21-crv.389-ota1132",
-  "url": "https://aka.doubaocdn.com/s/jRPsc1ja3m",
-  "sha256": "daa5ea108591a36c6b65372d765521be7bd57e1c34f4e3563fcbd69238d261a8",
-  "size": 7106376,
-  "note": "内容=1132 可用行为，版本号 1137 以便 OTA 能升级",
-  "notes": ["车机装过 1135 时，OTA 清单写 1132 属于降级，检查更新不会触发；这里把同一份可用行为打成 1137", "= 1077 + 单机已配对 iPhone 跳过连接探测(1129) + 每轮清零帧计数与一帧揭幕(1130)", "本轮 1133-1136 的硬断开/拆链冷却/方向锁/surfaceReady 全部不在包内"]
+  "versionCode": 1138,
+  "versionName": "0.4.21-crv.390-glshare",
+  "url": "https://aka.doubaocdn.com/s/ZmSQYYTzzK",
+  "sha256": "bec6b03dfa78af016b6ad34216afbac86ede98a02191b793366d00cdf0d56a4b",
+  "size": 7108914,
+  "note": "画面层改用两路共用的 GlVideoView（解码器绑自持纹理，屏幕 Surface 收走不伤解码）",
+  "notes": ["CarPlay 画面层从 SurfaceView 直绑改为 GlVideoView：解码器绑自己的 SurfaceTexture，屏幕那块 Surface 只是 EGL window，被收走/被首页盖住/另一路接管都只丢 EGLSurface", "和 CarLife 侧同一套机制（原厂 MirrorLink 同构），去掉 parkMain/beginSurfaceDetach 这条会卡 3 秒的路径", "揭幕判据改成 GL 侧真画上屏的帧数", "GL 失败会回落：program==0 时日志 PROGRAM IS 0，不静默黑屏"]
 }
