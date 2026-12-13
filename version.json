@@ -1,13 +1,15 @@
 {
-  "versionCode": 1143,
-  "versionName": "0.4.21-crv.395-btname",
-  "url": "https://aka.doubaocdn.com/s/kc0qnSapIH",
-  "sha256": "7356c73dccbc1b7971ad2a222de6ad9cf59939e0cb19624d9d50511bee077f99",
-  "size": 7118547,
-  "note": "苹果手机蓝牙名不叫「iPhone」也能连：选机改为按台账/单台兜底，不再死认名字",
+  "versionCode": 1145,
+  "versionName": "0.4.21-crv.397-videofit",
+  "url": "https://aka.doubaocdn.com/s/Oj2xjNDpSi",
+  "sha256": "d3a9023e6fe542c641d5bcfde05fe671c1821d3b7ad93fe01db8bef43a061234",
+  "size": 7119589,
+  "note": "CarLife 切到与 CarPlay 同一套 GlVideoView（修进画面黑屏）；显示页新增铺满/留边开关",
   "notes": [
-    "选机判定改为三级：名字像 iPhone → 已保存的 iPhone 地址 → 台账里没标成安卓的（仅当只剩一台时采用），改名后不会再报 waiting for paired iPhone",
-    "蓝牙互断（点苹果断安卓 / 点安卓断苹果）改按同一份 MAC 台账判断，不会再因为名字不含 iPhone 把自家的 iPhone 当安卓断掉",
-    "新增日志：no iPhone name/saved-address match -> using it，可直接看出是不是走了改名兜底"
+    "CarLife 画面层从 SurfaceView 直绑改为 GlVideoView：解码器绑自持纹理，窗口被首页盖住/被另一路接管只丢 EGLSurface，不再 rebind 掉 SPS/PPS 导致 codec=off 黑屏",
+    "挂载统一走 attachSurfaceAndWake：缺参数集先用存下的 SPS/PPS，再补 INIT 逼手机重发",
+    "开机日志可核对：carlife surface: GL ready / GL window lost (decoder untouched) / first GL draw on screen",
+    "显示页新增「铺满屏幕（可能裁边）」开关，两路共用；默认留边保证内容完整，开则按比例放大盖满整屏",
+    "CarPlay 画面尺寸仍按屏幕真实分辨率（getRealMetrics）请求，换 800×480 车机或 1080p 电视都不用另设"
   ]
 }
