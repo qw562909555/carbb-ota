@@ -1,8 +1,8 @@
 {
-  "versionCode": 1094,
-  "versionName": "0.4.21-crv.394-life",
-  "url": "https://aka.doubaocdn.com/s/OhV42EOJZr",
-  "sha256": "fea9a915fa2ca95d1ef2023afbaf85ab0f1a188699f0baa86fe5016b53ea0191",
-  "size": 7107525,
-  "notes": "CarLife 迁到独立窗口（透明壳+自己的门），CarPlay 保持首页内嵌、一行未动"
+  "versionCode": 1096,
+  "versionName": "0.4.21-crv.396-life3",
+  "url": "https://aka.doubaocdn.com/s/Xoz4pDjs0F",
+  "sha256": "2a9956cc667a3a9240fb42886d293bebd686f91d1d37fed000c5af6b05c808fa",
+  "size": 7107938,
+  "notes": "CarLife 独立窗口(无窗口时回调宿主开壳)；门只在两边都不在画面时才还；视图树只挂一次"
 }
