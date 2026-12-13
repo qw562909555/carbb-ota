@@ -1,9 +1,9 @@
 {
-  "versionCode": 1135,
-  "versionName": "0.4.21-crv.387-lockland",
-  "url": "https://aka.doubaocdn.com/s/HyzqCNX5Hp",
-  "sha256": "8d1dff62e73238d94e525ab2cb3778f76753b9bc2c0302af607c52e4fad1ae30",
-  "size": 7108880,
-  "note": "方向锁横屏 + 揭幕必须真 Surface",
-  "notes": ["根因：Activity 是 fullSensor，去过 CarLife（竖屏 1080x2400）后窗口被切成竖屏，回来 CarPlay 的画面层在错尺寸容器里，Surface 建不出来（日志：first frame 35.776、揭幕 36.125、surface created 51.227）", "方向改为 landscape：窗口尺寸只由车机屏决定，永不被哪一路手机带走", "揭幕判据加 surfaceReady：帧只统计真到屏上的，离屏 consumer 出的帧不再算数，黑屏时保持首页“连接中”", "断开仍是毫秒级放 listener，boot 前等 2.5 秒蓝牙拆链"]
+  "versionCode": 1132,
+  "versionName": "0.4.21-crv.384-backto1130",
+  "url": "https://aka.doubaocdn.com/s/HRBKsxURSD",
+  "sha256": "b4d0f8991c7c4192455838d2a627d957b9a4e6aa3cdb603e598a914a0af6ce54",
+  "size": 7107800,
+  "note": "回退到 1130 可用行为（CarPlay 首连 5.4 秒、出画面、第二次不慢）",
+  "notes": ["1133-1136 的硬断开/拆链冷却/揭幕守卫全部作废，不再叠加", "本版 = 1077 + 快速选机 + 一帧揭幕，用户实测 CarPlay 正常"]
 }
