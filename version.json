@@ -1,9 +1,9 @@
 {
-  "versionCode": 1162,
-  "versionName": "0.4.21-crv.415-doorrewrite",
-  "url": "https://aka.doubaocdn.com/s/cz8VoPbaNx",
-  "sha256": "5d58d37282e653fdced3f67974bd1a6f3ecedd462123a3aad7102d6d546d1d16",
-  "size": 7122943,
-  "note": "从 1156 重写桌面进画面层",
-  "notes": "1156 那一版为底，只重写进门这一环：窗口面上真画出去过一帧才拉门，桌面回来/退出再进就是同一帧立刻上屏；画不出来就一直让首页挡着，绝不空拉。1157~1161 的改动全部撤掉，代码从 a4acf82 重做。"
+  "versionCode": 1163,
+  "versionName": "0.4.21-crv.416-directkeep",
+  "url": "https://aka.doubaocdn.com/s/B30x3YctJS",
+  "sha256": "7d271c8a0c7692d821ee3720067dbec9daed6c1657c14947058ad60f40141591",
+  "size": 7122596,
+  "note": "1077 直绑 + Surface 常驻（去掉 GL 中转）",
+  "notes": "CarLife 显示层回到 1077 的 SurfaceView 直绑，解码器直接贴窗口面，中间没有 GL 环节。唯一的改动是让这块 Surface 常驻：退场不再 INVISIBLE（不再销毁）、进门 alpha 恒 1、首页让路改 GONE、有帧就立刻拉门。落地判据是'解码器出过帧'，不是'等满三帧'。"
 }
