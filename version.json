@@ -1,9 +1,13 @@
 {
-  "versionCode": 1164,
-  "versionName": "0.4.21-crv.417-glrestore",
-  "url": "https://aka.doubaocdn.com/s/55qkAiZM54",
-  "sha256": "ddc956fe35346f3d395568b5a43479c60938df57bb2501cf6ccb2a9dd9607c3d",
-  "size": 7122631,
-  "note": "复原 1156（GL 常驻），一字不多",
-  "notes": "CarLifeStage/decoder 从 a4acf82 重做，只做 1156 的两件事：承载面换 GL 常驻（上下文纹理挂后台）、退场不设 INVISIBLE。进出判据、alpha、首页让路、日志全部是 1077 原样，没有 1157~1163 的任何改动。"
+  "versionCode": 1165,
+  "versionName": "0.4.21-crv.418-door-entry",
+  "url": "https://aka.doubaocdn.com/s/rylpCdHryR",
+  "sha256": "0e27e799bb07e9ffc40cd158e2a9867a32b17a702e188342747801831f4f01ce",
+  "size": 7122784,
+  "note": "1156 复原 + 桌面返回画面层重写成入口：屋/窗不分家",
+  "notes": [
+    "画面层是房子、桌面是窗户：回来只把房子贴回窗口，不再 exitScreen+enterScreen 一出一进",
+    "ensureDoorOpen 在人还在画面层时不再收层（黑屏老根）",
+    "首页一键启动/右二连接安卓入口保持原样"
+  ]
 }
