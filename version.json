@@ -1,8 +1,8 @@
 {
-  "versionCode": 1122,
-  "versionName": "0.4.21-crv.374-clean1077",
-  "url": "https://aka.doubaocdn.com/s/U4VbHpe1Wp",
-  "sha256": "3888c217882211300fef2fc839e3b1473089f9655fdce6c8f1a8ecd3d07b35a4",
-  "size": 7106285,
-  "note": "完全 1077 原样（只改 versionCode/Name）：GL 与租约全部移出，dex 内 screen-gl/lease 各 0 次。用于判定 CarPlay 连不上是代码还是热点"
+  "versionCode": 1123,
+  "versionName": "0.4.21-crv.375-lanspwd",
+  "url": "https://aka.doubaocdn.com/s/vo1YNF0ACU",
+  "sha256": "75e9ecc66d8b5ddea51abf32857bbb0f51c4a031bdba449f36594f839df2ccdf",
+  "size": 7107050,
+  "note": "不自动切网：只识别当前连的网/用户选的网；密码可自动取就取，取不到点连接苹果即弹输入框，存下后推给 iPhone"
 }
