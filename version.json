@@ -1,8 +1,8 @@
 {
-  "versionCode": 1120,
-  "versionName": "0.4.21-crv.372-glreside2",
-  "url": "https://aka.doubaocdn.com/s/LckuE8D8i1",
-  "sha256": "464b59d761818a3f84e0b742cd6f3d7de0135f905352e65a3e12b804bf2ac1be",
-  "size": 7109081,
-  "note": "CarPlay 回 1077 自持 SurfaceView（修 1119 boot 等 surface 超时连不上）；CarLife 独用常驻 GL 画布"
+  "versionCode": 1122,
+  "versionName": "0.4.21-crv.374-clean1077",
+  "url": "https://aka.doubaocdn.com/s/U4VbHpe1Wp",
+  "sha256": "3888c217882211300fef2fc839e3b1473089f9655fdce6c8f1a8ecd3d07b35a4",
+  "size": 7106285,
+  "note": "完全 1077 原样（只改 versionCode/Name）：GL 与租约全部移出，dex 内 screen-gl/lease 各 0 次。用于判定 CarPlay 连不上是代码还是热点"
 }
