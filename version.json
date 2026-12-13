@@ -1,9 +1,9 @@
 {
-  "versionCode": 1128,
-  "versionName": "0.4.21-crv.380-yield3",
-  "url": "https://aka.doubaocdn.com/s/DVuOnEUqz3",
-  "sha256": "00e9ec1a33cce5b874de1ce31c94cdc2254b57d406f7f75909f22313560c7101",
-  "size": 7107818,
-  "note": "密码框判据认 MANUAL；点连接苹果先停掉还在搜的 CarLife（不再抢蓝牙/端口/状态行）",
-  "notes": "一次只跑一路：苹果有动作百度全让（关UDP7999/8999、HU7200-9300、蓝牙可发现、画面层）；百度开始连则苹果全停"
+  "versionCode": 1129,
+  "versionName": "0.4.21-crv.381-fastselect",
+  "url": "https://aka.doubaocdn.com/s/JpfmVphu25",
+  "sha256": "d8410d66daaa4390afc42b4883a9c703582182b828a91bbed228a32cc94980a7",
+  "size": 7107918,
+  "note": "断开后重连提速：已配对 iPhone 只有一台时跳过 profile 连接探测，直接拨",
+  "notes": "修复第二次连接卡 19 秒：bt/select 里 isBluetoothDeviceConnected 在 ACL 刚断时每次 5-10s"
 }
