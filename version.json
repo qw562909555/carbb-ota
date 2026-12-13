@@ -1,9 +1,9 @@
 {
-  "versionCode": 1131,
-  "versionName": "0.4.21-crv.383-cleanstop",
-  "url": "https://aka.doubaocdn.com/s/znHdIDxSdW",
-  "sha256": "fa2006d258fcd1deb35cd0191010a4dfc649c3a79a974cb156e65284adadee38",
-  "size": 7108350,
-  "note": "无线栈退场改成无条件放开（不再依赖 listener 身份比对）；attach 遇到 AlreadyStarted 先强清再重试",
-  "notes": "修复“连过百度、断开后再连苹果连不上”：CarPlay 无线 listener 残留导致 AlreadyStarted"
+  "versionCode": 1132,
+  "versionName": "0.4.21-crv.384-backto1130",
+  "url": "https://aka.doubaocdn.com/s/HRBKsxURSD",
+  "sha256": "b4d0f8991c7c4192455838d2a627d957b9a4e6aa3cdb603e598a914a0af6ce54",
+  "size": 7107800,
+  "note": "回退 1131 的拆栈改动，回到 1130 行为（苹果连接速度、断开再连画面恢复正常）",
+  "notes": "1131 的 force detach 进入热路径导致连接变慢/重连黑屏，已撤回"
 }
