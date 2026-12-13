@@ -1,8 +1,9 @@
 {
-  "versionCode": 1124,
-  "versionName": "0.4.21-crv.376-lanspwd2",
-  "url": "https://aka.doubaocdn.com/s/QJTzRBW0XQ",
-  "sha256": "e5d2a65a347e717b44571e193e7304504e751dd3f18993296e1718eeaf41fef0",
-  "size": 7107388,
-  "note": "密码框判据认 MANUAL；点连接苹果先停掉还在搜的 CarLife（不再抢蓝牙/端口/状态行）"
+  "versionCode": 1128,
+  "versionName": "0.4.21-crv.380-yield3",
+  "url": "https://aka.doubaocdn.com/s/DVuOnEUqz3",
+  "sha256": "00e9ec1a33cce5b874de1ce31c94cdc2254b57d406f7f75909f22313560c7101",
+  "size": 7107818,
+  "note": "密码框判据认 MANUAL；点连接苹果先停掉还在搜的 CarLife（不再抢蓝牙/端口/状态行）",
+  "notes": "一次只跑一路：苹果有动作百度全让（关UDP7999/8999、HU7200-9300、蓝牙可发现、画面层）；百度开始连则苹果全停"
 }
