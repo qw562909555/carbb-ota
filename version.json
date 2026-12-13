@@ -1,9 +1,9 @@
 {
-  "versionCode": 1138,
-  "versionName": "0.4.21-crv.390-glshare",
-  "url": "https://aka.doubaocdn.com/s/ZmSQYYTzzK",
-  "sha256": "bec6b03dfa78af016b6ad34216afbac86ede98a02191b793366d00cdf0d56a4b",
-  "size": 7108914,
-  "note": "画面层改用两路共用的 GlVideoView（解码器绑自持纹理，屏幕 Surface 收走不伤解码）",
-  "notes": ["CarPlay 画面层从 SurfaceView 直绑改为 GlVideoView：解码器绑自己的 SurfaceTexture，屏幕那块 Surface 只是 EGL window，被收走/被首页盖住/另一路接管都只丢 EGLSurface", "和 CarLife 侧同一套机制（原厂 MirrorLink 同构），去掉 parkMain/beginSurfaceDetach 这条会卡 3 秒的路径", "揭幕判据改成 GL 侧真画上屏的帧数", "GL 失败会回落：program==0 时日志 PROGRAM IS 0，不静默黑屏"]
+  "versionCode": 1139,
+  "versionName": "0.4.21-crv.391-btmux",
+  "url": "https://aka.doubaocdn.com/s/Z3TsQXjqST",
+  "sha256": "aea04bc6347bc166c3eb33027a79a1729e23259b04748b75487fc973404632d8",
+  "size": 7116462,
+  "note": "蓝牙独占：网络两路共用，蓝牙一次只归一路；设置页新增「蓝牙」页按百度/苹果分框管理 MAC",
+  "notes": ["新增 BtOwner 蓝牙归属仲裁：CarPlay 选机即占用、iAP2 握手完成立即归还（之后只走 Wi-Fi）；CarLife 在 CarPlay 拨号窗口内完全不碰适配器（bt quiet）", "CarPlay 拨号前把适配器从「可发现」强制降回「仅可连接」，避免一边广播一边拨 RFCOMM 被 iPhone 拒", "点「连接安卓」反向抢回蓝牙；CarLife 断开/停止即释放", "设置页左栏新增「蓝牙」（连接下面、带蓝牙图标）：百度·CarLife 与苹果·CarPlay 各一个大框，列已连过的手机名字+MAC，可单个删除/全部清空；蓝牙到场再扫描搬进这页", "MAC 台账加记设备名，删除即恢复陌生设备，避免下次自动跑错通道"]
 }
