@@ -1,14 +1,14 @@
 {
-  "versionCode": 1234,
-  "versionName": "0.4.21-crv.486-widget-side",
-  "url": "https://aka.doubaocdn.com/s/15LzP3i5xU",
-  "sha256": "d3a4bfc4fac6b199064e0dedb47ee3e29a334f351b78e80d25467ba734d5d4de",
-  "size": 7160903,
-  "note": "小组件按原厂两组排法：左卡文字左图标右，右卡图标左文字右",
+  "versionCode": 1236,
+  "versionName": "0.4.21-crv.488-widget-same-pixels",
+  "url": "https://aka.doubaocdn.com/s/KQVhB66ooR",
+  "sha256": "d1ffddc920ca56ef3e04ab852ff964ab34597dc9b507f2920c941215beb830a6",
+  "size": 7159921,
+  "note": "手机小组件改用车机同一段绘制代码，尺寸/线宽/光晕/字号/图标完全一致",
   "notes": [
-    "连接苹果卡＝原厂左列排法：文字在左、图标靠右",
-    "连接安卓卡＝原厂右列排法：图标在左、文字在右",
-    "双卡小组件左右两半各自按对应那列的排法",
-    "OTA 校验改为以 SHA-256 为准，清单 size 写错不再挡住更新"
+    "手机小组件不再用 layer-list 近似，改成 Canvas 画 Bitmap，与车机悬浮卡同一段代码",
+    "卡片原生尺寸 174×54dp、留白 8dp、间距 12dp，与车机完全一致，按格子等比缩放",
+    "线宽 1.5dp、外发光 5 层 4→64、内发光 7 层 43→2、白线 alpha 205/235/255 按状态",
+    "字号 16sp、图标高=卡片高 42%、图标右边距 14dp、文字左边距 18dp"
   ]
 }
