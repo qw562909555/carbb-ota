@@ -1,12 +1,12 @@
 {
-  "versionCode": 1173,
-  "versionName": "0.4.21-crv.425-bond-precheck",
-  "url": "https://aka.doubaocdn.com/s/Hw2hU2ekon",
-  "sha256": "63967268577811213752581dfaa16f83ffdf51000e420eb05601d2fe3c81c7dd",
-  "size": 7123828,
-  "note": "连接前先查 iPhone 配对状态；未配对直接提示，不再白撞 4 轮、不再重启蓝牙 radio；修复脱敏器吞掉 bond/name 诊断行的问题",
+  "versionCode": 1174,
+  "versionName": "0.4.21-crv.426-carlife-gate",
+  "url": "https://aka.doubaocdn.com/s/frCNgglsF2",
+  "sha256": "2d979f68a9983bfc448352ffbc9fe3ea53cb5bc19ddda70acbb09f07a0f07314",
+  "size": 7123745,
+  "note": "CarLife 占用判断改回“真有会话/真在出画面”；不再用 7240 LISTEN 启发式挡 CarPlay，断开能真正解闸",
   "notes": [
-    "wireless bond precheck: 未配对立即报错并给出可操作提示",
-    "bond/devLabel 字段绕开日志脱敏器，配对状态终于能出现在日志里"
+    "openProjection 闸门：hasSession||isProjecting，去掉 isRunning 与 /proc 7240 探测",
+    "CarPlayStage 同样不再把 isRunning 当对方在用"
   ]
 }
