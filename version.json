@@ -1,13 +1,13 @@
 {
-  "versionCode": 1257,
-  "versionName": "0.4.21-crv.509-dragwidget",
-  "url": "https://aka.doubaocdn.com/s/E3jwg5jwyg",
-  "sha256": "7335d75b188a43fd325dfada6fa72b8dbb06598cab53b5159c53a02bbe4283d4",
-  "size": 7161477,
-  "note": "新增可拖到主页的单卡组件「连接手机」：原厂格子尺寸/框/图标位，点一下直进画面层",
+  "versionCode": 1259,
+  "versionName": "0.4.21-crv.511-carlifedoor",
+  "url": "https://aka.doubaocdn.com/s/0OBXkOPa8N",
+  "sha256": "37f6d2fd3495df9bf03a7ccc067c9ba167ed250d322fc65639e26a55ae22d4fa",
+  "size": 7163256,
+  "note": "CarLife 常开监听（安卓手机在手机上点连接直接进画面），「连接手机」按蓝牙现场判机：iPhone 才起 CarPlay",
   "notes": [
-    "组件名「连接手机」，长按桌面→组件→拖到那一格",
-    "卡面 392×104、框用固件 btn_02_nm、图标 56×56 @(32,24)、文字 269@107",
-    "桌面图标点进去也直接进画面层，不再停首页"
+    "首页起来 6 秒后自动开 CarLife 的门，不抢画面",
+    "点格子时先认 MAC：台账里记过哪套就起哪套",
+    "没台账就按设备判：iPhone/iPad 或 0x7A020C 才算苹果，其余当安卓"
   ]
 }
