@@ -1,14 +1,14 @@
 {
-  "versionCode": 1186,
-  "versionName": "0.4.21-crv.438-no-contend",
-  "url": "https://aka.doubaocdn.com/s/hTx62ndErf",
-  "sha256": "f20d0279d188c1b0855130019784ea9447e205af7ed248b6e4784dffe0fe83de",
-  "size": 7131561,
-  "note": "点「连接苹果」时先让 CarLife 退回待机（只停发现、不动会话），不再抢蓝牙和网络；新增连接耗时日志",
+  "versionCode": 1187,
+  "versionName": "0.4.21-crv.439-timing",
+  "url": "https://aka.doubaocdn.com/s/TpV5tXNNXr",
+  "sha256": "6ed887d3b56030a9c44301487ef4a278a710d48aed3ed433ac0c16509da1ae73",
+  "size": 7131626,
+  "note": "预热与各阶段耗时都进诊断报告：能直接看出预热有没有生效、12 秒慢在哪一段",
   "notes": [
-    "现场「有时 3 秒、有时 9 秒」的一大嫌疑：CarLife 在后台扫描时会占蓝牙和网络，而 CarPlay 起流靠的就是蓝牙通路",
-    "connect() 开头调 CarLifeStage.idleStandby()：有真会话或正在出画面时它自己会拒绝，只在「纯搜索」状态生效",
-    "新增日志 timing: click->session Nms，一轮一个数，能直接看出慢在哪次、慢多少",
-    "CarPlay 连上后两边照旧各干各的，不改变任何一侧的占屏规则"
+    "预热日志从只打 logcat 改成同时进 uiLog：报告里会有一行 cp: prewarm prefs=true identity=true 23ms",
+    "新增 stage2 <名字> @Nms：boot 每个阶段相对开始的耗时，报告里能看出卡在哪一段",
+    "新增 timing: click->session Nms：整轮从点击到会话建立的耗时",
+    "以上三类都加进诊断报告白名单"
   ]
 }
