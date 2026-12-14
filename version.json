@@ -1,13 +1,12 @@
 {
-  "versionCode": 1252,
-  "versionName": "0.4.21-crv.504-deskhide",
-  "url": "https://aka.doubaocdn.com/s/Kbm6jyEpdw",
-  "sha256": "ba324fe42c99d91ebaa0f4f30a02158b4e555805cf6e5633d27b2b472bad16e2",
-  "size": 7158533,
-  "note": "桌面卡片只在桌面显示，进 Carbb / 投影画面自动收起",
+  "versionCode": 1253,
+  "versionName": "0.4.21-crv.505-deskone",
+  "url": "https://aka.doubaocdn.com/s/VczKl04oTF",
+  "sha256": "0fb13ffa0f4664a5ddb6e4f7ba1e97902a8eccb56b91e2cc2dfd08a9a287bf7d",
+  "size": 7157927,
+  "note": "桌面入口改为原厂同款单颗「连接手机」格子：392×104、贴左侧功能栏右侧内容区左下角，常驻不随 App 显隐",
   "notes": [
-    "DiPlayActivity onResume 收起卡片、onPause 放回",
-    "CarPlayHostActivity 投影时同样收起",
-    "开机由 BootReceiver 挂上"
+    "桌面入口改为原厂同款单颗「连接手机」格子：392×104、贴左侧功能栏右侧内容区左下角，常驻不随 App 显隐",
+    "去掉顶部双卡悬浮条"
   ]
 }
