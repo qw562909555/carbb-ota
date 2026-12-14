@@ -1,15 +1,13 @@
 {
-  "versionCode": 1181,
-  "versionName": "0.4.21-crv.433-keep-session",
-  "url": "https://aka.doubaocdn.com/s/kluY2yXlYu",
-  "sha256": "012691bcd7137c8244f93e29a3fd3f885f7f572eb0c3b753bead9e896798b820",
-  "size": 7130049,
-  "note": "回首页不再断会话：删掉「6 秒没帧＝僵尸」的判据，会话死活只认 AirPlay 会话本身；回到画面层立即重绑并要求关键帧",
+  "versionCode": 1182,
+  "versionName": "0.4.21-crv.434-skip-springboard",
+  "url": "https://aka.doubaocdn.com/s/mRBW2XF0YX",
+  "sha256": "6e102b27ff900ee2e0ad66eac5bdf149d9b2134e9e94ef16c810a9be1381d5d4",
+  "size": 7130369,
+  "note": "进画面不再先闪 iPhone 手机桌面：首帧后按住 900ms 且累计 3 帧再揭幕",
   "notes": [
-    "根因：hasFlowingSession() 用「最近 6 秒有没有帧」判会话死活。从画面层返回首页时画面层 alpha=0、逻辑上就不该再出帧，6 秒后被判僵尸 → 点「连接苹果」变成断开重连，现场就是「回首页就断、要重连」",
-    "已整条删除 hasFlowingSession / lastFrameAtMs / STALE_FRAME_MS。会话死活只认 hasLiveSession（AirPlay 会话本身），iPhone 真断线会走 onSessionEnded，状态立刻变 false —— 帧新鲜度不是会话语义，不能拿来断会话",
-    "connect() / openProjection() 三处判据回到 hasLiveSession：有会话就只把画面拉回来，绝不重连",
-    "resumeFromHost 补上重绑输入面 + refreshPicture 请求关键帧：回画面立刻有新的解码起点，不会停在上次那张旧帧上像卡住",
-    "GL 部分保持上一版的三条：上下文与纹理只建一次、窗口回来重绑、尺寸不再卡死在 1×1"
+    "现象：每次进 CarPlay 都先看到 iPhone 的 SpringBoard（网格壁纸+一个圆点），再切到 CarPlay UI。这不是尺寸问题，是无线 CarPlay 的启动顺序 —— iPhone 先投几帧手机桌面，切到 CarPlay UI 才给真画面",
+    "改法：waitFramesThenYield 从「一帧就揭幕」改为「首帧起至少按住 900ms，且累计 3 帧才让路」；最多 3 秒兜底，帧率太低也不会永远停在连接中",
+    "背景挂久被杀是 Android 后台管理，本版不动；重连能恢复，会话保活逻辑沿用上一版"
   ]
 }
