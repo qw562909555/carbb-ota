@@ -1,15 +1,16 @@
 {
-  "versionCode": 1261,
-  "versionName": "0.4.21-crv.513-perf",
-  "url": "https://aka.doubaocdn.com/s/FCqDdUxQEG",
-  "sha256": "ff69370c1d0acbd2fc041cf36a109f34f725ceb433ec36bdaeb65f75b73fa8f0",
-  "size": 7164328,
-  "note": "vc1261 流畅/稳定：CarPlay 保持 800x480 原生 1:1（不缩放不模糊）、CarLife 帧率跟随设置不再被钉回 30、新增 720p 实测开关、Wi-Fi 省电关闭、看门狗 2s、开机 su 延后",
+  "versionCode": 1262,
+  "versionName": "0.4.21-crv.514-stagewin",
+  "url": "https://aka.doubaocdn.com/s/hsa1gkMJWZ",
+  "sha256": "d72ddff544d439648b0f24e2662702a9a033b230df70a8681d62c3ffba2cca3d",
+  "size": 7165395,
+  "note": "vc1262 常驻窗口：CarLife 画面层搬进独立窗口，按 HOME 回桌面不再销毁 Surface，点图标回来一帧出画（秒显）。隐藏改用窗口移出屏幕——Android 4.2.2 实测窗口 alpha 对 SurfaceView 无效、GONE 会立刻销毁 Surface，只有移出屏幕两者兼顾。顺手删掉已证实进不了画面的 720p 实验开关。",
   "notes": [
-    "画面保持 1:1 像素，不做缩放，界面不模糊",
-    "CarLife 请求帧率跟随你选的 30/60，重启不会被改回 30",
-    "CarLife 720p 实测开关：files/carlife_hd 存在即按 1280x720 报",
-    "Wi-Fi 驱动省电关闭，减少成批到帧导致的卡顿",
-    "主线程看门狗 1s 改 2s，开机两次 su 延后到 6 秒"
+    "CarLife 画面层挂在常驻窗口里，Activity 退到后台不收 Surface",
+    "按 HOME 回原厂桌面：窗口挪到屏幕外，桌面照常可点可拖",
+    "点桌面格子回画面：挪回原位，一帧现成画面直接上屏，不用等关键帧",
+    "隐藏方式不用 alpha、不用 GONE（4.2.2 实测这两个都会丢画面）",
+    "删除已证明无效的 carlife_hd（720p）开关，避免误开黑屏",
+    "拿不到悬浮窗权限的 ROM 自动退回原来的内嵌方式，行为不变"
   ]
 }
