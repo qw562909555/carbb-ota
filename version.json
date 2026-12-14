@@ -1,16 +1,15 @@
 {
-  "versionCode": 1180,
-  "versionName": "0.4.21-crv.432-surface-metrics",
-  "url": "https://aka.doubaocdn.com/s/paoCTUQMFH",
-  "sha256": "f44bb404d19da59bd3e46491cc4198712c3c550ab276867a3faac5b2a2646597",
-  "size": 7129998,
-  "note": "GL 常驻不黑屏：删掉挡住二次连接的 surfaceReady 闸门；窗口回来重绑解码器并请求关键帧；画面尺寸不再卡死在 1×1",
+  "versionCode": 1181,
+  "versionName": "0.4.21-crv.433-keep-session",
+  "url": "https://aka.doubaocdn.com/s/kluY2yXlYu",
+  "sha256": "012691bcd7137c8244f93e29a3fd3f885f7f572eb0c3b753bead9e896798b820",
+  "size": 7130049,
+  "note": "回首页不再断会话：删掉「6 秒没帧＝僵尸」的判据，会话死活只认 AirPlay 会话本身；回到画面层立即重绑并要求关键帧",
   "notes": [
-    "根因：CarPlayStage 里 surfaceReady 只控「把解码器输入面交给 sink」这一步，与屏幕窗口 Surface 无关，但 surfaceDestroyed 会把它置 false，而窗口回来不回调 onReady → false 再也回不去，同一进程第二次连接一帧都不来。已整条删除该闸门",
-    "GlVideoView.applyWindowChange 成功挂上窗口面后回调 onReady：上层重新 setSurface + refreshPicture 请求关键帧，二次连接才有画面",
-    "画面尺寸三级兜底：surfaceChanged 给 0 时先用 SurfaceHolder.surfaceFrame，再不行留旧值；EGL 挂好后用 eglQuerySurface 取真实宽高再校准一次，glViewport 不会再停在 1×1（上一版只保留旧值，第一次就是 0 时 1×1 会永久留下）",
-    "GL 上下文与 SurfaceTexture 依旧只建一次、窗口怎么拆都不重建，解码器一直绑在纹理上（常驻不黑屏的基础）",
-    "诊断：carplay-stage 的 SETUP / screen stream / audio stream / video playback negotiated 进报告，下次能看到流到底有没有被请求",
-    "撤回上一版新增的首帧看门狗（用户要求 GL 只做常驻不黑屏，不加多余逻辑）"
+    "根因：hasFlowingSession() 用「最近 6 秒有没有帧」判会话死活。从画面层返回首页时画面层 alpha=0、逻辑上就不该再出帧，6 秒后被判僵尸 → 点「连接苹果」变成断开重连，现场就是「回首页就断、要重连」",
+    "已整条删除 hasFlowingSession / lastFrameAtMs / STALE_FRAME_MS。会话死活只认 hasLiveSession（AirPlay 会话本身），iPhone 真断线会走 onSessionEnded，状态立刻变 false —— 帧新鲜度不是会话语义，不能拿来断会话",
+    "connect() / openProjection() 三处判据回到 hasLiveSession：有会话就只把画面拉回来，绝不重连",
+    "resumeFromHost 补上重绑输入面 + refreshPicture 请求关键帧：回画面立刻有新的解码起点，不会停在上次那张旧帧上像卡住",
+    "GL 部分保持上一版的三条：上下文与纹理只建一次、窗口回来重绑、尺寸不再卡死在 1×1"
   ]
 }
