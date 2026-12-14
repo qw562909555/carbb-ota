@@ -1,15 +1,15 @@
 {
-  "versionCode": 1199,
-  "versionName": "0.4.21-crv.451-cp-target",
-  "url": "https://aka.doubaocdn.com/s/Hrmej9YxHM",
-  "sha256": "02f2898092d016a7ba66eb2e026153da358c47d68d1e2f46d89961d3363215b9",
-  "size": 7134449,
-  "note": "CarPlay 目标手机不再被安卓机顶掉：安卓首连不再写 knownPhones，设置里新增「CarPlay 目标手机 + 清除」",
+  "versionCode": 1200,
+  "versionName": "0.4.21-crv.452-prewarm-reveal",
+  "url": "https://aka.doubaocdn.com/s/YiRUP9QyxA",
+  "sha256": "e4e34790b5078bab48dcf8abff44b5ef37a90d60d76c53978c93d7e312f7d990",
+  "size": 7135346,
+  "note": "预热转前台不再干等下一帧：主动把纹理里的现成帧推上屏并立刻揭幕，解决「显示已连接、点了不出画面」",
   "notes": [
-    "真因：安卓机走 CarLife 首连时也被写进 knownPhones，而 CarPlay 选蓝牙第一步就取这张表首条直接返回，于是永远往那台安卓机上连（电视上选中「南方琼的iQOO 10」）",
-    "设置 → 蓝牙 → 苹果·CarPlay 卡片顶部新增「CarPlay 目标手机 · 名字 · MAC」+「清除」，这份地址以前界面上完全不可见也不可清",
-    "CarPlay 卡片的「全部清空」现在连目标手机一起清，台账和目标不会再打架",
-    "兜底收紧：不再拿「已配对但没连着」的唯一非 CarLife 设备当 iPhone，改为只认当前正连着的那台，认不出就明说不动手",
-    "CarLife 侧不变：安卓机照样自动认领、照样记进 CarLife 台账"
+    "现场：预热成态显示「CarPlay 已连接 · 点连接出画面」，点了首页一直转圈，画面永远不出",
+    "根因：GL 渲染循环只在解码器推新帧时才动，而预热期 iPhone 画面是静止的、不再推帧 —— 没人重绘，drawnFrameCount 永远 0",
+    "而揭幕判据要求 renderedFrames>=1（再等签名跳变），0 帧就无限轮询重试，首页永远不让开",
+    "修复：预热转前台时主动 requestRender 六次，把纹理里那帧真画到屏幕上；140ms 后补发首帧事件",
+    "补发的首帧带 fromPrewarm 标记，跳过「等 SpringBoard 壁纸跳变」那段（那一下在预热期早过去了），直接让路揭幕"
   ]
 }
