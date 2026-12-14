@@ -1,14 +1,14 @@
 {
-  "versionCode": 1204,
-  "versionName": "0.4.21-crv.456-rollback-1202",
-  "url": "https://aka.doubaocdn.com/s/35xOAkYwYH",
-  "sha256": "ca60fbc911f4f7f310e41197108240a1f4ac0d551458c43b063dcebe2ba4c830",
-  "size": 7135304,
-  "note": "回退 1203：RFCOMM 4s 与预热立即触发会让整轮 bootstrap 全超时，恢复到 1202 基线",
+  "versionCode": 1205,
+  "versionName": "0.4.21-crv.457-no-flash",
+  "url": "https://aka.doubaocdn.com/s/QKuhkEATQA",
+  "sha256": "76b8f84fe46889e665a95d007fbbd3ec511c37702b377cacb3cb21fb37255aae",
+  "size": 7136099,
+  "note": "1205：修「出画面后又闪一下」与「画面自己放大一次」——预热揭幕重新计时并等画面落定（最多 1.6 秒），不再把 iPhone 转场帧露出来。",
   "notes": [
-    "现场：1203 装后 RFCOMM 连续 attempt 全失败（ch3 Timed out / secure1 Timed out），一直连不上",
-    "两条改动都撤：预热改回 onResume 后 200ms 单次触发，RFCOMM channel3 超时回到 6s、SDP 回到 10s",
-    "教训：这条链路对「早」很敏感 —— iPhone 的 ACL 刚连上时 iAP2 的 RFCOMM 服务还没就绪，预热冲太早反而全超时",
-    "1202 的所有优化（预热 1500→200ms、日志推送 6s、预热补发首帧、目标手机清除入口、自动进画面开关）全部保留"
+    "预热揭幕：基线清零重新计时，不再出现 held=112012ms 这种烂计时（原来等于完全没按住）",
+    "新增「画面落定」判据：连续两次采样一模一样才让路，避开 SpringBoard→CarPlay 的「小卡片放大」转场",
+    "兜底从 4 秒收紧到 1.6 秒，宁可多盖一会儿首页，也不露手机桌面",
+    "其余保持 1204(=1202) 行为：预热 200ms、RFCOMM 6s、SDP 默认"
   ]
 }
