@@ -1,14 +1,14 @@
 {
-  "versionCode": 1187,
-  "versionName": "0.4.21-crv.439-timing",
-  "url": "https://aka.doubaocdn.com/s/TpV5tXNNXr",
-  "sha256": "6ed887d3b56030a9c44301487ef4a278a710d48aed3ed433ac0c16509da1ae73",
-  "size": 7131626,
-  "note": "预热与各阶段耗时都进诊断报告：能直接看出预热有没有生效、12 秒慢在哪一段",
+  "versionCode": 1188,
+  "versionName": "0.4.21-crv.440-fast-resend",
+  "url": "https://aka.doubaocdn.com/s/FTk6URPZZH",
+  "sha256": "657d3b1f94c5498471dedc6dd33f4d11efc79c89ef9f3a68ca82d06c0b906e27",
+  "size": 7131687,
+  "note": "0x4301 催促间隔 4 秒缩到 1.2 秒：iPhone 第一次没反应不再干等 4 秒，这是 9-12 秒的主要来源",
   "notes": [
-    "预热日志从只打 logcat 改成同时进 uiLog：报告里会有一行 cp: prewarm prefs=true identity=true 23ms",
-    "新增 stage2 <名字> @Nms：boot 每个阶段相对开始的耗时，报告里能看出卡在哪一段",
-    "新增 timing: click->session Nms：整轮从点击到会话建立的耗时",
-    "以上三类都加进诊断报告白名单"
+    "日志实证：正常轮次 3.1 秒建会话（start 后 184ms iPhone 就连上 TCP）；慢的轮次 startRequests=2，第一次 0x4301 发出后 iPhone 没反应，要等满 4 秒才催第二次",
+    "START_SESSION_RESEND_INTERVAL_MILLIS 4000 -> 1200，MAX_START_SESSION_RESENDS 6 -> 8；0x4301 幂等，催紧不会打断会话",
+    "正常轮次走不到重发，不受影响；慢轮次最多省下约 2.8 秒",
+    "同包含预热与阶段耗时日志（cp: prewarm / stage2 / timing: click->session）"
   ]
 }
