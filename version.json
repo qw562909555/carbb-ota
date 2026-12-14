@@ -1,15 +1,16 @@
 {
-  "versionCode": 1177,
-  "versionName": "0.4.21-crv.429-wifi-adaptive",
-  "url": "https://aka.doubaocdn.com/s/f0yaEIf4fI",
-  "sha256": "567cbbbbb68aa986ad9eb3b4e31aa8610684af68034e409c1cb0bf346531eb67",
-  "size": 7129329,
-  "note": "WiFi 自适应：iPhone 索取时才要密码，能自动读到就直接连；修局域网推空密码导致 iOS「无法加入网络」",
+  "versionCode": 1178,
+  "versionName": "0.4.21-crv.430-rotate-zombie",
+  "url": "https://aka.doubaocdn.com/s/x7TkBEWgHv",
+  "sha256": "118988ad35e9aa2853accbbb58c4236e09272850240d7c85a180d2be42794688",
+  "size": 7129849,
+  "note": "修「退后台/旋转后连上不出画面」：会话僵尸判据改为看有没有帧；窗口 0 尺寸不再写死 1×1；首页与 CarPlay 页锁横屏",
   "notes": [
-    "修关键 bug：局域网读不到密码时仍把「SSID + 空密码」推给 iPhone（pushesWifiConfiguration 写死 true），iOS 当成开放网络去加入 → 弹「无法加入网络」，整条连接作废；现在按 lanWithoutPassword 判定",
-    "新增 0x5702 / 0x4e0e 按需补凭据：iPhone 索取那一刻再读一次当前网络密码，读到就静默补发 0x5703，车主完全无感（能自动获取就自动连接）",
-    "读不到才弹「iPhone 需要 WiFi 密码」对话框（SSID 预填当前网络），填完立即存盘并真去连，连上后重读 supplicant 明文 psk 再上报；45 秒未填放过本轮，下次索取因密码已入库自动命中",
-    "补发前重算本机候选地址：车主刚填完密码、车机才连上网时 IP 会变，不再给 iPhone 报旧地址",
-    "0x5703 仍不发开放网络：只有真拿到密码才推，避免 iOS 把 WPA2 网络当开放网络加入"
+    "根因：hasLiveSession 只看 controller 对象在不在。退后台回来 iOS 已断视频流、对象还挂着 → 点「连接苹果」被当成「已连接只回画面」，永远不重连，所以清进程/先断开才好",
+    "新增 hasFlowingSession()：有会话且 6 秒内出过帧才算真活着；超过 6 秒没帧判僵尸，stop + start 重连；刚连上 8 秒内还没帧不算僵尸，不打断",
+    "connect() / openProjection() 三处判据改为 hasFlowingSession()，僵尸会话会自己重连出画面",
+    "旋转：surfaceChanged 收到 0 尺寸时不再写成 1×1（会让 glViewport 变 1 像素、全黑），改为保留上一次有效尺寸",
+    "旋转：窗口 Surface 重建后重置「首帧上屏」标记并带尺寸打日志，第二次之后不再失明",
+    "首页 DiPlayActivity 与 CarPlayHostActivity 锁 sensorLandscape（原来 fullSensor），车机 1920×1080 不再跟随旋转，从根上断掉窗口重排"
   ]
 }
