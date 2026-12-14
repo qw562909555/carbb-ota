@@ -1,15 +1,15 @@
 {
-  "versionCode": 1198,
-  "versionName": "0.4.21-crv.450-bt-fallback",
-  "url": "https://aka.doubaocdn.com/s/qmyQjBU6wV",
-  "sha256": "73471fed4619564d8c7c2e6dc2c4862abb821fbfb6ce502783f78e55d91b3dbe",
-  "size": 7134152,
-  "note": "蓝牙识别加降级：无线 CarPlay 期间 A2DP/HFP 可能压根没连，connectedDevices 恒空导致预热永远起不来",
+  "versionCode": 1199,
+  "versionName": "0.4.21-crv.451-cp-target",
+  "url": "https://aka.doubaocdn.com/s/Hrmej9YxHM",
+  "sha256": "02f2898092d016a7ba66eb2e026153da358c47d68d1e2f46d89961d3363215b9",
+  "size": 7134449,
+  "note": "CarPlay 目标手机不再被安卓机顶掉：安卓首连不再写 knownPhones，设置里新增「CarPlay 目标手机 + 清除」",
   "notes": [
-    "日志实证：prewarm skip: no iPhone on bluetooth (tried 3 times)，连续三次空窗后放弃",
-    "无线 CarPlay 的音频走 iAP2 自带通道，车机侧 A2DP/HEADSET 可能一直不是 CONNECTED，connectedDevices() 就永远返回空",
-    "降级：connectedDevices 找不到时退回已配对列表，只认唯一一台匹配的 iPhone；多台同类型不猜，避免认错机器去占通道",
-    "失败日志带上现场快照 enabled=/connected=/bonded=，下次一眼能看出是蓝牙关了、没连、还是根本没过配对",
-    "保留 vc1197 预热后正常揭幕、vc1195 去掉 isAlive 误判、vc1193 预热绑解码目标"
+    "真因：安卓机走 CarLife 首连时也被写进 knownPhones，而 CarPlay 选蓝牙第一步就取这张表首条直接返回，于是永远往那台安卓机上连（电视上选中「南方琼的iQOO 10」）",
+    "设置 → 蓝牙 → 苹果·CarPlay 卡片顶部新增「CarPlay 目标手机 · 名字 · MAC」+「清除」，这份地址以前界面上完全不可见也不可清",
+    "CarPlay 卡片的「全部清空」现在连目标手机一起清，台账和目标不会再打架",
+    "兜底收紧：不再拿「已配对但没连着」的唯一非 CarLife 设备当 iPhone，改为只认当前正连着的那台，认不出就明说不动手",
+    "CarLife 侧不变：安卓机照样自动认领、照样记进 CarLife 台账"
   ]
 }
