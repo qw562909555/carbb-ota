@@ -1,14 +1,14 @@
 {
-  "versionCode": 1219,
-  "versionName": "0.4.21-crv.471-desk-white-blue",
-  "url": "https://aka.doubaocdn.com/s/aJtAXetioc",
-  "sha256": "8597396a368e92f4d7b32db99e7f4fd371a7f6b117d584ca41bc13015a904e58",
-  "size": 7145667,
-  "note": "1219：小组件改成原厂真观感（白细描边 + 半透深底 + 蓝高光，红色只是壁纸）；修 CarLife 台账把 iPhone 错记成安卓的问题。",
+  "versionCode": 1220,
+  "versionName": "0.4.21-crv.472-desk-original-btn",
+  "url": "https://aka.doubaocdn.com/s/vMXVyGB0gY",
+  "sha256": "9997bd2719d0cf91a522e8c675b80b9adcc01b1cee30746a4c7c6b699f178681",
+  "size": 7145487,
+  "note": "1220：桌面卡片照原厂 btn_ziba 逐像素重做——半透明白玻璃 + 1px 白描边 + 7 层黑羽化投影，直角，无任何红蓝色（红蓝都是壁纸）。文字左、图标右。",
   "notes": [
-    "卡片：白 1.5dp 描边、#B3000000 底、连接中蓝光晕、已连接更亮的蓝；红色全部去掉",
-    "台账分槽：pendingCarPlayMac / pendingCarLifeMac，iPhone 的 MAC 只进 carplay 槽",
-    "CarLife 落账前校验 looksLikeIPhone，iPhone 一律不写进安卓台账",
-    "打开设置页自愈：已错标的 iPhone 自动改回 carplay"
+    "实测原厂图：填充 (142,142,142) a64 常态 / (213,213,213) a122 选中 / (155,155,155) a70 按下",
+    "描边 1px 白 (250,250,250) a166；外投影 7 层黑 alpha 147→6 递减；圆角 0",
+    "去掉自定义状态点（原厂按钮没有），状态只由填充亮度表达",
+    "文字改左对齐、图标移到右侧，与原厂排版一致"
   ]
 }
