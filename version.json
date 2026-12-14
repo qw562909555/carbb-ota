@@ -1,14 +1,12 @@
 {
-  "versionCode": 1236,
-  "versionName": "0.4.21-crv.488-widget-same-pixels",
-  "url": "https://aka.doubaocdn.com/s/KQVhB66ooR",
-  "sha256": "d1ffddc920ca56ef3e04ab852ff964ab34597dc9b507f2920c941215beb830a6",
-  "size": 7159921,
-  "note": "手机小组件改用车机同一段绘制代码，尺寸/线宽/光晕/字号/图标完全一致",
+  "versionCode": 1238,
+  "versionName": "0.4.21-crv.490-widget-thick",
+  "url": "https://aka.doubaocdn.com/s/eBQqziMRc8",
+  "sha256": "1a481a6047682feaed0466fb86568df7f3671028230ab54c9f67d967ff6dd956",
+  "size": 7177268,
+  "note": "桌面卡：原厂上/左更粗描边 + 安卓卡百度 CarLife 彩色图标（图标在左）",
   "notes": [
-    "手机小组件不再用 layer-list 近似，改成 Canvas 画 Bitmap，与车机悬浮卡同一段代码",
-    "卡片原生尺寸 174×54dp、留白 8dp、间距 12dp，与车机完全一致，按格子等比缩放",
-    "线宽 1.5dp、外发光 5 层 4→64、内发光 7 层 43→2、白线 alpha 205/235/255 按状态",
-    "字号 16sp、图标高=卡片高 42%、图标右边距 14dp、文字左边距 18dp"
+    "桌面卡白线按原厂做成上边/左边更粗，发光保留",
+    "安卓卡换成百度 CarLife 官方彩色图标，改成图标在左文字在右"
   ]
 }
