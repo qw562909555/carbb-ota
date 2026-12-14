@@ -1,16 +1,16 @@
 {
-  "versionCode": 1178,
-  "versionName": "0.4.21-crv.430-rotate-zombie",
-  "url": "https://aka.doubaocdn.com/s/x7TkBEWgHv",
-  "sha256": "118988ad35e9aa2853accbbb58c4236e09272850240d7c85a180d2be42794688",
-  "size": 7129849,
-  "note": "修「退后台/旋转后连上不出画面」：会话僵尸判据改为看有没有帧；窗口 0 尺寸不再写死 1×1；首页与 CarPlay 页锁横屏",
+  "versionCode": 1180,
+  "versionName": "0.4.21-crv.432-surface-metrics",
+  "url": "https://aka.doubaocdn.com/s/paoCTUQMFH",
+  "sha256": "f44bb404d19da59bd3e46491cc4198712c3c550ab276867a3faac5b2a2646597",
+  "size": 7129998,
+  "note": "GL 常驻不黑屏：删掉挡住二次连接的 surfaceReady 闸门；窗口回来重绑解码器并请求关键帧；画面尺寸不再卡死在 1×1",
   "notes": [
-    "根因：hasLiveSession 只看 controller 对象在不在。退后台回来 iOS 已断视频流、对象还挂着 → 点「连接苹果」被当成「已连接只回画面」，永远不重连，所以清进程/先断开才好",
-    "新增 hasFlowingSession()：有会话且 6 秒内出过帧才算真活着；超过 6 秒没帧判僵尸，stop + start 重连；刚连上 8 秒内还没帧不算僵尸，不打断",
-    "connect() / openProjection() 三处判据改为 hasFlowingSession()，僵尸会话会自己重连出画面",
-    "旋转：surfaceChanged 收到 0 尺寸时不再写成 1×1（会让 glViewport 变 1 像素、全黑），改为保留上一次有效尺寸",
-    "旋转：窗口 Surface 重建后重置「首帧上屏」标记并带尺寸打日志，第二次之后不再失明",
-    "首页 DiPlayActivity 与 CarPlayHostActivity 锁 sensorLandscape（原来 fullSensor），车机 1920×1080 不再跟随旋转，从根上断掉窗口重排"
+    "根因：CarPlayStage 里 surfaceReady 只控「把解码器输入面交给 sink」这一步，与屏幕窗口 Surface 无关，但 surfaceDestroyed 会把它置 false，而窗口回来不回调 onReady → false 再也回不去，同一进程第二次连接一帧都不来。已整条删除该闸门",
+    "GlVideoView.applyWindowChange 成功挂上窗口面后回调 onReady：上层重新 setSurface + refreshPicture 请求关键帧，二次连接才有画面",
+    "画面尺寸三级兜底：surfaceChanged 给 0 时先用 SurfaceHolder.surfaceFrame，再不行留旧值；EGL 挂好后用 eglQuerySurface 取真实宽高再校准一次，glViewport 不会再停在 1×1（上一版只保留旧值，第一次就是 0 时 1×1 会永久留下）",
+    "GL 上下文与 SurfaceTexture 依旧只建一次、窗口怎么拆都不重建，解码器一直绑在纹理上（常驻不黑屏的基础）",
+    "诊断：carplay-stage 的 SETUP / screen stream / audio stream / video playback negotiated 进报告，下次能看到流到底有没有被请求",
+    "撤回上一版新增的首帧看门狗（用户要求 GL 只做常驻不黑屏，不加多余逻辑）"
   ]
 }
