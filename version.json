@@ -1,14 +1,16 @@
 {
-  "versionCode": 1188,
-  "versionName": "0.4.21-crv.440-fast-resend",
-  "url": "https://aka.doubaocdn.com/s/FTk6URPZZH",
-  "sha256": "657d3b1f94c5498471dedc6dd33f4d11efc79c89ef9f3a68ca82d06c0b906e27",
-  "size": 7131687,
-  "note": "0x4301 催促间隔 4 秒缩到 1.2 秒：iPhone 第一次没反应不再干等 4 秒，这是 9-12 秒的主要来源",
+  "versionCode": 1189,
+  "versionName": "0.4.21-crv.441-bt-prewarm",
+  "url": "https://aka.doubaocdn.com/s/kdXz9EP91h",
+  "sha256": "222ab2e23e839082cfad1f2100350807cca80fbb2ecc5faf92cbd33303210dac",
+  "size": 7132063,
+  "note": "蓝牙按设备类型预热：连上的是认得并连过 CarPlay 的 iPhone，就后台先把会话备好（不占屏、不揭幕）；蓝牙一走立刻退出预热",
   "notes": [
-    "日志实证：正常轮次 3.1 秒建会话（start 后 184ms iPhone 就连上 TCP）；慢的轮次 startRequests=2，第一次 0x4301 发出后 iPhone 没反应，要等满 4 秒才催第二次",
-    "START_SESSION_RESEND_INTERVAL_MILLIS 4000 -> 1200，MAX_START_SESSION_RESENDS 6 -> 8；0x4301 幂等，催紧不会打断会话",
-    "正常轮次走不到重发，不受影响；慢轮次最多省下约 2.8 秒",
-    "同包含预热与阶段耗时日志（cp: prewarm / stage2 / timing: click->session）"
+    "首页 onResume 1.5 秒后查蓝牙到场设备：MAC 必须同时满足 isVerified 且 kindIsCarplay=true，陌生设备与只连过 CarLife 的安卓机一律不预热",
+    "预热轮 backgroundBoot=true：会话建好后不 armScreen、不触发 onFirstFrame，画面留在纹理里，车主点连接时直接拿",
+    "预热期间每 2 秒盯一次蓝牙：iPhone 一消失就 stop() 退出预热，不留占着 iAP2 通道的空会话",
+    "会话一旦真建立就停止蓝牙监视（无线 CarPlay 走 WiFi，蓝牙退场属正常），后续交给 AirPlay 会话自己管",
+    "安卓手机在场什么都不做，CarLife 照旧自己走；用户真要连 CarLife 时原有 stopCarPlayCompletely 会先收掉预热",
+    "保留 vc1188 的 0x4301 催促 1.2 秒"
   ]
 }
