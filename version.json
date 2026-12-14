@@ -1,12 +1,13 @@
 {
-  "versionCode": 1238,
-  "versionName": "0.4.21-crv.490-widget-thick",
-  "url": "https://aka.doubaocdn.com/s/eBQqziMRc8",
-  "sha256": "1a481a6047682feaed0466fb86568df7f3671028230ab54c9f67d967ff6dd956",
-  "size": 7177268,
-  "note": "桌面卡：原厂上/左更粗描边 + 安卓卡百度 CarLife 彩色图标（图标在左）",
+  "versionCode": 1239,
+  "versionName": "0.4.21-crv.491-widget-fw-btn",
+  "url": "https://aka.doubaocdn.com/s/sJXUhV5ZlO",
+  "sha256": "e2377d8e3ce111365698dbab392cdc2442d28065bc767f0f2e7853da68547373",
+  "size": 7171770,
+  "note": "桌面卡照抄 framework btn_02_nm.9.png：8 层灰光 6→166 + 40% 灰雾填充、392:72 比例",
   "notes": [
-    "桌面卡白线按原厂做成上边/左边更粗，发光保留",
-    "安卓卡换成百度 CarLife 官方彩色图标，改成图标在左文字在右"
+    "框改回四边对称（原厂没有一边粗）",
+    "内部加 40% 灰雾——发光感的来源",
+    "卡比例改成原厂 392:72（5.44:1），变扁了"
   ]
 }
