@@ -1,12 +1,14 @@
 {
-  "versionCode": 1174,
-  "versionName": "0.4.21-crv.426-carlife-gate",
-  "url": "https://aka.doubaocdn.com/s/frCNgglsF2",
-  "sha256": "2d979f68a9983bfc448352ffbc9fe3ea53cb5bc19ddda70acbb09f07a0f07314",
-  "size": 7123745,
-  "note": "CarLife 占用判断改回“真有会话/真在出画面”；不再用 7240 LISTEN 启发式挡 CarPlay，断开能真正解闸",
+  "versionCode": 1175,
+  "versionName": "0.4.21-crv.427-iaptunnel-dbg",
+  "url": "https://aka.doubaocdn.com/s/DItenpUSIu",
+  "sha256": "ae7194035a1c87e2fbb8afdb5cf00271fb3a4316ea31969b012529fb6a891cd9",
+  "size": 7124047,
+  "note": "iAP 隧道全链路日志降到 dbg 级：连上/断开/收包逐包 hex 全部可见；另做 videoPlayback 能力对照实验（强制声明 allowed=true）",
   "notes": [
-    "openProjection 闸门：hasSession||isProjecting，去掉 isRunning 与 /proc 7240 探测",
-    "CarPlayStage 同样不再把 isRunning 当对方在用"
+    "AirPlayIapTunnelStream: logTrace → logDebug，车机日志里终于能看到隧道是否被 iPhone 连上",
+    "隧道 rx 前 8 包逐包打 len+hex（24 字节），之后每 32 包一行累计；断开时汇总 rxPackets/rxBytes",
+    "对照实验 VideoInCar.FORCE_EXPERIMENT=true：/info 强制带 videoPlaybackInfo 且 videoPlaybackAllowed=true，验证 iPhone 是否因此请求 type=110 主屏流",
+    "实验无效则改回 false 并回滚，回到 iAP 隧道方向继续查"
   ]
 }
