@@ -1,15 +1,16 @@
 {
-  "versionCode": 1190,
-  "versionName": "0.4.21-crv.442-no-screen-steal",
-  "url": "https://aka.doubaocdn.com/s/GmyWvzGOWu",
-  "sha256": "1c3a104f816e70651e1491c3c080d10f3952f977bab9581f9135b5b7753b18d6",
-  "size": 7132311,
-  "note": "CarPlay 正在投屏时，安卓手机自己送地址过来只建会话、不抢屏，改为首页状态行提示「安卓手机已连上」",
+  "versionCode": 1192,
+  "versionName": "0.4.21-crv.444-log-switch",
+  "url": "https://aka.doubaocdn.com/s/Cj2mPZH7ey",
+  "sha256": "36ae1581db9ce28f58349819d902b9b12ecd7bae38df3ba5e472bd4d24f302ab",
+  "size": 7132764,
+  "note": "诊断页的日志开关变成真正的总闸：关掉后 CarPlay/CarLife 一行日志都不产生，立即生效；日志上云也不再越积越旧",
   "notes": [
-    "CarLife 的 UDP 7999/8999 与 HU 端口从第一次 startWireless 起就常开，idleStandby 只藏界面从不停监听——手机自己广播地址即可自动连上",
-    "旧行为：connectWireless 握手成功无条件 enterScreen()，CarPlay 正投屏时会被直接掀掉换屏",
-    "新行为：握手成功先看 CarPlayStage.isAlive && isScreenMode && (hasSession || isProjecting)，命中则不进门，state 写「安卓手机已连上 · CarPlay 正在投屏，点「连接安卓」切过去」",
-    "会话照常保留，车主点「连接安卓」走 startWireless 的 carLifeSession 分支直接 enterScreen，不用重连",
-    "保留 vc1189 的蓝牙预热（iPhone 在场后台起会话、蓝牙一走就退出）与 vc1188 的 0x4301 催促 1.2 秒"
+    "LoggingGate.enabled 以前只有 CarPlayHostActivity 一处读，等于没接线；现在 CarPlayStage.log() 与 CarLifeStage.log() 第一行就判它，关掉直接 return，不拼字符串、不进队列、不写盘、不上云",
+    "开关改成立即生效（LoggingGate.set），不再需要重启应用；诊断页文案同步改成「立即生效」",
+    "云端日志提速：CHUNK 12KB→48KB、上报间隔 8s→2s、限流 8s→1.5s，吞吐从 1.5KB/s 提到 20KB/s 以上，dbg 行刷屏不再把队列越拉越长",
+    "积压超 96KB 就丢最旧的只保最新（FRESH_KEEP），手点「立即上传日志」同样只发最新的，不再让二十分钟前的内容先走",
+    "记住上次上传成功的主机，下一轮先试它——ntfy.envs.net 常连不通，以前每轮都要先干等 6 秒超时",
+    "保留 vc1189 蓝牙预热、vc1190 CarPlay 投屏时不抢屏、vc1188 的 0x4301 催促 1.2 秒"
   ]
 }
