@@ -1,15 +1,14 @@
 {
-  "versionCode": 1184,
-  "versionName": "0.4.21-crv.436-latency",
-  "url": "https://aka.doubaocdn.com/s/rgxLMNEq7I",
-  "sha256": "e8a382daa6843b439712ace86f8e7c168d28928117b7761ca95842167332bb3e",
-  "size": 7131127,
-  "note": "压缩进画面延迟：跳变轮询 150ms→80ms、最小等待 900/700ms→300ms；音频 Take 2 秒→300ms",
+  "versionCode": 1185,
+  "versionName": "0.4.21-crv.437-prewarm",
+  "url": "https://aka.doubaocdn.com/s/oL7rfbZgTF",
+  "sha256": "5ade76ae9b2f6e74e993d7b056c34397d6dc92d23870d5fdc5a8952f2ce36be2",
+  "size": 7131266,
+  "note": "进首页就预热 CarPlay 配置：只读本地文件和证书，不占端口、不碰蓝牙、不开热点，与 CarLife 监听零冲突",
   "notes": [
-    "揭幕轮询从 150ms 一档改成 80ms：跳变发生在两档之间也最多晚 80ms 掀盖",
-    "最小等待从 700ms 降到 300ms（跳变本身已是硬证据，只需防首帧还没落屏）",
-    "兜底从 3.5 秒放宽到 4 秒，不影响正常路径",
-    "音频：会话建立后要 MainAudio 的起点从 2 秒提前到 300ms，能早约 1.7 秒出声；请求失败仍走原有 2 秒重试阶梯",
-    "剩余大头是点击到蓝牙通路 0.5 秒 + 等 iPhone 开 AirPlay 与握手约 2 秒，这段在 iPhone 侧；要再压需要做「进首页就预热监听」"
+    "预热内容：AirPlayPersistence.warmUp（SharedPreferences 全量进内存）+ loadIdentity（读证书并解码）",
+    "故意不预热蓝牙 RFCOMM 通路和 iAP2 隧道：CarLife 连安卓手机也要那条通道，谁先占谁顶掉对方",
+    "不预开 AirPlay 端口监听、不预建热点，端口与网络资源一概不碰",
+    "日志会打一条 carplay prewarm prefs=… identity=… Nms，壳里能看到预热花了多久、start 时省了多少"
   ]
 }
