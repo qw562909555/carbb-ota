@@ -1,14 +1,14 @@
 {
-  "versionCode": 1229,
-  "versionName": "0.4.21-crv.481-bt-disconnect",
-  "url": "https://aka.doubaocdn.com/s/ZuEN4VUVTk",
-  "sha256": "e3431204bfbd5ea0186289757f76c9ecb39c3fa42339f4fca386d365fcdcfbee",
-  "size": 7158364,
-  "note": "蓝牙断开真正发得出去 + 行内按钮不再溢出 + 手机桌面小组件",
+  "versionCode": 1232,
+  "versionName": "0.4.21-crv.484-dual-widget",
+  "url": "https://aka.doubaocdn.com/s/R2YMNqgVxf",
+  "sha256": "5cf72c90f34f98ff8a4a6b3a021caf3bf70415f3baa2387deb70a0703eb2bfb9",
+  "size": 7156872,
+  "note": "手机小组件改成车机同款白线框 + 左苹果右安卓双卡",
   "notes": [
-    "蓝牙断开改为 profile proxy 反射 + BluetoothDevice.disconnect() 兜底，日志能看到每步结果",
-    "已配对/可用设备行按钮压成 44dp 小按钮，不再溢出到下一行",
-    "安卓手机桌面新增 DiPlay 小组件（长按桌面→小部件）",
-    "设置页「现在归谁」列出当前真正连着的蓝牙设备"
+    "手机小组件改用与车机悬浮卡同一套观感：内部透明、白色细线、内外光晕",
+    "卡片内文字在左、图标靠右，跟原厂按钮排版一致",
+    "新增双卡一体的「DiPlay 连接」小组件：左连接苹果、右连接安卓",
+    "蓝牙设备管理改到设置页内直接铺开，能搜能配对（弹窗在车机上宽度和文字会跑偏）"
   ]
 }
