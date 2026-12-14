@@ -1,14 +1,14 @@
 {
-  "versionCode": 1208,
-  "versionName": "0.4.21-crv.460-full-surface",
-  "url": "https://aka.doubaocdn.com/s/m0SU3kY2f4",
-  "sha256": "dc5a7a317dfc909e0f2881b5b6ba6152a1b3f0cd9eef1d77de7048a2f6e31684",
-  "size": 7136831,
-  "note": "1208：「放大一次」真因是首页窗口被系统压小（首帧 surface 1920x1080，屏幕 2400x1080），先画缩小版再拉全屏。揭幕现在要求画面层已铺满全屏宽度。",
+  "versionCode": 1210,
+  "versionName": "0.4.21-crv.462-fresh-frame",
+  "url": "https://aka.doubaocdn.com/s/dnVoXNEL2D",
+  "sha256": "d804a0adb4ac911eeee9a9770af196b9074d704677929cfa9b7302f34757ac13",
+  "size": 7137486,
+  "note": "1210：揭幕要看到新帧。画面层挂上时主动向 iPhone 请求一帧关键帧，第一眼就是当下真实画面，不再「先旧帧、再变一次」。",
   "notes": [
-    "GlVideoView 暴露实际 surface 宽度，CarPlayStage 给出「是否已铺满」判据",
-    "揭幕条件加一条：surface 宽度 ≥ 屏幕宽 96%，否则继续盖着首页",
-    "预热与点连接两条路径都加，兜底时间不变",
-    "1206 的 RFCOMM 遗留 socket 清理已在现场确认修好（CarLife 断开后能连回苹果）"
+    "日志证据：预热期 iPhone 静止不推帧，`forcing first-frame event (no new decoder frames pushed)`，屏上先出的是很早以前那张",
+    "armScreen 时调 controller.forceFreshFrame()，并向 iPhone 要关键帧",
+    "揭幕条件新增：画面层挂上后必须至少来 1 帧新画面（fresh=true）",
+    "顺带修 boot 卡死：遗留 socket 的 close 改成异步线程关闭（同步 close 会打出 stalled at stage=controller）；TCP 断开会话未建立的宽限从 5s 提到 12s"
   ]
 }
