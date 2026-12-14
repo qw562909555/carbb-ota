@@ -1,16 +1,18 @@
 {
-  "versionCode": 1262,
-  "versionName": "0.4.21-crv.514-stagewin",
-  "url": "https://aka.doubaocdn.com/s/hsa1gkMJWZ",
-  "sha256": "d72ddff544d439648b0f24e2662702a9a033b230df70a8681d62c3ffba2cca3d",
-  "size": 7165395,
-  "note": "vc1262 常驻窗口：CarLife 画面层搬进独立窗口，按 HOME 回桌面不再销毁 Surface，点图标回来一帧出画（秒显）。隐藏改用窗口移出屏幕——Android 4.2.2 实测窗口 alpha 对 SurfaceView 无效、GONE 会立刻销毁 Surface，只有移出屏幕两者兼顾。顺手删掉已证实进不了画面的 720p 实验开关。",
+  "versionCode": 1263,
+  "versionName": "0.4.21-crv.515-carplaywin",
+  "url": "https://aka.doubaocdn.com/s/ADdaaYuDjw",
+  "sha256": "fefc8d493bb58361c3309fa606560599ed7fce8444bab531d06ff23490441243",
+  "size": 7165819,
+  "note": "vc1263 苹果侧接常驻窗口：CarPlay 画面层也搬进独立窗口（与 CarLife 各占一个），按 HOME 回桌面不收 Surface，回画面一帧秒显；退场不再用 alpha=0，改成窗口移出屏幕。",
   "notes": [
-    "CarLife 画面层挂在常驻窗口里，Activity 退到后台不收 Surface",
-    "按 HOME 回原厂桌面：窗口挪到屏幕外，桌面照常可点可拖",
-    "点桌面格子回画面：挪回原位，一帧现成画面直接上屏，不用等关键帧",
-    "隐藏方式不用 alpha、不用 GONE（4.2.2 实测这两个都会丢画面）",
-    "删除已证明无效的 carlife_hd（720p）开关，避免误开黑屏",
-    "拿不到悬浮窗权限的 ROM 自动退回原来的内嵌方式，行为不变"
+    "StageWindowHost 拆成 carLife / carPlay 两实例，两路画面各占一个常驻窗口",
+    "CarPlay 画面层从首页内容视图 index 0 搬到 carPlay 常驻窗口",
+    "进入画面：窗口先压屏幕外，真有帧 reveal 再挪回，避免黑块过渡",
+    "退出画面：窗口移出屏幕（不再 alpha=0），Surface 与末帧都保留",
+    "回画面秒显：Surface 有效直接 armScreen+reveal，不再重发关键帧请求",
+    "onPause 同时让开 CarPlay 窗口，按 HOME 必回原厂桌面",
+    "拿不到悬浮窗的 ROM 自动退回原内嵌方式，行为与 vc1262 一致",
+    "Android 4.2.2 用 TYPE_SYSTEM_ALERT，8.0+ 用 TYPE_APPLICATION_OVERLAY"
   ]
 }
