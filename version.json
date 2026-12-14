@@ -1,14 +1,13 @@
 {
-  "versionCode": 1210,
-  "versionName": "0.4.21-crv.462-fresh-frame",
-  "url": "https://aka.doubaocdn.com/s/dnVoXNEL2D",
-  "sha256": "d804a0adb4ac911eeee9a9770af196b9074d704677929cfa9b7302f34757ac13",
-  "size": 7137486,
-  "note": "1210：揭幕要看到新帧。画面层挂上时主动向 iPhone 请求一帧关键帧，第一眼就是当下真实画面，不再「先旧帧、再变一次」。",
+  "versionCode": 1211,
+  "versionName": "0.4.21-crv.463-keyframe-bg",
+  "url": "https://aka.doubaocdn.com/s/RXYDQYfV7V",
+  "sha256": "e2e197751a63c1569e2389549d737726f0857d4dfdb639e56780bc43a1e1eae9",
+  "size": 7137779,
+  "note": "1211：修 1210 的回归——关键帧请求在主线程发会抛 NetworkOnMainThreadException，把 AirPlay 连接带崩（点进去显示 iPhone 断开）。改成工作线程发送。",
   "notes": [
-    "日志证据：预热期 iPhone 静止不推帧，`forcing first-frame event (no new decoder frames pushed)`，屏上先出的是很早以前那张",
-    "armScreen 时调 controller.forceFreshFrame()，并向 iPhone 要关键帧",
-    "揭幕条件新增：画面层挂上后必须至少来 1 帧新画面（fresh=true）",
-    "顺带修 boot 卡死：遗留 socket 的 close 改成异步线程关闭（同步 close 会打出 stalled at stage=controller）；TCP 断开会话未建立的宽限从 5s 提到 12s"
+    "日志实证：airplay event command failed type=forceKeyFrame err=NetworkOnMainThreadException → control I/O failed: Socket closed",
+    "forceFreshFrame 改为独立 daemon 线程发送，失败只记一行不影响会话",
+    "其余保持 1210：揭幕仍要求新帧（2.2 秒兜底），full-surface / 落定判据不变"
   ]
 }
