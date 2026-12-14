@@ -1,13 +1,14 @@
 {
-  "versionCode": 1226,
-  "versionName": "0.4.21-crv.478-bt-manager",
-  "url": "https://aka.doubaocdn.com/s/9ituWRLH81",
-  "sha256": "ae091fbc1fb806498ca8dc81104289d70d11257feefd4ada77682d81428f945e",
-  "size": 7151129,
-  "note": "蓝牙设备管理 + 配对重试",
+  "versionCode": 1229,
+  "versionName": "0.4.21-crv.481-bt-disconnect",
+  "url": "https://aka.doubaocdn.com/s/ZuEN4VUVTk",
+  "sha256": "e3431204bfbd5ea0186289757f76c9ecb39c3fa42339f4fca386d365fcdcfbee",
+  "size": 7158364,
+  "note": "蓝牙断开真正发得出去 + 行内按钮不再溢出 + 手机桌面小组件",
   "notes": [
-    "设置页新增「蓝牙 · 设备管理」：可搜索、配对、连接、断开、取消配对",
-    "CarPlay 配对失败改为自动 removeBond 后重试一次，仍失败给明确提示",
-    "CarPlay 卡去重后不再误显示「还没有连过的 iPhone」"
+    "蓝牙断开改为 profile proxy 反射 + BluetoothDevice.disconnect() 兜底，日志能看到每步结果",
+    "已配对/可用设备行按钮压成 44dp 小按钮，不再溢出到下一行",
+    "安卓手机桌面新增 DiPlay 小组件（长按桌面→小部件）",
+    "设置页「现在归谁」列出当前真正连着的蓝牙设备"
   ]
 }
