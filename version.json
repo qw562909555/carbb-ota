@@ -1,16 +1,17 @@
 {
-  "versionCode": 1192,
-  "versionName": "0.4.21-crv.444-log-switch",
-  "url": "https://aka.doubaocdn.com/s/Cj2mPZH7ey",
-  "sha256": "36ae1581db9ce28f58349819d902b9b12ecd7bae38df3ba5e472bd4d24f302ab",
-  "size": 7132764,
-  "note": "诊断页的日志开关变成真正的总闸：关掉后 CarPlay/CarLife 一行日志都不产生，立即生效；日志上云也不再越积越旧",
+  "versionCode": 1193,
+  "versionName": "0.4.21-crv.445-prewarm-bind",
+  "url": "https://aka.doubaocdn.com/s/o6yqyvsYw5",
+  "sha256": "6fac7cf160c992c0d34f568387752eb56dc41b25392b5d970585cd812c20ece2",
+  "size": 7132866,
+  "note": "蓝牙连上 iPhone 就在后台把会话建好并把解码目标挂上纹理，点「连接苹果」或一键启动时下面已有一帧现成画面，只差把首页让开",
   "notes": [
-    "LoggingGate.enabled 以前只有 CarPlayHostActivity 一处读，等于没接线；现在 CarPlayStage.log() 与 CarLifeStage.log() 第一行就判它，关掉直接 return，不拼字符串、不进队列、不写盘、不上云",
-    "开关改成立即生效（LoggingGate.set），不再需要重启应用；诊断页文案同步改成「立即生效」",
-    "云端日志提速：CHUNK 12KB→48KB、上报间隔 8s→2s、限流 8s→1.5s，吞吐从 1.5KB/s 提到 20KB/s 以上，dbg 行刷屏不再把队列越拉越长",
-    "积压超 96KB 就丢最旧的只保最新（FRESH_KEEP），手点「立即上传日志」同样只发最新的，不再让二十分钟前的内容先走",
-    "记住上次上传成功的主机，下一轮先试它——ntfy.envs.net 常连不通，以前每轮都要先干等 6 秒超时",
-    "保留 vc1189 蓝牙预热、vc1190 CarPlay 投屏时不抢屏、vc1188 的 0x4301 催促 1.2 秒"
+    "预热轮建会话后直接 glView.inputSurface -> sink.setSurface(SCREEN_TYPE_MAIN)，SurfaceTexture 的 Surface 与窗口可见性无关，iPhone 一推流就解码进纹理",
+    "仍然不动窗口层：不 armScreen、不 claim ScreenOwner、不触发 onFirstFrame、首页不被让开，肉眼看不到任何变化",
+    "点连接时 enterScreen -> armScreen 只是再绑一次（幂等）+ 首页让路，画面已在纹理里，省掉握手和首帧等待",
+    "预热只在蓝牙到场设备是台账里认得的 iPhone 时启动；iPhone 蓝牙一消失（且会话还没建立）就 stop() 退出预热",
+    "会话真建立后停止蓝牙监视（无线 CarPlay 走 WiFi，蓝牙退场正常）",
+    "诊断页日志开关为总闸，关掉后不产生任何日志；云端日志吞吐提到 20KB/s 且只保最新",
+    "保留 vc1190 CarPlay 投屏时不抢屏、vc1188 的 0x4301 催促 1.2 秒"
   ]
 }
