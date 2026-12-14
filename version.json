@@ -1,17 +1,16 @@
 {
-  "versionCode": 1193,
-  "versionName": "0.4.21-crv.445-prewarm-bind",
-  "url": "https://aka.doubaocdn.com/s/o6yqyvsYw5",
-  "sha256": "6fac7cf160c992c0d34f568387752eb56dc41b25392b5d970585cd812c20ece2",
-  "size": 7132866,
-  "note": "蓝牙连上 iPhone 就在后台把会话建好并把解码目标挂上纹理，点「连接苹果」或一键启动时下面已有一帧现成画面，只差把首页让开",
+  "versionCode": 1195,
+  "versionName": "0.4.21-crv.447-prewarm-fix",
+  "url": "https://aka.doubaocdn.com/s/7IpAUDBDuZ",
+  "sha256": "04a21cc088171ae16befa2657a5643d1625a79219b2d303bbf77b3c88e91f90c",
+  "size": 7132735,
+  "note": "修掉预热一直不起的真因：判定条件里用了 isAlive，而它在 stage 被复用后恒为 true，蓝牙预热每轮都被吃掉",
   "notes": [
-    "预热轮建会话后直接 glView.inputSurface -> sink.setSurface(SCREEN_TYPE_MAIN)，SurfaceTexture 的 Surface 与窗口可见性无关，iPhone 一推流就解码进纹理",
-    "仍然不动窗口层：不 armScreen、不 claim ScreenOwner、不触发 onFirstFrame、首页不被让开，肉眼看不到任何变化",
-    "点连接时 enterScreen -> armScreen 只是再绑一次（幂等）+ 首页让路，画面已在纹理里，省掉握手和首帧等待",
-    "预热只在蓝牙到场设备是台账里认得的 iPhone 时启动；iPhone 蓝牙一消失（且会话还没建立）就 stop() 退出预热",
-    "会话真建立后停止蓝牙监视（无线 CarPlay 走 WiFi，蓝牙退场正常）",
-    "诊断页日志开关为总闸，关掉后不产生任何日志；云端日志吞吐提到 20KB/s 且只保最新",
-    "保留 vc1190 CarPlay 投屏时不抢屏、vc1188 的 0x4301 催促 1.2 秒"
+    "CarPlayStage.isAlive = !stopping && (running || hasSession || projected || controller != null)，controller 对象只要还在就为 true",
+    "现场日志 stage reused from holder (running=false screen=false) 就是这种情况：run=false 但 isAlive=true，预热第一个判断就返回",
+    "改成只在 isRunning || hasSession || hasLiveSession || isScreenMode 时才认为忙",
+    "每个跳过分支都写一行 ui 日志（prewarm skip: carplay busy / no iPhone on bluetooth / 不是台账里连过 CarPlay 的手机），下次一眼能看出卡在哪一环",
+    "预热成功后首页状态行显示「iPhone 已就绪 · 点「连接苹果」立刻出画面」，不用看日志也能确认",
+    "保留 vc1193 预热时绑解码目标、vc1192 日志总闸与上云提速、vc1190 不抢屏、vc1188 的 0x4301 催促"
   ]
 }
