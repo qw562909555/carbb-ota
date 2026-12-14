@@ -1,13 +1,14 @@
 {
-  "versionCode": 1211,
-  "versionName": "0.4.21-crv.463-keyframe-bg",
-  "url": "https://aka.doubaocdn.com/s/RXYDQYfV7V",
-  "sha256": "e2e197751a63c1569e2389549d737726f0857d4dfdb639e56780bc43a1e1eae9",
-  "size": 7137779,
-  "note": "1211：修 1210 的回归——关键帧请求在主线程发会抛 NetworkOnMainThreadException，把 AirPlay 连接带崩（点进去显示 iPhone 断开）。改成工作线程发送。",
+  "versionCode": 1214,
+  "versionName": "0.4.21-crv.466-rollback-1206-soft",
+  "url": "https://aka.doubaocdn.com/s/NVXv210ziu",
+  "sha256": "57d650da09c747a60501c3b7d57116151032996ec67a11d3d1dfd31f819ff81c",
+  "size": 7136927,
+  "note": "1214：连接链路整体回退到 1206（最稳的那版）。撤掉关键帧请求、异步关 socket、12 秒宽限这些我引入的东西；揭幕只保留「画面层铺满优先、最多多等 400ms」。",
   "notes": [
-    "日志实证：airplay event command failed type=forceKeyFrame err=NetworkOnMainThreadException → control I/O failed: Socket closed",
-    "forceFreshFrame 改为独立 daemon 线程发送，失败只记一行不影响会话",
-    "其余保持 1210：揭幕仍要求新帧（2.2 秒兜底），full-surface / 落定判据不变"
+    "回退：删除 forceFreshFrame（1210/1211 的 NetworkOnMainThread 回归源）",
+    "回退：socket 关闭恢复同步、TCP 断开宽限恢复 5 秒（1213/1214 里已回到 1206 数值）",
+    "揭幕：铺满全屏是优先条件不是死等条件，最多多等 400ms，不再拖 2.2 秒",
+    "落定判据放宽到 240ms（3 次采样）× 最少 500ms，兜底 1.8 秒，避免出画面变慢"
   ]
 }
