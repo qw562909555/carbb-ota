@@ -1,12 +1,13 @@
 {
-  "versionCode": 1251,
-  "versionName": "0.4.21-crv.503-cache",
-  "url": "https://aka.doubaocdn.com/s/iFX1V3qgze",
-  "sha256": "24d30dc3bc627d364699bc8e15a998ede3b83a80da8a60ea2bdb8d2a703a3f9f",
-  "size": 7159715,
-  "note": "底图改为缓存，悬浮卡不再每 2 秒重复解码 PNG",
+  "versionCode": 1252,
+  "versionName": "0.4.21-crv.504-deskhide",
+  "url": "https://aka.doubaocdn.com/s/Kbm6jyEpdw",
+  "sha256": "ba324fe42c99d91ebaa0f4f30a02158b4e555805cf6e5633d27b2b472bad16e2",
+  "size": 7158533,
+  "note": "桌面卡片只在桌面显示，进 Carbb / 投影画面自动收起",
   "notes": [
-    "卡面底图只解码一次",
-    "清掉 DeskWidget 里旧的手绘残留代码"
+    "DiPlayActivity onResume 收起卡片、onPause 放回",
+    "CarPlayHostActivity 投影时同样收起",
+    "开机由 BootReceiver 挂上"
   ]
 }
