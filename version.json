@@ -1,13 +1,14 @@
 {
-  "versionCode": 1206,
-  "versionName": "0.4.21-crv.458-stale-rfcomm",
-  "url": "https://aka.doubaocdn.com/s/upFEzroXfw",
-  "sha256": "01eafec7fb6a34cde0a1f545f006a1836f2e3ac69419409f2f3bf1b880d424ea",
-  "size": 7136493,
-  "note": "1206：修 CarLife 插一脚后 iPhone 连不上。每次开连前先硬关上一轮遗留的 RFCOMM socket，通道被「对面立刻弹掉」时自动等 2.5 秒补打一次。",
+  "versionCode": 1207,
+  "versionName": "0.4.21-crv.459-settle-320",
+  "url": "https://aka.doubaocdn.com/s/CoMjHNUWh0",
+  "sha256": "fca67912dc6c2484a8b6e03000dc7a6b8c6ef3dc2bd9101abb71ea3c8f60d3a0",
+  "size": 7136523,
+  "note": "1207：把「转场结束」判据从 160ms 拉长到 320ms 静止，第一帧不再抓在 iPhone 放大转场中间；至少按住 800ms，兜底 2.2 秒。",
   "notes": [
-    "遗留 socket 台账：关无线栈卡死被丢弃的僵尸线程手里那条 iAP2 socket 会一直占着 iPhone 通道，现在开连前统一硬关",
-    "RFCOMM 全策略失败且出现 read failed / read ret: -1 时，等 2.5 秒再打一次 channel 3，而不是直接报「蓝牙不可用」",
-    "保留 1205 的揭幕落定判据（不再露手机桌面 / 不再自己放大一次）"
+    "放大界面跑到第一帧：转场动画里也有相似帧，2 次采样（160ms）判「落定」太松",
+    "改成连续 4 次采样（≈320ms）完全一致才让路",
+    "最少按住 800ms、兜底 2.2 秒；仍要求签名跳变（切到 CarPlay UI 才跳）",
+    "保留 1206 的遗留 RFCOMM socket 清理与 ch3 补打"
   ]
 }
