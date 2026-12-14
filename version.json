@@ -1,12 +1,12 @@
 {
-  "versionCode": 1253,
-  "versionName": "0.4.21-crv.505-deskone",
-  "url": "https://aka.doubaocdn.com/s/VczKl04oTF",
-  "sha256": "0fb13ffa0f4664a5ddb6e4f7ba1e97902a8eccb56b91e2cc2dfd08a9a287bf7d",
-  "size": 7157927,
-  "note": "桌面入口改为原厂同款单颗「连接手机」格子：392×104、贴左侧功能栏右侧内容区左下角，常驻不随 App 显隐",
+  "versionCode": 1254,
+  "versionName": "0.4.21-crv.506-deskenter",
+  "url": "https://aka.doubaocdn.com/s/LWjmwvqsMw",
+  "sha256": "236c0bace097eecbf79ec7bdafe79ed420c16df3a715f48bcbc3bb75a74dc984",
+  "size": 7157885,
+  "note": "桌面「连接手机」格子点一下直接进画面层（desk_launch=carplay，蓝牙已在后台连上就 enterScreen）",
   "notes": [
-    "桌面入口改为原厂同款单颗「连接手机」格子：392×104、贴左侧功能栏右侧内容区左下角，常驻不随 App 显隐",
-    "去掉顶部双卡悬浮条"
+    "点格子不再停在 Carbb 首页，直接进 CarPlay 画面层",
+    "已在后台连接时直接切画面，未连接时立即发起连接"
   ]
 }
