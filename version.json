@@ -1,14 +1,14 @@
 {
-  "versionCode": 1203,
-  "versionName": "0.4.21-crv.455-quick-rfcomm",
-  "url": "https://aka.doubaocdn.com/s/0W8wkvVgFi",
-  "sha256": "9708caffacc039e032c50b1d4a8dd13c6e7a217490d2a1a0e3640ca2a9027b2c",
-  "size": 7135976,
-  "note": "预热改成页面就绪立刻触发；RFCOMM 首连 6s→4s、SDP 10s→6s，失败时更快换策略",
+  "versionCode": 1204,
+  "versionName": "0.4.21-crv.456-rollback-1202",
+  "url": "https://aka.doubaocdn.com/s/35xOAkYwYH",
+  "sha256": "ca60fbc911f4f7f310e41197108240a1f4ac0d551458c43b063dcebe2ba4c830",
+  "size": 7135304,
+  "note": "回退 1203：RFCOMM 4s 与预热立即触发会让整轮 bootstrap 全超时，恢复到 1202 基线",
   "notes": [
-    "预热：onResume 里 handler.post 立刻查一次（页面未就绪内部自己 return），400ms 再兜一次，两次幂等不重复起预热",
-    "RFCOMM channel3（iPhone iAP2 固定通道）首连超时 6s→4s：实测成功的都在 1.4~2.6 秒内返回，6 秒只是把失败拖长",
-    "SDP 那条（createRfcommSocketToServiceRecord）10s→6s：MT5879 上它本来就很少成，不该独占 20 秒预算",
-    "读热点密码这步保留不动：0x5702 拿到密码才能让 iPhone 加入没连过的新热点，删了换新路由器就auto连通不了"
+    "现场：1203 装后 RFCOMM 连续 attempt 全失败（ch3 Timed out / secure1 Timed out），一直连不上",
+    "两条改动都撤：预热改回 onResume 后 200ms 单次触发，RFCOMM channel3 超时回到 6s、SDP 回到 10s",
+    "教训：这条链路对「早」很敏感 —— iPhone 的 ACL 刚连上时 iAP2 的 RFCOMM 服务还没就绪，预热冲太早反而全超时",
+    "1202 的所有优化（预热 1500→200ms、日志推送 6s、预热补发首帧、目标手机清除入口、自动进画面开关）全部保留"
   ]
 }
