@@ -1,13 +1,14 @@
 {
-  "versionCode": 1182,
-  "versionName": "0.4.21-crv.434-skip-springboard",
-  "url": "https://aka.doubaocdn.com/s/mRBW2XF0YX",
-  "sha256": "6e102b27ff900ee2e0ad66eac5bdf149d9b2134e9e94ef16c810a9be1381d5d4",
-  "size": 7130369,
-  "note": "进画面不再先闪 iPhone 手机桌面：首帧后按住 900ms 且累计 3 帧再揭幕",
+  "versionCode": 1183,
+  "versionName": "0.4.21-crv.435-ui-jump",
+  "url": "https://aka.doubaocdn.com/s/tIdkF8H58t",
+  "sha256": "6d4fc28c7c35ef993ffed560778d54bc0af613ad4ceb41ac3dace49c472598f8",
+  "size": 7131130,
+  "note": "按画面跳变揭幕：只在 iPhone 手机桌面切到 CarPlay 界面那一刻让路，不再死等固定秒数",
   "notes": [
-    "现象：每次进 CarPlay 都先看到 iPhone 的 SpringBoard（网格壁纸+一个圆点），再切到 CarPlay UI。这不是尺寸问题，是无线 CarPlay 的启动顺序 —— iPhone 先投几帧手机桌面，切到 CarPlay UI 才给真画面",
-    "改法：waitFramesThenYield 从「一帧就揭幕」改为「首帧起至少按住 900ms，且累计 3 帧才让路」；最多 3 秒兜底，帧率太低也不会永远停在连接中",
-    "背景挂久被杀是 Android 后台管理，本版不动；重连能恢复，会话保活逻辑沿用上一版"
+    "上一版固定 900ms 不够，桌面还在。改成检测画面变化：GL 每 2 帧在屏上取 5 个点（四角+中心）2x2 像素算平均亮度做指纹",
+    "首帧指纹记作基准（那时是 iPhone 手机桌面），之后指纹跳变 >=18 且至少 700ms 就揭幕；最多 3.5 秒兜底",
+    "因为跳变一出现就掀盖，正常情况比固定延时更快；桌面壁纸静止不会误触发",
+    "GL 部分仍只有三条：上下文与纹理只建一次、窗口回来重绑、尺寸不卡在 1x1"
   ]
 }
