@@ -1,13 +1,12 @@
 {
-  "versionCode": 1250,
-  "versionName": "0.4.21-crv.502-fw-align",
-  "url": "https://aka.doubaocdn.com/s/5RVwFjqps6",
-  "sha256": "ee8572e18a3f8e316a01edaf00240afd20d72521cc2f09674e86c171b70466df",
-  "size": 7159686,
-  "note": "文字改回原厂左对齐 x=107，图标靠屏幕中线，两卡镜像",
+  "versionCode": 1251,
+  "versionName": "0.4.21-crv.503-cache",
+  "url": "https://aka.doubaocdn.com/s/iFX1V3qgze",
+  "sha256": "24d30dc3bc627d364699bc8e15a998ede3b83a80da8a60ea2bdb8d2a703a3f9f",
+  "size": 7159715,
+  "note": "底图改为缓存，悬浮卡不再每 2 秒重复解码 PNG",
   "notes": [
-    "文字 AutoAdjustTextView @x=107 左对齐（style gravity 0x13），不再居中",
-    "图标 88×88 @(16,8)，镜像卡推到 x=288 靠中线",
-    "底图仍是固件 btn_02_nm 原图"
+    "卡面底图只解码一次",
+    "清掉 DeskWidget 里旧的手绘残留代码"
   ]
 }
