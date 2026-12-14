@@ -1,13 +1,15 @@
 {
-  "versionCode": 1215,
-  "versionName": "0.4.21-crv.467-nonblocking-reaper",
-  "url": "https://aka.doubaocdn.com/s/xnyK5MSBdT",
-  "sha256": "3f298da216d27bfa558bab65335d061489ed45e6452268b53350967a1932d8dd",
-  "size": 7137250,
-  "note": "1215：修 17 秒卡死。清遗留 RFCOMM socket 改成后台线程、调用方不等——之前 socket.close() 在旧连接还在读时会卡 17 秒，全算在「点连接」里。",
+  "versionCode": 1218,
+  "versionName": "0.4.21-crv.470-desk-apple-android",
+  "url": "https://aka.doubaocdn.com/s/1AmHC2BnAq",
+  "sha256": "a03aaf56d6971c9805556f20ace7911ecc98004607bd9528efa21699bc6e7eaa",
+  "size": 7145292,
+  "note": "1218：桌面小组件上线——两枚红描边卡片「连接苹果 / 连接安卓」，图标取自车机原厂固件（CarPlay.apk 里的 CarPlay 标、手机镜像标），点一下直接连，开机自动挂卡不弹界面。",
   "notes": [
-    "日志实证：22:45:25.535 打出 RFCOMM connecting，下一次输出是 22:45:43.194 的 RFCOMM connected，中间 17.6 秒",
-    "closeAllLiveSockets 改 fire-and-forget：丢 daemon 线程关，调用线程直接往下走",
-    "其余保持 1214（连接链路 = 1206 行为，forceFreshFrame 已删）"
+    "卡片样式照原厂桌面那排按钮：暗底 #0E0E0E + 红描边 #E23A2E，连接中/已连接加红色光晕",
+    "图标是原厂固件真图白化成透明底，打进 drawable-nodpi",
+    "DeskWidgetBootService 前台服务只挂卡不弹界面；BootReceiver 在熔断判断前先挂卡",
+    "DiPlayActivity onResume 隐藏卡片、onPause 重新挂上（避免盖住 CarPlay 画面）",
+    "连接链路保持 1215（非阻塞 reaper）不变"
   ]
 }
