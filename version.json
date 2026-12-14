@@ -1,14 +1,13 @@
 {
-  "versionCode": 1205,
-  "versionName": "0.4.21-crv.457-no-flash",
-  "url": "https://aka.doubaocdn.com/s/QKuhkEATQA",
-  "sha256": "76b8f84fe46889e665a95d007fbbd3ec511c37702b377cacb3cb21fb37255aae",
-  "size": 7136099,
-  "note": "1205：修「出画面后又闪一下」与「画面自己放大一次」——预热揭幕重新计时并等画面落定（最多 1.6 秒），不再把 iPhone 转场帧露出来。",
+  "versionCode": 1206,
+  "versionName": "0.4.21-crv.458-stale-rfcomm",
+  "url": "https://aka.doubaocdn.com/s/upFEzroXfw",
+  "sha256": "01eafec7fb6a34cde0a1f545f006a1836f2e3ac69419409f2f3bf1b880d424ea",
+  "size": 7136493,
+  "note": "1206：修 CarLife 插一脚后 iPhone 连不上。每次开连前先硬关上一轮遗留的 RFCOMM socket，通道被「对面立刻弹掉」时自动等 2.5 秒补打一次。",
   "notes": [
-    "预热揭幕：基线清零重新计时，不再出现 held=112012ms 这种烂计时（原来等于完全没按住）",
-    "新增「画面落定」判据：连续两次采样一模一样才让路，避开 SpringBoard→CarPlay 的「小卡片放大」转场",
-    "兜底从 4 秒收紧到 1.6 秒，宁可多盖一会儿首页，也不露手机桌面",
-    "其余保持 1204(=1202) 行为：预热 200ms、RFCOMM 6s、SDP 默认"
+    "遗留 socket 台账：关无线栈卡死被丢弃的僵尸线程手里那条 iAP2 socket 会一直占着 iPhone 通道，现在开连前统一硬关",
+    "RFCOMM 全策略失败且出现 read failed / read ret: -1 时，等 2.5 秒再打一次 channel 3，而不是直接报「蓝牙不可用」",
+    "保留 1205 的揭幕落定判据（不再露手机桌面 / 不再自己放大一次）"
   ]
 }
