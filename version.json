@@ -1,13 +1,13 @@
 {
-  "versionCode": 1224,
-  "versionName": "0.4.21-crv.476-ledger-row",
-  "url": "https://aka.doubaocdn.com/s/xvbXHiLoJR",
-  "sha256": "ab0f9e51b81f56135933384f8f0558807b7796d32c9465597e6bc696aade1b5c",
-  "size": 7145455,
-  "note": "1224：「选择 iPhone」弹窗补上台账里的设备——设置页有、弹窗没有的那台，现在会以⚠行出现并直达配对。",
+  "versionCode": 1226,
+  "versionName": "0.4.21-crv.478-bt-manager",
+  "url": "https://aka.doubaocdn.com/s/9ituWRLH81",
+  "sha256": "ae091fbc1fb806498ca8dc81104289d70d11257feefd4ada77682d81428f945e",
+  "size": 7151129,
+  "note": "蓝牙设备管理 + 配对重试",
   "notes": [
-    "台账里有但系统蓝牙没报的 iPhone，弹窗里补一行「记录里有，系统蓝牙未配对 → 点它去配对」",
-    "点这台不会再直接存进目标手机，而是先打开蓝牙配对面板",
-    "配好之后回来再点「连接苹果」即走正常流程"
+    "设置页新增「蓝牙 · 设备管理」：可搜索、配对、连接、断开、取消配对",
+    "CarPlay 配对失败改为自动 removeBond 后重试一次，仍失败给明确提示",
+    "CarPlay 卡去重后不再误显示「还没有连过的 iPhone」"
   ]
 }
