@@ -1,15 +1,14 @@
 {
-  "versionCode": 1218,
-  "versionName": "0.4.21-crv.470-desk-apple-android",
-  "url": "https://aka.doubaocdn.com/s/1AmHC2BnAq",
-  "sha256": "a03aaf56d6971c9805556f20ace7911ecc98004607bd9528efa21699bc6e7eaa",
-  "size": 7145292,
-  "note": "1218：桌面小组件上线——两枚红描边卡片「连接苹果 / 连接安卓」，图标取自车机原厂固件（CarPlay.apk 里的 CarPlay 标、手机镜像标），点一下直接连，开机自动挂卡不弹界面。",
+  "versionCode": 1219,
+  "versionName": "0.4.21-crv.471-desk-white-blue",
+  "url": "https://aka.doubaocdn.com/s/aJtAXetioc",
+  "sha256": "8597396a368e92f4d7b32db99e7f4fd371a7f6b117d584ca41bc13015a904e58",
+  "size": 7145667,
+  "note": "1219：小组件改成原厂真观感（白细描边 + 半透深底 + 蓝高光，红色只是壁纸）；修 CarLife 台账把 iPhone 错记成安卓的问题。",
   "notes": [
-    "卡片样式照原厂桌面那排按钮：暗底 #0E0E0E + 红描边 #E23A2E，连接中/已连接加红色光晕",
-    "图标是原厂固件真图白化成透明底，打进 drawable-nodpi",
-    "DeskWidgetBootService 前台服务只挂卡不弹界面；BootReceiver 在熔断判断前先挂卡",
-    "DiPlayActivity onResume 隐藏卡片、onPause 重新挂上（避免盖住 CarPlay 画面）",
-    "连接链路保持 1215（非阻塞 reaper）不变"
+    "卡片：白 1.5dp 描边、#B3000000 底、连接中蓝光晕、已连接更亮的蓝；红色全部去掉",
+    "台账分槽：pendingCarPlayMac / pendingCarLifeMac，iPhone 的 MAC 只进 carplay 槽",
+    "CarLife 落账前校验 looksLikeIPhone，iPhone 一律不写进安卓台账",
+    "打开设置页自愈：已错标的 iPhone 自动改回 carplay"
   ]
 }
