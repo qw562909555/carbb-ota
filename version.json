@@ -1,13 +1,13 @@
 {
-  "versionCode": 1248,
-  "versionName": "0.4.21-crv.500-fw-only",
-  "url": "https://aka.doubaocdn.com/s/l08ePB8IY9",
-  "sha256": "69001cb8009395586546a0e0b5fc4889b6989661051a83015dcf81a9d49bd265",
-  "size": 7159018,
-  "note": "卡面全部改用固件实测值：光晕在 392×104 框内、间距 4px、留白 12px",
+  "versionCode": 1249,
+  "versionName": "0.4.21-crv.501-fw-image",
+  "url": "https://aka.doubaocdn.com/s/c852egwLVx",
+  "sha256": "0539fa3d74bc4750504034fc9d3b2a25f9ef7accdd841ccb6e8ab29062f78762",
+  "size": 7159987,
+  "note": "卡面底图直接铺固件原图 btn_02_nm，间距/留白按布局 4px/12px",
   "notes": [
-    "8 层光晕改回框内（原 9patch 就是铺满布局框，不外扩）",
-    "卡片间距按固件 4px、左边距 12px",
-    "圆角按 9patch 实测 5px"
+    "卡面不再用代码近似重画光晕：直接把 framework-res.apk 的 btn_02_nm.9.png 拉伸铺满卡片",
+    "圆角/灰雾/四边粗细=原图像素",
+    "车机悬浮卡间距 4px、左边距 12px"
   ]
 }
