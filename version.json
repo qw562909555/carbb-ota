@@ -1,13 +1,13 @@
 {
-  "versionCode": 1247,
-  "versionName": "0.4.21-crv.499-icon-dim",
-  "url": "https://aka.doubaocdn.com/s/2u37hbKlyf",
-  "sha256": "32affa98f09a2f3550e0b26416949758a0dbc20dff406d722d6172d0248a5f53",
-  "size": 7158914,
-  "note": "卡面：文字在图标外侧区域居中、CarLife 图标亮度压到与苹果同级、出画面阶段不再写中间大字",
+  "versionCode": 1248,
+  "versionName": "0.4.21-crv.500-fw-only",
+  "url": "https://aka.doubaocdn.com/s/l08ePB8IY9",
+  "sha256": "69001cb8009395586546a0e0b5fc4889b6989661051a83015dcf81a9d49bd265",
+  "size": 7159018,
+  "note": "卡面全部改用固件实测值：光晕在 392×104 框内、间距 4px、留白 12px",
   "notes": [
-    "文字水平居中（按原厂文本框左右边界取中线）",
-    "CarLife 图标 alpha 压到 0.74，与苹果图标同亮度",
-    "「已连上，正在出画面」不再压在画面中间"
+    "8 层光晕改回框内（原 9patch 就是铺满布局框，不外扩）",
+    "卡片间距按固件 4px、左边距 12px",
+    "圆角按 9patch 实测 5px"
   ]
 }
