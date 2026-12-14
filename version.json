@@ -1,18 +1,15 @@
 {
-  "versionCode": 1197,
-  "versionName": "0.4.21-crv.449-prewarm-reveal",
-  "url": "https://aka.doubaocdn.com/s/srTr9REc45",
-  "sha256": "1c48f0bfa3eb728e35dd35181946e8bd61a8da7cca74db36e3192ec2417062af",
-  "size": 7133473,
-  "note": "修预热后点连接不出画面：预热首帧把 projected 置了 true，害得 onFirstFrame 再也不触发、首页不让路",
+  "versionCode": 1198,
+  "versionName": "0.4.21-crv.450-bt-fallback",
+  "url": "https://aka.doubaocdn.com/s/qmyQjBU6wV",
+  "sha256": "73471fed4619564d8c7c2e6dc2c4862abb821fbfb6ce502783f78e55d91b3dbe",
+  "size": 7134152,
+  "note": "蓝牙识别加降级：无线 CarPlay 期间 A2DP/HFP 可能压根没连，connectedDevices 恒空导致预热永远起不来",
   "notes": [
-    "现场现象：预热跑完首页显示「已连接」但没画面；手动从头连接则能出画面",
-    "根因：onVideoFrameRendered 里先 projected = true 再判 backgroundBoot return，projected 被预热那帧吃掉了",
-    "之后车主点连接，if (!projected) 这支永远进不去，onFirstFrame 不触发，首页就不 GONE，画面层一直被压在下面",
-    "现在预热轮只累加 prewarmedFrames，绝不置 projected；真揭幕那次才置",
-    "enterScreen 转前台时打一行 prewarm -> foreground: N frames already decoded，能看出预热到底攒了多少帧",
-    "蓝牙识别加 3 次、每次 2 秒重试：4.2 上 A2DP/HFP 的 connectedDevices 有 0~2 秒空窗，一次判 null 就放弃会让预热时灵时不灵",
-    "首页预热成态的文案改为「CarPlay 已连接 · 点「连接苹果」出画面」，与普通已连接区分开",
-    "保留 vc1193 预热绑解码目标、vc1195 去掉 isAlive 误判、vc1192 日志总闸与上云提速、vc1190 不抢屏"
+    "日志实证：prewarm skip: no iPhone on bluetooth (tried 3 times)，连续三次空窗后放弃",
+    "无线 CarPlay 的音频走 iAP2 自带通道，车机侧 A2DP/HEADSET 可能一直不是 CONNECTED，connectedDevices() 就永远返回空",
+    "降级：connectedDevices 找不到时退回已配对列表，只认唯一一台匹配的 iPhone；多台同类型不猜，避免认错机器去占通道",
+    "失败日志带上现场快照 enabled=/connected=/bonded=，下次一眼能看出是蓝牙关了、没连、还是根本没过配对",
+    "保留 vc1197 预热后正常揭幕、vc1195 去掉 isAlive 误判、vc1193 预热绑解码目标"
   ]
 }
