@@ -1,16 +1,15 @@
 {
-  "versionCode": 1189,
-  "versionName": "0.4.21-crv.441-bt-prewarm",
-  "url": "https://aka.doubaocdn.com/s/kdXz9EP91h",
-  "sha256": "222ab2e23e839082cfad1f2100350807cca80fbb2ecc5faf92cbd33303210dac",
-  "size": 7132063,
-  "note": "蓝牙按设备类型预热：连上的是认得并连过 CarPlay 的 iPhone，就后台先把会话备好（不占屏、不揭幕）；蓝牙一走立刻退出预热",
+  "versionCode": 1190,
+  "versionName": "0.4.21-crv.442-no-screen-steal",
+  "url": "https://aka.doubaocdn.com/s/GmyWvzGOWu",
+  "sha256": "1c3a104f816e70651e1491c3c080d10f3952f977bab9581f9135b5b7753b18d6",
+  "size": 7132311,
+  "note": "CarPlay 正在投屏时，安卓手机自己送地址过来只建会话、不抢屏，改为首页状态行提示「安卓手机已连上」",
   "notes": [
-    "首页 onResume 1.5 秒后查蓝牙到场设备：MAC 必须同时满足 isVerified 且 kindIsCarplay=true，陌生设备与只连过 CarLife 的安卓机一律不预热",
-    "预热轮 backgroundBoot=true：会话建好后不 armScreen、不触发 onFirstFrame，画面留在纹理里，车主点连接时直接拿",
-    "预热期间每 2 秒盯一次蓝牙：iPhone 一消失就 stop() 退出预热，不留占着 iAP2 通道的空会话",
-    "会话一旦真建立就停止蓝牙监视（无线 CarPlay 走 WiFi，蓝牙退场属正常），后续交给 AirPlay 会话自己管",
-    "安卓手机在场什么都不做，CarLife 照旧自己走；用户真要连 CarLife 时原有 stopCarPlayCompletely 会先收掉预热",
-    "保留 vc1188 的 0x4301 催促 1.2 秒"
+    "CarLife 的 UDP 7999/8999 与 HU 端口从第一次 startWireless 起就常开，idleStandby 只藏界面从不停监听——手机自己广播地址即可自动连上",
+    "旧行为：connectWireless 握手成功无条件 enterScreen()，CarPlay 正投屏时会被直接掀掉换屏",
+    "新行为：握手成功先看 CarPlayStage.isAlive && isScreenMode && (hasSession || isProjecting)，命中则不进门，state 写「安卓手机已连上 · CarPlay 正在投屏，点「连接安卓」切过去」",
+    "会话照常保留，车主点「连接安卓」走 startWireless 的 carLifeSession 分支直接 enterScreen，不用重连",
+    "保留 vc1189 的蓝牙预热（iPhone 在场后台起会话、蓝牙一走就退出）与 vc1188 的 0x4301 催促 1.2 秒"
   ]
 }
