@@ -1,13 +1,13 @@
 {
-  "versionCode": 1249,
-  "versionName": "0.4.21-crv.501-fw-image",
-  "url": "https://aka.doubaocdn.com/s/c852egwLVx",
-  "sha256": "0539fa3d74bc4750504034fc9d3b2a25f9ef7accdd841ccb6e8ab29062f78762",
-  "size": 7159987,
-  "note": "卡面底图直接铺固件原图 btn_02_nm，间距/留白按布局 4px/12px",
+  "versionCode": 1250,
+  "versionName": "0.4.21-crv.502-fw-align",
+  "url": "https://aka.doubaocdn.com/s/5RVwFjqps6",
+  "sha256": "ee8572e18a3f8e316a01edaf00240afd20d72521cc2f09674e86c171b70466df",
+  "size": 7159686,
+  "note": "文字改回原厂左对齐 x=107，图标靠屏幕中线，两卡镜像",
   "notes": [
-    "卡面不再用代码近似重画光晕：直接把 framework-res.apk 的 btn_02_nm.9.png 拉伸铺满卡片",
-    "圆角/灰雾/四边粗细=原图像素",
-    "车机悬浮卡间距 4px、左边距 12px"
+    "文字 AutoAdjustTextView @x=107 左对齐（style gravity 0x13），不再居中",
+    "图标 88×88 @(16,8)，镜像卡推到 x=288 靠中线",
+    "底图仍是固件 btn_02_nm 原图"
   ]
 }
