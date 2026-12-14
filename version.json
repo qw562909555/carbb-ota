@@ -1,13 +1,13 @@
 {
-  "versionCode": 1239,
-  "versionName": "0.4.21-crv.491-widget-fw-btn",
-  "url": "https://aka.doubaocdn.com/s/sJXUhV5ZlO",
-  "sha256": "e2377d8e3ce111365698dbab392cdc2442d28065bc767f0f2e7853da68547373",
-  "size": 7171770,
-  "note": "桌面卡照抄 framework btn_02_nm.9.png：8 层灰光 6→166 + 40% 灰雾填充、392:72 比例",
+  "versionCode": 1241,
+  "versionName": "0.4.21-crv.493-widget-tone2",
+  "url": "https://aka.doubaocdn.com/s/anYAULaPV1",
+  "sha256": "e22d246a2fed536cc3ce52180635aab05c4763466aec5f53208744ced33e3378",
+  "size": 7158311,
+  "note": "桌面卡统一色系：CarLife 改白色单色版、文字 #F0F0F0 + 1px 黑描边（照 framework style/Text）",
   "notes": [
-    "框改回四边对称（原厂没有一边粗）",
-    "内部加 40% 灰雾——发光感的来源",
-    "卡比例改成原厂 392:72（5.44:1），变扁了"
+    "CarLife 图标换成白色单色版（保留官方 C 环造型）",
+    "文字色改为原厂 #F0F0F0 并加 1px 黑描边",
+    "图标高度 0.75→0.62 卡高，与字形协调"
   ]
 }
