@@ -1,14 +1,15 @@
 {
-  "versionCode": 1260,
-  "versionName": "0.4.21-crv.512-audit",
-  "url": "https://aka.doubaocdn.com/s/3EC1MxcD2D",
-  "sha256": "3b2a3b43f9b94629b6148d81a353ca086287cf1ca507d884451d140d7ee32c54",
-  "size": 7163741,
-  "note": "vc1260 体检修复：悬浮层默认关、按MAC判机不被耳机干扰、记忆最近一次手机类型、CarLife门只开一次、可拖组件补名字与预览图",
+  "versionCode": 1261,
+  "versionName": "0.4.21-crv.513-perf",
+  "url": "https://aka.doubaocdn.com/s/FCqDdUxQEG",
+  "sha256": "ff69370c1d0acbd2fc041cf36a109f34f725ceb433ec36bdaeb65f75b73fa8f0",
+  "size": 7164328,
+  "note": "vc1261 流畅/稳定：CarPlay 保持 800x480 原生 1:1（不缩放不模糊）、CarLife 帧率跟随设置不再被钉回 30、新增 720p 实测开关、Wi-Fi 省电关闭、看门狗 2s、开机 su 延后",
   "notes": [
-    "单卡悬浮默认关闭，不再和可拖组件重复占屏",
-    "判机改为读“最近一次真正连通过的手机类型”，并按蓝牙设备类别排除耳机/音箱",
-    "CarLife 监听只在进前台后开一次，不再重复排队",
-    "组件列表里显示“连接手机”并有预览图，拖到原厂桌面后点一下直进画面层"
+    "画面保持 1:1 像素，不做缩放，界面不模糊",
+    "CarLife 请求帧率跟随你选的 30/60，重启不会被改回 30",
+    "CarLife 720p 实测开关：files/carlife_hd 存在即按 1280x720 报",
+    "Wi-Fi 驱动省电关闭，减少成批到帧导致的卡顿",
+    "主线程看门狗 1s 改 2s，开机两次 su 延后到 6 秒"
   ]
 }
