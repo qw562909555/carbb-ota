@@ -1,15 +1,14 @@
 {
-  "versionCode": 1200,
-  "versionName": "0.4.21-crv.452-prewarm-reveal",
-  "url": "https://aka.doubaocdn.com/s/YiRUP9QyxA",
-  "sha256": "e4e34790b5078bab48dcf8abff44b5ef37a90d60d76c53978c93d7e312f7d990",
-  "size": 7135346,
-  "note": "预热转前台不再干等下一帧：主动把纹理里的现成帧推上屏并立刻揭幕，解决「显示已连接、点了不出画面」",
+  "versionCode": 1201,
+  "versionName": "0.4.21-crv.453-ble-auto-toggle",
+  "url": "https://aka.doubaocdn.com/s/2RV13iRlly",
+  "sha256": "804f5688e84f8e179b9abe9bcbe772b037e62e7a347d62f2d6af94077168cc81",
+  "size": 7135496,
+  "note": "设置新增「蓝牙到场自动进画面」开关：默认开（上车即画面），关掉则预热照做但停在首页不抢屏",
   "notes": [
-    "现场：预热成态显示「CarPlay 已连接 · 点连接出画面」，点了首页一直转圈，画面永远不出",
-    "根因：GL 渲染循环只在解码器推新帧时才动，而预热期 iPhone 画面是静止的、不再推帧 —— 没人重绘，drawnFrameCount 永远 0",
-    "而揭幕判据要求 renderedFrames>=1（再等签名跳变），0 帧就无限轮询重试，首页永远不让开",
-    "修复：预热转前台时主动 requestRender 六次，把纹理里那帧真画到屏幕上；140ms 后补发首帧事件",
-    "补发的首帧带 fromPrewarm 标记，跳过「等 SpringBoard 壁纸跳变」那段（那一下在预热期早过去了），直接让路揭幕"
+    "为什么给开关：vc1200 之后蓝牙一到就自动切进 CarPlay，首页的状态行/日志/按钮被直接盖掉，诊断时每次都得硬退",
+    "开关位置：设置 → 蓝牙 → 苹果·CarPlay 卡片底部，切换立即生效，不用重启",
+    "关掉后的行为：iPhone 蓝牙到场照样后台预热、会话照样连好，只是不 enterScreen，停在首页看状态",
+    "关掉后点「连接苹果」不会重连：connect() 第一句就是「有活会话就 openProjection」，只把已解码的画面挪进屏"
   ]
 }
