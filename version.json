@@ -1,16 +1,18 @@
 {
-  "versionCode": 1195,
-  "versionName": "0.4.21-crv.447-prewarm-fix",
-  "url": "https://aka.doubaocdn.com/s/7IpAUDBDuZ",
-  "sha256": "04a21cc088171ae16befa2657a5643d1625a79219b2d303bbf77b3c88e91f90c",
-  "size": 7132735,
-  "note": "修掉预热一直不起的真因：判定条件里用了 isAlive，而它在 stage 被复用后恒为 true，蓝牙预热每轮都被吃掉",
+  "versionCode": 1197,
+  "versionName": "0.4.21-crv.449-prewarm-reveal",
+  "url": "https://aka.doubaocdn.com/s/srTr9REc45",
+  "sha256": "1c48f0bfa3eb728e35dd35181946e8bd61a8da7cca74db36e3192ec2417062af",
+  "size": 7133473,
+  "note": "修预热后点连接不出画面：预热首帧把 projected 置了 true，害得 onFirstFrame 再也不触发、首页不让路",
   "notes": [
-    "CarPlayStage.isAlive = !stopping && (running || hasSession || projected || controller != null)，controller 对象只要还在就为 true",
-    "现场日志 stage reused from holder (running=false screen=false) 就是这种情况：run=false 但 isAlive=true，预热第一个判断就返回",
-    "改成只在 isRunning || hasSession || hasLiveSession || isScreenMode 时才认为忙",
-    "每个跳过分支都写一行 ui 日志（prewarm skip: carplay busy / no iPhone on bluetooth / 不是台账里连过 CarPlay 的手机），下次一眼能看出卡在哪一环",
-    "预热成功后首页状态行显示「iPhone 已就绪 · 点「连接苹果」立刻出画面」，不用看日志也能确认",
-    "保留 vc1193 预热时绑解码目标、vc1192 日志总闸与上云提速、vc1190 不抢屏、vc1188 的 0x4301 催促"
+    "现场现象：预热跑完首页显示「已连接」但没画面；手动从头连接则能出画面",
+    "根因：onVideoFrameRendered 里先 projected = true 再判 backgroundBoot return，projected 被预热那帧吃掉了",
+    "之后车主点连接，if (!projected) 这支永远进不去，onFirstFrame 不触发，首页就不 GONE，画面层一直被压在下面",
+    "现在预热轮只累加 prewarmedFrames，绝不置 projected；真揭幕那次才置",
+    "enterScreen 转前台时打一行 prewarm -> foreground: N frames already decoded，能看出预热到底攒了多少帧",
+    "蓝牙识别加 3 次、每次 2 秒重试：4.2 上 A2DP/HFP 的 connectedDevices 有 0~2 秒空窗，一次判 null 就放弃会让预热时灵时不灵",
+    "首页预热成态的文案改为「CarPlay 已连接 · 点「连接苹果」出画面」，与普通已连接区分开",
+    "保留 vc1193 预热绑解码目标、vc1195 去掉 isAlive 误判、vc1192 日志总闸与上云提速、vc1190 不抢屏"
   ]
 }
