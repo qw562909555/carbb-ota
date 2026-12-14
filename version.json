@@ -1,19 +1,15 @@
 {
-  "versionCode": 1176,
-  "versionName": "0.4.21-crv.428-hotspot-fix",
-  "url": "https://aka.doubaocdn.com/s/Iul07Xh0dx",
-  "sha256": "a7ee24916d00a9403a38af76e6bb0b1b15ea45490be2a7a73d553f02da7ee94f",
-  "size": 7124512,
-  "note": "放开非比亚迪车机（含 Android 11）免 ADB 自动开热点（上游 v0.4.15 #IL2357）+ 修 teardown 3 秒卡死 + 去掉 CarLife 日志死循环",
+  "versionCode": 1177,
+  "versionName": "0.4.21-crv.429-wifi-adaptive",
+  "url": "https://aka.doubaocdn.com/s/f0yaEIf4fI",
+  "sha256": "567cbbbbb68aa986ad9eb3b4e31aa8610684af68034e409c1cb0bf346531eb67",
+  "size": 7129329,
+  "note": "WiFi 自适应：iPhone 索取时才要密码，能自动读到就直接连；修局域网推空密码导致 iOS「无法加入网络」",
   "notes": [
-    "isDirectHotspotSupported: API<=22 → API<37，这台 Android 11 车机「设置→连接」里终于会显示「自动开启车机热点」",
-    "bootLaunchNeedsAdb 加 isBydHeadUnit 判定，非比亚迪不再误走 ADB 授权",
-    "打开热点开关立即跳 WRITE_SETTINGS 授权（含无包名 URI 兜底）",
-    "startTethering 4 参失败回退 3 参；API<=25 权限拒绝回退 setWifiApEnabled；setWifiApEnabled 传入车机自己保存的热点配置",
-    "BluetoothRfcommDuplexStream 的 reader.join 2000ms → 400ms，修「wireless stack teardown timed out 3001ms」每轮必现",
-    "wireless stack 单独给 9s 总预算（内部串行关 6 个资源，3s 会被叠爆）",
-    "CarLifeStage 去掉 attachOnWorker 结尾自递归（每轮起线程刷日志，把日志通道灌满，CarPlay 记录被挤掉）",
-    "首页起 AirPlay 不再把 CarLife 的 isRunning 当占用，只认 hasSession/isProjecting",
-    "网络自检文案改准：iPhone 未报地址时说「还没连上」，不再一律说「地址族不同」"
+    "修关键 bug：局域网读不到密码时仍把「SSID + 空密码」推给 iPhone（pushesWifiConfiguration 写死 true），iOS 当成开放网络去加入 → 弹「无法加入网络」，整条连接作废；现在按 lanWithoutPassword 判定",
+    "新增 0x5702 / 0x4e0e 按需补凭据：iPhone 索取那一刻再读一次当前网络密码，读到就静默补发 0x5703，车主完全无感（能自动获取就自动连接）",
+    "读不到才弹「iPhone 需要 WiFi 密码」对话框（SSID 预填当前网络），填完立即存盘并真去连，连上后重读 supplicant 明文 psk 再上报；45 秒未填放过本轮，下次索取因密码已入库自动命中",
+    "补发前重算本机候选地址：车主刚填完密码、车机才连上网时 IP 会变，不再给 iPhone 报旧地址",
+    "0x5703 仍不发开放网络：只有真拿到密码才推，避免 iOS 把 WPA2 网络当开放网络加入"
   ]
 }
