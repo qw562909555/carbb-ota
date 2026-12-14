@@ -1,14 +1,14 @@
 {
-  "versionCode": 1185,
-  "versionName": "0.4.21-crv.437-prewarm",
-  "url": "https://aka.doubaocdn.com/s/oL7rfbZgTF",
-  "sha256": "5ade76ae9b2f6e74e993d7b056c34397d6dc92d23870d5fdc5a8952f2ce36be2",
-  "size": 7131266,
-  "note": "进首页就预热 CarPlay 配置：只读本地文件和证书，不占端口、不碰蓝牙、不开热点，与 CarLife 监听零冲突",
+  "versionCode": 1186,
+  "versionName": "0.4.21-crv.438-no-contend",
+  "url": "https://aka.doubaocdn.com/s/hTx62ndErf",
+  "sha256": "f20d0279d188c1b0855130019784ea9447e205af7ed248b6e4784dffe0fe83de",
+  "size": 7131561,
+  "note": "点「连接苹果」时先让 CarLife 退回待机（只停发现、不动会话），不再抢蓝牙和网络；新增连接耗时日志",
   "notes": [
-    "预热内容：AirPlayPersistence.warmUp（SharedPreferences 全量进内存）+ loadIdentity（读证书并解码）",
-    "故意不预热蓝牙 RFCOMM 通路和 iAP2 隧道：CarLife 连安卓手机也要那条通道，谁先占谁顶掉对方",
-    "不预开 AirPlay 端口监听、不预建热点，端口与网络资源一概不碰",
-    "日志会打一条 carplay prewarm prefs=… identity=… Nms，壳里能看到预热花了多久、start 时省了多少"
+    "现场「有时 3 秒、有时 9 秒」的一大嫌疑：CarLife 在后台扫描时会占蓝牙和网络，而 CarPlay 起流靠的就是蓝牙通路",
+    "connect() 开头调 CarLifeStage.idleStandby()：有真会话或正在出画面时它自己会拒绝，只在「纯搜索」状态生效",
+    "新增日志 timing: click->session Nms，一轮一个数，能直接看出慢在哪次、慢多少",
+    "CarPlay 连上后两边照旧各干各的，不改变任何一侧的占屏规则"
   ]
 }
