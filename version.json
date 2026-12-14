@@ -1,14 +1,14 @@
 {
-  "versionCode": 1201,
-  "versionName": "0.4.21-crv.453-ble-auto-toggle",
-  "url": "https://aka.doubaocdn.com/s/2RV13iRlly",
-  "sha256": "804f5688e84f8e179b9abe9bcbe772b037e62e7a347d62f2d6af94077168cc81",
-  "size": 7135496,
-  "note": "设置新增「蓝牙到场自动进画面」开关：默认开（上车即画面），关掉则预热照做但停在首页不抢屏",
+  "versionCode": 1202,
+  "versionName": "0.4.21-crv.454-fast-prewarm",
+  "url": "https://aka.doubaocdn.com/s/rpBMYfjeYF",
+  "sha256": "9e7c8ccf15aaaf277f072772f69bc63d040c664ca941e027de1625e9a2bc43e9",
+  "size": 7135492,
+  "note": "预热不再干等 1.5 秒：启动延迟 1500ms→200ms；云端日志推送放宽到 6 秒一次，避开 ntfy 429 限流",
   "notes": [
-    "为什么给开关：vc1200 之后蓝牙一到就自动切进 CarPlay，首页的状态行/日志/按钮被直接盖掉，诊断时每次都得硬退",
-    "开关位置：设置 → 蓝牙 → 苹果·CarPlay 卡片底部，切换立即生效，不用重启",
-    "关掉后的行为：iPhone 蓝牙到场照样后台预热、会话照样连好，只是不 enterScreen，停在首页看状态",
-    "关掉后点「连接苹果」不会重连：connect() 第一句就是「有活会话就 openProjection」，只把已解码的画面挪进屏"
+    "现场实证白等：20:29:54.905 进预热入口，20:29:56.488 才真正启动 —— 1.58 秒纯空转，占总时长三分之一",
+    "改成 onResume 后 200ms 就查蓝牙；查不到时 btConnectedPhoneMac 自己有 3 次×2 秒重试兜底，早起没副作用",
+    "日志推送 2s/1.5s 双门槛改成 6s/6s：ntfy 一直返回 HTTP 429 Too Many Requests，才是「云端日志已开启·还没上传过」的真因",
+    "其余分段（RFCOMM 1.4s、iAP2 认证 1~4s、等 iPhone 开 AirPlay 0.7s）由 iPhone 与蓝牙硬件决定，软件层砍不动"
   ]
 }
