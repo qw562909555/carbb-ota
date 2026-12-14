@@ -1,14 +1,13 @@
 {
-  "versionCode": 1214,
-  "versionName": "0.4.21-crv.466-rollback-1206-soft",
-  "url": "https://aka.doubaocdn.com/s/NVXv210ziu",
-  "sha256": "57d650da09c747a60501c3b7d57116151032996ec67a11d3d1dfd31f819ff81c",
-  "size": 7136927,
-  "note": "1214：连接链路整体回退到 1206（最稳的那版）。撤掉关键帧请求、异步关 socket、12 秒宽限这些我引入的东西；揭幕只保留「画面层铺满优先、最多多等 400ms」。",
+  "versionCode": 1215,
+  "versionName": "0.4.21-crv.467-nonblocking-reaper",
+  "url": "https://aka.doubaocdn.com/s/xnyK5MSBdT",
+  "sha256": "3f298da216d27bfa558bab65335d061489ed45e6452268b53350967a1932d8dd",
+  "size": 7137250,
+  "note": "1215：修 17 秒卡死。清遗留 RFCOMM socket 改成后台线程、调用方不等——之前 socket.close() 在旧连接还在读时会卡 17 秒，全算在「点连接」里。",
   "notes": [
-    "回退：删除 forceFreshFrame（1210/1211 的 NetworkOnMainThread 回归源）",
-    "回退：socket 关闭恢复同步、TCP 断开宽限恢复 5 秒（1213/1214 里已回到 1206 数值）",
-    "揭幕：铺满全屏是优先条件不是死等条件，最多多等 400ms，不再拖 2.2 秒",
-    "落定判据放宽到 240ms（3 次采样）× 最少 500ms，兜底 1.8 秒，避免出画面变慢"
+    "日志实证：22:45:25.535 打出 RFCOMM connecting，下一次输出是 22:45:43.194 的 RFCOMM connected，中间 17.6 秒",
+    "closeAllLiveSockets 改 fire-and-forget：丢 daemon 线程关，调用线程直接往下走",
+    "其余保持 1214（连接链路 = 1206 行为，forceFreshFrame 已删）"
   ]
 }
