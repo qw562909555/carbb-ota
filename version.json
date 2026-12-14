@@ -1,14 +1,19 @@
 {
-  "versionCode": 1175,
-  "versionName": "0.4.21-crv.427-iaptunnel-dbg",
-  "url": "https://aka.doubaocdn.com/s/DItenpUSIu",
-  "sha256": "ae7194035a1c87e2fbb8afdb5cf00271fb3a4316ea31969b012529fb6a891cd9",
-  "size": 7124047,
-  "note": "iAP 隧道全链路日志降到 dbg 级：连上/断开/收包逐包 hex 全部可见；另做 videoPlayback 能力对照实验（强制声明 allowed=true）",
+  "versionCode": 1176,
+  "versionName": "0.4.21-crv.428-hotspot-fix",
+  "url": "https://aka.doubaocdn.com/s/Iul07Xh0dx",
+  "sha256": "a7ee24916d00a9403a38af76e6bb0b1b15ea45490be2a7a73d553f02da7ee94f",
+  "size": 7124512,
+  "note": "放开非比亚迪车机（含 Android 11）免 ADB 自动开热点（上游 v0.4.15 #IL2357）+ 修 teardown 3 秒卡死 + 去掉 CarLife 日志死循环",
   "notes": [
-    "AirPlayIapTunnelStream: logTrace → logDebug，车机日志里终于能看到隧道是否被 iPhone 连上",
-    "隧道 rx 前 8 包逐包打 len+hex（24 字节），之后每 32 包一行累计；断开时汇总 rxPackets/rxBytes",
-    "对照实验 VideoInCar.FORCE_EXPERIMENT=true：/info 强制带 videoPlaybackInfo 且 videoPlaybackAllowed=true，验证 iPhone 是否因此请求 type=110 主屏流",
-    "实验无效则改回 false 并回滚，回到 iAP 隧道方向继续查"
+    "isDirectHotspotSupported: API<=22 → API<37，这台 Android 11 车机「设置→连接」里终于会显示「自动开启车机热点」",
+    "bootLaunchNeedsAdb 加 isBydHeadUnit 判定，非比亚迪不再误走 ADB 授权",
+    "打开热点开关立即跳 WRITE_SETTINGS 授权（含无包名 URI 兜底）",
+    "startTethering 4 参失败回退 3 参；API<=25 权限拒绝回退 setWifiApEnabled；setWifiApEnabled 传入车机自己保存的热点配置",
+    "BluetoothRfcommDuplexStream 的 reader.join 2000ms → 400ms，修「wireless stack teardown timed out 3001ms」每轮必现",
+    "wireless stack 单独给 9s 总预算（内部串行关 6 个资源，3s 会被叠爆）",
+    "CarLifeStage 去掉 attachOnWorker 结尾自递归（每轮起线程刷日志，把日志通道灌满，CarPlay 记录被挤掉）",
+    "首页起 AirPlay 不再把 CarLife 的 isRunning 当占用，只认 hasSession/isProjecting",
+    "网络自检文案改准：iPhone 未报地址时说「还没连上」，不再一律说「地址族不同」"
   ]
 }
