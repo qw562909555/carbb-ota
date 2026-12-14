@@ -1,13 +1,13 @@
 {
-  "versionCode": 1222,
-  "versionName": "0.4.21-crv.474-bond-degrade",
-  "url": "https://aka.doubaocdn.com/s/zEVqNm3hMo",
-  "sha256": "fcf4d81e3bcb2964ade1da1fb0d6170924d626b110ccff186c751c517b0e65f2",
-  "size": 7145701,
-  "note": "1222：修「同一台 iPhone 出现两个相同 MAC」；修 bond=NONE 误判导致明明连着却说没配对、直接连不上。",
+  "versionCode": 1223,
+  "versionName": "0.4.21-crv.475-iphone-picker",
+  "url": "https://aka.doubaocdn.com/s/oKcQU88PpG",
+  "sha256": "f21ef434649a8e71df6119c5adb0dec4c8d15cc401031853fa30672f92b5f4a5",
+  "size": 7144963,
+  "note": "1223：修「选择 iPhone」列表把安卓机也列进来；iPhone 没配对时列表给明确引导，不再只弹手动输 MAC。",
   "notes": [
-    "设置页：目标手机那行已经显示过的 MAC，台账里不再重复列一遍",
-    "配对预检降级：bond 读成 NONE 但设备此刻连着蓝牙时放行，只记 degraded 日志，不再直接抛错",
-    "桌面卡片仍是 btn_39_sl 那条纯白线 + 内外光晕（透明内芯，红/蓝都是壁纸）"
+    "「选择 iPhone」只列 iPhone 语义设备（名字带 iPhone/iPad，或台账标过 CarPlay），iQOO 这类安卓不再出现",
+    "列表为空时明说「现在没有已配对的 iPhone」并直接给「蓝牙配对（搜索手机）」入口",
+    "bond=NONE 依然说明系统蓝牙里 iPhone 掉了配对，需要在车机系统蓝牙里重配一次"
   ]
 }
