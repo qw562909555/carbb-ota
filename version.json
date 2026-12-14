@@ -1,14 +1,14 @@
 {
-  "versionCode": 1207,
-  "versionName": "0.4.21-crv.459-settle-320",
-  "url": "https://aka.doubaocdn.com/s/CoMjHNUWh0",
-  "sha256": "fca67912dc6c2484a8b6e03000dc7a6b8c6ef3dc2bd9101abb71ea3c8f60d3a0",
-  "size": 7136523,
-  "note": "1207：把「转场结束」判据从 160ms 拉长到 320ms 静止，第一帧不再抓在 iPhone 放大转场中间；至少按住 800ms，兜底 2.2 秒。",
+  "versionCode": 1208,
+  "versionName": "0.4.21-crv.460-full-surface",
+  "url": "https://aka.doubaocdn.com/s/m0SU3kY2f4",
+  "sha256": "dc5a7a317dfc909e0f2881b5b6ba6152a1b3f0cd9eef1d77de7048a2f6e31684",
+  "size": 7136831,
+  "note": "1208：「放大一次」真因是首页窗口被系统压小（首帧 surface 1920x1080，屏幕 2400x1080），先画缩小版再拉全屏。揭幕现在要求画面层已铺满全屏宽度。",
   "notes": [
-    "放大界面跑到第一帧：转场动画里也有相似帧，2 次采样（160ms）判「落定」太松",
-    "改成连续 4 次采样（≈320ms）完全一致才让路",
-    "最少按住 800ms、兜底 2.2 秒；仍要求签名跳变（切到 CarPlay UI 才跳）",
-    "保留 1206 的遗留 RFCOMM socket 清理与 ch3 补打"
+    "GlVideoView 暴露实际 surface 宽度，CarPlayStage 给出「是否已铺满」判据",
+    "揭幕条件加一条：surface 宽度 ≥ 屏幕宽 96%，否则继续盖着首页",
+    "预热与点连接两条路径都加，兜底时间不变",
+    "1206 的 RFCOMM 遗留 socket 清理已在现场确认修好（CarLife 断开后能连回苹果）"
   ]
 }
