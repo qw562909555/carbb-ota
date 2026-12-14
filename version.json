@@ -1,13 +1,12 @@
 {
-  "versionCode": 1243,
-  "versionName": "0.4.21-crv.495-wifi-cred",
-  "url": "https://aka.doubaocdn.com/s/FTafoQHqSs",
-  "sha256": "1f74a2e606f079864233ca3f1c773df9592028dc8760c769b85c1fb7fb9845a1",
-  "size": 7158990,
-  "note": "修复无线 CarPlay 取不到 WiFi 密码：先用设置页存过的密码，再兜底弹窗；卡面按原厂 392×104 尺寸重排",
+  "versionCode": 1244,
+  "versionName": "0.4.21-crv.496-wifi-cred-ssid",
+  "url": "https://aka.doubaocdn.com/s/osc6GCsV1d",
+  "sha256": "7031a26fbd6e4f7d1628b95e871c20869c38a4c2a66462df65797848a567ad8e",
+  "size": 7158926,
+  "note": "WiFi 密码弹窗自动带出当前网络名，只需填密码",
   "notes": [
-    "0x5702 时优先用设置页保存的局域网密码，不再卡在读不到明文",
-    "补上最近 Activity 追踪，密码框能真的弹出来",
-    "卡片按 AVPlayer 原厂布局：392×104、图标 88×88@(16,8)、文字 32px@x=107"
+    "弹窗 SSID 预填当前连着的网络（来财家5G）",
+    "标题直接写「iPhone 需要「来财家5G」的密码」"
   ]
 }
