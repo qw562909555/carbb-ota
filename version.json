@@ -1,12 +1,12 @@
 {
-  "versionCode": 1172,
-  "versionName": "0.4.21-crv.424-pass-fallback",
-  "url": "https://aka.doubaocdn.com/s/IV7oykIZPG",
-  "sha256": "a865c6c43ed2f6a741798f40efbf5d467f43a43a9d54377bac9155b957bca129",
-  "size": 7122935,
-  "note": "修 CarPlay 连不上：热点口令空/非法时回落到 carbb2026",
+  "versionCode": 1173,
+  "versionName": "0.4.21-crv.425-bond-precheck",
+  "url": "https://aka.doubaocdn.com/s/Hw2hU2ekon",
+  "sha256": "63967268577811213752581dfaa16f83ffdf51000e420eb05601d2fe3c81c7dd",
+  "size": 7123828,
+  "note": "连接前先查 iPhone 配对状态；未配对直接提示，不再白撞 4 轮、不再重启蓝牙 radio；修复脱敏器吞掉 bond/name 诊断行的问题",
   "notes": [
-    "CarLife 门事件修复保持 1171 不变",
-    "loadHostapdPassphrase 兜底：8~63 字节、无控制字符，否则用 carbb2026 并落盘"
+    "wireless bond precheck: 未配对立即报错并给出可操作提示",
+    "bond/devLabel 字段绕开日志脱敏器，配对状态终于能出现在日志里"
   ]
 }
