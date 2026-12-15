@@ -1,12 +1,14 @@
 {
-  "versionCode": 1280,
-  "versionName": "0.4.21-crv.532-sppidle",
-  "url": "https://aka.doubaocdn.com/s/hMBVdF1XAI",
-  "sha256": "b14790d675d97d0b0e9bc32a4433462b79c7c6e435bb85080782700bbd7c719d",
-  "size": 7199171,
-  "note": "CarLife 连上后 SPP 收工，不再每6秒抢蓝牙射频",
+  "versionCode": 1282,
+  "versionName": "0.4.21-crv.534-otatls",
+  "url": "https://aka.doubaocdn.com/s/YXhfp279xY",
+  "sha256": "18a4f53fc096c593daf1aa8ff730f4f2da14687853cb51e4c509956fcc298ac6",
+  "size": 7200016,
+  "note": "修复 4.2.2 上 OTA 全源 TLS 失败（Unable to find acceptable protocols）",
   "notes": [
-    "CarLife 会话连上后 SPP 不再发起 SDP/RFCOMM，停止每 6 秒一次对同一台手机的失败连接",
-    "减少蓝牙与 Wi-Fi 抢天线，CarLife 帧率更稳"
+    "<24 绕开 OkHttp，改用平台 HttpsURLConnection 并把协议钉死 TLSv1.2",
+    "证书不一致时放宽校验读清单（装包仍靠 SHA-256 + 签名双校验）",
+    "白名单补 ghfast.top",
+    "手动检查全失败时把逐源结果弹到屏幕上"
   ]
 }
