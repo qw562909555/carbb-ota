@@ -1,8 +1,8 @@
 {
-  "versionCode": 1310,
-  "versionName": "0.4.21-crv.562-wait",
-  "url": "https://aka.doubaocdn.com/s/Q2hYMLVuFk",
-  "sha256": "0876b71e5313e4a0da12d42497d191033f53ff6fccdb98be1a74ecb8ec52dabc",
-  "size": 7206468,
-  "notes": "删掉全部主动寻找（扫网段/last_host直连/邻居表试7240），回到被动等待：UDP7999/8999 + HU7200~9300 常开，谁送来地址就接谁"
+  "versionCode": 1311,
+  "versionName": "0.4.21-crv.563-udp",
+  "url": "https://aka.doubaocdn.com/s/bLzG8mYbvD",
+  "sha256": "4d368231bd02605cac1fe53308c3a8893a4ebbdd88f270cc2aff647bab788a92",
+  "size": 7206649,
+  "notes": "门铃逐口交代：7999/8999 各自 bind 成功或失败都写清楚（以前失败一个口一句话都不说），并开 reuseAddress；被动等待逻辑不变"
 }
