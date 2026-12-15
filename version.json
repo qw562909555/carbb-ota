@@ -1,12 +1,12 @@
 {
-  "versionCode": 1294,
-  "versionName": "0.4.21-crv.546-moduledump",
-  "url": "https://aka.doubaocdn.com/s/auBzohUolg",
-  "sha256": "9a32052e7228b3c7448de98d5bb6d5dac01c2dc7b0ce99bf94194840f9495cb0",
-  "size": 7202524,
-  "note": "断线自动续；把握手阶段被丢掉的两条消息连字节一起打出来",
+  "versionCode": 1295,
+  "versionName": "0.4.21-crv.547-audiovariant",
+  "url": "https://aka.doubaocdn.com/s/qfy6qCMFVR",
+  "sha256": "e5c564d469ab88453f41bba6f1116a832f1a578e5b98e1766585e4f4f7ff52a5",
+  "size": 7203310,
+  "note": "连上自动轮试音频订阅声明，哪种能要来第二帧就在日志里锁定",
   "notes": [
-    "手机断线且会话活过 20 秒，自动重连一次（最多两轮）",
-    "0x00010044 / 0x00010026 的 payload 一起打出来"
+    "MEDIA_INIT 后自动依次发 5 种订阅，每次观察 4 秒",
+    "不需要人操作，连一次就能试完"
   ]
 }
