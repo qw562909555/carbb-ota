@@ -1,14 +1,12 @@
 {
-  "versionCode": 1282,
-  "versionName": "0.4.21-crv.534-otatls",
-  "url": "https://aka.doubaocdn.com/s/YXhfp279xY",
-  "sha256": "18a4f53fc096c593daf1aa8ff730f4f2da14687853cb51e4c509956fcc298ac6",
-  "size": 7200016,
-  "note": "修复 4.2.2 上 OTA 全源 TLS 失败（Unable to find acceptable protocols）",
+  "versionCode": 1283,
+  "versionName": "0.4.21-crv.535-btaudio",
+  "url": "https://aka.doubaocdn.com/s/CdxM3ws5Qo",
+  "sha256": "56686a194102b4ff4964b0581b692333bd0c16ae52c04f07dc9148ccc3687ad6",
+  "size": 7201342,
+  "note": "CarLife 会话建立后实测蓝牙 A2DP 是否在播（判断声音走 Wi-Fi 还是蓝牙）",
   "notes": [
-    "<24 绕开 OkHttp，改用平台 HttpsURLConnection 并把协议钉死 TLSv1.2",
-    "证书不一致时放宽校验读清单（装包仍靠 SHA-256 + 签名双校验）",
-    "白名单补 ghfast.top",
-    "手动检查全失败时把逐源结果弹到屏幕上"
+    "新增 bt a2dp 读数：连着哪台设备、playing 真假",
+    "修音频看门狗静默时长的日志（之前打出 179 万秒）"
   ]
 }
