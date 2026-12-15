@@ -1,10 +1,10 @@
 {
-  "versionCode": 1303,
-  "versionName": "0.4.21-crv.555-smooth",
-  "url": "https://aka.doubaocdn.com/s/JUth46C4UL",
-  "sha256": "cbde9f5e5cac1a4487c1203208e89462193da5512a1a4014d14f11644d4f5e47",
-  "size": 7203717,
-  "note": "555 流畅度：GL 绘制缓冲固定为视频原尺寸(800x480)交给合成层放大、纹理改 NEAREST、去 alpha 缓冲；解码入队后小等 6ms 立刻取画面（减半帧延迟）；帧率变更改成 3/10/25/45 秒四次顶回。音频未动",
+  "versionCode": 1304,
+  "versionName": "0.4.21-crv.556-smooth2",
+  "url": "https://aka.doubaocdn.com/s/KsTVJ9VMP6",
+  "sha256": "fe808a78993d27481cace92f98bf433d034786fe20d8cb5f9f4ea8df4f62b3c2",
+  "size": 7204017,
+  "note": "556 修正：1303 改错了文件（CarLifeGlView 是没人用的旧类），这次改到真正在跑的 GlVideoView 自持 EGL 路径：窗口缓冲钉成 800x480 交给合成层放大、纹理 NEAREST；解码 6ms 取帧与四档帧率协商保留",
   "notes": [
     "日志会打「手机要 mode=? -> 应答 mode=?」，一眼看到协商结果",
     "仍保留 MEDIA_INFO(0x00010035) 歌名/播放态诊断"
