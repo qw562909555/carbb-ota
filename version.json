@@ -1,10 +1,10 @@
 {
-  "versionCode": 1304,
-  "versionName": "0.4.21-crv.556-smooth2",
-  "url": "https://aka.doubaocdn.com/s/KsTVJ9VMP6",
-  "sha256": "fe808a78993d27481cace92f98bf433d034786fe20d8cb5f9f4ea8df4f62b3c2",
-  "size": 7204017,
-  "note": "556 修正：1303 改错了文件（CarLifeGlView 是没人用的旧类），这次改到真正在跑的 GlVideoView 自持 EGL 路径：窗口缓冲钉成 800x480 交给合成层放大、纹理 NEAREST；解码 6ms 取帧与四档帧率协商保留",
+  "versionCode": 1305,
+  "versionName": "0.4.21-crv.557-direct",
+  "url": "https://aka.doubaocdn.com/s/HnreIUOSsI",
+  "sha256": "5a4281cdc4b67932c2b59cd533f53ba97e091f6e7d4d0f5a852d39f839729a9f",
+  "size": 7204595,
+  "note": "557 直绑：进画面层把 GL 整条链停掉、解码器直接贴窗口面（运行中零中转）；退场/挂后台再把 GL 拉回来保住常驻面与秒开。窗口缓冲钉 800x480 防变形",
   "notes": [
     "日志会打「手机要 mode=? -> 应答 mode=?」，一眼看到协商结果",
     "仍保留 MEDIA_INFO(0x00010035) 歌名/播放态诊断"
