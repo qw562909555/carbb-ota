@@ -1,8 +1,8 @@
 {
-  "versionCode": 1316,
-  "versionName": "0.4.21-crv.568-androidwake",
-  "url": "https://aka.doubaocdn.com/s/GAiqkZssId",
-  "sha256": "e1275004f9933a117b3e838c49eb559702fc2c106757cfd6ec46c1275a4e00fb",
-  "size": 7209678,
-  "notes": "修误判：目标 iPhone 槽里若是安卓机（名字/台账都不像苹果）不再按 iPhone 起 CarPlay，就地纠正并从名单摘掉；安卓 MAC 一到场就自动开门+起 CarLife 并抢回链路，不用点按钮；每 10 秒打 beat 报第一步手机到场 udp包/hu连接 计数"
+  "versionCode": 1318,
+  "versionName": "0.4.21-crv.570-1302perf",
+  "url": "https://aka.doubaocdn.com/s/K2MpcgrUG1",
+  "sha256": "9f675eef390d4ae5a99691faa2832f64b6961424384131d488ee4e6ad8226eec",
+  "size": 7204013,
+  "notes": "基线整体回到 vc1302（用户实测可运行的那版）：连接逻辑回到被动等待、握手恢复 HU_UNKNOWN_1804C、自述恢复 Android 10/29、AUDIO_TRANSMISSION_MODE 固定回 2、音频 retry 不补发。只叠三项纯性能：窗口缓冲钉 800x480 交合成层放大、纹理 GL_NEAREST、解码入队后首帧等 6ms"
 }
