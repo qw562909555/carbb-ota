@@ -1,8 +1,8 @@
 {
-  "versionCode": 1312,
-  "versionName": "0.4.21-crv.564-steps",
-  "url": "https://aka.doubaocdn.com/s/esVda034Ll",
-  "sha256": "6eea2d2adf64d13c78b25b8264db1358b68e1d548c9251fc9d852a792fb0cf6e",
-  "size": 7208297,
-  "notes": "连接拆成四步：①网络 ②蓝牙 ③端口 ④会话，每步 PASS/FAIL 写进日志和状态行，前一步不过就停住，后面不再做"
+  "versionCode": 1313,
+  "versionName": "0.4.21-crv.565-arrive",
+  "url": "https://aka.doubaocdn.com/s/qCKIurv6Kx",
+  "sha256": "cb570c750bfa72478e3fd338d27b403e251122d38a28942e836a079ff64ed319",
+  "size": 7207993,
+  "notes": "第一步改成「手机到场」：手机不说话就不算通过，不再拿车机自己有IP冒充；手机没接进来时圈停住不转"
 }
