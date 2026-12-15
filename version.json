@@ -1,12 +1,12 @@
 {
-  "versionCode": 1292,
-  "versionName": "0.4.21-crv.544-audioprobe",
-  "url": "https://aka.doubaocdn.com/s/73pFWduxml",
-  "sha256": "0329b0a0098106a1e6331107288f785b7addab0d94f4d784d1c4ba43e655478a",
-  "size": 7201875,
-  "note": "开始监视 9242 与 9440：查清手机把音频放在哪条通道",
+  "versionCode": 1294,
+  "versionName": "0.4.21-crv.546-moduledump",
+  "url": "https://aka.doubaocdn.com/s/auBzohUolg",
+  "sha256": "9a32052e7228b3c7448de98d5bb6d5dac01c2dc7b0ce99bf94194840f9495cb0",
+  "size": 7202524,
+  "note": "断线自动续；把握手阶段被丢掉的两条消息连字节一起打出来",
   "notes": [
-    "VR(9242) 与 v2 数据通道(9440) 以前只连不读，现在读并打印帧类型",
-    "MEDIA_INIT 原始字节一起打出来"
+    "手机断线且会话活过 20 秒，自动重连一次（最多两轮）",
+    "0x00010044 / 0x00010026 的 payload 一起打出来"
   ]
 }
