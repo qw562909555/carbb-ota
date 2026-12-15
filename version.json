@@ -1,8 +1,8 @@
 {
-  "versionCode": 1313,
-  "versionName": "0.4.21-crv.565-arrive",
-  "url": "https://aka.doubaocdn.com/s/qCKIurv6Kx",
-  "sha256": "cb570c750bfa72478e3fd338d27b403e251122d38a28942e836a079ff64ed319",
-  "size": 7207993,
-  "notes": "第一步改成「手机到场」：手机不说话就不算通过，不再拿车机自己有IP冒充；手机没接进来时圈停住不转"
+  "versionCode": 1315,
+  "versionName": "0.4.21-crv.567-cleanlink",
+  "url": "https://aka.doubaocdn.com/s/2bnfdCx5A8",
+  "sha256": "a424957e592a3b56ab72e6c159df36feb2a100a69453ea96f2a6211c4edf74aa",
+  "size": 7208006,
+  "notes": "点连接安卓时把 CarPlay 的后台预热也收掉（以前只有它有会话才停，没会话时 mDNS/Bonjour/蓝牙扫描还在抢链路）；等手机态改成蓝灯待命，不再误显示连接失败"
 }
