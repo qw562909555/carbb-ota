@@ -1,12 +1,12 @@
 {
   "versionCode": 1300,
-  "versionName": "0.4.21-crv.552-hu-sdk29",
-  "url": "https://aka.doubaocdn.com/s/LVUTPtU4KU",
-  "sha256": "83837f401b39b36b75107e6335347025143229cb75688bfeaba5c495dd4b2f4f",
-  "size": 7203049,
-  "note": "恢复 AUDIO_TRANSMISSION_MODE=2；握手改报 Android10/API29",
+  "versionName": "0.4.21-crv.552-echomode",
+  "url": "https://aka.doubaocdn.com/s/ysUCmhagsN",
+  "sha256": "c1955fb24d3e7f4b311b89dccec3a02f8f049bd115def832b78bd7e5f0925b50",
+  "size": 7203414,
+  "note": "特性表改成照手机说的回：手机请求里自带 AUDIO_TRANSMISSION_MODE=1，就应答 1（以前写死 2，手机只建流给一帧静音）",
   "notes": [
-    "carlife cmd rx: 0x00010035 歌名 | 歌手 (payload=…b)",
-    "有这行=手机在播；有这行但 9240 仍只有 1 帧静音=手机不给 PCM"
+    "日志会打「手机要 mode=? -> 应答 mode=?」，一眼看到协商结果",
+    "仍保留 MEDIA_INFO(0x00010035) 歌名/播放态诊断"
   ]
 }
