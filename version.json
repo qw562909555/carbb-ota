@@ -1,14 +1,14 @@
 {
-  "versionCode": 1276,
-  "versionName": "0.4.21-crv.528-coexist",
-  "url": "https://aka.doubaocdn.com/s/Nndvu8NCHE",
-  "sha256": "b729f5f4ca4642fa6fd481b0fdb2f471c737866f52fe1649b3b9d5a12e879661",
-  "size": 7197594,
-  "note": "vc1276 修 CarPlay 顿一下：CarPlay 出画面时 CarLife 的蓝牙 SPP 通道完全让路，不再每 2.5 秒抢一次射频。",
+  "versionCode": 1278,
+  "versionName": "0.4.21-crv.530-touchaudio",
+  "url": "https://aka.doubaocdn.com/s/qosseVhqMN",
+  "sha256": "5d3141dfb0089bb8dc363b26a3a6a1a60e3f1f2211ffb50f98bcb4fa732833cd",
+  "size": 7198023,
+  "note": "vc1278 修 CarLife 触摸全丢 + 音频停推：触摸不再被悬浮窗的假无焦点判据拦掉，音频静默 5 秒自动重订阅。",
   "notes": [
-    "根因：Wi-Fi 与蓝牙共天线，SPP 每 2.5 秒发起一次 SDP/RFCOMM，射频被切走几百毫秒，视频整段静默",
-    "日志铁证：readMaxMs=maxGap=485ms 而 seqForwardGaps=0，说明没丢包，是被打断",
-    "改法：CarPlay 持有链路或会话在跑时，SPP 循环只 sleep 不发起连接",
-    "SPP 重试间隔 2.5 秒放宽到 6 秒，平常也少抢射频"
+    "触摸根因：画面层是 FLAG_NOT_FOCUSABLE 的悬浮窗，hasWindowFocus 永远 false，每颗手指都被丢弃",
+    "现在只判 isShown（被首页盖住才丢），触摸正常转发给手机",
+    "音频看门狗：手机推过 PCM 后 5 秒没新数据就重发订阅，最多 6 次，不重开 socket",
+    "AUDIO_TRANSMISSION_MODE 保持 2（能收到 MEDIA_INIT 与音频帧，说明通道选对了）"
   ]
 }
