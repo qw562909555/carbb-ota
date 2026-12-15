@@ -1,10 +1,10 @@
 {
-  "versionCode": 1300,
-  "versionName": "0.4.21-crv.552-echomode",
-  "url": "https://aka.doubaocdn.com/s/ysUCmhagsN",
-  "sha256": "c1955fb24d3e7f4b311b89dccec3a02f8f049bd115def832b78bd7e5f0925b50",
-  "size": 7203414,
-  "note": "特性表改成照手机说的回：手机请求里自带 AUDIO_TRANSMISSION_MODE=1，就应答 1（以前写死 2，手机只建流给一帧静音）",
+  "versionCode": 1301,
+  "versionName": "0.4.21-crv.553-plain1x",
+  "url": "https://aka.doubaocdn.com/s/ZumOTbcNb7",
+  "sha256": "321777315f0d4099e10bb10ef9d8dc275d8d2d0d757b3617177965417e3c1579",
+  "size": 7203732,
+  "note": "首次尝试按 headswap 作者的 1.x 明文会话，失败自动回 2.0 加密",
   "notes": [
     "日志会打「手机要 mode=? -> 应答 mode=?」，一眼看到协商结果",
     "仍保留 MEDIA_INFO(0x00010035) 歌名/播放态诊断"
