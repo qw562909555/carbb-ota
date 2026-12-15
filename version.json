@@ -1,14 +1,13 @@
 {
-  "versionCode": 1278,
-  "versionName": "0.4.21-crv.530-touchaudio",
-  "url": "https://aka.doubaocdn.com/s/qosseVhqMN",
-  "sha256": "5d3141dfb0089bb8dc363b26a3a6a1a60e3f1f2211ffb50f98bcb4fa732833cd",
-  "size": 7198023,
-  "note": "vc1278 修 CarLife 触摸全丢 + 音频停推：触摸不再被悬浮窗的假无焦点判据拦掉，音频静默 5 秒自动重订阅。",
+  "versionCode": 1279,
+  "versionName": "0.4.21-crv.531-otalog",
+  "url": "https://aka.doubaocdn.com/s/PnIJfXNHuY",
+  "sha256": "58e747ab316b389a04f97f065d351eb34a0309642533647b9988589a0ade702d",
+  "size": 7198734,
+  "note": "vc1279 检查更新全过程写进车机日志：本地版本、七个源逐个命中或失败、最终判定，一眼看出为什么检测不到。",
   "notes": [
-    "触摸根因：画面层是 FLAG_NOT_FOCUSABLE 的悬浮窗，hasWindowFocus 永远 false，每颗手指都被丢弃",
-    "现在只判 isShown（被首页盖住才丢），触摸正常转发给手机",
-    "音频看门狗：手机推过 PCM 后 5 秒没新数据就重发订阅，最多 6 次，不重开 socket",
-    "AUDIO_TRANSMISSION_MODE 保持 2（能收到 MEDIA_INIT 与音频帧，说明通道选对了）"
+    "每次检查写 upd: 行到 diplay.log，随云端日志一起上来",
+    "记录 local code、每个源的 hit/miss 与异常类型、最终结果",
+    "手动检查和开机自动检查都记"
   ]
 }
