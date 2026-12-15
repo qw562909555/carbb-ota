@@ -1,14 +1,14 @@
 {
-  "versionCode": 1274,
-  "versionName": "0.4.21-crv.526-faststart",
-  "url": "https://aka.doubaocdn.com/s/2PVOsZK2pP",
-  "sha256": "90e7f22d3bd9a27dbdc773048d9a10d72d52ce6804a4c28738e2b50cb62ddcc2",
-  "size": 7196772,
-  "note": "vc1274 冷启动：Application 里与首帧无关的四件事全部推到 3~6 秒后，并加了从进程开始到首页首帧的耗时埋点。",
+  "versionCode": 1275,
+  "versionName": "0.4.21-crv.527-slim",
+  "url": "https://aka.doubaocdn.com/s/q88QkOVFPm",
+  "sha256": "0726cfdccb3e4471a93c48176cac45578088d0d2b72a11c6b6924cae41cb5e8a",
+  "size": 7197450,
+  "note": "vc1275 冷启动第二刀：CarPlay 认证资料加载移出主线程，按键服务和导航输出探测推到首帧后 3 秒。",
   "notes": [
-    "包替换监听、悬浮层恢复、CPU 调频还原、待命服务启动全部移出冷启动主线程",
-    "方控接收器开关并入原有的 6 秒批次（触摸音/按键服务同一批）",
-    "新增埋点：boot.log 每条带 +Nms，界面首帧写 ui first draw +Nms since process start",
-    "dex 未动：classes.dex 8.65MB 是 64K 方法上限顶住的结果，再拆没有空间"
+    "MFi 认证资料（ensure）改后台线程加载，只影响 CarPlay，不再挡住首页第一帧",
+    "真要点连接苹果时会等它落定，最多 3 秒，正常早就完成了",
+    "无障碍按键服务恢复、导航输出探测合并到首帧后 3 秒一次做完",
+    "首页底图只有 46KB/800x480，解码不是瓶颈，没动"
   ]
 }
