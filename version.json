@@ -1,10 +1,10 @@
 {
-  "versionCode": 1299,
-  "versionName": "0.4.21-crv.551-mediainfo",
-  "url": "https://aka.doubaocdn.com/s/GUWzEsdc9d",
-  "sha256": "5ad2f6532c6f4adf6e3fc745fb10e15e4e3fdd96890365ab063fbabd297e3125",
-  "size": 7202848,
-  "note": "加手机媒体信息诊断：手机只要真在播音乐就会报 MEDIA_INFO(0x10035)/进度条，日志把歌名与播放态打出来，一眼分清「没在播」和「在播但不给 PCM」",
+  "versionCode": 1300,
+  "versionName": "0.4.21-crv.552-hu-sdk29",
+  "url": "https://aka.doubaocdn.com/s/LVUTPtU4KU",
+  "sha256": "83837f401b39b36b75107e6335347025143229cb75688bfeaba5c495dd4b2f4f",
+  "size": 7203049,
+  "note": "恢复 AUDIO_TRANSMISSION_MODE=2；握手改报 Android10/API29",
   "notes": [
     "carlife cmd rx: 0x00010035 歌名 | 歌手 (payload=…b)",
     "有这行=手机在播；有这行但 9240 仍只有 1 帧静音=手机不给 PCM"
