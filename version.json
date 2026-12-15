@@ -1,10 +1,10 @@
 {
-  "versionCode": 1305,
-  "versionName": "0.4.21-crv.557-direct",
-  "url": "https://aka.doubaocdn.com/s/HnreIUOSsI",
-  "sha256": "5a4281cdc4b67932c2b59cd533f53ba97e091f6e7d4d0f5a852d39f839729a9f",
-  "size": 7204595,
-  "note": "557 直绑：进画面层把 GL 整条链停掉、解码器直接贴窗口面（运行中零中转）；退场/挂后台再把 GL 拉回来保住常驻面与秒开。窗口缓冲钉 800x480 防变形",
+  "versionCode": 1306,
+  "versionName": "0.4.21-crv.558-fps",
+  "url": "https://aka.doubaocdn.com/s/iJujUgFJuK",
+  "sha256": "60686261a662db754794912cce2d0ab99cc1d1a23ecede5d3786ddebf7865600",
+  "size": 7204873,
+  "note": "558 帧率：修掉自己把目标帧率改成手机报的 20 的 bug（那是天花板自我阉割）；手机降频时限流 20 秒顶回，第二次改发 VIDEO_ENCODER_INIT 整条重配",
   "notes": [
     "日志会打「手机要 mode=? -> 应答 mode=?」，一眼看到协商结果",
     "仍保留 MEDIA_INFO(0x00010035) 歌名/播放态诊断"
