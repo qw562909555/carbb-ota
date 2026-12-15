@@ -1,8 +1,8 @@
 {
-  "versionCode": 1311,
-  "versionName": "0.4.21-crv.563-udp",
-  "url": "https://aka.doubaocdn.com/s/bLzG8mYbvD",
-  "sha256": "4d368231bd02605cac1fe53308c3a8893a4ebbdd88f270cc2aff647bab788a92",
-  "size": 7206649,
-  "notes": "门铃逐口交代：7999/8999 各自 bind 成功或失败都写清楚（以前失败一个口一句话都不说），并开 reuseAddress；被动等待逻辑不变"
+  "versionCode": 1312,
+  "versionName": "0.4.21-crv.564-steps",
+  "url": "https://aka.doubaocdn.com/s/esVda034Ll",
+  "sha256": "6eea2d2adf64d13c78b25b8264db1358b68e1d548c9251fc9d852a792fb0cf6e",
+  "size": 7208297,
+  "notes": "连接拆成四步：①网络 ②蓝牙 ③端口 ④会话，每步 PASS/FAIL 写进日志和状态行，前一步不过就停住，后面不再做"
 }
