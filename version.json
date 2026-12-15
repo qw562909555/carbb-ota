@@ -1,14 +1,14 @@
 {
-  "versionCode": 1267,
-  "versionName": "0.4.21-crv.519-blekeep",
-  "url": "https://aka.doubaocdn.com/s/x4t3UV2r5Q",
-  "sha256": "fd4fcd518de72d2ec658347c198f150fad10b9fc4a79bf306a810e654b94e08c",
-  "size": 7189562,
-  "note": "vc1267 车机 BLE 广告从 30 秒改成长时间保持（5 分钟一轮、自动续），连接结束才停；手机「智能车载」有足够时间扫到并弹「发现汽车」。",
+  "versionCode": 1268,
+  "versionName": "0.4.21-crv.520-fastdiscover",
+  "url": "https://aka.doubaocdn.com/s/b0h3GImLi6",
+  "sha256": "519ca81fd9d2301badcd3082ade9f0005567250bd869a081e66b58ef72fc94dc",
+  "size": 7189699,
+  "note": "vc1268 蓝牙发现层提到连接流程最前面，SPP 主动连手机的窗口从 15 秒拉到 3 分钟；su 被拒时会直接写明需要授权。",
   "notes": [
-    "点「连接安卓」后车机持续广播 0xFCFB，不再 30 秒就熄火",
-    "每轮 5 分钟，没连上自动续下一轮，最多 12 轮；断开时 stop 收手",
-    "日志 ble-adv: round N exit=… 可直接看出广播是否真发出去",
-    "上一版 vc1266 的蓝牙 SPP 控制通道与 EGL 修复一并包含"
+    "点「连接安卓」先开蓝牙可发现 + BLE 广播，再去做网络探测，少等几百毫秒到几秒",
+    "车机主动连手机 SPP 从 6 轮（约 15 秒）改为 180 秒窗口，用户手慢也能连上",
+    "su 被车机拒绝时日志直接写「车机没给 Carbb 超级用户权限」，不再静默失败",
+    "BLE 广播要 root：日志若出现 su: not allowed，需要在车机授权管理里允许 Carbb"
   ]
 }
