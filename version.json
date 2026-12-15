@@ -1,13 +1,12 @@
 {
-  "versionCode": 1279,
-  "versionName": "0.4.21-crv.531-otalog",
-  "url": "https://aka.doubaocdn.com/s/PnIJfXNHuY",
-  "sha256": "58e747ab316b389a04f97f065d351eb34a0309642533647b9988589a0ade702d",
-  "size": 7198734,
-  "note": "vc1279 检查更新全过程写进车机日志：本地版本、七个源逐个命中或失败、最终判定，一眼看出为什么检测不到。",
+  "versionCode": 1280,
+  "versionName": "0.4.21-crv.532-sppidle",
+  "url": "https://aka.doubaocdn.com/s/hMBVdF1XAI",
+  "sha256": "b14790d675d97d0b0e9bc32a4433462b79c7c6e435bb85080782700bbd7c719d",
+  "size": 7199171,
+  "note": "CarLife 连上后 SPP 收工，不再每6秒抢蓝牙射频",
   "notes": [
-    "每次检查写 upd: 行到 diplay.log，随云端日志一起上来",
-    "记录 local code、每个源的 hit/miss 与异常类型、最终结果",
-    "手动检查和开机自动检查都记"
+    "CarLife 会话连上后 SPP 不再发起 SDP/RFCOMM，停止每 6 秒一次对同一台手机的失败连接",
+    "减少蓝牙与 Wi-Fi 抢天线，CarLife 帧率更稳"
   ]
 }
