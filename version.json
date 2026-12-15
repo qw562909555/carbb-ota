@@ -1,8 +1,8 @@
 {
-  "versionCode": 1308,
-  "versionName": "0.4.21-crv.560-lanscan",
-  "url": "https://aka.doubaocdn.com/s/jVpCxUuLqi",
-  "sha256": "9dbb587e11d37a95d628f6b794e4c4882d67c4c600297f10997473159d86a12e",
-  "size": 7207778,
-  "notes": "修 auto-find 线程静默死亡；不再抢占 UDP 7999；台账地址失效明说原因"
+  "versionCode": 1309,
+  "versionName": "0.4.21-crv.561-netvis",
+  "url": "https://aka.doubaocdn.com/s/NPLnjLtsvq",
+  "sha256": "c0f24378574ac795f9748a90ed7a6ee1ff298e2d283dbf8b66c44074f6d7fc5f",
+  "size": 7208232,
+  "notes": "网络实况进日志与状态行：self/gw/arp/scanned/hit；内网IP不再脱敏"
 }
