@@ -1,12 +1,12 @@
 {
-  "versionCode": 1291,
-  "versionName": "0.4.21-crv.543-hold",
-  "url": "https://aka.doubaocdn.com/s/bUvAP3SeIj",
-  "sha256": "1020cda2f436c60132e62f53a3f959b405d098344f49ccd6d5ede4e22d3bb5f0",
-  "size": 7201272,
-  "note": "v2 会话不再混发明文 1.x 指令，编码器就绪等待放宽到 8 秒",
+  "versionCode": 1292,
+  "versionName": "0.4.21-crv.544-audioprobe",
+  "url": "https://aka.doubaocdn.com/s/73pFWduxml",
+  "sha256": "0329b0a0098106a1e6331107288f785b7addab0d94f4d784d1c4ba43e655478a",
+  "size": 7201875,
+  "note": "开始监视 9242 与 9440：查清手机把音频放在哪条通道",
   "notes": [
-    "修\"出画面 46 秒后手机 ECONNRESET\"",
-    "编码器 ready 等 8 秒，减少降级握手"
+    "VR(9242) 与 v2 数据通道(9440) 以前只连不读，现在读并打印帧类型",
+    "MEDIA_INIT 原始字节一起打出来"
   ]
 }
