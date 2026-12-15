@@ -1,8 +1,8 @@
 {
-  "versionCode": 1315,
-  "versionName": "0.4.21-crv.567-cleanlink",
-  "url": "https://aka.doubaocdn.com/s/2bnfdCx5A8",
-  "sha256": "a424957e592a3b56ab72e6c159df36feb2a100a69453ea96f2a6211c4edf74aa",
-  "size": 7208006,
-  "notes": "点连接安卓时把 CarPlay 的后台预热也收掉（以前只有它有会话才停，没会话时 mDNS/Bonjour/蓝牙扫描还在抢链路）；等手机态改成蓝灯待命，不再误显示连接失败"
+  "versionCode": 1316,
+  "versionName": "0.4.21-crv.568-androidwake",
+  "url": "https://aka.doubaocdn.com/s/GAiqkZssId",
+  "sha256": "e1275004f9933a117b3e838c49eb559702fc2c106757cfd6ec46c1275a4e00fb",
+  "size": 7209678,
+  "notes": "修误判：目标 iPhone 槽里若是安卓机（名字/台账都不像苹果）不再按 iPhone 起 CarPlay，就地纠正并从名单摘掉；安卓 MAC 一到场就自动开门+起 CarLife 并抢回链路，不用点按钮；每 10 秒打 beat 报第一步手机到场 udp包/hu连接 计数"
 }
