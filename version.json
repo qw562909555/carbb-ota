@@ -1,18 +1,15 @@
 {
-  "versionCode": 1263,
-  "versionName": "0.4.21-crv.515-carplaywin",
-  "url": "https://aka.doubaocdn.com/s/ADdaaYuDjw",
-  "sha256": "fefc8d493bb58361c3309fa606560599ed7fce8444bab531d06ff23490441243",
-  "size": 7165819,
-  "note": "vc1263 苹果侧接常驻窗口：CarPlay 画面层也搬进独立窗口（与 CarLife 各占一个），按 HOME 回桌面不收 Surface，回画面一帧秒显；退场不再用 alpha=0，改成窗口移出屏幕。",
+  "versionCode": 1264,
+  "versionName": "0.4.21-crv.516-carbb",
+  "url": "https://aka.doubaocdn.com/s/4yrCRrwr4Z",
+  "sha256": "2ab4ac307d0cde4f3c37935e09f45d90bb9c1dc1312841638d10fe11c94f06ad",
+  "size": 7185456,
+  "note": "vc1264 改名 Carbb、换新图标（镀铬圆环 C）、蓝牙可发现改静默不弹窗、OTA 更新弹窗按 800x480 车机尺寸重排。",
   "notes": [
-    "StageWindowHost 拆成 carLife / carPlay 两实例，两路画面各占一个常驻窗口",
-    "CarPlay 画面层从首页内容视图 index 0 搬到 carPlay 常驻窗口",
-    "进入画面：窗口先压屏幕外，真有帧 reveal 再挪回，避免黑块过渡",
-    "退出画面：窗口移出屏幕（不再 alpha=0），Surface 与末帧都保留",
-    "回画面秒显：Surface 有效直接 armScreen+reveal，不再重发关键帧请求",
-    "onPause 同时让开 CarPlay 窗口，按 HOME 必回原厂桌面",
-    "拿不到悬浮窗的 ROM 自动退回原内嵌方式，行为与 vc1262 一致",
-    "Android 4.2.2 用 TYPE_SYSTEM_ALERT，8.0+ 用 TYPE_APPLICATION_OVERLAY"
+    "应用名与界面文案统一改为 Carbb",
+    "新图标：黑釉底 + 正圆镀铬环 + 银色立体 C，48/72/96/192 四档密度",
+    "蓝牙可发现改走静默反射，不再弹「300 秒内可检测到」系统确认框（仅手动点连接安卓且反射失败才兜底弹一次）",
+    "OTA 更新弹窗按屏幕短边自动缩放：车机 800x480 下内边距、图标、按钮、字号整体收一档，不再顶满整屏",
+    "大屏上弹窗仍是原来的比例，不受影响"
   ]
 }
