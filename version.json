@@ -1,10 +1,10 @@
 {
-  "versionCode": 1295,
-  "versionName": "0.4.21-crv.547-audiovariant",
-  "url": "https://aka.doubaocdn.com/s/qfy6qCMFVR",
-  "sha256": "e5c564d469ab88453f41bba6f1116a832f1a578e5b98e1766585e4f4f7ff52a5",
-  "size": 7203310,
-  "note": "连上自动轮试音频订阅声明，哪种能要来第二帧就在日志里锁定",
+  "versionCode": 1297,
+  "versionName": "0.4.21-crv.549-truehu2",
+  "url": "https://aka.doubaocdn.com/s/H66R9ufMJR",
+  "sha256": "5cc43a5576dad79c378a04ba8b339288eb4e51015ccb908383bee92017ad9a08",
+  "size": 7202387,
+  "note": "照抄真车机特性表：去掉 AUDIO_TRANSMISSION_MODE/MEDIA_SAMPLE_RATE，不再发订阅列表",
   "notes": [
     "MEDIA_INIT 后自动依次发 5 种订阅，每次观察 4 秒",
     "不需要人操作，连一次就能试完"
