@@ -1,8 +1,8 @@
 {
-  "versionCode": 1309,
-  "versionName": "0.4.21-crv.561-netvis",
-  "url": "https://aka.doubaocdn.com/s/NPLnjLtsvq",
-  "sha256": "c0f24378574ac795f9748a90ed7a6ee1ff298e2d283dbf8b66c44074f6d7fc5f",
-  "size": 7208232,
-  "notes": "网络实况进日志与状态行：self/gw/arp/scanned/hit；内网IP不再脱敏"
+  "versionCode": 1310,
+  "versionName": "0.4.21-crv.562-wait",
+  "url": "https://aka.doubaocdn.com/s/Q2hYMLVuFk",
+  "sha256": "0876b71e5313e4a0da12d42497d191033f53ff6fccdb98be1a74ecb8ec52dabc",
+  "size": 7206468,
+  "notes": "删掉全部主动寻找（扫网段/last_host直连/邻居表试7240），回到被动等待：UDP7999/8999 + HU7200~9300 常开，谁送来地址就接谁"
 }
