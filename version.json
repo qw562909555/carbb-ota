@@ -1,14 +1,14 @@
 {
-  "versionCode": 1275,
-  "versionName": "0.4.21-crv.527-slim",
-  "url": "https://aka.doubaocdn.com/s/q88QkOVFPm",
-  "sha256": "0726cfdccb3e4471a93c48176cac45578088d0d2b72a11c6b6924cae41cb5e8a",
-  "size": 7197450,
-  "note": "vc1275 冷启动第二刀：CarPlay 认证资料加载移出主线程，按键服务和导航输出探测推到首帧后 3 秒。",
+  "versionCode": 1276,
+  "versionName": "0.4.21-crv.528-coexist",
+  "url": "https://aka.doubaocdn.com/s/Nndvu8NCHE",
+  "sha256": "b729f5f4ca4642fa6fd481b0fdb2f471c737866f52fe1649b3b9d5a12e879661",
+  "size": 7197594,
+  "note": "vc1276 修 CarPlay 顿一下：CarPlay 出画面时 CarLife 的蓝牙 SPP 通道完全让路，不再每 2.5 秒抢一次射频。",
   "notes": [
-    "MFi 认证资料（ensure）改后台线程加载，只影响 CarPlay，不再挡住首页第一帧",
-    "真要点连接苹果时会等它落定，最多 3 秒，正常早就完成了",
-    "无障碍按键服务恢复、导航输出探测合并到首帧后 3 秒一次做完",
-    "首页底图只有 46KB/800x480，解码不是瓶颈，没动"
+    "根因：Wi-Fi 与蓝牙共天线，SPP 每 2.5 秒发起一次 SDP/RFCOMM，射频被切走几百毫秒，视频整段静默",
+    "日志铁证：readMaxMs=maxGap=485ms 而 seqForwardGaps=0，说明没丢包，是被打断",
+    "改法：CarPlay 持有链路或会话在跑时，SPP 循环只 sleep 不发起连接",
+    "SPP 重试间隔 2.5 秒放宽到 6 秒，平常也少抢射频"
   ]
 }
