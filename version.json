@@ -1,15 +1,14 @@
 {
-  "versionCode": 1273,
-  "versionName": "0.4.21-crv.525-standby",
-  "url": "https://aka.doubaocdn.com/s/9q75zap0n0",
-  "sha256": "e1a944df50e857eb926e4e985a353504fd957ab8e3e2cdfd0b3e51be42bc8fbf",
-  "size": 7195494,
-  "note": "vc1273 开机后台待命：不弹界面，按 MAC 台账判断连上来的是谁，苹果起 CarPlay、百度起 CarLife。",
+  "versionCode": 1274,
+  "versionName": "0.4.21-crv.526-faststart",
+  "url": "https://aka.doubaocdn.com/s/2PVOsZK2pP",
+  "sha256": "90e7f22d3bd9a27dbdc773048d9a10d72d52ce6804a4c28738e2b50cb62ddcc2",
+  "size": 7196772,
+  "note": "vc1274 冷启动：Application 里与首帧无关的四件事全部推到 3~6 秒后，并加了从进程开始到首页首帧的耗时埋点。",
   "notes": [
-    "新增开机常驻服务 BootDaemonService：不自启界面，只在后台守着蓝牙",
-    "手机连上蓝牙 -> 查 MAC 台账：记成 CarPlay 的起苹果，记成 CarLife 的起百度，陌生设备一律不动",
-    "界面被叫醒时按服务带来的 MAC 补一次判机（ACL 广播那时已经过去了）",
-    "iPhone 到场时收起 CarLife 门铃，安卓到场时先停 CarPlay 预热再开门",
-    "判机只看 MAC，蓝牙名字不再参与"
+    "包替换监听、悬浮层恢复、CPU 调频还原、待命服务启动全部移出冷启动主线程",
+    "方控接收器开关并入原有的 6 秒批次（触摸音/按键服务同一批）",
+    "新增埋点：boot.log 每条带 +Nms，界面首帧写 ui first draw +Nms since process start",
+    "dex 未动：classes.dex 8.65MB 是 64K 方法上限顶住的结果，再拆没有空间"
   ]
 }
