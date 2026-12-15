@@ -1,12 +1,13 @@
 {
-  "versionCode": 1286,
-  "versionName": "0.4.21-crv.538-fpspush",
-  "url": "https://aka.doubaocdn.com/s/Ni732XJlRa",
-  "sha256": "8c09d103c4f02910453790215c5ebe70c197c383604ec3850c79bda5c10433b6",
-  "size": 7200382,
-  "note": "进画面后主动顶手机编码帧率（0x0001800C）",
+  "versionCode": 1288,
+  "versionName": "0.4.21-crv.540-bigbuf",
+  "url": "https://aka.doubaocdn.com/s/DnoydcDlZl",
+  "sha256": "482ac1a019d1cc2ff232f801b82fd4129af376212a84f6d36d496d13e5c236e6",
+  "size": 7200638,
+  "note": "解码器 input buffer 给到 1MB，修「码率较高进不去画面」；请求分辨率改 848x480(16:9)",
   "notes": [
-    "手机稳定 105ms 一帧≈9.5fps，只有画面剧变才到 44~52fps",
-    "进画面 6s 与 30s 各发一次帧率变更，日志记手机回值"
+    "高码率 I 帧超过 OMX 默认 input buffer 时被丢帧→永远等 IDR→黑屏",
+    "848x480 与 1920x1080 同为 16:9，不拉宽不裁边",
+    "新增 decoder input buffer 容量日志"
   ]
 }
