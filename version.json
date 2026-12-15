@@ -1,12 +1,12 @@
 {
-  "versionCode": 1289,
-  "versionName": "0.4.21-crv.541-bigbuf800",
-  "url": "https://aka.doubaocdn.com/s/01lkPtLA3L",
-  "sha256": "f8bb5456d779e0b72ed9fdbfc7488b64fa65660d6dce644220d0b650e252fbfa",
-  "size": 7200574,
-  "note": "848 撤回，分辨率回到 800x480（车机 5:3）；只保留解码器 1MB input buffer",
+  "versionCode": 1290,
+  "versionName": "0.4.21-crv.542-check",
+  "url": "https://aka.doubaocdn.com/s/YLQ0FTVJvA",
+  "sha256": "8c184803674e93050fad35779f184f9792433a5db0c0566479424cfb9ab7fd70",
+  "size": 7200937,
+  "note": "自查补齐：首帧埋点兜底、超大帧主动重建解码器",
   "notes": [
-    "848x480 实际进不去画面，已回退",
-    "解码器 MAX_INPUT_SIZE=1MB，修高码率 I 帧塞不进去的黑屏"
+    "ui first draw 三条路兜底，启动耗时有数了",
+    "帧塞不进解码器时主动 reset+要关键帧，不再干等"
   ]
 }
