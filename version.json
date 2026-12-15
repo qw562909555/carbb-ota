@@ -1,13 +1,12 @@
 {
-  "versionCode": 1288,
-  "versionName": "0.4.21-crv.540-bigbuf",
-  "url": "https://aka.doubaocdn.com/s/DnoydcDlZl",
-  "sha256": "482ac1a019d1cc2ff232f801b82fd4129af376212a84f6d36d496d13e5c236e6",
-  "size": 7200638,
-  "note": "解码器 input buffer 给到 1MB，修「码率较高进不去画面」；请求分辨率改 848x480(16:9)",
+  "versionCode": 1289,
+  "versionName": "0.4.21-crv.541-bigbuf800",
+  "url": "https://aka.doubaocdn.com/s/01lkPtLA3L",
+  "sha256": "f8bb5456d779e0b72ed9fdbfc7488b64fa65660d6dce644220d0b650e252fbfa",
+  "size": 7200574,
+  "note": "848 撤回，分辨率回到 800x480（车机 5:3）；只保留解码器 1MB input buffer",
   "notes": [
-    "高码率 I 帧超过 OMX 默认 input buffer 时被丢帧→永远等 IDR→黑屏",
-    "848x480 与 1920x1080 同为 16:9，不拉宽不裁边",
-    "新增 decoder input buffer 容量日志"
+    "848x480 实际进不去画面，已回退",
+    "解码器 MAX_INPUT_SIZE=1MB，修高码率 I 帧塞不进去的黑屏"
   ]
 }
