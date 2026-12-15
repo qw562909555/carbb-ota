@@ -1,12 +1,13 @@
 {
-  "versionCode": 1283,
-  "versionName": "0.4.21-crv.535-btaudio",
-  "url": "https://aka.doubaocdn.com/s/CdxM3ws5Qo",
-  "sha256": "56686a194102b4ff4964b0581b692333bd0c16ae52c04f07dc9148ccc3687ad6",
-  "size": 7201342,
-  "note": "CarLife 会话建立后实测蓝牙 A2DP 是否在播（判断声音走 Wi-Fi 还是蓝牙）",
+  "versionCode": 1285,
+  "versionName": "0.4.21-crv.537-noaudio-nudge",
+  "url": "https://aka.doubaocdn.com/s/IsVeXVPnpv",
+  "sha256": "d9dde5305cbc8bc142bae2867ba9ddc51e820f6a0b8e9b998d16531509ab34b4",
+  "size": 7200258,
+  "note": "删掉音频 nudge：它发在手机刚要起推的那一毫秒，等于自己重置订阅",
   "notes": [
-    "新增 bt a2dp 读数：连着哪台设备、playing 真假",
-    "修音频看门狗静默时长的日志（之前打出 179 万秒）"
+    "AUDIO_TRANSMISSION_MODE 保持 2 不动",
+    "nudge #1 在会话刚开始 lastWriteMs=0 时误判静默 179 万秒并发订阅",
+    "静默只记日志不再往 CMD 补发任何东西"
   ]
 }
