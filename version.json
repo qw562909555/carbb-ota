@@ -1,8 +1,8 @@
 {
-  "versionCode": 1307,
-  "versionName": "0.4.21-crv.559-autofind",
-  "url": "https://aka.doubaocdn.com/s/YlBVmopIgY",
-  "sha256": "687346895b0d2e7a4b27bc1af41f80d04078029227a058b62e2034e25090919c",
-  "size": 7209655,
-  "notes": "CarLife 主动找人：扫 /24 探 7240，不认识也自动识别；台账地址失效会明说；BLE 广播在 API21+ 走系统 API 不再要 root"
+  "versionCode": 1308,
+  "versionName": "0.4.21-crv.560-lanscan",
+  "url": "https://aka.doubaocdn.com/s/jVpCxUuLqi",
+  "sha256": "9dbb587e11d37a95d628f6b794e4c4882d67c4c600297f10997473159d86a12e",
+  "size": 7207778,
+  "notes": "修 auto-find 线程静默死亡；不再抢占 UDP 7999；台账地址失效明说原因"
 }
