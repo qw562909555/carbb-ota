@@ -1,14 +1,14 @@
 {
-  "versionCode": 1270,
-  "versionName": "0.4.21-crv.522-visible",
-  "url": "https://aka.doubaocdn.com/s/LoX9SEaBXl",
-  "sha256": "f10cca8be8708c3453d65e860c4dfc064724a1d215c89b43be3645ebc4889c86",
-  "size": 7190573,
-  "note": "vc1270 车机启动即进入可被发现，并每 100 秒自动续期（系统 300 秒会过期，以前过期后就再也搜不到）。",
+  "versionCode": 1271,
+  "versionName": "0.4.21-crv.523-macguard",
+  "url": "https://aka.doubaocdn.com/s/Nx69fImCda",
+  "sha256": "88ce5da760e5eb5bf9a179f1c2e9f94d316eeccf4099fb56275e16eaa2a872bf",
+  "size": 7191268,
+  "note": "vc1271 与 CarPlay 串连：按 MAC 台账判机（不看蓝牙名字），CarPlay 占着链路时端口拨入一律不抢。",
   "notes": [
-    "进 Carbb 1.5 秒后自动摆开 UDP 7999/8999 与 HU 7200~9300 端口",
-    "同时静默切成蓝牙可被发现，不需要 root，不弹系统框",
-    "每 100 秒检查一次：过期就续，已经有设备连着就跳过",
-    "日志会写 bt discoverable quiet=… scanMode=23 与 discoverable renewed=…"
+    "SPP 桥跳过已配对设备时改为先查 MAC 台账（SavedLinks / CarPlay 目标手机），iPhone 改名也认得出",
+    "蓝牙名字只用来省时间，不再承担判机责任；日志会写按 MAC 跳过还是按名字跳过",
+    "UDP 7999 与 HU 端口拨入前检查 LinkArbiter：CarPlay 正占链路时记一行 ignored，等它断",
+    "用户手动点「连接安卓」不走这道拦截"
   ]
 }
