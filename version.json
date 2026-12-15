@@ -1,12 +1,13 @@
 {
-  "versionCode": 1297,
-  "versionName": "0.4.21-crv.549-truehu2",
-  "url": "https://aka.doubaocdn.com/s/H66R9ufMJR",
-  "sha256": "5cc43a5576dad79c378a04ba8b339288eb4e51015ccb908383bee92017ad9a08",
-  "size": 7202387,
-  "note": "照抄真车机特性表：去掉 AUDIO_TRANSMISSION_MODE/MEDIA_SAMPLE_RATE，不再发订阅列表",
+  "versionCode": 1298,
+  "versionName": "0.4.21-crv.550-passiveaudio",
+  "url": "https://aka.doubaocdn.com/s/ZUPBADjNlO",
+  "sha256": "49140bcef703c0323a65f24e1883b3819adcd5e995f7ef82a59901fce935ba59",
+  "size": 7202662,
+  "note": "CarLife 音频不再自己搅订阅：删掉音频变体探针（死代码，且会在 MEDIA_INIT 当场重发订阅）、9240 上只要来过字节就不再补发特性表/订阅、AudioSink 去掉重复 peak 扫描。特性表照真车机 9 项。",
   "notes": [
-    "MEDIA_INIT 后自动依次发 5 种订阅，每次观察 4 秒",
-    "不需要人操作，连一次就能试完"
+    "悬浮窗 DeskWidget 已整体剔除，只留桌面 AppWidget",
+    "特性表 9 项（无 AUDIO_TRANSMISSION_MODE），音频通道只许被动收",
+    "连接中不再出现黑屏/白屏过渡帧"
   ]
 }
