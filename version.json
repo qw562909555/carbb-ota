@@ -1,12 +1,12 @@
 {
-  "versionCode": 1290,
-  "versionName": "0.4.21-crv.542-check",
-  "url": "https://aka.doubaocdn.com/s/YLQ0FTVJvA",
-  "sha256": "8c184803674e93050fad35779f184f9792433a5db0c0566479424cfb9ab7fd70",
-  "size": 7200937,
-  "note": "自查补齐：首帧埋点兜底、超大帧主动重建解码器",
+  "versionCode": 1291,
+  "versionName": "0.4.21-crv.543-hold",
+  "url": "https://aka.doubaocdn.com/s/bUvAP3SeIj",
+  "sha256": "1020cda2f436c60132e62f53a3f959b405d098344f49ccd6d5ede4e22d3bb5f0",
+  "size": 7201272,
+  "note": "v2 会话不再混发明文 1.x 指令，编码器就绪等待放宽到 8 秒",
   "notes": [
-    "ui first draw 三条路兜底，启动耗时有数了",
-    "帧塞不进解码器时主动 reset+要关键帧，不再干等"
+    "修\"出画面 46 秒后手机 ECONNRESET\"",
+    "编码器 ready 等 8 秒，减少降级握手"
   ]
 }
