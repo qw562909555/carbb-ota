@@ -1,10 +1,10 @@
 {
-  "versionCode": 1301,
-  "versionName": "0.4.21-crv.553-plain1x",
-  "url": "https://aka.doubaocdn.com/s/ZumOTbcNb7",
-  "sha256": "321777315f0d4099e10bb10ef9d8dc275d8d2d0d757b3617177965417e3c1579",
-  "size": 7203732,
-  "note": "首次尝试按 headswap 作者的 1.x 明文会话，失败自动回 2.0 加密",
+  "versionCode": 1302,
+  "versionName": "0.4.21-crv.554-audio-revert",
+  "url": "https://aka.doubaocdn.com/s/JcMVmsC3U0",
+  "sha256": "98cf31070ade74ad656d16b680a5fff0e70933aa45ea377a109f40acfd5433dc",
+  "size": 7203679,
+  "note": "554 音频回退：CarLife 音频代码逐行回到 1295（特性表 7 项 AUDIO_TRANSMISSION_MODE=2、订阅照发、MD_FEATURE_CONFIG 单 mode、真实 sdk、v2 会话、retry 恢复重发），撤销今天所有音频试验；视频/断线/OTA 保留",
   "notes": [
     "日志会打「手机要 mode=? -> 应答 mode=?」，一眼看到协商结果",
     "仍保留 MEDIA_INFO(0x00010035) 歌名/播放态诊断"
