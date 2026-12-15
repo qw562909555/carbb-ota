@@ -1,10 +1,10 @@
 {
-  "versionCode": 1302,
-  "versionName": "0.4.21-crv.554-audio-revert",
-  "url": "https://aka.doubaocdn.com/s/JcMVmsC3U0",
-  "sha256": "98cf31070ade74ad656d16b680a5fff0e70933aa45ea377a109f40acfd5433dc",
-  "size": 7203679,
-  "note": "554 音频回退：CarLife 音频代码逐行回到 1295（特性表 7 项 AUDIO_TRANSMISSION_MODE=2、订阅照发、MD_FEATURE_CONFIG 单 mode、真实 sdk、v2 会话、retry 恢复重发），撤销今天所有音频试验；视频/断线/OTA 保留",
+  "versionCode": 1303,
+  "versionName": "0.4.21-crv.555-smooth",
+  "url": "https://aka.doubaocdn.com/s/JUth46C4UL",
+  "sha256": "cbde9f5e5cac1a4487c1203208e89462193da5512a1a4014d14f11644d4f5e47",
+  "size": 7203717,
+  "note": "555 流畅度：GL 绘制缓冲固定为视频原尺寸(800x480)交给合成层放大、纹理改 NEAREST、去 alpha 缓冲；解码入队后小等 6ms 立刻取画面（减半帧延迟）；帧率变更改成 3/10/25/45 秒四次顶回。音频未动",
   "notes": [
     "日志会打「手机要 mode=? -> 应答 mode=?」，一眼看到协商结果",
     "仍保留 MEDIA_INFO(0x00010035) 歌名/播放态诊断"
