@@ -1,14 +1,14 @@
 {
-  "versionCode": 1268,
-  "versionName": "0.4.21-crv.520-fastdiscover",
-  "url": "https://aka.doubaocdn.com/s/b0h3GImLi6",
-  "sha256": "519ca81fd9d2301badcd3082ade9f0005567250bd869a081e66b58ef72fc94dc",
-  "size": 7189699,
-  "note": "vc1268 蓝牙发现层提到连接流程最前面，SPP 主动连手机的窗口从 15 秒拉到 3 分钟；su 被拒时会直接写明需要授权。",
+  "versionCode": 1269,
+  "versionName": "0.4.21-crv.521-doorbell",
+  "url": "https://aka.doubaocdn.com/s/P88mwZjaJ3",
+  "sha256": "1c14c863e07060a7de350e8a5f326b919ef30e4357cd04dcacbf46268c3f282d",
+  "size": 7190774,
+  "note": "vc1269 端口常开：App 一起来就把 UDP 7999/8999 与 HU 端口挂上，手机连上车机蓝牙后自己来拨就能连，不用先点「连接安卓」。",
   "notes": [
-    "点「连接安卓」先开蓝牙可发现 + BLE 广播，再去做网络探测，少等几百毫秒到几秒",
-    "车机主动连手机 SPP 从 6 轮（约 15 秒）改为 180 秒窗口，用户手慢也能连上",
-    "su 被车机拒绝时日志直接写「车机没给 Carbb 超级用户权限」，不再静默失败",
-    "BLE 广播要 root：日志若出现 su: not allowed，需要在车机授权管理里允许 Carbb"
+    "门铃常挂：进 Carbb 1.5 秒后自动摆开 UDP 7999/8999 与 HU 7200~9300，和 running、按没按按钮都无关",
+    "手机连上车机蓝牙后自己来拨端口，车机收到源地址就直接连 7240 出画",
+    "启动 4 秒后仍会试一次 BLE 广播（需要 root 才发得出去，失败只写日志不挡流程）",
+    "上一版的发现层提前、SPP 3 分钟窗口一并保留"
   ]
 }
