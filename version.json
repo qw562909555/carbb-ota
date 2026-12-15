@@ -1,14 +1,15 @@
 {
-  "versionCode": 1265,
-  "versionName": "0.4.21-crv.517-carbblogo",
-  "url": "https://aka.doubaocdn.com/s/b7tCPwYd9z",
-  "sha256": "6b2181f26519f30f35aacfc5c0125717e2cc35c85dbffe5ba2623a8dc805ec07",
-  "size": 7183326,
-  "note": "vc1265 新图标（黑釉底板 + 银色 C 弧 + 播放三角，去掉独立金属圆环），关于页底部加二次修改声明。",
+  "versionCode": 1266,
+  "versionName": "0.4.21-crv.518-spp",
+  "url": "https://aka.doubaocdn.com/s/9i6GRoOnAn",
+  "sha256": "b15e6b2afa609113d7e5bb948339ce6cdce1803753d13b90301c703cffd00407",
+  "size": 7188569,
+  "note": "vc1266 真正启动蓝牙 SPP 控制通道（车机主动连手机、由手机报 Wi-Fi IP），并修 EGL 配置选不出导致 GL 渲染整条躺平的问题。",
   "notes": [
-    "新图标：去掉外圈独立镀铬环，C 改成粗细均匀的弧线、开口朝右上，环心嵌播放三角",
-    "仅存 48/72/96/192 四档，整个图标占 18KB，不再吃内存",
-    "图标做了对比度与锐化补偿，72px 下弧线和三角仍然清楚",
-    "关于页最底加一行 12sp 小字：基于 DiPlay Legacy Android（GPL-3.0）二次修改，针对 Android 4.2.2 适配 CarLife 与无线 CarPlay"
+    "CarLife 连接流程里第一次真正调用 startSppBridge()，此前这段代码只被 close 从未被启动",
+    "车机连上手机的 a45bc7e5 SPP 服务后拿到手机 Wi-Fi IP，跳过扫网直接连 7240",
+    "拿到 IP 时检查是否同网段，不同网段会明确写日志，不再让现场误以为是车机连不上",
+    "EGL 选配置增加第三档：只要 ES2、不要颜色位数，修 eglChooseConfig 0x3000 返回零个配置的问题",
+    "pbuffer 钉不住不再直接判失败，有窗口时再 makeCurrent；纹理后台更新能力降级但 GL 不再整条失效"
   ]
 }
