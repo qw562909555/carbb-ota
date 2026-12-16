@@ -1,7 +1,7 @@
 {
   "versionCode": 1326,
   "versionName": "0.4.21-crv.578-hidecp",
-  "url": "https://aka.doubaocdn.com/s/wmBnEACmbw",
+  "url": "https://aka.doubaocdn.com/s/T8Kzzjz5B5",
   "sha256": "2ca43141642f4f9c807208a2b5f2ad23e56e1fb5dc05dc8e63c7ece346c601b9",
   "size": 7204832,
   "notes": "修连接过程中演苹果：CarPlayStage.exitScreen 内嵌分支用 alpha=0 对 SurfaceView 无效，苹果最后一帧一直铺在首页上层。stop() 现在把整层 GONE 掉让出屏幕；重连 iPhone 时 armScreen 拉回 VISIBLE。"
