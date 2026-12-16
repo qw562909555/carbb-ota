@@ -1,8 +1,8 @@
 {
-  "versionCode": 1323,
-  "versionName": "0.4.21-crv.575-noautoprompt",
-  "url": "https://aka.doubaocdn.com/s/UvHxI1hR3q",
-  "sha256": "4b4e1bf2034ca56b9d354457915a859ea4f6a31c05b79f4d661b606dbd3aa8a4",
-  "size": 7204515,
-  "notes": "撤回自动弹悬浮窗授权：侧载应用在 TCL 上开关是灰的，弹了顶走 Activity 反而进不去画面。缺权限静默回内嵌；回来时 onHostResume 重绑窗口面并催一次 IDR（1 秒内出帧）。基线 vc1302，音频/连接未动。"
+  "versionCode": 1324,
+  "versionName": "0.4.21-crv.576-noblind",
+  "url": "https://aka.doubaocdn.com/s/perHvjo7Ri",
+  "sha256": "772b3079efeabdf2a046e7437207b6d7491a1dbb8c47ebb5fd4774f994c0e40a",
+  "size": 7204071,
+  "notes": "撤掉 onResume 里盲拉画面层的恢复逻辑（会把没出帧的黑面盖到首页，表现整屏全黑），也撤掉自动弹悬浮窗授权。画面层可见性完全由它自己按帧判断。"
 }
