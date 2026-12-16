@@ -1,8 +1,8 @@
 {
-  "versionCode": 1322,
-  "versionName": "0.4.21-crv.574-resumefix",
-  "url": "https://aka.doubaocdn.com/s/GkQ2VzkcNZ",
-  "sha256": "c7535d8031d5facc7bfbcc8e6f8b0278ed3495c76e76294b36583e6fabd23b30",
-  "size": 7204876,
-  "notes": "挂后台回来不黑：缺悬浮窗权限时自动弹系统授权页（30秒节流，三个系统落点依次试）；有权限后画面层进常驻窗口，Activity 退后台不收 Surface，回来是实时帧；没权限时 onHostResume 重绑窗口面并催一次 IDR，把等自然 GOP 的几秒压到 1 秒内。判据日志 stage host overlay=true/false。基线仍是 vc1302，音频/连接未动。"
+  "versionCode": 1323,
+  "versionName": "0.4.21-crv.575-noautoprompt",
+  "url": "https://aka.doubaocdn.com/s/UvHxI1hR3q",
+  "sha256": "4b4e1bf2034ca56b9d354457915a859ea4f6a31c05b79f4d661b606dbd3aa8a4",
+  "size": 7204515,
+  "notes": "撤回自动弹悬浮窗授权：侧载应用在 TCL 上开关是灰的，弹了顶走 Activity 反而进不去画面。缺权限静默回内嵌；回来时 onHostResume 重绑窗口面并催一次 IDR（1 秒内出帧）。基线 vc1302，音频/连接未动。"
 }
