@@ -1,8 +1,8 @@
 {
-  "versionCode": 1326,
-  "versionName": "0.4.21-crv.578-hidecp",
-  "url": "https://aka.doubaocdn.com/s/T8Kzzjz5B5",
-  "sha256": "2ca43141642f4f9c807208a2b5f2ad23e56e1fb5dc05dc8e63c7ece346c601b9",
-  "size": 7204832,
-  "notes": "修连接过程中演苹果：CarPlayStage.exitScreen 内嵌分支用 alpha=0 对 SurfaceView 无效，苹果最后一帧一直铺在首页上层。stop() 现在把整层 GONE 掉让出屏幕；重连 iPhone 时 armScreen 拉回 VISIBLE。"
+  "versionCode": 1327,
+  "versionName": "0.4.21-crv.579-carlifefirst",
+  "url": "https://aka.doubaocdn.com/s/lnfdcn0t5c",
+  "sha256": "6e62b5c771891fddee443ae9b2f2a162714979e6a83821d91512d9509a3aa45d",
+  "size": 7205266,
+  "notes": "黑屏根因：解码线程 releaseOutputBuffer 往已被系统废掉的窗口面渲帧，抛 CodecException 把线程打死（FATAL EXCEPTION rendering to non-initialized(obsolete) surface）。现在接住 -> 重绑窗口面 + 催 IDR。另修判机：台账把 iQOO 误记为 CarPlay 导致 SPP 跳过它；并禁止 CarPlay 预热在安卓占线时启动。"
 }
