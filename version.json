@@ -1,8 +1,8 @@
 {
-  "versionCode": 1329,
-  "versionName": "0.4.21-crv.581-glv2",
-  "url": "https://aka.doubaocdn.com/s/8rLa3Fq427",
-  "sha256": "745780c0347a13c2e8779a91f010a18dbaa17de54091b3252677f62d625e24dc",
-  "size": 7205352,
-  "notes": "自查修掉五处：所有安卓到场路径统一上闸（knownPhone/首次认领之前漏了）；CarLife 断开时解闸；解码渲染失败时把 output buffer 还回去（否则反复几次再也吐不出帧）；CarPlay 隐藏改成按执行时状态判断（避免刚拉起又被藏）；CarPlay 的让位接收器在 onDestroy 注销。"
+  "versionCode": 1302,
+  "versionName": "0.4.21-crv.554-audiorevert",
+  "url": "https://aka.doubaocdn.com/s/8cUvcb7VZt",
+  "sha256": "98cf31070ade74ad656d16b680a5fff0e70933aa45ea377a109f40acfd5433dc",
+  "size": 7203679,
+  "notes": "回退到实测可用基线 vc1302（0.4.21-crv.554-audiorevert）：固定 AUDIO_TRANSMISSION_MODE=2、特性表 7 项、订阅列表照旧、不重发 feature config。1320 之后的性能/直绑/闸门改动全部撤回。"
 }
