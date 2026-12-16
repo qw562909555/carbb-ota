@@ -1,8 +1,8 @@
 {
-  "versionCode": 1327,
-  "versionName": "0.4.21-crv.579-carlifefirst",
-  "url": "https://aka.doubaocdn.com/s/lnfdcn0t5c",
-  "sha256": "6e62b5c771891fddee443ae9b2f2a162714979e6a83821d91512d9509a3aa45d",
-  "size": 7205266,
-  "notes": "黑屏根因：解码线程 releaseOutputBuffer 往已被系统废掉的窗口面渲帧，抛 CodecException 把线程打死（FATAL EXCEPTION rendering to non-initialized(obsolete) surface）。现在接住 -> 重绑窗口面 + 催 IDR。另修判机：台账把 iQOO 误记为 CarPlay 导致 SPP 跳过它；并禁止 CarPlay 预热在安卓占线时启动。"
+  "versionCode": 1328,
+  "versionName": "0.4.21-crv.580-glback",
+  "url": "https://aka.doubaocdn.com/s/mxrKJtHM8V",
+  "sha256": "0bb589116527fe93fa9eac8ad43e887a132cf4bf803d747cf2f407ff44536efc",
+  "size": 7205258,
+  "notes": "渲染退回 GL 中转（直绑在 4.2/TV 上会 obsolete surface 崩解码线程，且历史已证明直绑定不住），只保留不碰渲染架构的性能项：窗口缓冲钉到视频原尺寸由合成层放大、纹理 GL_NEAREST、解码首帧最多等 6ms、解码线程最高优先级、800x480@30fps。"
 }
