@@ -1,8 +1,8 @@
 {
-  "versionCode": 1331,
-  "versionName": "0.4.21-crv.584-windaudio",
-  "url": "https://aka.doubaocdn.com/s/62O68mzKNb",
-  "sha256": "dfee1148adb2021c396eebec4c431c3e29f2a072e47e22635bb9a051b3a9c1ac",
-  "size": 7204606,
-  "notes": "基线回到 572-maxperf（窗口直出渲染），音频修两处：①固定 AUDIO_TRANSMISSION_MODE=2；②被 CarPlay 抢走音频焦点后每 4 秒自动抢回（最多 8 次），不再永久静音。另加渲染失败时归还 output buffer 防解码线程被打死。"
+  "versionCode": 1332,
+  "versionName": "0.4.21-crv.585-base1302",
+  "url": "https://aka.doubaocdn.com/s/T1qGMTs2NM",
+  "sha256": "9a104325818ded846353f8c252c8d1c208782310a336fc4320f58453d69db65f",
+  "size": 7204467,
+  "notes": "整包回退到 1302 实测可用基线：渲染恢复 GL 中转（不再窗口直出，去掉了 obsolete surface 崩溃与黑帧）；画面层沿用 >=3 帧同帧切换门控；音频只保留两处修复——固定 AUDIO_TRANSMISSION_MODE=2、焦点被抢后每 4 秒抢回（最多 8 次）。"
 }
