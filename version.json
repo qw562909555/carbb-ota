@@ -1,8 +1,8 @@
 {
-  "versionCode": 1334,
-  "versionName": "0.4.21-crv.587-noblack",
-  "url": "https://aka.doubaocdn.com/s/oOmwUtVNUN",
-  "sha256": "cd35d7565703b863e38aad20be90540c62972655a80fff1d2699e63a6d83d35a",
-  "size": 7204377,
-  "notes": "只改画面：退出 CarLife 画面时不再把画面层设成 GONE（4.2 上 GONE 会让系统释放 Surface，回来必须重建，重建到第一帧就是黑一下），改为保持 VISIBLE + alpha=0，Surface 与最后一帧都留着；重新拉门时 alpha=1 与首页隐藏同一帧完成，≥3 帧才拉。会话、解码器、音频全程不动。"
+  "versionCode": 1341,
+  "versionName": "0.4.21-crv.591-shell",
+  "url": "https://aka.doubaocdn.com/s/gVTGpklV5L",
+  "sha256": "add9a821e6b537b34cadb5b44b2fec576c09b49854cb0d39fde72d51d01ecede",
+  "size": 7202571,
+  "notes": "换成我们的壳 + 作者 0.4.17 内核：首页/设置/导航/功能区弹窗/诊断页/云端日志/在线OTA 全部沿用我们那套；CarPlay 换成 0.4.17 实现并补上≥3帧才撤等待面板（撤面板与画面同帧，不再黑一下）；CarLife 音频换 AapAudioPlayer（格式变更自动重建、暂停只清队列），画面解码换 AapVideoDecoder（零拷贝直出，rebind 重新计首帧、stall 自动重建），拉门判据改成按本次会话帧基线算；热点换回按信道写 hw_mode 的版本（5G 需 root 自打 hostapd，这版仍走系统热点路径）；恢复跟随高德车机版日夜广播（车机开大灯发的 AUTONAVI 10048）切换界面主题。"
 }
