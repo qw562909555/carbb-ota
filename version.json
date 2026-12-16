@@ -1,8 +1,8 @@
 {
-  "versionCode": 1332,
-  "versionName": "0.4.21-crv.585-base1302",
-  "url": "https://aka.doubaocdn.com/s/T1qGMTs2NM",
-  "sha256": "9a104325818ded846353f8c252c8d1c208782310a336fc4320f58453d69db65f",
-  "size": 7204467,
-  "notes": "整包回退到 1302 实测可用基线：渲染恢复 GL 中转（不再窗口直出，去掉了 obsolete surface 崩溃与黑帧）；画面层沿用 >=3 帧同帧切换门控；音频只保留两处修复——固定 AUDIO_TRANSMISSION_MODE=2、焦点被抢后每 4 秒抢回（最多 8 次）。"
+  "versionCode": 1333,
+  "versionName": "0.4.21-crv.586-audiomode",
+  "url": "https://aka.doubaocdn.com/s/e73tTX1HHP",
+  "sha256": "ee4596b9a7c113aa70c920144854dc798fbccf721518ba888fff5b942779ad20",
+  "size": 7204354,
+  "notes": "修音频与手机端特性表不一致：HU_FEATURE_CONFIG_RESPONSE 里 AUDIO_TRANSMISSION_MODE 曾出现两个值（基础表 0 + 追加 2），手机按 0 处理，9240 只发 1 帧 16B 初始化 + 一帧 20ms(3528B) PCM 就停。现在整表只有一份 mode，与独立 TCP 音频声明一致。其余沿用 1302 基线（GL 渲染 + >=3 帧同帧切换）。"
 }
