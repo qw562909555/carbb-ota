@@ -1,8 +1,8 @@
 {
-  "versionCode": 1302,
-  "versionName": "0.4.21-crv.554-audiorevert",
-  "url": "https://aka.doubaocdn.com/s/8cUvcb7VZt",
-  "sha256": "98cf31070ade74ad656d16b680a5fff0e70933aa45ea377a109f40acfd5433dc",
-  "size": 7203679,
-  "notes": "回退到实测可用基线 vc1302（0.4.21-crv.554-audiorevert）：固定 AUDIO_TRANSMISSION_MODE=2、特性表 7 项、订阅列表照旧、不重发 feature config。1320 之后的性能/直绑/闸门改动全部撤回。"
+  "versionCode": 1331,
+  "versionName": "0.4.21-crv.584-windaudio",
+  "url": "https://aka.doubaocdn.com/s/62O68mzKNb",
+  "sha256": "dfee1148adb2021c396eebec4c431c3e29f2a072e47e22635bb9a051b3a9c1ac",
+  "size": 7204606,
+  "notes": "基线回到 572-maxperf（窗口直出渲染），音频修两处：①固定 AUDIO_TRANSMISSION_MODE=2；②被 CarPlay 抢走音频焦点后每 4 秒自动抢回（最多 8 次），不再永久静音。另加渲染失败时归还 output buffer 防解码线程被打死。"
 }
