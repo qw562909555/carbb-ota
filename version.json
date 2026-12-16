@@ -1,8 +1,8 @@
 {
-  "versionCode": 1320,
-  "versionName": "0.4.21-crv.572-maxperf",
-  "url": "https://aka.doubaocdn.com/s/dmmEKj6G9E",
-  "sha256": "db242706ee4fe2798ae56ad9c0090c08d7c5a5dce6a25c5d1e2a6a4a35618133",
-  "size": 7203947,
+  "versionCode": 1322,
+  "versionName": "0.4.21-crv.574-resumefix",
+  "url": "https://aka.doubaocdn.com/s/GkQ2VzkcNZ",
+  "sha256": "c7535d8031d5facc7bfbcc8e6f8b0278ed3495c76e76294b36583e6fabd23b30",
+  "size": 7204876,
   "notes": "直绑渲染：解码器输出直接贴窗口面，省掉每帧 updateTexImage + 全屏四边形绘制 + swap（Tegra3 约 10-20ms/帧），由 HWC 当硬件图层直接叠；解码线程提到 MAX_PRIORITY；叠加 800x480 定档 + 30fps 目标"
 }
