@@ -1,13 +1,13 @@
 {
-  "versionCode": 3065,
-  "versionName": "v0.4.45",
-  "url": "https://aka.doubaocdn.com/s/J6SuceJguf",
+  "versionCode": 3066,
+  "versionName": "v0.4.46",
+  "url": "https://aka.doubaocdn.com/s/eqwM9H72Yf",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.45.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.45.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.45.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.46.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.46.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.46.apk"
   ],
-  "sha256": "c42ccbf8f5820f98277a4891c6605ebfacc88b37cfcd9df09f8e4e74cfc09696",
-  "size": 19641141,
-  "notes": "1) 把上一版我加的两段「让你看清提示」的停顿全删了（600ms 预热 + 700ms 停留），probe 超时 1200ms 收到 400ms——这三个加起来白等 2.5 秒。现在收到手机广播立刻探、探到立刻连。2) 画面没出来时不再是一张静止的首页截图：CarLife 那层会画一行真话（正在连 192.168.31.14 / 第2步没过…），每 300ms 刷一次，出画面立刻撤掉。所以现在「等画面的那几秒」能看见东西。"
+  "sha256": "f08cd372fa5c091f2027c8baeb9946f22745e46df37ecc4772dbd2834dd9241d",
+  "size": 19638754,
+  "notes": "1) 后台不再掉线：退出界面时画面层被系统收走，解码器改挂 1x1 离屏表面继续吃帧，手机那头不会再因为没人看而在 20 秒后 reset。2) 秒进秒出：前后台切换只换输出面（setOutputSurface），不再重建解码器干等关键帧。3) 已连接时下面那行写真实手机和状态，不再出现「已连接却写着没发现手机」。"
 }
