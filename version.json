@@ -1,13 +1,13 @@
 {
-  "versionCode": 3050,
-  "versionName": "v0.4.30",
-  "url": "https://aka.doubaocdn.com/s/xGPEhqVXCL",
+  "versionCode": 3051,
+  "versionName": "v0.4.31",
+  "url": "https://aka.doubaocdn.com/s/0DVy84skF1",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.30.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.30.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.30.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.31.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.31.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.31.apk"
   ],
-  "sha256": "e49bffa269287c50a18366102cd3a7249448905bb28dda91086dab57154289a0",
-  "size": 19635154,
-  "notes": "1) 打开 Carbb 不再自动跳进 CarLife 等待页（那页在 800x480 上排版溢出、按钮点不到，表现就是一打开就「待连接」且按什么都没反应）。现在首页直接显示「等待手机连接…」，手机一拨进来由常驻端口直接拉起画面。2) 修「点继续观看没反应」：CarLife 窗口退到后面时按钮原来什么都不做，现在会把它叫回来。3) 修「断开后界面跳回 Connection reset 等待页」：断开后 20 秒内后台不再自动拉起，首页点断开时按实例把后台窗口一起收掉；断开原因也改成中文。4) 车机卡顿：常驻搜索从每 5 秒扫整段 254 个地址、24 线程，降到 20 秒一轮、8 线程；CarLife 页内搜索从 12 秒 6 轮降到 20 秒 3 轮，4G 车机等待时不再发木。"
+  "sha256": "be3d9aaf64d05588147769b226486d517336cf6d9e0a7dadb72536e5cc467162",
+  "size": 19631608,
+  "notes": "1) 彻底删掉「扫整个网段找手机」：车机只把端口开着等手机拨入，手机在广播里自报 IP 才定向连 — 之前的扫描让 4G 车机一直满载、界面发木。2) 修「进画面黑一下 / 返回再进又黑一下」：Surface 还在时直接亮出最后一帧，不再重新盖遮罩；需要盖时用首页快照，撤遮罩改成 120ms 淡出。3) 已连接时进度条走满格（以前阶段清空就退回全空，看着像没连上）。4) WiFi 真连上就变绿（不再因为车机自己开热点就判成没连）；蓝牙连通（真链路）图标变绿。"
 }
