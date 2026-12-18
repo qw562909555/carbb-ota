@@ -1,3 +1,11 @@
+## 2026-12-18 · 0.4.17-carbb.44 (vc 3001) — 设置页分类 + WLAN 面板 + 连接过程归首页
+
+- 设置页重做分类（CarPlay / CarLife 各自真实分项），tab 版式沿用 dp045，色系统一首页
+- 新增 WLAN 页：开关、当前连接、已保存/附近网络、信号分级、密码连接、长按取消保存
+- 连接过程不再弹独立窗口：宿主 `goBehindHome` 补 `FLAG_ACTIVITY_NEW_TASK`（原先只有 REORDER_TO_FRONT，任务不会被提到前台，于是宿主一直留在前面）
+- 首页顶部提示词 / 步骤 / 进度条改由宿主阶段驱动（`HostLaunch.stageText` / `stageStep`）
+- 兜底改用 `HostLaunch.homeOnScreen`：首页在屏就一直显示进度，不在屏才取回等待页
+
 ## 2026-12-13 · 0.4.21-crv.372 (vc 1072) — CarLife 画面换 TextureView
 
 根因（日志实证）：按 Home 进后台时 4.2 把 SurfaceView 的 Surface 销毁（`carlife surface: destroyed`），回来只能重建 → 黑一下、等 GOP → 首页露出
