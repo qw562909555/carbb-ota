@@ -1,13 +1,13 @@
 {
-  "versionCode": 3044,
-  "versionName": "v0.4.24",
-  "url": "https://aka.doubaocdn.com/s/pfdPPYmqUH",
+  "versionCode": 3045,
+  "versionName": "v0.4.25",
+  "url": "https://aka.doubaocdn.com/s/XaHISZ9wc5",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.24.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.24.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.24.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.25.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.25.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.25.apk"
   ],
-  "sha256": "e6f1f79cd8074291aa2157de6942e83c04cd28d164ae7717b4e7610d5ecc2a0f",
-  "size": 19626275,
-  "notes": "1) 回首页后再点连接进不去：返回时首页还挂着「连接中」状态（homeIsHold 残留 + 旧阶段文案），把入口逻辑卡住了。现在返回会明确告知首页「会话已收」，状态一起清掉。2) 连手机顺序照作者实现改：先探网关和 ARP 邻居的 7240（0.2 秒级），再扫整段。3) 手机一广播就反连，后台每 9 秒也会敲一次。"
+  "sha256": "a4c6de0d90f6d608fbe128c4d2959f0a7dcacc260350206d3ce3bf6e94b72807",
+  "size": 19632307,
+  "notes": "1) 首页进出按 CarUp 的模型重做：CarLife 宿主改回独立任务栈 + singleTask（和 CarPlay 一致），返回只结束自己的窗口，不再用 REORDER_TO_FRONT 跨栈抢首页——那一步会把首页实例弄成孤儿，表现就是「回得来，但再点进不去」。2) 首页 onResume 兜底重算：没有任何宿主真的在连时，连接中标记/阶段文案/会话标记一次清干净。3) 首页 CarLife 卡会如实显示「自动发现中」和「发现手机 x.x.x.x，正在连」。4) 自动发现首轮立即执行、之后每 5 秒一轮，并且只在 Carbb 首页在前台时才拉画面，不再抢别的界面的屏。"
 }
