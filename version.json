@@ -1,13 +1,13 @@
 {
-  "versionCode": 3039,
-  "versionName": "v0.4.19",
-  "url": "https://aka.doubaocdn.com/s/QoiFe3GLEb",
+  "versionCode": 3041,
+  "versionName": "v0.4.21",
+  "url": "https://aka.doubaocdn.com/s/HhL2NAclSq",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.19.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.19.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.19.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.21.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.21.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.21.apk"
   ],
-  "sha256": "4f7d74eb455f9c5e0ae43e3ae0701322e90357b06cb296c4a75bd6b1b5a12530",
-  "size": 19627687,
-  "notes": "1) 版本名沿用纯三段 0.4.19：车上还是 .78 的一步就能升上来，已经升到 0.4.18 的也能直接升。2) CarLife 会话结束/断开后端口自动重新挂上（以前监听线程跟着会话一起退，断了就得重进界面）。3) 日志弹窗里的「返回 Carbb」改成和返回键同一条路：收会话回首页，不再落到车机原生通话记录。4) 上一次那份监听器若已关闭，不再拿它挡着新一轮监听。5) 控制条出画面后只露 6 秒，点屏幕或顶部小把手可再叫出。"
+  "sha256": "371ecb811dc5da5a2b07795a6fed44f53d2146f5c54f7200edd7a1ccf2b345ee",
+  "size": 19628448,
+  "notes": "1) 返回键不再转发给手机：CarLife+ 一收到 BACK 就自己退出，车机画面消失后露出的是原生通话记录——这才是「按返回就打开通话记录」的真凶。现在 BACK 由车机自己处理，收会话回 Carbb 首页。2) 等待面板补上真正的分段进度条（深色轨道 + 青色竖条）和「步骤 n/6 · 阶段名」，连接过程一格一格走，不再是干等。3) 手机一广播就把车机连过去：以前收到广播只写一行「在广播，等它拨进来」然后干等，现在先探 7240，通了立刻反连。4) 日志弹窗的「返回 Carbb」和返回键同一条路。"
 }
