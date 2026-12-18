@@ -1,8 +1,8 @@
 {
-  "versionCode": 3009,
-  "versionName": "0.4.17-carbb.51",
-  "url": "https://aka.doubaocdn.com/s/1NYOyrDws0",
-  "sha256": "20b57d2df5f5fa20f616153580ec0375ae1f1d388a8fedf088c29b597fb7d4cf",
-  "size": 19567200,
-  "notes": "设置页按原版源码结构重做：顶栏「返回 / 设置 / 搜索」，左侧竖排 rail 九项（连接、蓝牙、显示、音频、导航、车辆、诊断、CarLife、软件升级，每项彩色圆角图标块，选中浅蓝底+描边），右侧分类内容滚动。修掉之前一直出顶部胶囊栏的原因：一是 expanded 分支错用了顶部 chip 外壳，现在换成真正的两栏壳；二是 4.2 车机上 Configuration.screenWidthDp 不可信，改用 displayMetrics 真实像素换算 dp 判断。尺寸沿用源码原值（rail 240dp、阈值 840dp、行高 52dp、顶栏 52dp），没有自编规格。"
+  "versionCode": 3011,
+  "versionName": "0.4.17-carbb.53",
+  "url": "https://aka.doubaocdn.com/s/ebFrdPP4hK",
+  "sha256": "46b65a601b802468d823cd0daec6e47667525d10dbb3717f826eceff834a9ef7",
+  "size": 19568236,
+  "notes": "设置页按参考机源码实测数值重做，不再目测：rail 宽 148dp（紧凑档）、项高按 9 项均分 (480-92)/9、图标块 24dp/圆角 7dp/白图标 14dp、项内边距 左8/右6、文字 15sp 选中深色未选中灰、选中底 SURFACE 圆角 10dp；两栏之间 10dp+1dp 竖分割线+10dp；外壳左右 14dp、上下 8dp。软件升级页单独做（版本、自动检查、检查更新、可用更新入口、语言/权限/关于），不再显示高级页内容。蓝牙、CarLife 各自独立分区，连接页去掉语言/关于/权限。"
 }
