@@ -1,13 +1,13 @@
 {
-  "versionCode": 3037,
-  "versionName": "0.4.17-carbb.79",
-  "url": "https://aka.doubaocdn.com/s/O0VIa8CJwR",
+  "versionCode": 3038,
+  "versionName": "v0.4.18",
+  "url": "https://aka.doubaocdn.com/s/HYphxIEncf",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.17-carbb.79.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.17-carbb.79.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.17-carbb.79.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.18.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.18.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.18.apk"
   ],
-  "sha256": "c81152a10a6773b3713fbf44296adcb41459b47d03186eee0cb82a3adbaaf4ec",
-  "size": 19627773,
-  "notes": "1) OTA 终于能装上了：以前「APK package or version does not match the release」是校验里还在用作者那套三段数字比较，我们的版本名是 0.4.17-carbb.79 这种带后缀的，永远比不过，所以下载完必被拒。现在改成本地判据：versionCode 必须变大、versionName 必须和清单完全一致、签名证书必须相同。2) CarLife 端口常驻：Carbb 一起来就把 7200/8200/9200/9201/9202/9300+9440 挂着，手机自己拨进来直接出画面，不用先在车机上按「开始连接」。3) CarLife 里按返回＝收会话并回 Carbb 首页，不再掉到车机原生通话记录；首页点「连接手机/一键启动」会把还在跑的 CarLife 窗口叫回来。4) 控制条不再常驻压在车机界面上，出画面后只露 6 秒，点屏幕可再叫出。"
+  "sha256": "355973adbbc54c68dd6052b460900e5e622457c19b7b4ba656947c6f6cbedb43",
+  "size": 19627768,
+  "notes": "1) 这版版本名故意起成 0.4.18（清单写 v0.4.18）：旧版校验只认三段数字，不带后缀才过得去，所以这是能从旧版一路升上来的桥接包。2) 校验改成 versionCode 递增 + versionName 完全一致 + 签名证书相同，以后带 -carbb.xx 后缀的包也能正常更新。3) CarLife 端口常驻：Carbb 一起来就挂 7200/8200/9200/9201/9202/9300+9440，手机拨进去直接出画面，不用先按「开始连接」。4) CarLife 按返回＝收会话回 Carbb 首页，不再掉到车机原生通话记录；首页点连接手机/一键启动会把在跑的 CarLife 窗口叫回来。5) 控制条不再常驻压在车机界面上，出画面只露 6 秒。"
 }
