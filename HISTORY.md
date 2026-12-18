@@ -449,3 +449,7 @@ RFCOMM 直连 channel 3 优先
 - 首页副标题真正绘制 carLifeSub/carPlaySub（此前硬编码，分步文案全部不可见）
 - diagLine 后台 2s 缓存，主线程零 IO
 - startForeground 兜底，避免 RemoteServiceException 闪退
+
+## v0.4.38 (3058)
+- 提示词移到进度条下方步骤位，状态行与进度条上移
+- 收到 7999 广播后主动连手机 7240（修复方向搞反导致永远连不上）

@@ -1,13 +1,13 @@
 {
-  "versionCode": 3057,
-  "versionName": "v0.4.37",
-  "url": "https://aka.doubaocdn.com/s/chcteNguU7",
+  "versionCode": 3058,
+  "versionName": "v0.4.38",
+  "url": "https://aka.doubaocdn.com/s/ksfaDGkQoI",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.37.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.37.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.37.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.38.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.38.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.38.apk"
   ],
-  "sha256": "540116def8cee61cd221ac4f00750e125c0f393c62f00d1220a20e622f86ad89",
-  "size": 19643347,
-  "notes": "1) 首页那行状态现在真的会变了：0.4.33~0.4.36 的分步文案全都写进了一个从没被绘制的字段，所以界面一直挂着死文案「更智能的驾驶体验」——这才是你点完什么都没显示的原因。2) 分步更细：第0步端口 / 第1步车机有没有连 WiFi / 第2步同网段有没有手机（ARP+UDP 7999 双证）/ 第3步手机有没有在发 CarLife 广播。哪步没过就停在哪步，并直接给动作提示（如「点这里选网」）。3) 诊断行改成后台每 2 秒算一次，主线程只读缓存，点开始连接不再卡住不响应。4) 前台服务 startForeground 加了兜底：Android 11 通知不合格时系统会往主线程丢 RemoteServiceException 直接闪退，现在会被接住并落日志，不再闪。"
+  "sha256": "fc69c085b83c935079481a7481f1ddf6faf1cf76b57106a3f2d117fdbfe3b626",
+  "size": 19638916,
+  "notes": "1) 提示词挪位：不再占上面那行，改到进度条下面原来显示「步骤 x/N」的位置；「等待手机连接…」和进度条整体上移 17px，离插画更近。2) 最关键的功能修复：手机在同网段发 CarLife 广播到 7999 后，车机现在会立刻探测它的 7240 并主动连过去拉画面。之前一直在首页干等「手机拨入」，而 CarLife 无线本来就是车机连手机，等不到。3) 首页提示改成一行短句自足：发现手机 192.168.31.14 · 正在连它 / 没发现手机 · 车机在 192.168.31.102（WiFi「xx」）。4) startForeground 兜底，Android 11 通知不合格不再崩。"
 }
