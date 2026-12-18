@@ -1,3 +1,10 @@
+## 2026-12-18 · 0.4.17-carbb.47 (vc 3005) — 设置页重做 + 遥控与 WiFi 修复
+
+- 设置页改成左侧竖排分类 + 右侧两列卡片墙，日/夜切换在左栏底部
+- 遥控按不动：`armRemoteFocus` 补 `isFocusableInTouchMode`（touch mode 下仅 focusable 不获焦），EditText 放行，去掉 `width>0` 的误判
+- 首页 WiFi 卡片：删掉截走点击的 `onWifiToggle = { invalidate() }`，点卡片进 WLAN 面板
+- 删除废弃的 `HomeCoverView`（842 行、零引用）
+
 ## 2026-12-18 · 0.4.17-carbb.46 (vc 3004) — 遥控器/方向盘按键
 
 - 首页补 `isFocusable`（此前从未设置，按键进不来）+ 显示时 `requestFocus()`

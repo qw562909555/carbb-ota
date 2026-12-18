@@ -1,8 +1,8 @@
 {
-  "versionCode": 3004,
-  "versionName": "0.4.17-carbb.46",
-  "url": "https://aka.doubaocdn.com/s/zhrrH3RTjV",
-  "sha256": "1f0d89f03bb93e0bddf812c89dbb0b8408967c7dac9d906b7e41447c74cb9ec6",
-  "size": 19576235,
-  "notes": "遥控器/方向盘按键适配。首页之前从没设过 focusable，按键根本进不来（用遥控器按什么都没反应），现在首页可获得焦点并在显示时抢焦点；导航从「一维轮转 12 项」改成按屏幕真实位置的二维导航：左栏四张卡上下走、按右进面板，面板里 tab/一键启动/三按钮/开始连接/断开各有自己的上下左右邻居，到边界原地停住不乱跳。焦点框只在真的按过方向键之后才画（触摸用户看到的首页跟设计稿一模一样），手指一摸就收起。确认键支持 DPAD_CENTER / ENTER / 小键盘回车 / BUTTON_A。设置页与 WLAN 页把可点控件都置为可聚焦并自动落焦点，两页重建后按位置恢复焦点，WLAN 页每 2.5 秒刷新也不会把焦点弹回第一项。"
+  "versionCode": 3005,
+  "versionName": "0.4.17-carbb.47",
+  "url": "https://aka.doubaocdn.com/s/AiLgtOwdQ5",
+  "sha256": "1bbf570373f412be282760d881d98c6438ee692a9208aff4fe49be64c7fbabca",
+  "size": 19568135,
+  "notes": "设置页整页重做：左侧竖排分类导航（连接 / 车机热点 / 手机热点 / 网络 / 系统 / 诊断 / 关于，选中项蓝底白字），右侧两列卡片墙，每张卡片一个小标题 + 若干行「名称 … 值 ›」，行间细分隔线；日/夜间切换挪到左栏底部，整页跟着换色。设置页遥控器按不动的根因修掉了：armRemoteFocus 之前只设 isFocusable，车机一直在 touch mode 下，仅 focusable 的控件不获焦，方向键永远选不中——现在 focusable 与 focusableInTouchMode 双开，EditText 单独放行；firstFocusable 里 width>0 的判断也去掉了（post 阶段还没测量，永远是 0）。WLAN 页同样处理，并且 WLAN 页刷新后按位置恢复焦点。首页 WiFi 卡片点不进的问题也修了：cover.onWifiToggle 之前被赋成 { cover.invalidate() }，把 onWifi 截走了，点卡片只重绘不开页面——空回调整个删掉，现在点 WiFi 直接进 WLAN 面板（扫描 / 连接 / 断开 / 取消保存）。顺带删掉早已废弃的 HomeCoverView（842 行，全项目零引用）。"
 }
