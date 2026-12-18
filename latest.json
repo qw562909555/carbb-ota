@@ -1,13 +1,13 @@
 {
-  "versionCode": 3038,
-  "versionName": "v0.4.18",
-  "url": "https://aka.doubaocdn.com/s/HYphxIEncf",
+  "versionCode": 1340,
+  "versionName": "0.4.21-crv.590-native",
+  "url": "https://aka.doubaocdn.com/s/jvwwwomeL7",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.18.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.18.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.18.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.21-crv.590-native.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.21-crv.590-native.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.21-crv.590-native.apk"
   ],
-  "sha256": "355973adbbc54c68dd6052b460900e5e622457c19b7b4ba656947c6f6cbedb43",
-  "size": 19627768,
-  "notes": "1) 这版版本名故意起成 0.4.18（清单写 v0.4.18）：旧版校验只认三段数字，不带后缀才过得去，所以这是能从旧版一路升上来的桥接包。2) 校验改成 versionCode 递增 + versionName 完全一致 + 签名证书相同，以后带 -carbb.xx 后缀的包也能正常更新。3) CarLife 端口常驻：Carbb 一起来就挂 7200/8200/9200/9201/9202/9300+9440，手机拨进去直接出画面，不用先按「开始连接」。4) CarLife 按返回＝收会话回 Carbb 首页，不再掉到车机原生通话记录；首页点连接手机/一键启动会把在跑的 CarLife 窗口叫回来。5) 控制条不再常驻压在车机界面上，出画面只露 6 秒。"
+  "sha256": "9f42e2e4c21d070a25025f6c3ff817b34576508916992706b610dd5bddb41603",
+  "size": 7204810,
+  "notes": "1) 清单 versionName 不再带前导 v：客户端会用 \"v\"+versionName 拼 tag，再和 APK 里的 versionName 严格比对，写成 v0.4.18 时会拼成 vv0.4.18，必然报「APK package or version does not match the release」。 2) 包名必须是 com.shihab.diplay.crv：0.4.18 那个是 com.shihab.diplay，属于另一条线，CR-V 装上直接校验失败。 3) versionCode 回到 13xx 这条线，3038 会永久压死后续版本。 4) 校验规则：versionCode 大于本机 + versionName 完全一致 + 签名证书相同。"
 }
