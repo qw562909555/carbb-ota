@@ -1,13 +1,13 @@
 {
-  "versionCode": 3047,
-  "versionName": "v0.4.27",
-  "url": "https://aka.doubaocdn.com/s/8cRqKVV0NB",
+  "versionCode": 3048,
+  "versionName": "v0.4.28",
+  "url": "https://aka.doubaocdn.com/s/pZ4UifMm1W",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.27.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.27.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.27.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.28.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.28.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.28.apk"
   ],
-  "sha256": "969bcb4ca5c8745304bf19db4086be1398614939f75b2db6ebd2fe059d7e4c91",
-  "size": 19632261,
-  "notes": "1) 后台保活：CarLife 协议一通就挂前台服务（DiPlaySessionService，CarLife 模式），退到首页/车机桌面都不再算可回收后台进程。2) 会话若真被系统回收，回来不再扫网段，直接连上次那台手机（last_host），两三秒出画面。3) 首页选的是百度 CarLife 时，打开 Carbb 就按 CarLife 走自动连接（以前只会自动连 CarPlay）。4) 连接过程与画面进出仍是同一个首页。"
+  "sha256": "1f05f5b6b2f5a0b3b356e3dfef02e63707ca0c8f26bee62a7e4eec924c87e203",
+  "size": 19632291,
+  "notes": "1) 全程不露黑：连接阶段一直是「首页铺底 + 等待面板」，画面必须累计到 3 帧，才把铺底和面板在同一帧撤掉，不存在先黑一下再出画面。2) 从首页/桌面回到已有画面时，Surface 会在后台被销毁，回来先铺底挡住，等新画面重新到 3 帧再撤，也不黑。3) CarLife 前台服务保活（协议一通就挂），退到桌面不算可回收进程。4) 会话真被系统回收时，回来直连上次那台手机，不重新扫网段。5) 首页选百度就按 CarLife 自动连。"
 }
