@@ -1,8 +1,8 @@
 {
-  "versionCode": 3014,
-  "versionName": "0.4.17-carbb.56",
-  "url": "https://aka.doubaocdn.com/s/xPZmVUVgjk",
-  "sha256": "3d521e66ea9460de21259ab41bb557035f0c8fc6540b31382a89b5a0d80a2ab6",
-  "size": 19570709,
-  "notes": "连接过程不再盖任何东西：宿主那块等待卡在连接中整块隐藏，首页 Canvas 自己的「待连接→正在连接蓝牙→正在启动画面」和进度条负责显示；只有出现需要用户点按钮（重试、重置 Wi-Fi）时才把卡片露出来。顶部那条白条和「返回 Carbb」不再出现。"
+  "versionCode": 3016,
+  "versionName": "0.4.17-carbb.58",
+  "url": "https://aka.doubaocdn.com/s/WkUsVuokdz",
+  "sha256": "415a7465df0ff687ece3f3e5918c58e596dfe64a3185c9dcb3a222bb096d120a",
+  "size": 19572850,
+  "notes": "首页左侧托盘统一：WiFi 与 5G 热点不再用淡卡，改回与 CarPlay/CarLife 同款白底+描边卡片，图标恒为强调蓝。CarLife 退到首页后面时窗口不再拦截触摸（首页卡片能按了）；已连接但 12 秒没画面会自己回前台把原因显示出来。首页「断开」会同时结束 CarLife 宿主，不再只有 CarPlay 有反应。"
 }
