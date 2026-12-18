@@ -1,8 +1,8 @@
 {
-  "versionCode": 3028,
-  "versionName": "0.4.17-carbb.70",
-  "url": "https://aka.doubaocdn.com/s/jlqaxwaoZU",
-  "sha256": "f4e9dbd9b8f274a25e02fe7c3b9a2ca5f2d61c4b1332a9b5506b053dc8fd793d",
-  "size": 19615838,
-  "notes": "1) 进度条换成你要的那套：不再是整条色块，改成轨道里一排细小的青色竖条，走一步亮一格、带一点发光，填过的左段亮、没走的右段是暗底；失败整条转红。参照你发的截图做成细长条（高 18），竖条约 45 格。2) 检查更新失败不再甩作者的 GitHub 链接：弹窗改成「先把车机连上能上网的 WiFi 或手机热点，再点一次检查更新」，提示已经本地化（中/繁/英）。3) 更新改五个入口并发问：jsDelivr CDN、fastly、gcore、gh-proxy 镜像、raw.githubusercontent，谁先答用谁，最后取 versionCode 最大那份——CDN 节点回源落后也不会把新版挡掉；读超时从 15/20 秒收到 10 秒，最坏 9 秒全部收口，不再干等一分钟。"
+  "versionCode": 3029,
+  "versionName": "0.4.17-carbb.71",
+  "url": "https://aka.doubaocdn.com/s/YfGcQKrAat",
+  "sha256": "328c8b39ff5626b8a362bfe08e7aeb1174aa9096b1a6d469933b7a3ff825ffd1",
+  "size": 19621804,
+  "notes": "1) CarLife 不再扫一次就无声无息：一轮 6 秒没找到手机就自动接着扫，你什么时候把手机 CarLife 的无线连接页打开，它都能自己接上。2) 首页终于能看到进度：CarLife 连接时首页接管显示「步骤 n/6 + 分段进度条 + 一句话提示」，扫描阶段会写「第 N 轮扫描 · 车机 192.168.x.x」，一眼能看出车机和手机是不是同一个网。"
 }
