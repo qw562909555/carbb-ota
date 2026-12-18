@@ -1,13 +1,13 @@
 {
-  "versionCode": 3051,
-  "versionName": "v0.4.31",
-  "url": "https://aka.doubaocdn.com/s/0DVy84skF1",
+  "versionCode": 3052,
+  "versionName": "v0.4.32",
+  "url": "https://aka.doubaocdn.com/s/HqKWgXSpsI",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.31.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.31.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.31.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.32.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.32.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.32.apk"
   ],
-  "sha256": "be3d9aaf64d05588147769b226486d517336cf6d9e0a7dadb72536e5cc467162",
-  "size": 19631608,
-  "notes": "1) 彻底删掉「扫整个网段找手机」：车机只把端口开着等手机拨入，手机在广播里自报 IP 才定向连 — 之前的扫描让 4G 车机一直满载、界面发木。2) 修「进画面黑一下 / 返回再进又黑一下」：Surface 还在时直接亮出最后一帧，不再重新盖遮罩；需要盖时用首页快照，撤遮罩改成 120ms 淡出。3) 已连接时进度条走满格（以前阶段清空就退回全空，看着像没连上）。4) WiFi 真连上就变绿（不再因为车机自己开热点就判成没连）；蓝牙连通（真链路）图标变绿。"
+  "sha256": "f13ef59a953c4e4fc05632f0484a71b51808db21a78541a82adc8a7d4a2808bc",
+  "size": 19635941,
+  "notes": "1) 按 CarUp 的做法砍掉所有中间画面：点「开始连接」不再跳 CarLife 等待页，就留在首页写「等待手机连接…」，端口开着等手机拨入，拨进来直接出画面。2) 宿主里的等待卡片不再一上来就弹：先只留首页快照，1.2 秒还没画面才淡入；连接没成功也不再显示「CarLife 已断开」，直接退回等待。3) 修蓝牙图标成一整块绿方片（改成绿描边+绿图标）。4) WiFi 只要拿到 IP 就点亮（自己开热点时也算连上）。5) 蓝牙状态查询移到后台线程（首页每秒重绘时反射查蓝牙栈会把主线程拖死，这是点开始连接卡死闪退的来源）。"
 }
