@@ -1,3 +1,7 @@
+## vc3031 / 0.4.17-carbb.73
+- OTA 信任自家 CDN（aka.doubaocdn.com），修 Untrusted update redirect
+- CarLife 无线改为纯被动：UDP 7999/8999 听广播 + HU 端口等拨入，删掉扫网段/记忆 IP 直连
+
 ## vc3029 / 0.4.17-carbb.71
 - CarLife 无线扫描改为循环重扫（6.5s 一轮）
 - CarLife 连接过程由首页接管：步骤 n/6 + 分段进度条 + 轮次/本机 IP 提示
