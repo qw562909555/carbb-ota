@@ -1,8 +1,8 @@
 {
-  "versionCode": 3019,
-  "versionName": "0.4.17-carbb.61",
-  "url": "https://aka.doubaocdn.com/s/hmEkqwv7iz",
-  "sha256": "15d2aa7f9654f1092ecffa0addeacf8dbcac17e1d8e4eae38fa349aa293caca5",
-  "size": 19601847,
-  "notes": "更新检查改三个入口轮询（jsDelivr 主域 / fastly / raw 直读），任一有新版就用；三个都读不到时明确报检查失败，不再把没网伪装成「已是最新」。「已是最新」的缓存从 24 小时缩到 30 分钟，避免 CDN 节点滞后把新版本挡住。"
+  "versionCode": 3023,
+  "versionName": "0.4.17-carbb.65",
+  "url": "https://aka.doubaocdn.com/s/b8MnabmNk3",
+  "sha256": "bd5097f6ee5dfd6c2c673410e5f9a40e869c7a7f6bab2733351ee3917434b265",
+  "size": 19596369,
+  "notes": "断开＝断开一切：首页「断开」现在把登记过的所有宿主（CarPlay / CarLife，可能不止一个）按各自收尾流程停掉，再停前台服务、镜像协调器和 CarPlay 后台会话；断开后自动重连不再把连接拉回来（只有你主动点连接才解除封锁）。WiFi / 5G 热点卡片接通时整卡变绿：图标、描边、标题转绿并在右上角点亮绿点；车机自己开热点时 WiFi 卡不再误亮，热点识别补上外部脚本/开机自启的场景。"
 }
