@@ -1,13 +1,13 @@
 {
-  "versionCode": 3052,
-  "versionName": "v0.4.32",
-  "url": "https://aka.doubaocdn.com/s/HqKWgXSpsI",
+  "versionCode": 3053,
+  "versionName": "v0.4.33",
+  "url": "https://aka.doubaocdn.com/s/xaVtsUKGdT",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.32.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.32.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.32.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.33.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.33.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.33.apk"
   ],
-  "sha256": "f13ef59a953c4e4fc05632f0484a71b51808db21a78541a82adc8a7d4a2808bc",
-  "size": 19635941,
-  "notes": "1) 按 CarUp 的做法砍掉所有中间画面：点「开始连接」不再跳 CarLife 等待页，就留在首页写「等待手机连接…」，端口开着等手机拨入，拨进来直接出画面。2) 宿主里的等待卡片不再一上来就弹：先只留首页快照，1.2 秒还没画面才淡入；连接没成功也不再显示「CarLife 已断开」，直接退回等待。3) 修蓝牙图标成一整块绿方片（改成绿描边+绿图标）。4) WiFi 只要拿到 IP 就点亮（自己开热点时也算连上）。5) 蓝牙状态查询移到后台线程（首页每秒重绘时反射查蓝牙栈会把主线程拖死，这是点开始连接卡死闪退的来源）。"
+  "sha256": "8ab3c1a23b8c10c028e7a0560cde13fafb3e479ed3ae0f65a6306fd77a946d24",
+  "size": 19637939,
+  "notes": "1) 连接过程只剩首页：等待卡片整个从视图里拿掉（不是藏起来，是根本不上屏），出画面就直接是画面。2) 连不上也不再有「CarLife 已断开」卡：直接把原因标红在首页 CarLife 那条副标题上，宿主自己退出。3) 「断开」现在真断得掉（之前断开后首页 onResume 又自动回到等待态，看着像没反应）。4) 首页副标题显示真实链路：端口开没开、手机有没有在广播 —— 不用猜。5) 开 UDP 7999 听手机广播，同时把 CarLife 协议日志写进 diplay.log 并常开云端日志。"
 }
