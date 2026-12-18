@@ -1,8 +1,8 @@
 {
-  "versionCode": 3031,
-  "versionName": "0.4.17-carbb.73",
-  "url": "https://aka.doubaocdn.com/s/juEm5UvvUp",
-  "sha256": "ce7edfc5c4f26b1efb3a8db51d558c927b264f27a5ba2ee1d3ce786f3708065a",
-  "size": 19623380,
-  "notes": "1) 检查更新不再误报 Untrusted update redirect：自家清单里的 APK 放在自己的 CDN（aka.doubaocdn.com）上，之前被下载器的信任白名单挡下来了，现在自己信自己，下载照旧校验 sha256 + 签名。2) CarLife 无线按真协议反过来：手机是主动方——它先 UDP 广播地址，再 TCP 拨车机的 HU 端口。车机这边只挂着 7999/8999 听广播、开着 7200~9300 等拨入，不再扫网段、不再拿上次的 IP 乱敲。首页会写「等手机连进来 · 车机 x.x.x.x · 端口已开着」，手机一喊话就变成「手机 x.x.x.x 在广播，等它拨进来」。"
+  "versionCode": 3032,
+  "versionName": "0.4.17-carbb.74",
+  "url": "https://aka.doubaocdn.com/s/VZV47jF6Jo",
+  "sha256": "46a21cfa773512d246a87ea7f94b9664b314653bae19a328c0ec41cc2d9c5c76",
+  "size": 19625296,
+  "notes": "1) 网络模式不再认错：车机连路由器（或任何别人的 WiFi）时，只要真拿到局域网地址就按「局域网」算，不再退回去说自己是「系统热点」。首页网络卡也会照实显示「路由器 192.168.x.x」。2) CarLife 提示按接入方式分开写：路由器下提示手机连同一个路由器；手机热点下提示打开 CarLife 无线；车机自己开热点时提示先连 Carbb 热点。3) 路由器下手机的广播常被 AP 隔离挡掉，所以除了挂着 7999/8999 听广播、开着 HU 端口等拨入，还会在车机所在网段轻敲一轮 7240（最多 6 轮、每轮 10 秒收口），敲到就直连——双向都试，谁先通用谁。"
 }

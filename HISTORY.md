@@ -1,3 +1,8 @@
+## vc3032 / 0.4.17-carbb.74
+- effectiveMode 增加「有局域网地址即 LAN」兜底，修网络模式认不出
+- CarLife 提示按 路由器/手机热点/车机热点 分开写
+- CarLife 恢复有限主动探测（同网段 7240，最多 6 轮），与被动监听并行
+
 ## vc3031 / 0.4.17-carbb.73
 - OTA 信任自家 CDN（aka.doubaocdn.com），修 Untrusted update redirect
 - CarLife 无线改为纯被动：UDP 7999/8999 听广播 + HU 端口等拨入，删掉扫网段/记忆 IP 直连
