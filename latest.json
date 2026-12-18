@@ -1,13 +1,13 @@
 {
-  "versionCode": 3053,
-  "versionName": "v0.4.33",
-  "url": "https://aka.doubaocdn.com/s/xaVtsUKGdT",
+  "versionCode": 3054,
+  "versionName": "v0.4.34",
+  "url": "https://aka.doubaocdn.com/s/LcuvnWJwUC",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.33.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.33.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.33.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.34.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.34.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.34.apk"
   ],
-  "sha256": "8ab3c1a23b8c10c028e7a0560cde13fafb3e479ed3ae0f65a6306fd77a946d24",
-  "size": 19637939,
-  "notes": "1) 连接过程只剩首页：等待卡片整个从视图里拿掉（不是藏起来，是根本不上屏），出画面就直接是画面。2) 连不上也不再有「CarLife 已断开」卡：直接把原因标红在首页 CarLife 那条副标题上，宿主自己退出。3) 「断开」现在真断得掉（之前断开后首页 onResume 又自动回到等待态，看着像没反应）。4) 首页副标题显示真实链路：端口开没开、手机有没有在广播 —— 不用猜。5) 开 UDP 7999 听手机广播，同时把 CarLife 协议日志写进 diplay.log 并常开云端日志。"
+  "sha256": "ae14d29663ac36693223c05ec91e41fd990d3f62125d65bf7e497ac34eaf0c57",
+  "size": 19638614,
+  "notes": "1) 联网方式跟着用户的网走：车机已经连着路由器就不再开热点（以前开机就开热点，把 WiFi 顶成 192.168.43.x，手机在 192.168.31.x，怎么都连不上）。2) 首页 CarLife 副标题直接写出车机在哪个网：WiFi 名字 + 本机 IP + 手机在不在。热点模式会写「热点模式 · 192.168.43.1 · 手机还没连上这个热点」。3) 没出画面时窗口不吃触摸，点「开始连接」不会再像按不动；陈旧空窗 6 秒自动回首页。4) 失败原因直接写在首页那一行，不再有任何弹出卡片。"
 }
