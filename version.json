@@ -1,13 +1,13 @@
 {
-  "versionCode": 3048,
-  "versionName": "v0.4.28",
-  "url": "https://aka.doubaocdn.com/s/pZ4UifMm1W",
+  "versionCode": 3049,
+  "versionName": "v0.4.29",
+  "url": "https://aka.doubaocdn.com/s/xxpPB8ntM3",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.28.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.28.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.28.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.29.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.29.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.29.apk"
   ],
-  "sha256": "1f05f5b6b2f5a0b3b356e3dfef02e63707ca0c8f26bee62a7e4eec924c87e203",
-  "size": 19632291,
-  "notes": "1) 全程不露黑：连接阶段一直是「首页铺底 + 等待面板」，画面必须累计到 3 帧，才把铺底和面板在同一帧撤掉，不存在先黑一下再出画面。2) 从首页/桌面回到已有画面时，Surface 会在后台被销毁，回来先铺底挡住，等新画面重新到 3 帧再撤，也不黑。3) CarLife 前台服务保活（协议一通就挂），退到桌面不算可回收进程。4) 会话真被系统回收时，回来直连上次那台手机，不重新扫网段。5) 首页选百度就按 CarLife 自动连。"
+  "sha256": "51b4b655c912d2831507b4a4696b8dad0855fe07fc1532aa474418ee7f3d6992",
+  "size": 19634513,
+  "notes": "1) 修「打开软件黑屏、按返回才看到主页」：自动进 CarLife 前先等首页真正画完并抓快照，CarLife 首屏用它铺底，不再是纯黑窗口。2) 大按钮文案跟真实状态走：连接中写「连接中…」，已出画面写「继续观看」，只有待机才写「开始连接」。3) 修「换网就卡死、只能按返回」：NetworkInterface 枚举和接入方式判定全部移出主线程，主页不再被网卡阻塞卡住。"
 }
