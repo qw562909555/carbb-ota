@@ -1,8 +1,8 @@
 {
-  "versionCode": 3007,
-  "versionName": "0.4.17-carbb.49",
-  "url": "https://aka.doubaocdn.com/s/XnJlNuIAY5",
-  "sha256": "d0ead6c8e11443f39655f9c1448c6a2b96642616a20aed57478a05a2110912c7",
-  "size": 19557894,
-  "notes": "设置页改成直接进原版那套 rail 设置页：顶栏「返回 / 设置 / 搜索」，左侧竖排分类（连接、蓝牙、显示、音频、导航、车辆、诊断、CarLife、软件升级），右侧卡片，尺寸全部沿用源码里的原有 dp，一比一没动过。首页底部「设置」按钮之前跳的是我另写的精简设置页，这套已经整个删掉（类、Manifest 声明、引用全清，dex 里查不到 CarbbSettingsActivity）。"
+  "versionCode": 3009,
+  "versionName": "0.4.17-carbb.51",
+  "url": "https://aka.doubaocdn.com/s/1NYOyrDws0",
+  "sha256": "20b57d2df5f5fa20f616153580ec0375ae1f1d388a8fedf088c29b597fb7d4cf",
+  "size": 19567200,
+  "notes": "设置页按原版源码结构重做：顶栏「返回 / 设置 / 搜索」，左侧竖排 rail 九项（连接、蓝牙、显示、音频、导航、车辆、诊断、CarLife、软件升级，每项彩色圆角图标块，选中浅蓝底+描边），右侧分类内容滚动。修掉之前一直出顶部胶囊栏的原因：一是 expanded 分支错用了顶部 chip 外壳，现在换成真正的两栏壳；二是 4.2 车机上 Configuration.screenWidthDp 不可信，改用 displayMetrics 真实像素换算 dp 判断。尺寸沿用源码原值（rail 240dp、阈值 840dp、行高 52dp、顶栏 52dp），没有自编规格。"
 }
