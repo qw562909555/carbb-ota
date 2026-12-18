@@ -405,3 +405,9 @@ RFCOMM 直连 channel 3 优先
 - 360 (vc1060): CarLife 握手后编码器等待 3.5s→1.5s、v2 路径 12s→3s（注释与常量不符）、legacy 探测 4s→1.2s，第一次连接省掉最长一段纯等待
 - 362 (vc1062): CarLife 阶段时间戳日志（version match / INIT / encoder READY / 首帧）；holding 日志 1s 节流；2.5s 无帧不再强拉门；手机断开复用分支强制回首页
 - 363 (vc1063): CarLife 退画面改 INVISIBLE（透明层不再吃触摸）；restoreHomeLayers 不再把非在屏 CarLife 层拉回 VISIBLE
+
+## v0.4.30 (vc3050)
+- 首页即连接页：不再自动跳 CarLife 等待页，首页显示「等待手机连接…」，手机拨入直接出画面
+- 修「继续观看」点了没反应（窗口在后台时按钮是空操作）
+- 断开后 20 秒静默，不再自动弹回 Connection reset 等待页；断开原因中文化
+- 4G 车机减负：常驻搜索 5s/24线程 → 20s/8线程，页内搜索 12s×6 → 20s×3

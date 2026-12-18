@@ -1,13 +1,13 @@
 {
-  "versionCode": 3049,
-  "versionName": "v0.4.29",
-  "url": "https://aka.doubaocdn.com/s/xxpPB8ntM3",
+  "versionCode": 3050,
+  "versionName": "v0.4.30",
+  "url": "https://aka.doubaocdn.com/s/xGPEhqVXCL",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.29.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.29.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.29.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.30.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.30.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.30.apk"
   ],
-  "sha256": "51b4b655c912d2831507b4a4696b8dad0855fe07fc1532aa474418ee7f3d6992",
-  "size": 19634513,
-  "notes": "1) 修「打开软件黑屏、按返回才看到主页」：自动进 CarLife 前先等首页真正画完并抓快照，CarLife 首屏用它铺底，不再是纯黑窗口。2) 大按钮文案跟真实状态走：连接中写「连接中…」，已出画面写「继续观看」，只有待机才写「开始连接」。3) 修「换网就卡死、只能按返回」：NetworkInterface 枚举和接入方式判定全部移出主线程，主页不再被网卡阻塞卡住。"
+  "sha256": "e49bffa269287c50a18366102cd3a7249448905bb28dda91086dab57154289a0",
+  "size": 19635154,
+  "notes": "1) 打开 Carbb 不再自动跳进 CarLife 等待页（那页在 800x480 上排版溢出、按钮点不到，表现就是一打开就「待连接」且按什么都没反应）。现在首页直接显示「等待手机连接…」，手机一拨进来由常驻端口直接拉起画面。2) 修「点继续观看没反应」：CarLife 窗口退到后面时按钮原来什么都不做，现在会把它叫回来。3) 修「断开后界面跳回 Connection reset 等待页」：断开后 20 秒内后台不再自动拉起，首页点断开时按实例把后台窗口一起收掉；断开原因也改成中文。4) 车机卡顿：常驻搜索从每 5 秒扫整段 254 个地址、24 线程，降到 20 秒一轮、8 线程；CarLife 页内搜索从 12 秒 6 轮降到 20 秒 3 轮，4G 车机等待时不再发木。"
 }
