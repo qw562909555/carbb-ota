@@ -1,8 +1,8 @@
 {
-  "versionCode": 3018,
-  "versionName": "0.4.17-carbb.60",
-  "url": "https://aka.doubaocdn.com/s/vxYuXNohY9",
-  "sha256": "e85005e61d4768b38532911d792e02aae7f4c4f26a8fab96ef9a92b69cd197ea",
-  "size": 19601891,
-  "notes": "连接进度改成真实链路步数：有线 CarPlay 17 步、无线 CarPlay 13 步、CarLife 6 步，每一步都带一句该等还是该动手的中文提示，不再固定写 3 步。待连接时不再显示假的 1/2/3 步骤条。顺手关掉重复点连接会叠出第二个宿主的漏洞。"
+  "versionCode": 3019,
+  "versionName": "0.4.17-carbb.61",
+  "url": "https://aka.doubaocdn.com/s/hmEkqwv7iz",
+  "sha256": "15d2aa7f9654f1092ecffa0addeacf8dbcac17e1d8e4eae38fa349aa293caca5",
+  "size": 19601847,
+  "notes": "更新检查改三个入口轮询（jsDelivr 主域 / fastly / raw 直读），任一有新版就用；三个都读不到时明确报检查失败，不再把没网伪装成「已是最新」。「已是最新」的缓存从 24 小时缩到 30 分钟，避免 CDN 节点滞后把新版本挡住。"
 }
