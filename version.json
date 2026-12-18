@@ -1,13 +1,7 @@
 {
-  "versionCode": 3056,
-  "versionName": "v0.4.36",
-  "url": "https://aka.doubaocdn.com/s/hMjmO14ltU",
-  "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.36.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.36.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.36.apk"
-  ],
-  "sha256": "b9b21061c8a34d31d4c44832770c1a5a76de04558cb86064dad4ab66a61e722f",
-  "size": 19640756,
-  "notes": "1) 按 CarUp 的做法把「卡在第几步」直接写在首页：第1步车机有没有网 / 第2步这个网里有没有手机 / 第3步手机在不在发 CarLife 广播。哪一步没过就停在哪一步，不再什么都不显示。2) 车机没网时点「开始连接」会直接弹 WiFi 选网面板：存过密码的自动连上，没存过的当场输一次，名称自动扫描锁定。3) 彻底不再自动开热点：连着路由器就用路由器，热点只由你点「5G热点」自己开。4) OTA 检查改成 raw 优先（jsDelivr 有 12 小时缓存，之前一直把旧版本当成最新，所以你装来装去还是 0.4.32）。"
+  "versionCode": 3057,
+  "versionName": "v0.4.37",
+  "url": "https://aka.doubaocdn.com/s/chcteNguU7",
+  "sha256": "540116def8cee61cd221ac4f00750e125c0f393c62f00d1220a20e622f86ad89",
+  "size": 19643347
 }

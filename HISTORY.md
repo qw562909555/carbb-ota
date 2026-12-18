@@ -444,3 +444,8 @@ RFCOMM 直连 channel 3 优先
 - 没网时点开始连接自动弹 WiFi 选网面板（有密码自动连，没有就输）
 - 彻底不自动开热点；热点交给用户
 - OTA 检查 raw 优先，修「检查更新永远读到旧版」
+
+## v0.4.37 (3057)
+- 首页副标题真正绘制 carLifeSub/carPlaySub（此前硬编码，分步文案全部不可见）
+- diagLine 后台 2s 缓存，主线程零 IO
+- startForeground 兜底，避免 RemoteServiceException 闪退
