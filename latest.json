@@ -1,13 +1,13 @@
 {
-  "versionCode": 3054,
-  "versionName": "v0.4.34",
-  "url": "https://aka.doubaocdn.com/s/LcuvnWJwUC",
+  "versionCode": 3055,
+  "versionName": "v0.4.35",
+  "url": "https://aka.doubaocdn.com/s/gBDxduksQy",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.34.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.34.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.34.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.35.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.35.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.35.apk"
   ],
-  "sha256": "ae14d29663ac36693223c05ec91e41fd990d3f62125d65bf7e497ac34eaf0c57",
-  "size": 19638614,
-  "notes": "1) 联网方式跟着用户的网走：车机已经连着路由器就不再开热点（以前开机就开热点，把 WiFi 顶成 192.168.43.x，手机在 192.168.31.x，怎么都连不上）。2) 首页 CarLife 副标题直接写出车机在哪个网：WiFi 名字 + 本机 IP + 手机在不在。热点模式会写「热点模式 · 192.168.43.1 · 手机还没连上这个热点」。3) 没出画面时窗口不吃触摸，点「开始连接」不会再像按不动；陈旧空窗 6 秒自动回首页。4) 失败原因直接写在首页那一行，不再有任何弹出卡片。"
+  "sha256": "490807a6909ad74767597276231c2859a59d994fe357325f8bc054c2ad7c9715",
+  "size": 19639381,
+  "notes": "1) 开机不再抢着开热点：先给 WiFi 25 秒自己连路由器，连不上再试「上次那个路由器」，都不行才用热点兜底。2) 点「开始连接」时若车机不在网，会自动接回上次连过的路由器（系统里存过密码，不用重输）。3) 首页 CarLife 那行一直写着：当前 WiFi 名 / 本机 IP / 手机在不在这个网。"
 }
