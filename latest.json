@@ -1,8 +1,13 @@
 {
-  "versionCode": 3032,
-  "versionName": "0.4.17-carbb.74",
-  "url": "https://aka.doubaocdn.com/s/VZV47jF6Jo",
-  "sha256": "46a21cfa773512d246a87ea7f94b9664b314653bae19a328c0ec41cc2d9c5c76",
-  "size": 19625296,
-  "notes": "1) 网络模式不再认错：车机连路由器（或任何别人的 WiFi）时，只要真拿到局域网地址就按「局域网」算，不再退回去说自己是「系统热点」。首页网络卡也会照实显示「路由器 192.168.x.x」。2) CarLife 提示按接入方式分开写：路由器下提示手机连同一个路由器；手机热点下提示打开 CarLife 无线；车机自己开热点时提示先连 Carbb 热点。3) 路由器下手机的广播常被 AP 隔离挡掉，所以除了挂着 7999/8999 听广播、开着 HU 端口等拨入，还会在车机所在网段轻敲一轮 7240（最多 6 轮、每轮 10 秒收口），敲到就直连——双向都试，谁先通用谁。"
+  "versionCode": 3035,
+  "versionName": "0.4.17-carbb.77",
+  "url": "https://aka.doubaocdn.com/s/BFQwlClAbu",
+  "altUrls": [
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.17-carbb.77.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.17-carbb.77.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.17-carbb.77.apk"
+  ],
+  "sha256": "77be55a4839eaeddeed859b4320b41edb5cbb4f171688311b3e0a5ae78722289",
+  "size": 19625822,
+  "notes": "1) OTA 下载改成多入口：自家 CDN、gh-proxy 镜像、GitHub 原始、jsDelivr 四个地址挨个试，每个都做完整 sha256 + 尺寸校验，谁通走谁（以前只认一个域名，302 跳一下就报 Untrusted update redirect）。2) CarLife 连接过程不再是一张静止截图：等待面板一直显示「步骤 n/6 · 当前阶段」和最近一条真实协议动态，手机说连上了车机没画面时，能直接看出卡在哪一步。3) CarLife 无线仍是双向：7999/8999 听手机广播 + HU 端口等拨入，同时在本网段轻敲 7240，最多 6 轮。"
 }

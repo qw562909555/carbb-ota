@@ -1,3 +1,7 @@
+## vc3035 / 0.4.17-carbb.77
+- OTA 多入口下载（aka / gh-proxy / raw / jsDelivr），逐源 sha256 校验
+- CarLife 等待面板实时显示步骤与最近协议日志；不再退成静止快照
+
 ## vc3032 / 0.4.17-carbb.74
 - effectiveMode 增加「有局域网地址即 LAN」兜底，修网络模式认不出
 - CarLife 提示按 路由器/手机热点/车机热点 分开写
