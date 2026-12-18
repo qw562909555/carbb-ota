@@ -1,13 +1,13 @@
 {
-  "versionCode": 3059,
-  "versionName": "v0.4.39",
-  "url": "https://aka.doubaocdn.com/s/pPhAbrmdlX",
+  "versionCode": 3064,
+  "versionName": "v0.4.44",
+  "url": "https://aka.doubaocdn.com/s/J6TJMM3xYG",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.39.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.39.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.39.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.44.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.44.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.44.apk"
   ],
-  "sha256": "8e80c2f42977307b1e05ed28c74e7ebfe6c571ad791a79527fa0573fea10e374",
-  "size": 19638903,
-  "notes": "1) 修「继续观看」按了没反应：原来要求「会话标记 + 状态仍在连接中 + 画面已出」三个条件同时成立才叫回窗口，出画面后状态就不是连接中了，所以永远进不去，反而掉回「等待手机连接」。现在只要那扇窗还活着就拉回前台。2) 手机图标上面那行留空了，不再重复写「已连接 / 未连接」，状态统一在进度条下面那行。3) 连接过程补上可感知的提示：收到手机广播先显示「发现手机 192.168.31.14 · 正在连它」，停 0.9 秒再切画面；诊断行刷新从 2 秒缩到 0.8 秒。"
+  "sha256": "9244204f28ef01facf740723b943c91cfcb7acdaf0b6ef712d46d63546c04b7a",
+  "size": 19637083,
+  "notes": "1) 剔掉了 CarLife 画面底部那条「Baidu CarLife+ / 刷新画面 / 独立音频 / 诊断日志 / 返回 Carbb」工具条——它会在画面还没出来时就先冒出来，现在整条删除，宿主里只有画面本身。返回仍用返回键。2) 网络彻底自适应，不再死磕热点：点 CarPlay 连接不再被踹到设置页，也不自己开热点；车机连着路由器就用路由器，没网时首页那行会提示「车机还没连 WiFi · 点这张卡选网」。热点只在你点首页「5G热点」卡时才开。3) 连接提示可见了：首页状态刷新从 1 秒缩到 250ms，收到手机广播先停 0.6 秒显示「发现手机 x · 正在连它」，端口通了再停 0.7 秒才切画面；广播只在 5 秒内算数。4) 从 CarLife 按返回，首页不会再在「已连接」和「等待手机连接」之间乱跳。5) 提示里不再乱写「热点」：SSID 读不到但也没开热点时，如实写「路由器」。"
 }
