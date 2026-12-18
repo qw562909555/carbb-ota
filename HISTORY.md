@@ -1,3 +1,7 @@
+## vc3036 / 0.4.17-carbb.78
+- 删除下载器域名硬拦截（仅 https + sha256 + 签名校验）
+- 四入口下载保留
+
 ## vc3035 / 0.4.17-carbb.77
 - OTA 多入口下载（aka / gh-proxy / raw / jsDelivr），逐源 sha256 校验
 - CarLife 等待面板实时显示步骤与最近协议日志；不再退成静止快照

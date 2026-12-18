@@ -1,13 +1,13 @@
 {
-  "versionCode": 3035,
-  "versionName": "0.4.17-carbb.77",
-  "url": "https://aka.doubaocdn.com/s/BFQwlClAbu",
+  "versionCode": 3036,
+  "versionName": "0.4.17-carbb.78",
+  "url": "https://aka.doubaocdn.com/s/WW7BErGeLJ",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.17-carbb.77.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.17-carbb.77.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.17-carbb.77.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.17-carbb.78.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.17-carbb.78.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.17-carbb.78.apk"
   ],
-  "sha256": "77be55a4839eaeddeed859b4320b41edb5cbb4f171688311b3e0a5ae78722289",
-  "size": 19625822,
-  "notes": "1) OTA 下载改成多入口：自家 CDN、gh-proxy 镜像、GitHub 原始、jsDelivr 四个地址挨个试，每个都做完整 sha256 + 尺寸校验，谁通走谁（以前只认一个域名，302 跳一下就报 Untrusted update redirect）。2) CarLife 连接过程不再是一张静止截图：等待面板一直显示「步骤 n/6 · 当前阶段」和最近一条真实协议动态，手机说连上了车机没画面时，能直接看出卡在哪一步。3) CarLife 无线仍是双向：7999/8999 听手机广播 + HU 端口等拨入，同时在本网段轻敲 7240，最多 6 轮。"
+  "sha256": "2e465c05ea8a4d9adbe6a807172232f895b2440f134f060d84bd448b17c04bb7",
+  "size": 19625850,
+  "notes": "1) 下载器彻底不看域名了：只要求 https，包内容靠 SHA-256 + 签名证书双重校验。以前 CDN 一次 302 跳到 p26-flow-sign.byteimg.com 这种边缘域名就会被判「Untrusted update redirect」，现在这条硬拦截整段删掉，只留一行日志。2) 仍是四入口挨个试（自家 CDN / gh-proxy / GitHub 原始 / jsDelivr）。3) CarLife 等待面板显示「步骤 n/6 · 当前阶段」和最近一条真实协议日志。"
 }
