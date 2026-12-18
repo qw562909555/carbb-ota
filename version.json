@@ -1,13 +1,13 @@
 {
-  "versionCode": 3045,
-  "versionName": "v0.4.25",
-  "url": "https://aka.doubaocdn.com/s/XaHISZ9wc5",
+  "versionCode": 3046,
+  "versionName": "v0.4.26",
+  "url": "https://aka.doubaocdn.com/s/sFwrTfHBjZ",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.25.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.25.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.25.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.26.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.26.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.26.apk"
   ],
-  "sha256": "a4c6de0d90f6d608fbe128c4d2959f0a7dcacc260350206d3ce3bf6e94b72807",
-  "size": 19632307,
-  "notes": "1) 首页进出按 CarUp 的模型重做：CarLife 宿主改回独立任务栈 + singleTask（和 CarPlay 一致），返回只结束自己的窗口，不再用 REORDER_TO_FRONT 跨栈抢首页——那一步会把首页实例弄成孤儿，表现就是「回得来，但再点进不去」。2) 首页 onResume 兜底重算：没有任何宿主真的在连时，连接中标记/阶段文案/会话标记一次清干净。3) 首页 CarLife 卡会如实显示「自动发现中」和「发现手机 x.x.x.x，正在连」。4) 自动发现首轮立即执行、之后每 5 秒一轮，并且只在 Carbb 首页在前台时才拉画面，不再抢别的界面的屏。"
+  "sha256": "7e45f4f7107f6ff119d5852e434e818bf342bfb4f1efc299ef06ed5113aa8f1e",
+  "size": 19632403,
+  "notes": "这一版按「一个界面」重做进出：1) 画面里按返回 = 回首页但不结束会话，画面保留；首页再点一下就回到画面（不重连、不重建），从车机桌面点图标进去也一样回到画面。2) 只有控制条上的「断开」才真正断开。3) 连接过程只在首页显示（步骤/进度条/提示词都在首页），CarLife 自己的等待面板只在你不是从首页进来时兜底。4) 打开即连默认开启（设置里可关）。"
 }
