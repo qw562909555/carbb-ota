@@ -1,8 +1,8 @@
 {
-  "versionCode": 3006,
-  "versionName": "0.4.17-carbb.48",
-  "url": "https://aka.doubaocdn.com/s/3G7LyKCx5f",
-  "sha256": "723d8d312a22a2e042dee82da6b23b591d0920ce3a390c64a6d86abd3ed5b8d5",
-  "size": 19568351,
-  "notes": "设置页按 dp045 那一版重做回来了：单列滚动 + 顶部一行两个等宽 tab（CarPlay / iPhone、CarLife / 安卓），下面是分组标题 + 全宽按钮 + 输入框，再往下是完整设置 8 大类入口和关于。上一版那套左侧竖排分类 + 两列卡片墙整份删掉了，dex 里已经查不到 sideBar / 两列卡片相关代码。CarLife 页新增「无线网络（WLAN）」入口，直接进自己的 WLAN 面板（扫描 / 连接 / 断开 / 取消保存）。可点控件继续双开 focusable 与 focusableInTouchMode，遥控器在 touch mode 下也能选。"
+  "versionCode": 3007,
+  "versionName": "0.4.17-carbb.49",
+  "url": "https://aka.doubaocdn.com/s/XnJlNuIAY5",
+  "sha256": "d0ead6c8e11443f39655f9c1448c6a2b96642616a20aed57478a05a2110912c7",
+  "size": 19557894,
+  "notes": "设置页改成直接进原版那套 rail 设置页：顶栏「返回 / 设置 / 搜索」，左侧竖排分类（连接、蓝牙、显示、音频、导航、车辆、诊断、CarLife、软件升级），右侧卡片，尺寸全部沿用源码里的原有 dp，一比一没动过。首页底部「设置」按钮之前跳的是我另写的精简设置页，这套已经整个删掉（类、Manifest 声明、引用全清，dex 里查不到 CarbbSettingsActivity）。"
 }

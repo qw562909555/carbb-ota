@@ -1,3 +1,9 @@
+## 2026-12-18 · 0.4.17-carbb.49 (vc 3007) — 设置页改用原版 rail 版
+
+- 首页「设置」直接进 DiPlayActivity 的 `page="settings"`（顶栏 + 左侧竖排分类 + 右侧卡片）
+- 删除自写的 CarbbSettingsActivity（类 / Manifest / 引用全部清除）
+- 尺寸沿用源码既有 dp，未改动
+
 ## 2026-12-18 · 0.4.17-carbb.48 (vc 3006) — 设置页回到 dp045 版式
 
 - 单列滚动 + 两个等宽 tab（CarPlay / iPhone、CarLife / 安卓）+ 分组标题 + 全宽按钮 + 输入框
