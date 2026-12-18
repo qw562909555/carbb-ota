@@ -1,13 +1,13 @@
 {
-  "versionCode": 3046,
-  "versionName": "v0.4.26",
-  "url": "https://aka.doubaocdn.com/s/sFwrTfHBjZ",
+  "versionCode": 3047,
+  "versionName": "v0.4.27",
+  "url": "https://aka.doubaocdn.com/s/8cRqKVV0NB",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.26.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.26.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.26.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.27.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.27.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.27.apk"
   ],
-  "sha256": "7e45f4f7107f6ff119d5852e434e818bf342bfb4f1efc299ef06ed5113aa8f1e",
-  "size": 19632403,
-  "notes": "这一版按「一个界面」重做进出：1) 画面里按返回 = 回首页但不结束会话，画面保留；首页再点一下就回到画面（不重连、不重建），从车机桌面点图标进去也一样回到画面。2) 只有控制条上的「断开」才真正断开。3) 连接过程只在首页显示（步骤/进度条/提示词都在首页），CarLife 自己的等待面板只在你不是从首页进来时兜底。4) 打开即连默认开启（设置里可关）。"
+  "sha256": "969bcb4ca5c8745304bf19db4086be1398614939f75b2db6ebd2fe059d7e4c91",
+  "size": 19632261,
+  "notes": "1) 后台保活：CarLife 协议一通就挂前台服务（DiPlaySessionService，CarLife 模式），退到首页/车机桌面都不再算可回收后台进程。2) 会话若真被系统回收，回来不再扫网段，直接连上次那台手机（last_host），两三秒出画面。3) 首页选的是百度 CarLife 时，打开 Carbb 就按 CarLife 走自动连接（以前只会自动连 CarPlay）。4) 连接过程与画面进出仍是同一个首页。"
 }
