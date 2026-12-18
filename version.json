@@ -1,13 +1,13 @@
 {
-  "versionCode": 3042,
-  "versionName": "v0.4.22",
-  "url": "https://aka.doubaocdn.com/s/jELhYGwG35",
+  "versionCode": 3044,
+  "versionName": "v0.4.24",
+  "url": "https://aka.doubaocdn.com/s/pfdPPYmqUH",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.22.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.22.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.22.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.24.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.24.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.24.apk"
   ],
-  "sha256": "76e636a94ede94465a2087ba7666a0610af6fc7ac6aaf0f40eb71b9c48c8d6de",
-  "size": 19625693,
-  "notes": "1) 首页点进 CarLife 不再卡死：会话已收时不再伪造「恢复画面」，改成重新连一次。2) 连不上不用再按车机：Carbb 在后台每 9 秒敲一遍同网段 7240，谁在就自动拉起画面连过去。3) 等待面板会写明「端口已开 n 个」，并在底部标出当前版本号（Carbb 0.4.22），一眼对得上装的是哪版。4) 面板加了分段进度条与步骤 n/6，连接过程一格一格走。"
+  "sha256": "e6f1f79cd8074291aa2157de6942e83c04cd28d164ae7717b4e7610d5ecc2a0f",
+  "size": 19626275,
+  "notes": "1) 回首页后再点连接进不去：返回时首页还挂着「连接中」状态（homeIsHold 残留 + 旧阶段文案），把入口逻辑卡住了。现在返回会明确告知首页「会话已收」，状态一起清掉。2) 连手机顺序照作者实现改：先探网关和 ARP 邻居的 7240（0.2 秒级），再扫整段。3) 手机一广播就反连，后台每 9 秒也会敲一次。"
 }
