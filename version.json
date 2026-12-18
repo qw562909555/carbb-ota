@@ -1,13 +1,13 @@
 {
-  "versionCode": 3041,
-  "versionName": "v0.4.21",
-  "url": "https://aka.doubaocdn.com/s/HhL2NAclSq",
+  "versionCode": 3042,
+  "versionName": "v0.4.22",
+  "url": "https://aka.doubaocdn.com/s/jELhYGwG35",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.21.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.21.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.21.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.22.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.22.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.22.apk"
   ],
-  "sha256": "371ecb811dc5da5a2b07795a6fed44f53d2146f5c54f7200edd7a1ccf2b345ee",
-  "size": 19628448,
-  "notes": "1) 返回键不再转发给手机：CarLife+ 一收到 BACK 就自己退出，车机画面消失后露出的是原生通话记录——这才是「按返回就打开通话记录」的真凶。现在 BACK 由车机自己处理，收会话回 Carbb 首页。2) 等待面板补上真正的分段进度条（深色轨道 + 青色竖条）和「步骤 n/6 · 阶段名」，连接过程一格一格走，不再是干等。3) 手机一广播就把车机连过去：以前收到广播只写一行「在广播，等它拨进来」然后干等，现在先探 7240，通了立刻反连。4) 日志弹窗的「返回 Carbb」和返回键同一条路。"
+  "sha256": "76e636a94ede94465a2087ba7666a0610af6fc7ac6aaf0f40eb71b9c48c8d6de",
+  "size": 19625693,
+  "notes": "1) 首页点进 CarLife 不再卡死：会话已收时不再伪造「恢复画面」，改成重新连一次。2) 连不上不用再按车机：Carbb 在后台每 9 秒敲一遍同网段 7240，谁在就自动拉起画面连过去。3) 等待面板会写明「端口已开 n 个」，并在底部标出当前版本号（Carbb 0.4.22），一眼对得上装的是哪版。4) 面板加了分段进度条与步骤 n/6，连接过程一格一格走。"
 }
