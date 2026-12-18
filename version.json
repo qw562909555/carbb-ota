@@ -1,8 +1,8 @@
 {
-  "versionCode": 3005,
-  "versionName": "0.4.17-carbb.47",
-  "url": "https://aka.doubaocdn.com/s/AiLgtOwdQ5",
-  "sha256": "1bbf570373f412be282760d881d98c6438ee692a9208aff4fe49be64c7fbabca",
-  "size": 19568135,
-  "notes": "设置页整页重做：左侧竖排分类导航（连接 / 车机热点 / 手机热点 / 网络 / 系统 / 诊断 / 关于，选中项蓝底白字），右侧两列卡片墙，每张卡片一个小标题 + 若干行「名称 … 值 ›」，行间细分隔线；日/夜间切换挪到左栏底部，整页跟着换色。设置页遥控器按不动的根因修掉了：armRemoteFocus 之前只设 isFocusable，车机一直在 touch mode 下，仅 focusable 的控件不获焦，方向键永远选不中——现在 focusable 与 focusableInTouchMode 双开，EditText 单独放行；firstFocusable 里 width>0 的判断也去掉了（post 阶段还没测量，永远是 0）。WLAN 页同样处理，并且 WLAN 页刷新后按位置恢复焦点。首页 WiFi 卡片点不进的问题也修了：cover.onWifiToggle 之前被赋成 { cover.invalidate() }，把 onWifi 截走了，点卡片只重绘不开页面——空回调整个删掉，现在点 WiFi 直接进 WLAN 面板（扫描 / 连接 / 断开 / 取消保存）。顺带删掉早已废弃的 HomeCoverView（842 行，全项目零引用）。"
+  "versionCode": 3006,
+  "versionName": "0.4.17-carbb.48",
+  "url": "https://aka.doubaocdn.com/s/3G7LyKCx5f",
+  "sha256": "723d8d312a22a2e042dee82da6b23b591d0920ce3a390c64a6d86abd3ed5b8d5",
+  "size": 19568351,
+  "notes": "设置页按 dp045 那一版重做回来了：单列滚动 + 顶部一行两个等宽 tab（CarPlay / iPhone、CarLife / 安卓），下面是分组标题 + 全宽按钮 + 输入框，再往下是完整设置 8 大类入口和关于。上一版那套左侧竖排分类 + 两列卡片墙整份删掉了，dex 里已经查不到 sideBar / 两列卡片相关代码。CarLife 页新增「无线网络（WLAN）」入口，直接进自己的 WLAN 面板（扫描 / 连接 / 断开 / 取消保存）。可点控件继续双开 focusable 与 focusableInTouchMode，遥控器在 touch mode 下也能选。"
 }
