@@ -1,8 +1,8 @@
 {
-  "versionCode": 3013,
-  "versionName": "0.4.17-carbb.55",
-  "url": "https://aka.doubaocdn.com/s/Z839inxnJU",
-  "sha256": "06ec91c964f1dd6f940731f2d3f21270bd07fe3e942a53b12ebfe824035710ee",
-  "size": 19570643,
-  "notes": "设置页整套照参考机源码对齐：左侧九项 rail 用 240dp 卡片（SURFACE+BORDER 圆角）、行高 68dp、色块 44dp、图标 26dp、文字 18sp；分类顺序 连接/蓝牙/显示/音频/导航/车辆/诊断/CarLife/软件升级，选中浅蓝底+1dp 蓝框；外壳边距 12/8/16、rail 与内容间距 16dp；CarLife 用专属图标，软件升级用下载图标。功能归类按参考机：连接=连接设置+USB蓝牙+自动连接+ADB+权限帮助，蓝牙=蓝牙台账，CarLife=CarLife 设置，软件升级=状态+语言+关于，高级=集群/实验显示/媒体/高级连接。"
+  "versionCode": 3014,
+  "versionName": "0.4.17-carbb.56",
+  "url": "https://aka.doubaocdn.com/s/xPZmVUVgjk",
+  "sha256": "3d521e66ea9460de21259ab41bb557035f0c8fc6540b31382a89b5a0d80a2ab6",
+  "size": 19570709,
+  "notes": "连接过程不再盖任何东西：宿主那块等待卡在连接中整块隐藏，首页 Canvas 自己的「待连接→正在连接蓝牙→正在启动画面」和进度条负责显示；只有出现需要用户点按钮（重试、重置 Wi-Fi）时才把卡片露出来。顶部那条白条和「返回 Carbb」不再出现。"
 }
