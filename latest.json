@@ -1,13 +1,13 @@
 {
-  "versionCode": 3066,
-  "versionName": "v0.4.46",
-  "url": "https://aka.doubaocdn.com/s/eqwM9H72Yf",
+  "versionCode": 3067,
+  "versionName": "v0.4.47",
+  "url": "https://aka.doubaocdn.com/s/kRAySgNcl6",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.46.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.46.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.46.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.47.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.47.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.47.apk"
   ],
-  "sha256": "f08cd372fa5c091f2027c8baeb9946f22745e46df37ecc4772dbd2834dd9241d",
-  "size": 19638754,
-  "notes": "1) 后台不再掉线：退出界面时画面层被系统收走，解码器改挂 1x1 离屏表面继续吃帧，手机那头不会再因为没人看而在 20 秒后 reset。2) 秒进秒出：前后台切换只换输出面（setOutputSurface），不再重建解码器干等关键帧。3) 已连接时下面那行写真实手机和状态，不再出现「已连接却写着没发现手机」。"
+  "sha256": "4b9d46a5fdf0ee5d25a64d3dfa8a9709ebf2985a06677b3b5961f84cadc3d293",
+  "size": 19639177,
+  "notes": "1) 修「6 秒没画面就自己退回首页」：改成 12 秒，且只在人看着这块屏时才判，后台拨入不再被自己踢掉。2) 首页状态改成单一数据源：以前视图内部每秒轮询和上层各写一份，状态互相打架；现在 linked 只认真正出画面，别处只读。3) 返回时不再先闪一下旧首页图：新表面 300ms 还没帧才用快照兜底。4) 清掉一批「写了但永远不显示」的死字段（卡片副标题、网络信息等 11 个）。5) USB 按钮按真实插没插变色。"
 }
