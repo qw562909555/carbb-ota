@@ -1,8 +1,8 @@
 {
-  "versionCode": 3016,
-  "versionName": "0.4.17-carbb.58",
-  "url": "https://aka.doubaocdn.com/s/WkUsVuokdz",
-  "sha256": "415a7465df0ff687ece3f3e5918c58e596dfe64a3185c9dcb3a222bb096d120a",
-  "size": 19572850,
-  "notes": "首页左侧托盘统一：WiFi 与 5G 热点不再用淡卡，改回与 CarPlay/CarLife 同款白底+描边卡片，图标恒为强调蓝。CarLife 退到首页后面时窗口不再拦截触摸（首页卡片能按了）；已连接但 12 秒没画面会自己回前台把原因显示出来。首页「断开」会同时结束 CarLife 宿主，不再只有 CarPlay 有反应。"
+  "versionCode": 3017,
+  "versionName": "0.4.17-carbb.59",
+  "url": "https://aka.doubaocdn.com/s/keHU9dhNVo",
+  "sha256": "2eddb753041f23d6a19075c9259f0a68013cef08805521a290b3adaf601ca46b",
+  "size": 19572509,
+  "notes": "合并作者 v0.4.18 两项：① 原生库链接改 common-page-size=4096，4 KiB 页老车机上 GNU_RELRO 不再越过映射页压到堆，修掉 libopus_microphone 那类越界崩溃；② 设置→音频 新增「导航播报时音乐音量」0–100%（默认 20%，步进 5%），拖动立即生效，不用重连。软件更新只认自家 OTA 清单（jsDelivr + raw 直读），不再回落到作者仓库，所以不会再弹作者的 0.4.18。"
 }
