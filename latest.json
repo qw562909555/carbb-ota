@@ -1,8 +1,8 @@
 {
-  "versionCode": 3017,
-  "versionName": "0.4.17-carbb.59",
-  "url": "https://aka.doubaocdn.com/s/keHU9dhNVo",
-  "sha256": "2eddb753041f23d6a19075c9259f0a68013cef08805521a290b3adaf601ca46b",
-  "size": 19572509,
-  "notes": "合并作者 v0.4.18 两项：① 原生库链接改 common-page-size=4096，4 KiB 页老车机上 GNU_RELRO 不再越过映射页压到堆，修掉 libopus_microphone 那类越界崩溃；② 设置→音频 新增「导航播报时音乐音量」0–100%（默认 20%，步进 5%），拖动立即生效，不用重连。软件更新只认自家 OTA 清单（jsDelivr + raw 直读），不再回落到作者仓库，所以不会再弹作者的 0.4.18。"
+  "versionCode": 3018,
+  "versionName": "0.4.17-carbb.60",
+  "url": "https://aka.doubaocdn.com/s/vxYuXNohY9",
+  "sha256": "e85005e61d4768b38532911d792e02aae7f4c4f26a8fab96ef9a92b69cd197ea",
+  "size": 19601891,
+  "notes": "连接进度改成真实链路步数：有线 CarPlay 17 步、无线 CarPlay 13 步、CarLife 6 步，每一步都带一句该等还是该动手的中文提示，不再固定写 3 步。待连接时不再显示假的 1/2/3 步骤条。顺手关掉重复点连接会叠出第二个宿主的漏洞。"
 }
