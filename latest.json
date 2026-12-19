@@ -1,13 +1,13 @@
 {
-  "versionCode": 3070,
-  "versionName": "v0.4.50",
-  "url": "https://aka.doubaocdn.com/s/Kwy9jo9GmI",
+  "versionCode": 3071,
+  "versionName": "v0.4.51",
+  "url": "https://aka.doubaocdn.com/s/WWYgwr17h8",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.50.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.50.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.50.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.51.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.51.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.51.apk"
   ],
-  "sha256": "003e758ee776554c758d81fdfc4e81e0ef38213651fcff540a50742e13e0fea8",
-  "size": 19638695,
-  "notes": "1) 修「点三次才有反应」：触摸包以前和心跳/音频控制共用一个单线程出口，一条控制消息卡在写 socket 上，点击就排在后面，手机那边过了点击窗口就当没点。现在触摸走独立的 carlife-touch-out 线程（最高优先级）。2) 每次点击不再各写一条文件日志（4 核车机上两次落盘就在点击路径里），改成每 20 次点击汇总一行，日志照样能看出事件到没到。3) 手指滑动限流到最快 60fps，不再往手机灌一堆中间点把它自己堵死。4) 首页选 CarPlay、或 CarPlay 正在跑时，手机在后台喊 CarLife 只记日志、不再抢屏（以前会把 CarPlay 画面顶掉，看着像 CarPlay 断了）。CarLife 的 7240/7999 端口照旧开着，与 AirPlay 的 52700/5000/7000/5353 不重叠，不会挡住 CarPlay。"
+  "sha256": "a4b6ca65f4d3125e938f2dc42e351965252a3de3c0ea0a7d7b286bf3b7997279",
+  "size": 19639257,
+  "notes": "1) 修「点一次没反应、要连点三次」：日志显示车机触摸屏 DOWN 到 UP 只有 56–82ms，抬手时坐标还会漂十几到两百个像素。手机端 CarLife 收到「按下在 A、抬手在 B」会判定成拖拽而不触发点击，按得太快又当抖动丢掉。现在短距离、短时间的抬手一律按「按下的坐标」收尾，并把按下时间补足到 120ms 再发抬手，点击必被认。2) 上一版：触摸独立线程、点击不逐条落盘、滑动限流 60fps。3) CarPlay 模式下 CarLife 广播不再抢屏。"
 }

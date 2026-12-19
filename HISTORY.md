@@ -488,3 +488,6 @@ RFCOMM 直连 channel 3 优先
 - 触摸独立出口线程 + 点击不再逐条落盘 + MOVE 限流 60fps：修「按三次才有反应」
 - CarPlay 模式/CarPlay 会话中，CarLife 广播不再抢屏
 - CarLife 7240/7999 与 CarPlay 端口无冲突，常开不影响 CarPlay
+
+## v0.4.51 (3071)
+- 抬手按按下坐标收尾 + 按下时长补足 120ms：修「点一次没反应、连点三次才通」
