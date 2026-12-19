@@ -1,13 +1,13 @@
 {
-  "versionCode": 3107,
-  "versionName": "v0.4.87",
-  "url": "https://aka.doubaocdn.com/s/kvUfLUcUAs",
+  "versionCode": 3108,
+  "versionName": "v0.4.88",
+  "url": "https://aka.doubaocdn.com/s/3vwlPK9ZB9",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.87.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.87.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.87.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.88.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.88.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.88.apk"
   ],
-  "sha256": "0a45e977945541c03fe926393a079e5b124ceb0d8166bfea14dee5735d1916ae",
-  "size": 19564776,
-  "notes": "1) 点击音改为窗口统一播：返回、关于、软件升级、投屏画面里点一下都响，滑动/双指不响，子控件自播已关，不会一声变两声。2) 返回键改为逐页返回：设置分类、关于、软件升级按来路退，退到首页再按一次才回原厂桌面。3) 车机配置卡片（屏幕 800x480 5:3 160dpi）。"
+  "sha256": "c7c8c3dcc5077daef250a97520685abc8546876174567d1b8d59711ad7de44b9",
+  "size": 19563374,
+  "notes": "1) 点击音：这块屏单指也会带出第二个触点，之前按触点个数判点击全被判掉——现在只看位移和时长，返回/关于/软件升级/投屏画面都有声。2) 画面层返回回的是进画面之前那一页，不再一律跳首页。3) WiFi/蓝牙页换成全屏主题，顶栏收起。4) WiFi 页新增车机热点开关（原厂 hostapd 那套，root 下约 1 秒可用，显示网络名/密码/网关），都按 800x480 排。"
 }
