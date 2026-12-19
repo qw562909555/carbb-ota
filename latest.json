@@ -1,13 +1,13 @@
 {
   "versionCode": 3091,
   "versionName": "v0.4.71",
-  "url": "https://aka.doubaocdn.com/s/6myspw8kil",
+  "url": "https://aka.doubaocdn.com/s/op9zHUpJRi",
   "altUrls": [
     "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.71.apk",
     "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.71.apk",
     "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.71.apk"
   ],
-  "sha256": "1a4c692bb6ff7bc8b2ac3d243f97c3bb09806038a113e9ac09c90275cd9eb6ab",
-  "size": 19561645,
-  "notes": "1) 关键修复：CarLife 六个端口改成一条通道一个线程并行连，谁也不再挡谁。之前 MEDIA/TTS/VR 挤在同一个线程里顺序连，9240 那段“先读 12 字节看像不像帧”的嗅探一旦手机不主动推数据就卡在 read 上，实测把 TTS/VR 拖到第 11-12 秒才连上——手机端那时已判定握手超时，一个心跳都不发（hb=0、0 帧）。对照 20:20 那次能出画面的会话：6 口在 300ms 内全通、3 秒后就推帧。2) 删掉那个嗅探分支，9240 直接按 12 字节帧头的流读。3) 编码器唤醒只发 VIDEO_ENCODER_START，节流从 2.2 秒降到 0.7 秒，之前 nudge #2..#5 全被“reset skipped”吞掉等于没发。4) 新增日志 carlife aux tts/vr/media ready in Nms，一眼能看出六口齐没齐。5) 设置页左栏维持 184dp / 56dp / 46dp / 20px。"
+  "sha256": "4bdc232434ebeff50d01bfb678315d30d39dcb5a4af24b53650c380789e8e983",
+  "size": 19561750,
+  "notes": "1) 关键修复：CarLife 六个端口改成一条通道一个线程并行连。之前 MEDIA/TTS/VR 挤在同一个线程里顺序连，9240 那段“先读 12 字节看像不像帧”的嗅探一旦手机不主动推数据就卡在 read 上，实测把 TTS/VR 拖到第 11-12 秒才连上——手机端那时已判握手超时，一个心跳都不发（hb=0、0 帧）。对照 20:20 那次出画面的会话：6 口 300ms 内全通、3 秒后推帧。2) 删掉那个嗅探分支，9240 直接按 12 字节帧头的流读。3) 编码器唤醒只发 VIDEO_ENCODER_START，节流 2.2 秒降到 0.7 秒，之前 nudge #2..#5 全被 reset skipped 吞掉等于没发。4) 首页“蓝牙”按钮变绿改用 BluetoothAdapter.getProfileConnectionState(A2DP/HEADSET)：这台车机蓝牙归原厂服务管，BluetoothDevice.isConnected() 恒 false，所以按钮永远灰。5) 新增日志 carlife aux tts/vr/media ready in Nms；设置页左栏维持 184/56/46/20。"
 }

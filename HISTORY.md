@@ -1,3 +1,5 @@
+- **vc3091 / v0.4.71**（19,561,750 B，`4bdc232434ebeff50d01bfb678315d30d39dcb5a4af24b53650c380789e8e983`）：CarLife 六口并行连接（修 MEDIA 嗅探阻塞导致 TTS/VR 迟到 11 秒、手机判超时 0 帧）；删裸 PCM 嗅探；编码器 START 节流 700ms；首页蓝牙按钮改用 getProfileConnectionState 点亮；aux ready 计时日志。
+
 - **vc3091 / v0.4.71**（19,561,645 B，`1a4c692bb6ff7bc8b2ac3d243f97c3bb09806038a113e9ac09c90275cd9eb6ab`）：CarLife 六口并行连接（修 MEDIA 嗅探阻塞导致 TTS/VR 迟到 11 秒、手机判超时 0 帧）；删裸 PCM 嗅探；编码器 START 只发一次语义 + 节流 700ms；aux ready 计时日志。
 
 - **vc3090 / v0.4.70**（19,561,334 B，`7cd2287349a94b6358abb3a9350552e0202632a7fea0a3163bbea85216c95099`）：设置页左栏 184dp/56dp/46dp/20px 按实拍比例重定；CarLife nudge 只发 START、resume 不发 RESET（2.5s×6）；新增 net 自检日志；蓝牙页三路判定 + 全屏守护；宿主页不抢前台，首页返回不黑屏。
