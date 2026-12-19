@@ -1,13 +1,13 @@
 {
-  "versionCode": 3080,
-  "versionName": "v0.4.60",
-  "url": "https://aka.doubaocdn.com/s/5giemlkGZZ",
+  "versionCode": 3081,
+  "versionName": "v0.4.61",
+  "url": "https://aka.doubaocdn.com/s/8YoXBEhSH0",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.60.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.60.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.60.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.61.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.61.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.61.apk"
   ],
-  "sha256": "c420f060492d2f15b6646d19ded5b34a0193cdec876679777733040e7f60f280",
-  "size": 19552614,
-  "notes": "1) 回桌面再回首页不再显示未连接：首页 onResume 以前只看「有没有人在连」，会话早就连上时这一条不成立，于是每次回首页都把 CarLife 状态清成 false——明明链路好好的，屏幕写着未连接。现在会话活着就不清。2) 按 HOME 更稳地保活：除了 onStop，onPause 后 0.6 秒确认人走了也切离屏吃帧，覆盖只走 onPause 的车机。3) 首页/宿主那三句叠在一起的白字：宿主里那行实时状态从中挪到屏幕最底、字号收到 15，不再压住首页快照自带的「等待手机连接…」和「没发现手机·车机在 192…」。4) WiFi 图标重画：外圈半径收小、左右各留边，圆弧两头都是完整圆头，不再缺一角。"
+  "sha256": "231e350ea3a175c035c53f79d5fda1f7be632ad62547ea05688785558a4c719b",
+  "size": 19555966,
+  "notes": "1) 回桌面断线的真因找到并按根上改：车机按 HOME 时会顺手把任务移出最近列表，服务的 onTaskRemoved 一到就回调「会话结束」把投屏界面 finish 掉，于是 Socket closed。现在 CarLife 这条分支被移出任务时只记一行日志、不回调、不停服务，链路继续跑。2) 那三行叠在一起的白字直接不要了：宿主不再自己往屏上写字，连接过程全部交给首页那一行真状态显示（就是你说的替换掉那个假显示）；只有首页真身实在拉不起来时才兜底显示一句，正常情况下一个字都不出现。3) 回桌面后再进来：切离屏继续吃帧，回来时表面还在就把解码器直接接回屏上，不等首帧。4) WiFi 图标外弧半径收小、左右留边，两头都是完整圆头；左侧 CarLife 换成百度官方 C 标。"
 }

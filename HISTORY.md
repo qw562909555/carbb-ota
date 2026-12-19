@@ -1,3 +1,12 @@
+## vc3081 / 0.4.61 — 回桌面断线根因修复 + 叠字清理
+- 断线根因：`onTaskRemoved`（车机按 HOME 会把任务移出最近任务）→ `onAndroidSessionStop` → `finish()`
+  → onDestroy → stopSession → Socket closed。CarLife 分支改为只记日志、不回调、不 stopSelf
+- 宿主不再绘制那行实时状态（liveLine 常 GONE），连接过程全部由首页真身显示；
+  仅首页拉不起来时兜底一句
+- 回桌面后回流：onResume 表面仍在 → leaveOffscreen + setSurface + requestVideoReset，不等首帧
+- WiFi 图标外弧半径收小（26×S）、左右留边；左侧 CarLife 换百度官方 C 标
+- 绑 vc3081 / 19,555,966 B / sha256 231e350e…
+
 ## vc3036 / 0.4.17-carbb.78
 - 删除下载器域名硬拦截（仅 https + sha256 + 签名校验）
 - 四入口下载保留
