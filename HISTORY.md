@@ -1,3 +1,10 @@
+## vc3087 / 0.4.67 — 音频退回 mode 1、蓝牙分平台、返回键不黑屏、状态栏刷 decorView
+- 音频：mode=2 真机上手机 0 帧不推画面、20~30s 后 RST，退回 1（画面优先），声音另查 9240 握手
+- 蓝牙列表：`PhonePlatform` 按名字认平台，iPhone 标 iPhone、安卓标“安卓 CarLife”；
+  安卓那台点到只 `saveHomeMode(1)` + 等手机拨入，不再启动 CarPlay 会话
+- 首页返回：`moveTaskToBack(true)` 替代 finish，避开桌面重绘的纯黑半秒
+- 状态栏：旗标刷到 `window.decorView`，守护 300ms，`onWindowFocusChanged` 立刻补一次
+
 ## vc3086 / 0.4.66 — 800x480 设置页补回左侧分类栏、状态栏守护、9240 裸 PCM 兜底
 - 设置页左侧分类栏：`SettingsLayoutPolicy` 原来是 840dp 单一门槛，800x480 车机换算 800dp 直接掉到没有栏，
   只剩一长条内容、别的分类进不去。新增 `showsRail`（700dp 起）+ 150dp 窄栏 + 40dp 行高 + 30dp 图标，

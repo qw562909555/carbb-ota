@@ -1,13 +1,13 @@
 {
-  "versionCode": 3086,
-  "versionName": "v0.4.66",
-  "url": "https://aka.doubaocdn.com/s/7k8bEqQxTc",
+  "versionCode": 3087,
+  "versionName": "v0.4.67",
+  "url": "https://aka.doubaocdn.com/s/QLrZkB9sj4",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.66.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.66.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.66.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.67.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.67.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.67.apk"
   ],
-  "sha256": "46f5e49ca31d3aa47f04454173ae80921957d2497fded1c5e296dbe09fa73905",
-  "size": 19556751,
-  "notes": "1) 800x480 车机的设置页原来没有左侧分类导航：宽度 800dp 卡在 840dp 门槛下面，整条栏被砍掉、只剩一长条滚动内容，别的分类都进不去。现在 700dp 以上就给窄栏（150dp 宽、40dp 行高、30dp 图标），九项一屏排得下，实测 800x480 正常显示与切换。2) 状态栏改成守护式：4.2 没有 IMMERSIVE_STICKY，摸一下屏系统栏就出来且不会自己退，现在每 700ms 复核一次、少了标志立刻按回去，首页/设置/连接页都生效。3) 声音：仍走 AUDIO_TRANSMISSION_MODE=2；新增 9240 裸 PCM 嗅探（手机若不带 12 字节帧头、直接灌 PCM，就按 44.1k/2ch 直接播），并把音频诊断压成单行短日志（fc: 18019 mode=…、am t=4s … buf=…），云端日志不再被截断。"
+  "sha256": "a9ca603a9ffda5e3732f4b6e4291aad028b7c625f5833c3e17df8cb825808c71",
+  "size": 19556772,
+  "notes": "1) 音频模式退回 1：真机日志里 mode=2 时手机一帧画面都不推（video stalled 0 frame），20~30 秒后自己 ECONNRESET，画面也废了，所以先保画面；声音改从 9240 通道握手另查。2) 蓝牙列表按名字标平台：iPhone 走 CarPlay，安卓那几台标“安卓 CarLife”，点到只切首页到 CarLife 等手机拨进来，不再照 CarPlay 去拉。3) 首页按返回改成把任务挪到后台露出车机桌面（原来 finish 之后桌面重绘的半秒是纯黑）。4) 状态栏旗标刷到 decorView，300ms 守护 + 焦点回来立刻补一次。"
 }
