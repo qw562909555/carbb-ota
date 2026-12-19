@@ -1,13 +1,13 @@
 {
-  "versionCode": 3078,
-  "versionName": "v0.4.58",
-  "url": "https://aka.doubaocdn.com/s/BFJW29sA5y",
+  "versionCode": 3079,
+  "versionName": "v0.4.59",
+  "url": "https://aka.doubaocdn.com/s/vFfUmR7VNQ",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.58.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.58.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.58.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.59.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.59.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.59.apk"
   ],
-  "sha256": "69abe7a587138731a444d29d0e63dae2a636e8e1e94e59bfa1e62374e6e0b44a",
-  "size": 19641416,
-  "notes": "1) 修「手机显示连上了，车机一秒后又断、按什么也没用」：手机每二十来秒往 7999 广播一次，车机收到就去拨它并把这个界面叫起来，而 INBOUND 这条路径以前没有分支，落在「先断开再重连」里——等于手机每喊一声就把正在跑的会话掐断，日志里连续两次 Connection reset 就是这个。现在已经有活会话就只把界面叫到前面，绝不重连；Hub 侧发现会话在跑也不再重复拨。2) 界面固定深色：首页、设置页、引导弹窗全部锁死在深色，不再跟系统深浅色、时间窗或高德日夜变化，相关的判定、定时器、监听器一并删除。"
+  "sha256": "a9ce1f345fda5bbcc10fa6f7bb2c34af5c995afaa6f9f28dfd42a97a5c682941",
+  "size": 19552465,
+  "notes": "1) 按 HOME 回桌面不再断：离开屏幕时主动把解码器挂到离屏表面继续吃帧（以前要等系统销毁表面才做，车机 HOME 后表面还在，帧没人收，手机二十秒就 reset），回来时若表面没重建就摘回屏幕。2) 回首页不再闪白：离开前先抓下当前这一帧钉在屏幕上，手机那头在切换时重排界面（常是纯白一页）不会再透到车机上；首页与宿主都关掉窗口启动预览，避免系统白底板。3) 图标换官方：左侧 CarLife 用百度 CarLife 官方 C 标（透明底、原色），WiFi 图标重绘为圆头等宽弧线，深色下不再有方角毛边。"
 }
