@@ -1,13 +1,13 @@
 {
-  "versionCode": 3074,
-  "versionName": "v0.4.54",
-  "url": "https://aka.doubaocdn.com/s/TbYdWH2Kic",
+  "versionCode": 3075,
+  "versionName": "v0.4.55",
+  "url": "https://aka.doubaocdn.com/s/TZ246bLgxc",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.54.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.54.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.54.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.55.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.55.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.55.apk"
   ],
-  "sha256": "012b206482ce44433486f0531128cf7d033daf4f94f2ce026f11da4cf09d295d",
-  "size": 19641514,
-  "notes": "1) 日志抓到两条真问题：FIRST FRAME after 336947ms —— 帧一直在到、画面一直在解，界面却等了 5 分半才揭示。原因是揭示还在等一个窗口注册状态（registration）被回收后就永远为 false。现在只判断这扇窗还活着没有。2) 表面重建后兜底铺的首页快照，以前在「已揭示」状态下永远不会撤——画面是静止的首页图，手指按下去手机其实收到了，人看到的却一点变化都没有。现在只要有新帧进来就撤掉。3) 画面没揭示时点击不再被当成「取消回首页」直接退出，一律转发给手机。4) 手机在部分状态下会把同一条命令一秒刷几十遍（日志里 0x00010036 一毫秒十几条），逐条落盘会拖住 command 线程，现在同类型 1 秒只记一条并带累计次数。"
+  "sha256": "62bf668e3d69cf2aea2b9d427b65aa6596540887ba2011f60010cb2a5618eb98",
+  "size": 19641581,
+  "notes": "1) 修「继续观看一直闪屏」：上一版让「有新帧就撤首页快照」，但撤的动作没有互斥，每一帧（30fps）都把正在淡出的动画取消、透明度拨回不透明再重新淡出，于是整屏以 30 帧每秒闪。现在撤快照是幂等的，一次只跑一遍。2) 保留上一版：揭示不再等被回收的窗口注册状态；未揭示时点击不再退出；命令日志节流。"
 }
