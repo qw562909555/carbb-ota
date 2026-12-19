@@ -1,3 +1,10 @@
+## v0.4.93 (versionCode 3113)
+
+- 5G 热点：照抄 core.326《系统热点5G独立版》那套已验证脚本（assets/hsr.sh 6481B），连 entfeed / cp204 一起打进包并落到 /data/local/tmp。阶梯 a149CN→a149US→a36US→a36CN→g10，每档 0.15s 探活；补上 /dev/random 熵不足导致 4-way handshake 被拒（手机「已保存无 IP」）这一环；dnsmasq 加 8 条探测域名回指 + cp204。关热点时把 hsr-orig.conf 还原回原厂 hostapd.conf。
+- 按键音：删掉自造的 SoundPool+Effect_Tick 全局接管与全局控件静音，改用 KeyClick（FX_KEY_CLICK，与设置页同一个音，180ms 去抖）；首页自绘卡片、各页返回圆钮、DiPlayActivity/CarLifeActivity 的返回动作与物理 BACK 各补一声。
+- 热点状态分家：isUp() 只认自己的 hostapd（isOwnApUp），框架热点另用 frameworkApState；首页「热点已开」两种都算。
+- OTA 弹窗：内容区限高可滚，按钮移出滚动区固定底部。
+
 ## v0.4.92 (versionCode 3112)
 
 - 热点状态分家：`CrvQuickHotspot.isUp()` 不再因框架热点开着就返 true，5G 卡片只认自己的 hostapd（`isOwnApUp()`）；首页「热点已开」把框架热点也算进去（`carHotspotOff()`）。

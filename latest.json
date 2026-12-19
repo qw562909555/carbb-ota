@@ -1,13 +1,13 @@
 {
-  "versionCode": 3112,
-  "versionName": "v0.4.92",
-  "url": "https://aka.doubaocdn.com/s/gXwroFVw0m",
+  "versionCode": 3113,
+  "versionName": "v0.4.93",
+  "url": "https://aka.doubaocdn.com/s/Q5RqZsYtGO",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.92.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.92.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.92.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.93.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.93.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.93.apk"
   ],
-  "sha256": "185fcb9272ff8ee144a6c9a15275e6fe69da1eefcadf575d5f793fc5ee1b35cd",
-  "size": 19569431,
-  "notes": "1) 热点状态分家：5G 那张卡只认我们自己的 hostapd，系统便携热点开着不会再把它点亮；首页“热点已开”也把框架热点算进去。2) 5G 热点新增频段/信道切换（2.4G 1/6/11、5G 36/44/149/165），起来后回读驱动真实频点，起不来看得到 hostapd 的报错首行。3) 开 5G 前先把 wlan0 要回来（svc wifi disable 会摘接口），失败自动重试一次。4) 新增本机射频 5G 能力自检（iw phy 的 Band 2）。5) 点击音不再被系统“触摸提示音”开关掐掉；系统音效流音量为 0 时改走音乐流的池子播。6) OTA 弹窗改成内容区可滚、按钮固定在底部，800x480 不再被切断。"
+  "sha256": "3513a51eef8ece83d11d4bb918b50282517b80745e3d53e80321a88ea80900d2",
+  "size": 20035560,
+  "notes": "1) 5G 热点改为照抄 core.326 那套实测脚本：assets/hsr.sh(6481B) + entfeed 喂熵 + cp204 探测应答，阶梯 a149CN→a149US→a36US→a36CN→g10，每档 0.15 秒探活；补上熵池不足导致 4-way handshake 被拒这一环。2) 按键音回到系统同一个 KeyClick(FX_KEY_CLICK/Effect_Tick)，取消全局控件静音，返回按钮、首页卡片、物理返回键各补一声。3) 热点状态分家，系统便携热点开着不会再点亮 5G 卡片。4) OTA 弹窗内容区可滚、按钮固定底部。"
 }
