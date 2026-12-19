@@ -1,13 +1,13 @@
 {
-  "versionCode": 3072,
-  "versionName": "v0.4.52",
-  "url": "https://aka.doubaocdn.com/s/1iZOWC9V8U",
+  "versionCode": 3073,
+  "versionName": "v0.4.53",
+  "url": "https://aka.doubaocdn.com/s/tznGqCsrEn",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.52.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.52.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.52.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.53.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.53.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.53.apk"
   ],
-  "sha256": "cf5b32c0b99c8eee81fb28ff6a88b8bcd315410b5a86328bc10eb8eb92c3ce86",
-  "size": 19640407,
-  "notes": "1) 真正的根因：画面层在「三帧揭示」完成前，把所有触摸都 return false 冒泡给根布局，而根布局带着「没出画面点一下回首页」的点击监听——它把点击吃掉了。画面明明在动，按上去却没反应，等揭示完成才恢复，所以表现为「按三次才有一次通」。现在画面层一律接住触摸：有会话就转发，根布局不再 clickable。2) 只有「这一轮真的没见过画面」时，点一下才是取消回首页；出过画面后从桌面切回来不会再被误退。3) 揭示时若发现「画面出来前就有人点过」，日志会记一行 reveal: N tap(s)，用来核对。4) 上一版：点击时长补足 120ms、抬手按按下坐标收尾。"
+  "sha256": "0ed891964d43cc65766785146196a27e3b6a06464a1c332ed620588806ae8bc0",
+  "size": 19638962,
+  "notes": "1) 控制通道（触摸走的那条）以前掉了只会在 sendCtrl 里静默 return，画面照跑、点一下什么都不会发生，看起来就是「点了没反应」。现在一旦发现通道没开，立刻记一行日志并自动补建一次，建好继续用。2) 每次点击落一行 tap#N：按下坐标、抬手坐标、漂移、按住时长。再出现点不动，这行日志能直接分清是「触摸屏没给事件」「事件没发出去」还是「手机端没执行」。3) 上一版已修：画面层在揭示前把触摸漏给根布局被吞掉。"
 }
