@@ -1,3 +1,9 @@
+## vc3083 / 0.4.63 — Android 4.2 起不来（多 dex）
+- 车机是 4.2，Dalvik 只加载 classes.dex；包里 4 个 dex，一启动 `ClassNotFoundException: DiagnosticReportProvider` 闪退
+- `DiPlayApplication.attachBaseContext` 里 `<21` 时先 `MultiDex.install(this)`，再让系统初始化 provider / Activity
+- Android 4.2.2 模拟器实测：安装成功、启动无 FATAL、`Displayed DiPlayActivity`（首帧 +15.7s，模拟器 TCG 慢；车机应 2-4s）
+- 音频保持 audio mode 1（WiFi TCP PCM）
+
 ## vc3082 / 0.4.62 — CarLife 声音（audio mode 1）
 - 根因：声明给手机的 `AUDIO_TRANSMISSION_MODE=0`（蓝牙），车机无 A2DP 接收端 → 手机不给 9240/9241 推 PCM
 - 改为 1：走 WiFi TCP 独立音频通道，MEDIA 音乐 / TTS 导航播报都由车机喇叭出

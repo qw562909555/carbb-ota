@@ -1,13 +1,13 @@
 {
-  "versionCode": 3082,
-  "versionName": "v0.4.62",
-  "url": "https://aka.doubaocdn.com/s/BTOTVeYzzk",
+  "versionCode": 3083,
+  "versionName": "v0.4.63",
+  "url": "https://aka.doubaocdn.com/s/TBHT8YiLZp",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.62.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.62.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.62.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.63.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.63.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.63.apk"
   ],
-  "sha256": "45052779c628fbf36ea6aafb051c15543c646a39b6f1b480593229758861e041",
-  "size": 19555818,
-  "notes": "1) 声音问题的根因：车机向手机声明的音频传输方式一直是 AUDIO_TRANSMISSION_MODE=0（走蓝牙），而这台车机没有能收 A2DP 的链路，手机就把声音全推给蓝牙，9240/9241 一个 PCM 字节都不给——画面正常、声音全无。现在改成 1，走 WiFi 的 TCP 独立音频通道（MEDIA 9240 音乐声 / TTS 9241 导航播报），PCM 由车机喇叭播放。2) 暂停不再拆音轨：以前 MEDIA_PAUSE 直接把播放器释放，再播要重建，听感上就是卡一下、开头丢字；现在只暂停，恢复时接着用。3) 播放队列满了丢最旧的一块，不再积压三十多块——车机音频处理慢时最多落后零点几秒，不会出现声音晚好几秒。4) 音频缓冲按平台最小缓冲与 250ms 取大值，减少欠载导致的一顿一顿。5) 新增音频自检日志：MEDIA 通道连上 6 秒仍无 PCM 会写「0 PCM chunk (audioMode=x)」；每 200 块打印 played/dropped/queued。"
+  "sha256": "318aa10c5d5e52e9f1a89259500fd15668dd8da09e29f2eab182aff7dff55305",
+  "size": 19556464,
+  "notes": "1) 车机是 Android 4.2（Dalvik 只认 classes.dex），这个包有 4 个 dex，一启动就 ClassNotFoundException: DiagnosticReportProvider 闪退。现在在 Application.attachBaseContext 里先做 MultiDex.install（5.0 以上不做），系统随后初始化 provider / Activity 时就能找到辅助 dex 里的类。已在 Android 4.2.2 模拟器实测：能装、能起、首页画出首帧，不再闪退。首次启动会慢（解压 + dexopt 四个 dex，模拟器上 15 秒，车机上应 2-4 秒），第二次起明显变快。2) 音频仍走 AUDIO_TRANSMISSION_MODE=1（WiFi 的 TCP PCM，MEDIA 9240 音乐 / TTS 9241 导航），暂停不拆音轨、队列丢最旧、缓冲按平台最小值取大。3) 自检日志：MEDIA 通道 6 秒无 PCM 会写「0 PCM chunk (audioMode=x)」。"
 }
