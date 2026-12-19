@@ -1,13 +1,13 @@
 {
-  "versionCode": 3090,
-  "versionName": "v0.4.70",
-  "url": "https://aka.doubaocdn.com/s/U6oKGViXGm",
+  "versionCode": 3091,
+  "versionName": "v0.4.71",
+  "url": "https://aka.doubaocdn.com/s/6myspw8kil",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.70.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.70.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.70.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.71.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.71.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.71.apk"
   ],
-  "sha256": "7cd2287349a94b6358abb3a9350552e0202632a7fea0a3163bbea85216c95099",
-  "size": 19561334,
-  "notes": "1) 设置页左侧分类栏按用户实拍图重新量：栏宽 184dp（约占屏宽 23%）、行高 56dp、彩色图标块 46dp、文字 20px，选中项整条高亮——就是图里那个比例，不再是小图标小字。2) CarLife 不再反复重置手机编码器：nudge 只补 VIDEO_ENCODER_START，resume 只发 START 不发 RESET（间隔改 2.5 秒、最多 6 次），之前手机刚被唤醒就被重置，永远出不了第一帧。3) 新增网络自检日志：net: hu=<车机IP> phone=<手机IP> same=<同网段> arp=<ARP MAC>，连不上时能直接看出是不是同段。4) 蓝牙页已连接判定三路取或（原厂 HSAE 服务 / A2DP 代理 / 反射），并补上全屏与 400ms 守护。5) 宿主页绝不抢前台（原来 12/45 秒把无画面宿主拉上来就是一整块黑），首页返回键停在本页不再黑屏。"
+  "sha256": "1a4c692bb6ff7bc8b2ac3d243f97c3bb09806038a113e9ac09c90275cd9eb6ab",
+  "size": 19561645,
+  "notes": "1) 关键修复：CarLife 六个端口改成一条通道一个线程并行连，谁也不再挡谁。之前 MEDIA/TTS/VR 挤在同一个线程里顺序连，9240 那段“先读 12 字节看像不像帧”的嗅探一旦手机不主动推数据就卡在 read 上，实测把 TTS/VR 拖到第 11-12 秒才连上——手机端那时已判定握手超时，一个心跳都不发（hb=0、0 帧）。对照 20:20 那次能出画面的会话：6 口在 300ms 内全通、3 秒后就推帧。2) 删掉那个嗅探分支，9240 直接按 12 字节帧头的流读。3) 编码器唤醒只发 VIDEO_ENCODER_START，节流从 2.2 秒降到 0.7 秒，之前 nudge #2..#5 全被“reset skipped”吞掉等于没发。4) 新增日志 carlife aux tts/vr/media ready in Nms，一眼能看出六口齐没齐。5) 设置页左栏维持 184dp / 56dp / 46dp / 20px。"
 }
