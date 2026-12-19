@@ -1,13 +1,13 @@
 {
-  "versionCode": 3095,
-  "versionName": "v0.4.75",
-  "url": "https://aka.doubaocdn.com/s/mict9mkGV2",
+  "versionCode": 3097,
+  "versionName": "v0.4.77",
+  "url": "https://aka.doubaocdn.com/s/yBEipsNxN2",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.75.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.75.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.75.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.77.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.77.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.77.apk"
   ],
-  "sha256": "95ddc36ff6f0371d7ce393838936060d071978b78b501427c76d61c7ec4faec2",
-  "size": 19561546,
-  "notes": "1) 补回被重写时丢掉的音频看门狗（230 版里有）：连上后 4s/12s/24s 检查 9240 有没有 PCM，没有就重发 HU_FEATURE_CONFIG_RESPONSE(0x18019) + V2(0x18052) 并补发 subscribe list，最多 3 次，一有数据就停。日志 carlife: audio retry #N。2) 补回 subscribe list（0x18003, 08 01 12 02 08 00）：收到 feature-config / feature-list / foreground / 认证通过 都会发一次，与 230 一致。3) 补回 legacy init 兜底：V2 开口 4 秒没见到 MD_INFO 就按 1.x 老手机再发一套初始化。4) 保留 0.4.74 的 9240 首包判定（帧流 / 裸 PCM 两种都吃）。"
+  "sha256": "fa02814c97367f07cd913c577295590f70021ead6c841b478edd5b743c4b9b31",
+  "size": 19563293,
+  "notes": "1) 回到我们自己的投屏管线：撤掉 230 那套 60fps 帧率协商(0x1800C)、5 帧喂帧队列、priority=-8 线程，恢复网络线程直接喂解码器。2) 全屏守护从 400ms 降到 1200ms，且值没变不写，不再每 400ms 触发窗口重排；4.2 补 LOW_PROFILE 压原厂顶栏。3) 触摸：MOVE 只保留最新一个坐标，不再把历史点排进队列；有滑动的 UP 不再补 120ms 按压时长（单击补偿保留）。4) 音频：每块 PCM 不再复制一份，减少 Dalvik GC。5) 删除设置里无效的“音频传输模式”三选一，固定 mode=2（1 不出声、0 是蓝牙）。6) 保留已验证有效：六口并行、9240 首包判定、音频看门狗/订阅/legacy init、蓝牙 getProfileConnectionState、导航栏 184/56/46/20。"
 }

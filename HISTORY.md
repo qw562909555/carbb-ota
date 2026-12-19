@@ -1,3 +1,11 @@
+## v0.4.77 (vc3097)
+
+- 撤回 230 的投屏管线改动：60fps 帧率协商(0x1800C)、5 帧喂帧队列、priority=-8 线程全部移除，恢复本项目的网络线程直喂。
+- 全屏守护 400ms → 1200ms，旗标值没变就不写，不再每 400ms 触发一次窗口重排；4.2 补 LOW_PROFILE 压原厂顶栏。
+- 触摸：MOVE 只保留最新坐标；有滑动的 UP 不再补 120ms 按压时长，单击补偿保留。
+- 音频：PCM 块不再 copyOfRange 复制，减少 Dalvik GC。
+- 删除设置里无效的「音频传输模式」三选一，固定 AUDIO_TRANSMISSION_MODE=2。
+
 ## v0.4.75 (vc3095)
 
 - 补回音频看门狗 retryAudio（4/12/24s 重发 feature config + subscribe list）。
