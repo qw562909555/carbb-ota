@@ -1,3 +1,10 @@
+## v0.4.98 (vc3118) — 2026-12-20
+
+- 起 AP 前先停 WiFi STA 并等 wlan0 交出地址：解决「开着 WiFi 直接点 5G，热点起来又消失」。
+- STA 接管 wlan0 时保活线程主动收手，不再和 WiFi 抢。
+- 关热点后 wlan0 up + WiFi 重连；切框架热点不提前开 WiFi。
+- hsr.sh 仍为 194/922 原版 10000B。
+
 ## v0.4.97 (vc3117) — 2026-12-20
 
 - 开关假关闭：判据改为「wlan0 有 192.168.43.1 + /data/local/tmp/crv_hsr.up 标记」，pid 抓不到也不再误报；supervisor 改为扫 /proc。

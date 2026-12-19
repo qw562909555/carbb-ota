@@ -1,13 +1,13 @@
 {
-  "versionCode": 3117,
-  "versionName": "v0.4.97",
-  "url": "https://aka.doubaocdn.com/s/cxVNRyygV8",
+  "versionCode": 3118,
+  "versionName": "v0.4.98",
+  "url": "https://aka.doubaocdn.com/s/v1ZfCPWXJf",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.97.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.97.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.97.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.98.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.98.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.98.apk"
   ],
-  "sha256": "7623e1d6e738fc5e55ad9df60f0867cba1042d32317d1a6d8b7bc552bd9c59fc",
-  "size": 19807723,
-  "notes": "1) 修开关「假关闭」：判「已开启」不再只看 /proc 里的 pid（hostapd 由 init fork，pid 经常抓不到），改成 wlan0 上确有 192.168.43.1 + 脚本落盘标记 /data/local/tmp/crv_hsr.up；supervisor 也改为直接扫 /proc 找 hostapd。界面不会再出现「AP 开着却显示已关闭、再点一下把好 AP 拆掉」。2) 修「关掉热点后车机 WiFi 连不上、没网」：以前 stop() 最后一句是 ifconfig wlan0 down 就把接口扔那儿了，框架以为 WiFi 还开着，永远连不上路由器。现在 down 后立刻 up，并让 WifiManager 重新走一次（已开则 reconnect），不用手动去关开 WiFi。3) 彻底摘掉会抢 wlan0 的 HotspotWatchdog（它每 20~60 秒把系统便携热点拉起来，现场日志 05:44 起反复出现 car hotspot auto-enable → recovered）。4) 5G 脚本仍是 194/922 原版 10000B（md5 bae26ac3），一个字节没改。"
+  "sha256": "6f3ae9ed0d0685f397077aceee133160f61bdc504bced75ca9497901e1da7df2",
+  "size": 19807108,
+  "notes": "1) 修「开着 WiFi 直接点 5G：热点起来又消失，然后 WiFi 自己恢复，必须手动关 WiFi 才能连」：起 AP 之前先把 WiFi 客户端停掉（WifiManager + svc wifi disable），并等 wlan0 上的 inet 地址消失再跑 hsr.sh —— 以前 STA 还在扫描/重连，hostapd 起来也会被框架状态机抢回去。2) 反过来也修：你手动打开 WiFi 后，保活线程发现 STA 接管了 wlan0 就主动收手、清热点标记，不再和 WiFi 抢。3) 关热点后 wlan0 立刻 up 并让 WiFi 重连（上版已修，本版保留）；切框架热点时不提前开 WiFi，避免和 svc wifi disable 打架。4) 5G 脚本仍是 194/922 原版 10000B（md5 bae26ac3）。"
 }
