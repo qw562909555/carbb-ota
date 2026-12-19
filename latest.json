@@ -1,13 +1,13 @@
 {
-  "versionCode": 3068,
-  "versionName": "v0.4.48",
-  "url": "https://aka.doubaocdn.com/s/GjUtjSq7qM",
+  "versionCode": 3069,
+  "versionName": "v0.4.49",
+  "url": "https://aka.doubaocdn.com/s/O0TJzBtEX3",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.48.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.48.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.48.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.49.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.49.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.49.apk"
   ],
-  "sha256": "c54c3ab19d8792fb83fd6cf9f77374c6407c0158202731bc8ac14db8868ca01c",
-  "size": 19640198,
-  "notes": "1) 网络完全按用户选择走：上次选局域网——开机就把那个路由器接回来，绝不开热点；上次选热点——开机等几秒就把热点开起来。不再由 App 猜，也不再定死只走一种。2) CarLife 宿主里的等待卡片整套删除（视图不再创建），协议实时动态改到屏上那一行显示。"
+  "sha256": "d7a91b36b2fe83a646787572e4941d5e6a466af66d599985136c8386ab9f1016",
+  "size": 19639666,
+  "notes": "1) 修「连不上时整屏按不动」：窗口以前一启动就被设成不吃触摸，一旦手机拨进来没出画面，这一屏谁也不接收点击，看着是首页、按哪儿都没反应。现在只有真退到首页后面才穿透。2) 没出画面时点屏幕任意位置即可取消回首页，不会困在点不动的画面上。3) CarPlay 宿主同一处坑一起修了。"
 }
