@@ -1,3 +1,11 @@
+## v0.4.89 (versionCode 3109)
+
+- 点击音改走 AudioManager（原厂 Effect_Tick）：不再依赖 View 自己的音效开关，返回/关于/软件升级/投屏画面点击都有声。
+- 返回键改为层级回退：连接设置 → 设置（回进入时分类）→ 首页；设置里切分类不算一层；首页再按一次回原厂桌面。
+- 新增 CarbbHotspotActivity：首页「5G 热点」卡片进入，5G 热点开关 + 改网络名/密码（改完自动重启热点），同页展示 2.4G 框架热点开关（WifiManager.setWifiApEnabled）。
+- WiFi 页撤掉热点卡片，热点只在自己那页。
+- WiFi / 热点页均为全屏主题，按 800x480 缩放。
+
 ## v0.4.88 (versionCode 3108)
 
 - 点击音修好：这块触摸屏单指按下也会带第二个 pointer，之前按 pointerCount 判点击会被全部判掉；现在只看位移与时长。
