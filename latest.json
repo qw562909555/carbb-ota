@@ -1,13 +1,13 @@
 {
-  "versionCode": 3073,
-  "versionName": "v0.4.53",
-  "url": "https://aka.doubaocdn.com/s/tznGqCsrEn",
+  "versionCode": 3074,
+  "versionName": "v0.4.54",
+  "url": "https://aka.doubaocdn.com/s/TbYdWH2Kic",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.53.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.53.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.53.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.54.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.54.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.54.apk"
   ],
-  "sha256": "0ed891964d43cc65766785146196a27e3b6a06464a1c332ed620588806ae8bc0",
-  "size": 19638962,
-  "notes": "1) 控制通道（触摸走的那条）以前掉了只会在 sendCtrl 里静默 return，画面照跑、点一下什么都不会发生，看起来就是「点了没反应」。现在一旦发现通道没开，立刻记一行日志并自动补建一次，建好继续用。2) 每次点击落一行 tap#N：按下坐标、抬手坐标、漂移、按住时长。再出现点不动，这行日志能直接分清是「触摸屏没给事件」「事件没发出去」还是「手机端没执行」。3) 上一版已修：画面层在揭示前把触摸漏给根布局被吞掉。"
+  "sha256": "012b206482ce44433486f0531128cf7d033daf4f94f2ce026f11da4cf09d295d",
+  "size": 19641514,
+  "notes": "1) 日志抓到两条真问题：FIRST FRAME after 336947ms —— 帧一直在到、画面一直在解，界面却等了 5 分半才揭示。原因是揭示还在等一个窗口注册状态（registration）被回收后就永远为 false。现在只判断这扇窗还活着没有。2) 表面重建后兜底铺的首页快照，以前在「已揭示」状态下永远不会撤——画面是静止的首页图，手指按下去手机其实收到了，人看到的却一点变化都没有。现在只要有新帧进来就撤掉。3) 画面没揭示时点击不再被当成「取消回首页」直接退出，一律转发给手机。4) 手机在部分状态下会把同一条命令一秒刷几十遍（日志里 0x00010036 一毫秒十几条），逐条落盘会拖住 command 线程，现在同类型 1 秒只记一条并带累计次数。"
 }
