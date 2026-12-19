@@ -1,13 +1,13 @@
 {
-  "versionCode": 3109,
-  "versionName": "v0.4.89",
-  "url": "https://aka.doubaocdn.com/s/UugCsH4e0a",
+  "versionCode": 3111,
+  "versionName": "v0.4.91",
+  "url": "https://aka.doubaocdn.com/s/Gk9CUoGWsQ",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.89.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.89.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.89.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.91.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.91.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.91.apk"
   ],
-  "sha256": "cec88cfcc9ae16c05a1707bd9b31aa5fb269956edbd483676c61d3b898a8ca7e",
-  "size": 19567697,
-  "notes": "1) 点击音改走 AudioManager（原厂 Effect_Tick 那一声），不再依赖某个 View 自己的音效开关，返回/关于/软件升级/画面里点击都响。2) 返回键按层级退：连接设置→设置（回原分类）→首页，设置里切分类不算一层；首页再按一次回原厂桌面。3) 5G 热点独立成页：从首页 5G 热点卡片进入，可开可关、能改网络名和密码，同页列出 2.4G 框架热点开关。4) WiFi 页撤掉热点卡片。"
+  "sha256": "bd3e37cc5875a380ed13e4bf8b2d92710909fc1de7d5dee44648dcb61c7b6de8",
+  "size": 19571107,
+  "notes": "1) 点击音改用 SoundPool 直接播原厂 Effect_Tick.ogg（系统音效池在这台 ROM 上不出声），仍跟随系统触摸提示音开关。2) 画面层返回按两次才回 Carbb 首页，第一次提示。3) 5G 热点=root 热点（原厂 hostapd），系统热点=框架便携式热点，两者各一个开关，走项目里已验证的路径；5G 页可改网络名/密码。4) WiFi 与热点页控件整体放到 1.25 倍，开关加宽加高，返回圆钮放大。"
 }

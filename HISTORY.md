@@ -1,3 +1,10 @@
+## v0.4.91 (versionCode 3111)
+
+- 点击音：SoundPool 直接播 /system/media/audio/ui/Effect_Tick.ogg，AudioService 音效池在这台 ROM 上不出声；仍跟随系统「触摸提示音」。
+- 画面层返回两次才回首页（第一次只提示），避免误触丢投屏。
+- 热点语义按项目资料校正：5G 热点 = root 热点（CrvQuickHotspot + hostapd），系统热点 = 框架便携式热点（CrvQuickHotspot.startFramework / stopFramework）。删掉自造的 CrvFrameworkAp。
+- WiFi / 热点页控件放大到 1.25 倍，开关 60×32、返回圆钮 84。
+
 ## v0.4.89 (versionCode 3109)
 
 - 点击音改走 AudioManager（原厂 Effect_Tick）：不再依赖 View 自己的音效开关，返回/关于/软件升级/投屏画面点击都有声。
