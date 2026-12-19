@@ -1,13 +1,13 @@
 {
-  "versionCode": 3121,
-  "versionName": "v0.5.01",
-  "url": "https://aka.doubaocdn.com/s/VcQQQS6yuy",
+  "versionCode": 3122,
+  "versionName": "v0.5.02",
+  "url": "https://aka.doubaocdn.com/s/cIlRwSomCV",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.5.01.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.5.01.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.5.01.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.5.02.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.5.02.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.5.02.apk"
   ],
-  "sha256": "c97e73056cf69f6836d652b0ab48d6dc35a48635c156663a527e6a00720e0e7c",
-  "size": 19807529,
-  "notes": "1) 起热点再提速：清理和启动合成一次 su；先 ps 判断有没有 hostapd/dnsmasq 残留，冷启动直接跳过 hsr.sh down 和那四个 /proc 全量遍历（每个进程 fork 一个 cat，原来白跑 2~3 秒）。2) 框架热点没开着时不再调 stopFramework；去掉 Manager 里重复的 softap preflight。3) 等 wlan0 释放地址的上限 10s→4s，svc wifi disable 不再多 sleep。4) 界面轮询 4s→1.5s，起/停结束时清状态缓存，开关状态立即刷新。5) 5G 脚本仍是 194/922 原版 10000B（md5 bae26ac3）。"
+  "sha256": "4ee0f9a98ef8ef31ef0aafa0331ab87cf4390d4bbecdf684b3e40c795af59324",
+  "size": 19809660,
+  "notes": "1) 启动黑屏修复：冷启动自动连接不再走「宿主退到首页后面」，宿主直接前台显示（首页快照铺底），不再把首页和宿主一起退到桌面、按返回才回来。2) 热点防抖：监控不再只看 /proc 的 hostapd，改为每 2 秒查真实存活（wlan0 网关+标记+进程），每次重启后静默 3 秒，消灭「hostapd gone/restored」每秒抖环。3) hsr.sh 提速版：存活判断从逐进程 fork cat 改成一次 cat 全部 comm 再 grep，kill 改成有残留才扫，冷启动不再白跑两轮全量遍历；down 顺带收掉 dnsmasq（原来关热点后它占着 67 端口）；selfcheck 只在 hostapd 没起来时才拉 logcat。4) Java 侧删掉与脚本重复的 pre-clean；资产按 APK 版本号强制刷新、同版本按大小跳过拷 421KB 的 entfeed。5) 交接等待 2.5s→1.8s。"
 }
