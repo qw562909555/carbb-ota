@@ -1,14 +1,14 @@
 {
-  "versionCode": 3122,
-  "versionName": "0.5.02",
+  "versionCode": 3123,
+  "versionName": "0.5.03",
   "publishedAt": "2026-12-20",
-  "url": "https://aka.doubaocdn.com/s/cIlRwSomCV",
+  "url": "https://aka.doubaocdn.com/s/yctwT6B2Gg",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.5.02.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.5.02.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.5.02.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.5.03.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.5.03.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.5.03.apk"
   ],
-  "sha256": "4ee0f9a98ef8ef31ef0aafa0331ab87cf4390d4bbecdf684b3e40c795af59324",
-  "size": 19809660,
-  "notes": "1) 启动黑屏修复：冷启动自动连接不再走「宿主退到首页后面」，宿主直接前台显示（首页快照铺底），不再把首页和宿主一起退到桌面、按返回才回来。2) 热点防抖：监控不再只看 /proc 的 hostapd，改为每 2 秒查真实存活（wlan0 网关+标记+进程），每次重启后静默 3 秒，消灭「hostapd gone/restored」每秒抖环。3) hsr.sh 提速版：存活判断从逐进程 fork cat 改成一次 cat 全部 comm 再 grep，kill 改成有残留才扫，冷启动不再白跑两轮全量遍历；down 顺带收掉 dnsmasq（原来关热点后它占着 67 端口）；selfcheck 只在 hostapd 没起来时才拉 logcat。4) Java 侧删掉与脚本重复的 pre-clean；资产按 APK 版本号强制刷新、同版本按大小跳过拷 421KB 的 entfeed。5) 交接等待 2.5s→1.8s。"
+  "sha256": "d86260a92f19295813593c8b71b69de719ba1691eaca0725b411a28ae56945a7",
+  "size": 19810688,
+  "notes": "1) CarLife 画面点击补回按键音（投屏是 SurfaceView，系统那一路播不到，之前在 dispatchTouchEvent 里只剩注释没调用）。2) 首次启动黑屏：自动连接延后 900ms 到首页画完，并加了快照全黑检测，空快照不再铺黑图。3) 5G 热点按设置里选的信道优先起（以前固定 149，选 165 也落 149），起不来的信道记进 crv_hsr.bad，下次直接跳过。4) hsr.sh 增加上行探测日志（uplink= / iptables=），暂不改 DHCP 行为。"
 }
