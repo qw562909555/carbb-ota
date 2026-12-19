@@ -1,13 +1,13 @@
 {
-  "versionCode": 3097,
-  "versionName": "v0.4.77",
-  "url": "https://aka.doubaocdn.com/s/yBEipsNxN2",
+  "versionCode": 3099,
+  "versionName": "v0.4.79",
+  "url": "https://aka.doubaocdn.com/s/m2Ubl5HA9m",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.77.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.77.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.77.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.79.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.79.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.79.apk"
   ],
-  "sha256": "fa02814c97367f07cd913c577295590f70021ead6c841b478edd5b743c4b9b31",
-  "size": 19563293,
-  "notes": "1) 回到我们自己的投屏管线：撤掉 230 那套 60fps 帧率协商(0x1800C)、5 帧喂帧队列、priority=-8 线程，恢复网络线程直接喂解码器。2) 全屏守护从 400ms 降到 1200ms，且值没变不写，不再每 400ms 触发窗口重排；4.2 补 LOW_PROFILE 压原厂顶栏。3) 触摸：MOVE 只保留最新一个坐标，不再把历史点排进队列；有滑动的 UP 不再补 120ms 按压时长（单击补偿保留）。4) 音频：每块 PCM 不再复制一份，减少 Dalvik GC。5) 删除设置里无效的“音频传输模式”三选一，固定 mode=2（1 不出声、0 是蓝牙）。6) 保留已验证有效：六口并行、9240 首包判定、音频看门狗/订阅/legacy init、蓝牙 getProfileConnectionState、导航栏 184/56/46/20。"
+  "sha256": "a6922098065c38fdf06c20b12f05d1ad6edb6f63c0599996639fffe914bb2fe4",
+  "size": 19561952,
+  "notes": "1) 投屏页与首页都不再挂 setOnSystemUiVisibilityChangeListener 即时补旗标：4.2 手指一碰系统栏必弹，同帧按回去就是「一闪一闪」。2) 全屏兜底改成触摸空闲 2 秒后才补，间隔 300/400ms 一律提到 1200ms，旗标值没变不写。3) 去掉 LOW_PROFILE（明暗过渡本身就是闪烁源）。4) 首页新增系统点击音：跟随系统「触摸提示音」开关，ACTION_DOWN 响一次，滑动不连响。5) 保留 0.4.77 的触摸 MOVE 合并、音频去复制、删除无效音频模式选项。"
 }
