@@ -1,3 +1,5 @@
+- **vc3090 / v0.4.70**（19,561,334 B，`7cd2287349a94b6358abb3a9350552e0202632a7fea0a3163bbea85216c95099`）：设置页左栏 184dp/56dp/46dp/20px 按实拍比例重定；CarLife nudge 只发 START、resume 不发 RESET（2.5s×6）；新增 net 自检日志；蓝牙页三路判定 + 全屏守护；宿主页不抢前台，首页返回不黑屏。
+
 ## vc3089 / 0.4.69 — 蓝牙“已连接”认原厂服务、蓝牙页全屏、导航栏回到 150dp、CarLife 不再重置编码器
 - 蓝牙页 `isConnected` 三路取或：`IBluetoothManager.getConnectDeviceAddress()`（原厂 HSAE 服务，车机上最准）
   / A2DP+免提 `getConnectionState()` / 旧的 `BluetoothDevice.isConnected()` 反射。修“连着 iQOO 却显示没有连接手机”

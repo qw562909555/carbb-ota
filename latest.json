@@ -1,13 +1,13 @@
 {
-  "versionCode": 3089,
-  "versionName": "v0.4.69",
-  "url": "https://aka.doubaocdn.com/s/vFeYwiQ5kr",
+  "versionCode": 3090,
+  "versionName": "v0.4.70",
+  "url": "https://aka.doubaocdn.com/s/U6oKGViXGm",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.69.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.69.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.69.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.70.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.70.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.70.apk"
   ],
-  "sha256": "9c5f910280a5dfd00a94727cacec6b24ce8b63d7d88140cd6a29c0c51638ef79",
-  "size": 19554582,
-  "notes": "1) 蓝牙页已连接判定改成三路取或：原厂 HSAE 蓝牙服务的 getConnectDeviceAddress（车机上最准）、A2DP/免提代理的 getConnectionState、老的 isConnected 反射。之前连着 iQOO 却写“没有连接手机”就是因为只认第三条。2) 蓝牙页补上全屏：原来没设全屏旗，原厂顶栏（菜单/媒体源/时钟）一直压在上面，连“当前连接”标题都被盖住；现在和首页一样 400ms 守护。3) 设置页左侧分类栏按 230 的比例改：栏宽回到 150dp（省空间），行高 40dp 保证九项一屏，图标块 32dp、文字 16px（230 是 26dp/16sp，这块屏上放大一档）。4) CarLife 不再反复重置手机编码器：nudge 只补 VIDEO_ENCODER_START，不再每 2 秒发 INIT/RESET——手机刚被唤醒就被重置，永远出不了第一帧，22:00 的 nudge #1..#5 一直回 @20 INIT_DONE 就是这个。5) 第 5 步文案改成真话：“通道已建好，正在等手机推第一帧画面”。"
+  "sha256": "7cd2287349a94b6358abb3a9350552e0202632a7fea0a3163bbea85216c95099",
+  "size": 19561334,
+  "notes": "1) 设置页左侧分类栏按用户实拍图重新量：栏宽 184dp（约占屏宽 23%）、行高 56dp、彩色图标块 46dp、文字 20px，选中项整条高亮——就是图里那个比例，不再是小图标小字。2) CarLife 不再反复重置手机编码器：nudge 只补 VIDEO_ENCODER_START，resume 只发 START 不发 RESET（间隔改 2.5 秒、最多 6 次），之前手机刚被唤醒就被重置，永远出不了第一帧。3) 新增网络自检日志：net: hu=<车机IP> phone=<手机IP> same=<同网段> arp=<ARP MAC>，连不上时能直接看出是不是同段。4) 蓝牙页已连接判定三路取或（原厂 HSAE 服务 / A2DP 代理 / 反射），并补上全屏与 400ms 守护。5) 宿主页绝不抢前台（原来 12/45 秒把无画面宿主拉上来就是一整块黑），首页返回键停在本页不再黑屏。"
 }
