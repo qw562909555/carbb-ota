@@ -1,13 +1,13 @@
 {
-  "versionCode": 3101,
-  "versionName": "v0.4.81",
-  "url": "https://aka.doubaocdn.com/s/wQKhtS0Jrt",
+  "versionCode": 3103,
+  "versionName": "v0.4.83",
+  "url": "https://aka.doubaocdn.com/s/14UFnUTM7V",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.81.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.81.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.81.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.83.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.83.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.83.apk"
   ],
-  "sha256": "540409f3f95d3036a9e38c8b62e502539837749ec6325f60ac330a08663f2246",
-  "size": 19563200,
-  "notes": "1) 全屏统一：首页/设置页/CarLife 三处不再各写一套 1.2 秒循环守卫，全部改走作者自带的「强制全屏」开关（含 OEM 位 0x8），默认开；只在窗口拿到焦点后按 300/800/1500ms 补三次，旗标值没变不重写，不再每 1.2 秒触发一次窗口重排。2) 修双响：删掉自己播的点击音，只留系统触摸提示音。3) 首页画面层：呼吸圆环改成只重绘圆环那一块，静止时不再 8fps 全屏重绘——这是「点两三次才有反应、滑动发涩」的主因。4) 启动：认证装包/云日志/蓝牙探测/按键服务全部挪到首帧之后，减少装完第一次开机的黑屏与「无响应」。5) 深浅色：4.2 永远上报 NIGHT_NO，不再采信，跟随系统改走时间窗（18:30-06:00 夜间）。"
+  "sha256": "692b4d665266fef1103114f4e2c36f0d9ce9c84827cdebc6221b6c178b50de2d",
+  "size": 19564750,
+  "notes": "1) 补上真全屏的根因：主题缺 android:windowFullscreen=true —— 缺它时窗口只是「请求隐藏系统栏」，系统栏和原厂顶栏都不认账，摸一下就冒出来。现在 Theme.Xcertplay / .Host 都加了，窗口本身是真全屏（另外补 FLAG_LAYOUT_IN_SCREEN，窗口铺到物理屏边缘）。2) 清掉前几版遗留的循环守卫、死字段、自播音效等无效代码。3) 首页呼吸只重绘圆环区域，静止不再 8fps 全屏重绘。4) 启动重活移到首帧后。5) 4.2 不采信 NIGHT_NO，跟随系统走时间窗。"
 }
