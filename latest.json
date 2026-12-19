@@ -1,13 +1,13 @@
 {
-  "versionCode": 3069,
-  "versionName": "v0.4.49",
-  "url": "https://aka.doubaocdn.com/s/O0TJzBtEX3",
+  "versionCode": 3070,
+  "versionName": "v0.4.50",
+  "url": "https://aka.doubaocdn.com/s/Kwy9jo9GmI",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.49.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.49.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.49.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.50.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.50.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.50.apk"
   ],
-  "sha256": "d7a91b36b2fe83a646787572e4941d5e6a466af66d599985136c8386ab9f1016",
-  "size": 19639666,
-  "notes": "1) 修「连不上时整屏按不动」：窗口以前一启动就被设成不吃触摸，一旦手机拨进来没出画面，这一屏谁也不接收点击，看着是首页、按哪儿都没反应。现在只有真退到首页后面才穿透。2) 没出画面时点屏幕任意位置即可取消回首页，不会困在点不动的画面上。3) CarPlay 宿主同一处坑一起修了。"
+  "sha256": "003e758ee776554c758d81fdfc4e81e0ef38213651fcff540a50742e13e0fea8",
+  "size": 19638695,
+  "notes": "1) 修「点三次才有反应」：触摸包以前和心跳/音频控制共用一个单线程出口，一条控制消息卡在写 socket 上，点击就排在后面，手机那边过了点击窗口就当没点。现在触摸走独立的 carlife-touch-out 线程（最高优先级）。2) 每次点击不再各写一条文件日志（4 核车机上两次落盘就在点击路径里），改成每 20 次点击汇总一行，日志照样能看出事件到没到。3) 手指滑动限流到最快 60fps，不再往手机灌一堆中间点把它自己堵死。4) 首页选 CarPlay、或 CarPlay 正在跑时，手机在后台喊 CarLife 只记日志、不再抢屏（以前会把 CarPlay 画面顶掉，看着像 CarPlay 断了）。CarLife 的 7240/7999 端口照旧开着，与 AirPlay 的 52700/5000/7000/5353 不重叠，不会挡住 CarPlay。"
 }
