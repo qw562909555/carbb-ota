@@ -1,13 +1,13 @@
 {
-  "versionCode": 3094,
-  "versionName": "v0.4.74",
-  "url": "https://aka.doubaocdn.com/s/H5mDSbkmq4",
+  "versionCode": 3095,
+  "versionName": "v0.4.75",
+  "url": "https://aka.doubaocdn.com/s/mict9mkGV2",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.74.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.74.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.74.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.75.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.75.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.75.apk"
   ],
-  "sha256": "b61e3276fdd7acdd379257342ca371e98ee7e265f3c49645f11596146fb187af",
-  "size": 19560369,
-  "notes": "1) 9240 自动认流：手机在这个口上推两种东西——mode=1 是 12 字节头的 CarLife 帧，mode=2 是裸 PCM（44.1k/2ch/16bit，没有包头也没有 INIT）。以前 0.4.71 为了修握手阻塞把裸 PCM 处理整段删了，只认帧流，所以 mode=2 下就算手机推了也播不出来。现在 media 通道连上后在自己的线程里读 12 字节判定（读超时 3 秒，读不到按帧流走），帧流走原来的解析，裸 PCM 直接进音轨。日志新增 am: stream framed=true/false。2) 音频模式默认 2（230 版有声音时的值），设置·音频可切 0/1/2。"
+  "sha256": "95ddc36ff6f0371d7ce393838936060d071978b78b501427c76d61c7ec4faec2",
+  "size": 19561546,
+  "notes": "1) 补回被重写时丢掉的音频看门狗（230 版里有）：连上后 4s/12s/24s 检查 9240 有没有 PCM，没有就重发 HU_FEATURE_CONFIG_RESPONSE(0x18019) + V2(0x18052) 并补发 subscribe list，最多 3 次，一有数据就停。日志 carlife: audio retry #N。2) 补回 subscribe list（0x18003, 08 01 12 02 08 00）：收到 feature-config / feature-list / foreground / 认证通过 都会发一次，与 230 一致。3) 补回 legacy init 兜底：V2 开口 4 秒没见到 MD_INFO 就按 1.x 老手机再发一套初始化。4) 保留 0.4.74 的 9240 首包判定（帧流 / 裸 PCM 两种都吃）。"
 }

@@ -1,3 +1,8 @@
+## v0.4.75 (vc3095)
+
+- 补回音频看门狗 retryAudio（4/12/24s 重发 feature config + subscribe list）。
+- 补回 subscribe list 四个发送时机与 legacy init 兜底。
+
 ## v0.4.74 (vc3094)
 
 - 9240 首包判定：帧流 / 裸 PCM 两种都吃，mode=2 的裸 PCM 直接进音轨。
