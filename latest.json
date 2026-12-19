@@ -1,13 +1,13 @@
 {
-  "versionCode": 3120,
-  "versionName": "v0.5.00",
-  "url": "https://aka.doubaocdn.com/s/cZGVo7zEhV",
+  "versionCode": 3121,
+  "versionName": "v0.5.01",
+  "url": "https://aka.doubaocdn.com/s/VcQQQS6yuy",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.5.00.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.5.00.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.5.00.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.5.01.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.5.01.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.5.01.apk"
   ],
-  "sha256": "03b16cc49b530966c4cf02239b0cb31d2dc90b42dd0ec26b416ceafe22bcf68f",
-  "size": 19807574,
-  "notes": "1) 修「5G 开着时直接打开 WiFi：能连上但没网，必须关了再开一次」：保活线程发现 WiFi 接管 wlan0 后会主动收尾 —— 停 hostapd_bin、杀 dnsmasq、清掉 192.168.43.x、删热点标记，然后把 WiFi 关掉重开一次，让框架重新拿 DHCP 租约。以前只删了个标记，AP 的地址和 67 端口还压着，所以连上也没网。2) 起热点提速：root 检查结果缓存 60 秒、两个资产合成一次 su 拷完、等 wlan0 释放地址改成一次 su 内部循环（以前每秒起一个 su）。原来那几秒的等待和多次 su 全砍掉，脚本本身的 6 秒不动。3) 保留 0.4.98 的「起 AP 前先停 WiFi」与「关热点后 wlan0 up + WiFi 重连」。4) 5G 脚本仍是 194/922 原版 10000B（md5 bae26ac3）。"
+  "sha256": "c97e73056cf69f6836d652b0ab48d6dc35a48635c156663a527e6a00720e0e7c",
+  "size": 19807529,
+  "notes": "1) 起热点再提速：清理和启动合成一次 su；先 ps 判断有没有 hostapd/dnsmasq 残留，冷启动直接跳过 hsr.sh down 和那四个 /proc 全量遍历（每个进程 fork 一个 cat，原来白跑 2~3 秒）。2) 框架热点没开着时不再调 stopFramework；去掉 Manager 里重复的 softap preflight。3) 等 wlan0 释放地址的上限 10s→4s，svc wifi disable 不再多 sleep。4) 界面轮询 4s→1.5s，起/停结束时清状态缓存，开关状态立即刷新。5) 5G 脚本仍是 194/922 原版 10000B（md5 bae26ac3）。"
 }
