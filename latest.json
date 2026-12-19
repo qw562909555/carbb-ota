@@ -1,13 +1,13 @@
 {
-  "versionCode": 3075,
-  "versionName": "v0.4.55",
-  "url": "https://aka.doubaocdn.com/s/TZ246bLgxc",
+  "versionCode": 3076,
+  "versionName": "v0.4.56",
+  "url": "https://aka.doubaocdn.com/s/YWgIdVk937",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.55.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.55.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.55.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.56.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.56.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.56.apk"
   ],
-  "sha256": "62bf668e3d69cf2aea2b9d427b65aa6596540887ba2011f60010cb2a5618eb98",
-  "size": 19641581,
-  "notes": "1) 修「继续观看一直闪屏」：上一版让「有新帧就撤首页快照」，但撤的动作没有互斥，每一帧（30fps）都把正在淡出的动画取消、透明度拨回不透明再重新淡出，于是整屏以 30 帧每秒闪。现在撤快照是幂等的，一次只跑一遍。2) 保留上一版：揭示不再等被回收的窗口注册状态；未揭示时点击不再退出；命令日志节流。"
+  "sha256": "5e8390e75a8aaa11ea8166c3e2ea254c054fadcc4017061fc639eec0ebe2f754",
+  "size": 19643088,
+  "notes": "1) 点「继续观看」不再黑：以前要等 300ms 才铺占位图，那 300ms 就是黑；而且回来时 videoRevealed 早已是 true，占位干脆被跳过，等于把一块空表面直接亮给人看。现在离开这一屏之前用 PixelCopy 抓下最后一帧，回来立刻铺上，新帧一到再 120ms 淡出——看到的是「上一帧 → 活的画面」，中间不黑。2) 抓不到最后一帧时退回首页快照，同样立刻铺，不等。3) 保留 0.4.55 的幂等淡出，不再 30fps 闪。"
 }
