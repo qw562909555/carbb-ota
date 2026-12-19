@@ -1,3 +1,9 @@
+## v0.4.94 (vc3114) — 2026-12-20
+
+- 5G root 热点整段换成 922 版 hsr.sh（10KB）：stop 服务代替 kill -9、5G 信道 149/153/157/161/165 CN 优先（36–64 是 NO-IR）、start hostapd_bin 走 init fork、Apple IE/beacon_int/dtim/ap_max_inactivity、耗时打点 T。
+- dnsmasq 不发默认路由/DNS、不写探测域名、不起 cp204：解决「连上车机热点手机就没网」。cp204 资产已删。
+- 按键音照 922：root `settings put system sound_effects_enabled 1` + 系统 playSoundEffect(FX_KEY_CLICK)，去掉自造 SoundPool。
+
 ## v0.4.93 (versionCode 3113)
 
 - 5G 热点：照抄 core.326《系统热点5G独立版》那套已验证脚本（assets/hsr.sh 6481B），连 entfeed / cp204 一起打进包并落到 /data/local/tmp。阶梯 a149CN→a149US→a36US→a36CN→g10，每档 0.15s 探活；补上 /dev/random 熵不足导致 4-way handshake 被拒（手机「已保存无 IP」）这一环；dnsmasq 加 8 条探测域名回指 + cp204。关热点时把 hsr-orig.conf 还原回原厂 hostapd.conf。
