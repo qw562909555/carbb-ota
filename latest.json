@@ -1,13 +1,13 @@
 {
-  "versionCode": 3081,
-  "versionName": "v0.4.61",
-  "url": "https://aka.doubaocdn.com/s/8YoXBEhSH0",
+  "versionCode": 3082,
+  "versionName": "v0.4.62",
+  "url": "https://aka.doubaocdn.com/s/gEGUtxWGg0",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.61.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.61.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.61.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.62.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.62.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.62.apk"
   ],
-  "sha256": "231e350ea3a175c035c53f79d5fda1f7be632ad62547ea05688785558a4c719b",
-  "size": 19555966,
-  "notes": "1) 回桌面断线的真因找到并按根上改：车机按 HOME 时会顺手把任务移出最近列表，服务的 onTaskRemoved 一到就回调「会话结束」把投屏界面 finish 掉，于是 Socket closed。现在 CarLife 这条分支被移出任务时只记一行日志、不回调、不停服务，链路继续跑。2) 那三行叠在一起的白字直接不要了：宿主不再自己往屏上写字，连接过程全部交给首页那一行真状态显示（就是你说的替换掉那个假显示）；只有首页真身实在拉不起来时才兜底显示一句，正常情况下一个字都不出现。3) 回桌面后再进来：切离屏继续吃帧，回来时表面还在就把解码器直接接回屏上，不等首帧。4) WiFi 图标外弧半径收小、左右留边，两头都是完整圆头；左侧 CarLife 换成百度官方 C 标。"
+  "sha256": "013d9aa2d46a8fb472874d093dca0cfd8e8118159c3534d8bcc621bca8dc4d36",
+  "size": 19555703,
+  "notes": "1) 声音问题的根因：车机向手机声明的音频传输方式一直是 AUDIO_TRANSMISSION_MODE=0（走蓝牙），而这台车机没有能收 A2DP 的链路，手机就把声音全推给蓝牙，9240/9241 一个 PCM 字节都不给——画面正常、声音全无。现在改成 1，走 WiFi 的 TCP 独立音频通道（MEDIA 9240 音乐声 / TTS 9241 导航播报），PCM 由车机喇叭播放。2) 暂停不再拆音轨：以前 MEDIA_PAUSE 直接把播放器释放，再播要重建，听感上就是卡一下、开头丢字；现在只暂停，恢复时接着用。3) 播放队列满了丢最旧的一块，不再积压三十多块——车机音频处理慢时最多落后零点几秒，不会出现声音晚好几秒。4) 音频缓冲按平台最小缓冲与 250ms 取大值，减少欠载导致的一顿一顿。5) 新增音频自检日志：MEDIA 通道连上 6 秒仍无 PCM 会写「0 PCM chunk (audioMode=x)」；每 200 块打印 played/dropped/queued。"
 }

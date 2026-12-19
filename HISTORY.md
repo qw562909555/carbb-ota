@@ -1,3 +1,11 @@
+## vc3082 / 0.4.62 — CarLife 声音（audio mode 1）
+- 根因：声明给手机的 `AUDIO_TRANSMISSION_MODE=0`（蓝牙），车机无 A2DP 接收端 → 手机不给 9240/9241 推 PCM
+- 改为 1：走 WiFi TCP 独立音频通道，MEDIA 音乐 / TTS 导航播报都由车机喇叭出
+- MEDIA_PAUSE 改为暂停不释放音轨；MEDIA_RESUME_PLAY 接着播
+- 播放队列满时丢最旧的一块（不再积压 30+ 块造成声音滞后数秒）
+- 缓冲取 max(250ms, 2×平台最小缓冲)，减少欠载
+- 新增自检日志：通道 6 秒无 PCM、每 200 块 played/dropped/queued
+
 ## vc3081 / 0.4.61 — 回桌面断线根因修复 + 叠字清理
 - 断线根因：`onTaskRemoved`（车机按 HOME 会把任务移出最近任务）→ `onAndroidSessionStop` → `finish()`
   → onDestroy → stopSession → Socket closed。CarLife 分支改为只记日志、不回调、不 stopSelf
