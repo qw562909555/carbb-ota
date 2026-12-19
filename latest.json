@@ -1,13 +1,13 @@
 {
-  "versionCode": 3111,
-  "versionName": "v0.4.91",
-  "url": "https://aka.doubaocdn.com/s/Gk9CUoGWsQ",
+  "versionCode": 3112,
+  "versionName": "v0.4.92",
+  "url": "https://aka.doubaocdn.com/s/gXwroFVw0m",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.91.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.91.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.91.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.92.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.92.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.92.apk"
   ],
-  "sha256": "bd3e37cc5875a380ed13e4bf8b2d92710909fc1de7d5dee44648dcb61c7b6de8",
-  "size": 19571107,
-  "notes": "1) 点击音改用 SoundPool 直接播原厂 Effect_Tick.ogg（系统音效池在这台 ROM 上不出声），仍跟随系统触摸提示音开关。2) 画面层返回按两次才回 Carbb 首页，第一次提示。3) 5G 热点=root 热点（原厂 hostapd），系统热点=框架便携式热点，两者各一个开关，走项目里已验证的路径；5G 页可改网络名/密码。4) WiFi 与热点页控件整体放到 1.25 倍，开关加宽加高，返回圆钮放大。"
+  "sha256": "185fcb9272ff8ee144a6c9a15275e6fe69da1eefcadf575d5f793fc5ee1b35cd",
+  "size": 19569431,
+  "notes": "1) 热点状态分家：5G 那张卡只认我们自己的 hostapd，系统便携热点开着不会再把它点亮；首页“热点已开”也把框架热点算进去。2) 5G 热点新增频段/信道切换（2.4G 1/6/11、5G 36/44/149/165），起来后回读驱动真实频点，起不来看得到 hostapd 的报错首行。3) 开 5G 前先把 wlan0 要回来（svc wifi disable 会摘接口），失败自动重试一次。4) 新增本机射频 5G 能力自检（iw phy 的 Band 2）。5) 点击音不再被系统“触摸提示音”开关掐掉；系统音效流音量为 0 时改走音乐流的池子播。6) OTA 弹窗改成内容区可滚、按钮固定在底部，800x480 不再被切断。"
 }

@@ -1,3 +1,12 @@
+## v0.4.92 (versionCode 3112)
+
+- 热点状态分家：`CrvQuickHotspot.isUp()` 不再因框架热点开着就返 true，5G 卡片只认自己的 hostapd（`isOwnApUp()`）；首页「热点已开」把框架热点也算进去（`carHotspotOff()`）。
+- 5G 热点页：新增频段/信道切换（2.4G 1/6/11、5G 36/44/149/165），起完后 `iw dev wlan0 info` 回读驱动真实频点并显示；失败直接显示 `crv_hostapd.err` 首行。
+- 新增本机射频 5G 能力自检：`iw phy` 里有没有 `Band 2`，热点页直接写「支持/只有 2.4G/未探测」。
+- 开 5G 前先要回 wlan0：`svc wifi disable` 在 4.2 上有时把接口整个摘掉，现在先 ifconfig 探测、没有就 `svc wifi enable` 等回来；失败自动重试一次。
+- 点击音：不再被系统「触摸提示音」开关掐掉；STREAM_SYSTEM 音量为 0 时改走 STREAM_MUSIC 的池子播；加载状态/音量/播放结果写进 diplay.log。
+- OTA 弹窗：内容区可滚动（限屏高 62%），按钮移出滚动区固定在底部；标题图标/字号/间距整体收小，800×480 不再切断按钮。
+
 ## v0.4.91 (versionCode 3111)
 
 - 点击音：SoundPool 直接播 /system/media/audio/ui/Effect_Tick.ogg，AudioService 音效池在这台 ROM 上不出声；仍跟随系统「触摸提示音」。
