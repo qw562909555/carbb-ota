@@ -1,14 +1,14 @@
 {
-  "versionCode": 3116,
-  "versionName": "0.4.96",
+  "versionCode": 3117,
+  "versionName": "0.4.97",
   "publishedAt": "2026-12-20",
-  "url": "https://aka.doubaocdn.com/s/jwUs50ey6U",
+  "url": "https://aka.doubaocdn.com/s/cxVNRyygV8",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.96.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.96.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.96.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.97.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.97.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.97.apk"
   ],
-  "sha256": "d87c520d6ba80fc6b39c3f9dd9f27f3e507c37281562af59ea3d09a6469c7d61",
-  "size": 19805862,
-  "notes": "1) 修「5G 开一会儿就消失、开关再也开不起来」：原来每 1 秒跑一次的 HotspotWatchdog 一看 lastUp=false 就去开系统便携热点，抢走 wlan0 —— 已从 5G 热点流程里彻底摘掉，root AP 只由自己的 supervisor 管。2) 以前只看 hostapd 进程在不在就判「已开启」，框架残留的那只也算，界面亮几秒又灭；现在必须 wlan0 上真有 192.168.43.1 才复用，否则走完整启动。3) monitor 循环不再以 lastUp 为条件、isOwnApUp 改纯只读：hostapd 重启瞬间不再让监控线程退出，热点有人看着。4) 脚本仍是 194/922 原版 10000B（md5 bae26ac3）一个字节没动。5) 按键音仍是 root 置 sound_effects_enabled + 系统 playSoundEffect。"
+  "sha256": "7623e1d6e738fc5e55ad9df60f0867cba1042d32317d1a6d8b7bc552bd9c59fc",
+  "size": 19807723,
+  "notes": "1) 修开关「假关闭」：判「已开启」不再只看 /proc 里的 pid（hostapd 由 init fork，pid 经常抓不到），改成 wlan0 上确有 192.168.43.1 + 脚本落盘标记 /data/local/tmp/crv_hsr.up；supervisor 也改为直接扫 /proc 找 hostapd。界面不会再出现「AP 开着却显示已关闭、再点一下把好 AP 拆掉」。2) 修「关掉热点后车机 WiFi 连不上、没网」：以前 stop() 最后一句是 ifconfig wlan0 down 就把接口扔那儿了，框架以为 WiFi 还开着，永远连不上路由器。现在 down 后立刻 up，并让 WifiManager 重新走一次（已开则 reconnect），不用手动去关开 WiFi。3) 彻底摘掉会抢 wlan0 的 HotspotWatchdog（它每 20~60 秒把系统便携热点拉起来，现场日志 05:44 起反复出现 car hotspot auto-enable → recovered）。4) 5G 脚本仍是 194/922 原版 10000B（md5 bae26ac3），一个字节没改。"
 }

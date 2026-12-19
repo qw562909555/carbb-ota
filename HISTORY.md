@@ -1,3 +1,10 @@
+## v0.4.97 (vc3117) — 2026-12-20
+
+- 开关假关闭：判据改为「wlan0 有 192.168.43.1 + /data/local/tmp/crv_hsr.up 标记」，pid 抓不到也不再误报；supervisor 改为扫 /proc。
+- 关热点后 WiFi 无网：去掉 ifconfig wlan0 down，改 down→up + WifiManager reconnect。
+- 摘掉会抢 wlan0 的 HotspotWatchdog。
+- hsr.sh 仍为 194/922 原版 10000B。
+
 ## v0.4.96 (vc3116) — 2026-12-20
 
 - 摘掉 HotspotWatchdog：它每秒检查，lastUp=false 就开系统便携热点抢 wlan0 → 「5G 开一会儿就消失」。
