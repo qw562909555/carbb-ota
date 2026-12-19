@@ -1,13 +1,13 @@
 {
-  "versionCode": 3083,
-  "versionName": "v0.4.63",
-  "url": "https://aka.doubaocdn.com/s/TBHT8YiLZp",
+  "versionCode": 3084,
+  "versionName": "v0.4.64",
+  "url": "https://aka.doubaocdn.com/s/zUD8MXKpE7",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.63.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.63.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.63.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.64.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.64.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.64.apk"
   ],
-  "sha256": "318aa10c5d5e52e9f1a89259500fd15668dd8da09e29f2eab182aff7dff55305",
-  "size": 19556464,
-  "notes": "1) 车机是 Android 4.2（Dalvik 只认 classes.dex），这个包有 4 个 dex，一启动就 ClassNotFoundException: DiagnosticReportProvider 闪退。现在在 Application.attachBaseContext 里先做 MultiDex.install（5.0 以上不做），系统随后初始化 provider / Activity 时就能找到辅助 dex 里的类。已在 Android 4.2.2 模拟器实测：能装、能起、首页画出首帧，不再闪退。首次启动会慢（解压 + dexopt 四个 dex，模拟器上 15 秒，车机上应 2-4 秒），第二次起明显变快。2) 音频仍走 AUDIO_TRANSMISSION_MODE=1（WiFi 的 TCP PCM，MEDIA 9240 音乐 / TTS 9241 导航），暂停不拆音轨、队列丢最旧、缓冲按平台最小值取大。3) 自检日志：MEDIA 通道 6 秒无 PCM 会写「0 PCM chunk (audioMode=x)」。"
+  "sha256": "cb30b09aa1e3f18d8785848d71a4e0dc042d7cd16b8c017af272e5024b54b007",
+  "size": 19556756,
+  "notes": "1) 声音：AUDIO_TRANSMISSION_MODE 由 1 改为 2（历史实测 1 手机不推 PCM，2 才出声），日志文案同步为真实值。2) 设置页/连接页补上沉浸式，车机自带的状态栏不再压在标题上（左侧实体按键灯条属于车机硬件区，App 无法收起）。3) 配对引导弹窗不再在无线连上后弹：只有 iPhone 线插在 USB 口（vendor 0x05ac）时才弹一次；设置里「重新查看引导」保留。4) 沿用 0.4.63 的 Android 4.2 MultiDex 修复与 0.4.61 的回桌面不断线。"
 }

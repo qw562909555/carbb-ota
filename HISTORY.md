@@ -1,3 +1,10 @@
+## vc3084 / 0.4.64 — 声音 audio mode 2、设置页沉浸、配对弹窗只在 USB
+- 声音：`AUDIO_TRANSMISSION_MODE` 1 → 2（1 时手机通道空着也不推 PCM，2 才是这台车出得了声的一档）
+- `DiPlayActivity.render()` 给非首页的 root 也调 `applyImmersive()`，设置/连接页收起系统状态栏
+  （左侧 HOME/MAP/AUDIO/TEL/BACK 是车机实体按键灯条，不属于 Android 导航栏，App 收不了）
+- 配对引导弹窗：`CarPlayHostActivity.onResume()` 增加 `isIphoneOnUsb()`（UsbManager 里 vendor 0x05ac），
+  只有 iPhone 插 USB 才弹一次，无线连上后不再糊引导挡投屏
+
 ## vc3083 / 0.4.63 — Android 4.2 起不来（多 dex）
 - 车机是 4.2，Dalvik 只加载 classes.dex；包里 4 个 dex，一启动 `ClassNotFoundException: DiagnosticReportProvider` 闪退
 - `DiPlayApplication.attachBaseContext` 里 `<21` 时先 `MultiDex.install(this)`，再让系统初始化 provider / Activity
