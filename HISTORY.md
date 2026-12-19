@@ -1,3 +1,10 @@
+## v0.4.96 (vc3116) — 2026-12-20
+
+- 摘掉 HotspotWatchdog：它每秒检查，lastUp=false 就开系统便携热点抢 wlan0 → 「5G 开一会儿就消失」。
+- 复用判据加网关检查（wlan0 上必须有 192.168.43.1），不再把框架残留 hostapd 当「已开启」。
+- monitor 循环不再依赖 lastUp；isOwnApUp 纯只读，hostapd 重启瞬间不会让监控线程退出。
+- hsr.sh 仍为 194/922 原版 10000B（md5 bae26ac3）。
+
 ## v0.4.95 (vc3115) — 2026-12-20
 
 - 5G 脚本回到 194/922 原版字节（10000B, md5 bae26ac3）。
