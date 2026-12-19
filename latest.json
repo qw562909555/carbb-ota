@@ -1,13 +1,13 @@
 {
-  "versionCode": 3076,
-  "versionName": "v0.4.56",
-  "url": "https://aka.doubaocdn.com/s/YWgIdVk937",
+  "versionCode": 3078,
+  "versionName": "v0.4.58",
+  "url": "https://aka.doubaocdn.com/s/BFJW29sA5y",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.56.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.56.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.56.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.58.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.58.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.58.apk"
   ],
-  "sha256": "5e8390e75a8aaa11ea8166c3e2ea254c054fadcc4017061fc639eec0ebe2f754",
-  "size": 19643088,
-  "notes": "1) 点「继续观看」不再黑：以前要等 300ms 才铺占位图，那 300ms 就是黑；而且回来时 videoRevealed 早已是 true，占位干脆被跳过，等于把一块空表面直接亮给人看。现在离开这一屏之前用 PixelCopy 抓下最后一帧，回来立刻铺上，新帧一到再 120ms 淡出——看到的是「上一帧 → 活的画面」，中间不黑。2) 抓不到最后一帧时退回首页快照，同样立刻铺，不等。3) 保留 0.4.55 的幂等淡出，不再 30fps 闪。"
+  "sha256": "69abe7a587138731a444d29d0e63dae2a636e8e1e94e59bfa1e62374e6e0b44a",
+  "size": 19641416,
+  "notes": "1) 修「手机显示连上了，车机一秒后又断、按什么也没用」：手机每二十来秒往 7999 广播一次，车机收到就去拨它并把这个界面叫起来，而 INBOUND 这条路径以前没有分支，落在「先断开再重连」里——等于手机每喊一声就把正在跑的会话掐断，日志里连续两次 Connection reset 就是这个。现在已经有活会话就只把界面叫到前面，绝不重连；Hub 侧发现会话在跑也不再重复拨。2) 界面固定深色：首页、设置页、引导弹窗全部锁死在深色，不再跟系统深浅色、时间窗或高德日夜变化，相关的判定、定时器、监听器一并删除。"
 }
