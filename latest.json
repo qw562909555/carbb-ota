@@ -1,13 +1,13 @@
 {
-  "versionCode": 3088,
-  "versionName": "v0.4.68",
-  "url": "https://aka.doubaocdn.com/s/9oCoo9YdlD",
+  "versionCode": 3089,
+  "versionName": "v0.4.69",
+  "url": "https://aka.doubaocdn.com/s/vFeYwiQ5kr",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.68.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.68.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.68.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.69.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.69.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.69.apk"
   ],
-  "sha256": "a3e62b652b22464ec8c93a41efe7fc9d830b158980223aa9165e72a54986cc0b",
-  "size": 19558678,
-  "notes": "1) 蓝牙管理页按 800×480 重做：缩放基准改 620×360（车机上放大到约 1.29 倍），设备名 20f、分区标题 15f、行内按钮 44dp 高/96dp 宽、开关 66×36；返回钮从悬浮角移到标题行，不再压住右边的按钮。2) 蓝牙页新增「当前连接」卡片，写明现在连的是哪台（设备名+平台标签+MAC），已连接的设备在已配对列表里排第一；每行左侧连接/断开、右侧红色「删除」可直接取消配对，「附近设备」标题右侧常驻「搜索手机 / 停止搜索」。3) 设置页左侧分类栏放大：窄栏宽 150→190dp，行高 40→46dp，图标块 30→38dp，文字 13→17px。4) 首页返回键不再退到原厂桌面（那一下是黑屏），停在本页；5) 修「莫名一会黑屏」：后台宿主 12s/45s 会把无画面的自己抢到前台（一块黑 SurfaceView），现在只记日志不抢；6) 等待手机连接时首页「断开」不再是灰的，可以取消；7) CarLife nudge 里补发 LAUNCH_MODE_NORMAL。"
+  "sha256": "9c5f910280a5dfd00a94727cacec6b24ce8b63d7d88140cd6a29c0c51638ef79",
+  "size": 19554582,
+  "notes": "1) 蓝牙页已连接判定改成三路取或：原厂 HSAE 蓝牙服务的 getConnectDeviceAddress（车机上最准）、A2DP/免提代理的 getConnectionState、老的 isConnected 反射。之前连着 iQOO 却写“没有连接手机”就是因为只认第三条。2) 蓝牙页补上全屏：原来没设全屏旗，原厂顶栏（菜单/媒体源/时钟）一直压在上面，连“当前连接”标题都被盖住；现在和首页一样 400ms 守护。3) 设置页左侧分类栏按 230 的比例改：栏宽回到 150dp（省空间），行高 40dp 保证九项一屏，图标块 32dp、文字 16px（230 是 26dp/16sp，这块屏上放大一档）。4) CarLife 不再反复重置手机编码器：nudge 只补 VIDEO_ENCODER_START，不再每 2 秒发 INIT/RESET——手机刚被唤醒就被重置，永远出不了第一帧，22:00 的 nudge #1..#5 一直回 @20 INIT_DONE 就是这个。5) 第 5 步文案改成真话：“通道已建好，正在等手机推第一帧画面”。"
 }
