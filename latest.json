@@ -1,13 +1,13 @@
 {
-  "versionCode": 3099,
-  "versionName": "v0.4.79",
-  "url": "https://aka.doubaocdn.com/s/m2Ubl5HA9m",
+  "versionCode": 3101,
+  "versionName": "v0.4.81",
+  "url": "https://aka.doubaocdn.com/s/wQKhtS0Jrt",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.79.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.79.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.79.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.81.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.81.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.81.apk"
   ],
-  "sha256": "a6922098065c38fdf06c20b12f05d1ad6edb6f63c0599996639fffe914bb2fe4",
-  "size": 19561952,
-  "notes": "1) 投屏页与首页都不再挂 setOnSystemUiVisibilityChangeListener 即时补旗标：4.2 手指一碰系统栏必弹，同帧按回去就是「一闪一闪」。2) 全屏兜底改成触摸空闲 2 秒后才补，间隔 300/400ms 一律提到 1200ms，旗标值没变不写。3) 去掉 LOW_PROFILE（明暗过渡本身就是闪烁源）。4) 首页新增系统点击音：跟随系统「触摸提示音」开关，ACTION_DOWN 响一次，滑动不连响。5) 保留 0.4.77 的触摸 MOVE 合并、音频去复制、删除无效音频模式选项。"
+  "sha256": "540409f3f95d3036a9e38c8b62e502539837749ec6325f60ac330a08663f2246",
+  "size": 19563200,
+  "notes": "1) 全屏统一：首页/设置页/CarLife 三处不再各写一套 1.2 秒循环守卫，全部改走作者自带的「强制全屏」开关（含 OEM 位 0x8），默认开；只在窗口拿到焦点后按 300/800/1500ms 补三次，旗标值没变不重写，不再每 1.2 秒触发一次窗口重排。2) 修双响：删掉自己播的点击音，只留系统触摸提示音。3) 首页画面层：呼吸圆环改成只重绘圆环那一块，静止时不再 8fps 全屏重绘——这是「点两三次才有反应、滑动发涩」的主因。4) 启动：认证装包/云日志/蓝牙探测/按键服务全部挪到首帧之后，减少装完第一次开机的黑屏与「无响应」。5) 深浅色：4.2 永远上报 NIGHT_NO，不再采信，跟随系统改走时间窗（18:30-06:00 夜间）。"
 }
