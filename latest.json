@@ -1,13 +1,13 @@
 {
-  "versionCode": 3093,
-  "versionName": "v0.4.73",
-  "url": "https://aka.doubaocdn.com/s/sDGMCRB8v1",
+  "versionCode": 3094,
+  "versionName": "v0.4.74",
+  "url": "https://aka.doubaocdn.com/s/H5mDSbkmq4",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.73.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.73.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.73.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.74.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.74.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.74.apk"
   ],
-  "sha256": "1d131fb4e72b023e8b8f21d6f852f5b63943a318b5260f44a5b79dd95d6f71e7",
-  "size": 19564230,
-  "notes": "1) 声音：协议里 AUDIO_TRANSMISSION_MODE 以前只能发 0/1，手机拿到的永远是 1，而 1 下 9240 一个 PCM 字节都不来（am q rx=0）。现在能发任意值，默认 2，并在 设置·音频 新增“音频传输模式”（兼容 2 / 独立 TCP 1 / 蓝牙 0），改完重连生效。2) 主题：首页 view 是缓存复用的，只在第一次创建时算过深浅色，所以切主题首页永远不变；现在每次回首页按当前设置重算。另外这台 4.2 车机框架层不上报夜间状态，“跟随系统”改为按时间窗兜底（18:30–6:00 深色）。3) 全屏：CarLife 画面页只设了 systemUiVisibility，没给窗口加 FLAG_FULLSCREEN，原厂顶栏压不住；已对齐首页做法。"
+  "sha256": "b61e3276fdd7acdd379257342ca371e98ee7e265f3c49645f11596146fb187af",
+  "size": 19560369,
+  "notes": "1) 9240 自动认流：手机在这个口上推两种东西——mode=1 是 12 字节头的 CarLife 帧，mode=2 是裸 PCM（44.1k/2ch/16bit，没有包头也没有 INIT）。以前 0.4.71 为了修握手阻塞把裸 PCM 处理整段删了，只认帧流，所以 mode=2 下就算手机推了也播不出来。现在 media 通道连上后在自己的线程里读 12 字节判定（读超时 3 秒，读不到按帧流走），帧流走原来的解析，裸 PCM 直接进音轨。日志新增 am: stream framed=true/false。2) 音频模式默认 2（230 版有声音时的值），设置·音频可切 0/1/2。"
 }
