@@ -1,13 +1,13 @@
 {
-  "versionCode": 3118,
-  "versionName": "v0.4.98",
-  "url": "https://aka.doubaocdn.com/s/v1ZfCPWXJf",
+  "versionCode": 3120,
+  "versionName": "v0.5.00",
+  "url": "https://aka.doubaocdn.com/s/cZGVo7zEhV",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.98.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.98.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.98.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.5.00.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.5.00.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.5.00.apk"
   ],
-  "sha256": "6f3ae9ed0d0685f397077aceee133160f61bdc504bced75ca9497901e1da7df2",
-  "size": 19807108,
-  "notes": "1) 修「开着 WiFi 直接点 5G：热点起来又消失，然后 WiFi 自己恢复，必须手动关 WiFi 才能连」：起 AP 之前先把 WiFi 客户端停掉（WifiManager + svc wifi disable），并等 wlan0 上的 inet 地址消失再跑 hsr.sh —— 以前 STA 还在扫描/重连，hostapd 起来也会被框架状态机抢回去。2) 反过来也修：你手动打开 WiFi 后，保活线程发现 STA 接管了 wlan0 就主动收手、清热点标记，不再和 WiFi 抢。3) 关热点后 wlan0 立刻 up 并让 WiFi 重连（上版已修，本版保留）；切框架热点时不提前开 WiFi，避免和 svc wifi disable 打架。4) 5G 脚本仍是 194/922 原版 10000B（md5 bae26ac3）。"
+  "sha256": "03b16cc49b530966c4cf02239b0cb31d2dc90b42dd0ec26b416ceafe22bcf68f",
+  "size": 19807574,
+  "notes": "1) 修「5G 开着时直接打开 WiFi：能连上但没网，必须关了再开一次」：保活线程发现 WiFi 接管 wlan0 后会主动收尾 —— 停 hostapd_bin、杀 dnsmasq、清掉 192.168.43.x、删热点标记，然后把 WiFi 关掉重开一次，让框架重新拿 DHCP 租约。以前只删了个标记，AP 的地址和 67 端口还压着，所以连上也没网。2) 起热点提速：root 检查结果缓存 60 秒、两个资产合成一次 su 拷完、等 wlan0 释放地址改成一次 su 内部循环（以前每秒起一个 su）。原来那几秒的等待和多次 su 全砍掉，脚本本身的 6 秒不动。3) 保留 0.4.98 的「起 AP 前先停 WiFi」与「关热点后 wlan0 up + WiFi 重连」。4) 5G 脚本仍是 194/922 原版 10000B（md5 bae26ac3）。"
 }
