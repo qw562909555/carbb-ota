@@ -1,13 +1,13 @@
 {
-  "versionCode": 3071,
-  "versionName": "v0.4.51",
-  "url": "https://aka.doubaocdn.com/s/WWYgwr17h8",
+  "versionCode": 3072,
+  "versionName": "v0.4.52",
+  "url": "https://aka.doubaocdn.com/s/1iZOWC9V8U",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.51.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.51.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.51.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.52.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.52.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.52.apk"
   ],
-  "sha256": "a4b6ca65f4d3125e938f2dc42e351965252a3de3c0ea0a7d7b286bf3b7997279",
-  "size": 19639257,
-  "notes": "1) 修「点一次没反应、要连点三次」：日志显示车机触摸屏 DOWN 到 UP 只有 56–82ms，抬手时坐标还会漂十几到两百个像素。手机端 CarLife 收到「按下在 A、抬手在 B」会判定成拖拽而不触发点击，按得太快又当抖动丢掉。现在短距离、短时间的抬手一律按「按下的坐标」收尾，并把按下时间补足到 120ms 再发抬手，点击必被认。2) 上一版：触摸独立线程、点击不逐条落盘、滑动限流 60fps。3) CarPlay 模式下 CarLife 广播不再抢屏。"
+  "sha256": "cf5b32c0b99c8eee81fb28ff6a88b8bcd315410b5a86328bc10eb8eb92c3ce86",
+  "size": 19640407,
+  "notes": "1) 真正的根因：画面层在「三帧揭示」完成前，把所有触摸都 return false 冒泡给根布局，而根布局带着「没出画面点一下回首页」的点击监听——它把点击吃掉了。画面明明在动，按上去却没反应，等揭示完成才恢复，所以表现为「按三次才有一次通」。现在画面层一律接住触摸：有会话就转发，根布局不再 clickable。2) 只有「这一轮真的没见过画面」时，点一下才是取消回首页；出过画面后从桌面切回来不会再被误退。3) 揭示时若发现「画面出来前就有人点过」，日志会记一行 reveal: N tap(s)，用来核对。4) 上一版：点击时长补足 120ms、抬手按按下坐标收尾。"
 }
