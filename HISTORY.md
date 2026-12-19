@@ -1,3 +1,10 @@
+## v0.4.95 (vc3115) — 2026-12-20
+
+- 5G 脚本回到 194/922 原版字节（10000B, md5 bae26ac3）。
+- 真凶：无 busybox，「装没装上」的判断永远失败 → 脚本从未执行。改为本地落盘+回执校验。
+- 开前先 down + 纯 shell kill，清掉野 hostapd。
+- hsr.log 全量上报；界面状态/文案/开关尺寸修正。
+
 ## v0.4.94 (vc3114) — 2026-12-20
 
 - 5G root 热点整段换成 922 版 hsr.sh（10KB）：stop 服务代替 kill -9、5G 信道 149/153/157/161/165 CN 优先（36–64 是 NO-IR）、start hostapd_bin 走 init fork、Apple IE/beacon_int/dtim/ap_max_inactivity、耗时打点 T。

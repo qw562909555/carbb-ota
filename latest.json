@@ -1,13 +1,13 @@
 {
-  "versionCode": 3114,
-  "versionName": "v0.4.94",
-  "url": "https://aka.doubaocdn.com/s/PKIN3bgF8E",
+  "versionCode": 3115,
+  "versionName": "v0.4.95",
+  "url": "https://aka.doubaocdn.com/s/SVQuyXWeyU",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.94.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.94.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.94.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.95.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.95.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.95.apk"
   ],
-  "sha256": "682f3b6156cc97a1cb6c68c71663ab07ed7255bbb4b0fca28bb4a9133a27a6ef",
-  "size": 19805988,
-  "notes": "1) 5G root 热点换成 922 版（Carbb_922_0.4.12-crv.222）实测脚本：assets/hsr.sh 10KB，用 stop wpa_supplicant/p2p_supplicant/dhcpcd_wlan0 代替 kill -9（被杀会被 init 拉起继续抢 wlan0）；信道链 149/153/157/161/165 CN 优先（CN regdb 只有 5725–5850 允许 IR，36–64 是 NO-IR 起不了 AP），再退 149US/36US/36CN/2.4G；优先 start hostapd_bin 让 init fork（比 exec 快），失败再 exec；补 Apple IE、beacon_int=100、dtim_period=1、ap_max_inactivity=300；断电重开更快。2) dnsmasq 不再发 dhcp-option=3/6、不再写探测域名、不再跑 cp204 —— 以前伪装有网会让手机把移动数据切走，表现为「连上车机热点手机就没网」；现在手机保留 cellular。cp204 已从包里删除。3) 按键音照 922：启动时 root 执行 settings put system sound_effects_enabled 1 把系统触摸提示音开关顶开，再用系统 playSoundEffect(FX_KEY_CLICK) 出原厂那一声；不自造声音池、不静音其它控件。4) 脚本带耗时打点 T sta_stopped/iface_up/hostapd/dnsmasq_up/first_lease/all，日志 hsr.log 可直接看哪一段慢。5) 保留：热点状态分家（系统便携热点开着不点亮 5G 卡片）、OTA 弹窗可滚按钮固定底部、WiFi/热点页控件放大。"
+  "sha256": "dfaad57bf4684c3660c8874b7d3903fdcf10c610735e8af0d8207ecdc6b7b8fb",
+  "size": 19806411,
+  "notes": "1) 5G root 热点回到 194/922 原版脚本字节（10000B，md5 bae26ac3），一个字符没改 —— 这是实测能开的那份。2) 修掉真正的病根：车机 /system/bin 里没有 busybox/grep/cut/awk/tail，而我之前用 `busybox ls -l` 判断「脚本装没装上」，这个判断永远失败 → start() 在装脚本这步就 return false，脚本根本没被执行过，界面那句「hostapd 没起来(ch149)」只是兜底文案。现在改成本地写文件 + cp + echo 回执校验。3) 开之前先 `hsr.sh down` 再补一次纯 shell 的 kill（脚本里那半段 busybox grep 在这台车上不生效），保证没有野 hostapd 占着 wlan0/ctrl socket。4) hsr.log 用 cat 全量带回云端日志（以前 busybox tail 读不到，所以永远看不到失败细节）。5) 界面：关闭只显示「已关闭」不再显示假信道；已开启显示脚本真起的 mode+ch；失败显示脚本结论 （ch149/ch153/… 都没起来）；开关尺寸收小。6) 按键音：启动 root 执行 settings put system sound_effects_enabled 1，再用系统 playSoundEffect。"
 }
