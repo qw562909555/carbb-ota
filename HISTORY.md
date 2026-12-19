@@ -1,3 +1,10 @@
+## v0.5.03 (vc3123) — 2026-12-20
+
+- CarLife 画面点击没声音：dispatchTouchEvent 里补回 ACTION_DOWN 的 KeyClick。
+- 更新后首次启动仍黑：快照空图检测 + 自动连接延后 900ms 到首页画完。
+- 信道：设置值优先试；失败档位记入 crv_hsr.bad 不再重试。
+- 新增 uplink / iptables 探测日志。
+
 ## v0.5.03 (vc3122→3123) — 2026-12-20
 
 - CarLife 投屏画面点击补回按键音（dispatchTouchEvent 里原来只剩注释）。
