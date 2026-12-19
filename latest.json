@@ -1,13 +1,13 @@
 {
-  "versionCode": 3105,
-  "versionName": "v0.4.85",
-  "url": "https://aka.doubaocdn.com/s/4zUO8CyZdZ",
+  "versionCode": 3107,
+  "versionName": "v0.4.87",
+  "url": "https://aka.doubaocdn.com/s/kvUfLUcUAs",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.85.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.85.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.85.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.87.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.87.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.87.apk"
   ],
-  "sha256": "73d972588ebde4fd7dde836ed52c086991de2009284f62c62f8b9af2d7169965",
-  "size": 19563959,
-  "notes": "1) 全屏彻底简化：窗口真全屏后再不设 systemUiVisibility，也不做任何触摸后补偿——之前每次补偿都触发窗口重排，正好吃掉那一下点击，这就是「点两次才生效」的主因。2) 首页点击改抬手判定并播系统触摸音（滑动不响）；设置页不再重复播。3) 呼吸灯只呼吸圆环轨道，中间文字保持常亮。4) CarLife 触摸：单指抖动不再被当成双指缩放（以前一抖就掐断滑动并给手机发 UP），抬手漂移阈值放宽到 40 帧像素/900ms。5) OTA 弹窗缩到屏宽 70%（上限 520dp）。6) 设置·关于新增「车机配置」：屏幕 px/比例/dpi/界面尺寸/系统版本，直接在车机上看得见。"
+  "sha256": "0a45e977945541c03fe926393a079e5b124ceb0d8166bfea14dee5735d1916ae",
+  "size": 19564776,
+  "notes": "1) 点击音改为窗口统一播：返回、关于、软件升级、投屏画面里点一下都响，滑动/双指不响，子控件自播已关，不会一声变两声。2) 返回键改为逐页返回：设置分类、关于、软件升级按来路退，退到首页再按一次才回原厂桌面。3) 车机配置卡片（屏幕 800x480 5:3 160dpi）。"
 }
