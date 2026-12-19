@@ -1,13 +1,13 @@
 {
-  "versionCode": 3092,
-  "versionName": "v0.4.72",
-  "url": "https://aka.doubaocdn.com/s/mAyRGWFYI2",
+  "versionCode": 3093,
+  "versionName": "v0.4.73",
+  "url": "https://aka.doubaocdn.com/s/sDGMCRB8v1",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.72.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.72.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.72.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.73.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.73.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.73.apk"
   ],
-  "sha256": "0a8c01e85d296608469495b6567fecf3e5c977fcd26427e88cf60a9bc24862c1",
-  "size": 19565748,
-  "notes": "1) 全屏统一：CarLife 画面页以前只在 onCreate 设一次全屏旗，4.2 上手指一碰屏原厂顶栏（菜单/媒体源/时钟）就冒出来且不会自己退回去。现在加了 400ms 守护循环 + systemUiVisibility 变化监听，和首页/设置页一套做法。2) 界面主题真正生效：首页和设置页此前把 night 写死成 true，所以选“固定浅色”一点变化都没有。现在跟“界面主题”这一项解析（跟随系统 / 固定深色 / 固定浅色 / 跟随高德），选完立即重建生效。3) 声音：媒体通道 9240 连不上时会静默失败（手机端上一份会话没清干净就把端口占着），表现就是有画面没声音、日志里却什么都没有。现在失败要留痕并重试三次：carlife MEDIA (9240) not accepted, attempt N / gave up。4) 新增音频自检：am q t=4s rx=<收到字节> init=<有没有 MEDIA_INIT> track=<音轨起没起>，一次就能分清是手机没推还是我们没播。5) 启动推一行 ui: build 0.4.72 (3092)，确认车机上到底是哪一版。"
+  "sha256": "1d131fb4e72b023e8b8f21d6f852f5b63943a318b5260f44a5b79dd95d6f71e7",
+  "size": 19564230,
+  "notes": "1) 声音：协议里 AUDIO_TRANSMISSION_MODE 以前只能发 0/1，手机拿到的永远是 1，而 1 下 9240 一个 PCM 字节都不来（am q rx=0）。现在能发任意值，默认 2，并在 设置·音频 新增“音频传输模式”（兼容 2 / 独立 TCP 1 / 蓝牙 0），改完重连生效。2) 主题：首页 view 是缓存复用的，只在第一次创建时算过深浅色，所以切主题首页永远不变；现在每次回首页按当前设置重算。另外这台 4.2 车机框架层不上报夜间状态，“跟随系统”改为按时间窗兜底（18:30–6:00 深色）。3) 全屏：CarLife 画面页只设了 systemUiVisibility，没给窗口加 FLAG_FULLSCREEN，原厂顶栏压不住；已对齐首页做法。"
 }

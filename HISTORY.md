@@ -1,3 +1,9 @@
+## v0.4.73 (vc3093)
+
+- CarLife 音频：AUDIO_TRANSMISSION_MODE 支持 0/1/2，默认 2；设置·音频新增“音频传输模式”。
+- 主题：首页每次回首页重算深浅色；4.2 无系统夜间值时按时间窗兜底。
+- 全屏：CarLife 画面页补 FLAG_FULLSCREEN，对齐首页。
+
 - **vc3092 / v0.4.72**（19,565,748 B，`0a8c01e85d296608469495b6567fecf3e5c977fcd26427e88cf60a9bc24862c1`）：CarLife 画面页 400ms 全屏守护；首页/设置页主题跟随“界面主题”设置（原来写死深色）；媒体通道 9240 失败留痕 + 重试三次；新增 am q 音频自检；启动打版本号。
 
 - **vc3091 / v0.4.71**（19,561,750 B，`4bdc232434ebeff50d01bfb678315d30d39dcb5a4af24b53650c380789e8e983`）：CarLife 六口并行连接（修 MEDIA 嗅探阻塞导致 TTS/VR 迟到 11 秒、手机判超时 0 帧）；删裸 PCM 嗅探；编码器 START 节流 700ms；首页蓝牙按钮改用 getProfileConnectionState 点亮；aux ready 计时日志。
