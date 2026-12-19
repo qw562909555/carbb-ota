@@ -1,13 +1,13 @@
 {
-  "versionCode": 3084,
-  "versionName": "v0.4.64",
-  "url": "https://aka.doubaocdn.com/s/zUD8MXKpE7",
+  "versionCode": 3086,
+  "versionName": "v0.4.66",
+  "url": "https://aka.doubaocdn.com/s/7k8bEqQxTc",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.64.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.64.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.64.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.66.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.66.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.66.apk"
   ],
-  "sha256": "cb30b09aa1e3f18d8785848d71a4e0dc042d7cd16b8c017af272e5024b54b007",
-  "size": 19556756,
-  "notes": "1) 声音：AUDIO_TRANSMISSION_MODE 由 1 改为 2（历史实测 1 手机不推 PCM，2 才出声），日志文案同步为真实值。2) 设置页/连接页补上沉浸式，车机自带的状态栏不再压在标题上（左侧实体按键灯条属于车机硬件区，App 无法收起）。3) 配对引导弹窗不再在无线连上后弹：只有 iPhone 线插在 USB 口（vendor 0x05ac）时才弹一次；设置里「重新查看引导」保留。4) 沿用 0.4.63 的 Android 4.2 MultiDex 修复与 0.4.61 的回桌面不断线。"
+  "sha256": "46f5e49ca31d3aa47f04454173ae80921957d2497fded1c5e296dbe09fa73905",
+  "size": 19556751,
+  "notes": "1) 800x480 车机的设置页原来没有左侧分类导航：宽度 800dp 卡在 840dp 门槛下面，整条栏被砍掉、只剩一长条滚动内容，别的分类都进不去。现在 700dp 以上就给窄栏（150dp 宽、40dp 行高、30dp 图标），九项一屏排得下，实测 800x480 正常显示与切换。2) 状态栏改成守护式：4.2 没有 IMMERSIVE_STICKY，摸一下屏系统栏就出来且不会自己退，现在每 700ms 复核一次、少了标志立刻按回去，首页/设置/连接页都生效。3) 声音：仍走 AUDIO_TRANSMISSION_MODE=2；新增 9240 裸 PCM 嗅探（手机若不带 12 字节帧头、直接灌 PCM，就按 44.1k/2ch 直接播），并把音频诊断压成单行短日志（fc: 18019 mode=…、am t=4s … buf=…），云端日志不再被截断。"
 }

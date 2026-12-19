@@ -1,3 +1,11 @@
+## vc3086 / 0.4.66 — 800x480 设置页补回左侧分类栏、状态栏守护、9240 裸 PCM 兜底
+- 设置页左侧分类栏：`SettingsLayoutPolicy` 原来是 840dp 单一门槛，800x480 车机换算 800dp 直接掉到没有栏，
+  只剩一长条内容、别的分类进不去。新增 `showsRail`（700dp 起）+ 150dp 窄栏 + 40dp 行高 + 30dp 图标，
+  API 28 / 800x480 模拟器实测九项一屏可见、可切换
+- 状态栏：4.2 没有 IMMERSIVE_STICKY，触摸后系统栏不会自己退。改为守护循环（700ms 复核 + 监听即时补回）
+- 音频：`AUDIO_TRANSMISSION_MODE=2`；MEDIA 通道先嗅 12 字节帧头，不像 CarLife 流帧就按裸 PCM 直通播放
+- 日志：音频诊断改单行短句（`fc: 18019 mode=2`、`am t=4s … buf=`），避免云端日志被截断
+
 ## vc3084 / 0.4.64 — 声音 audio mode 2、设置页沉浸、配对弹窗只在 USB
 - 声音：`AUDIO_TRANSMISSION_MODE` 1 → 2（1 时手机通道空着也不推 PCM，2 才是这台车出得了声的一档）
 - `DiPlayActivity.render()` 给非首页的 root 也调 `applyImmersive()`，设置/连接页收起系统状态栏
