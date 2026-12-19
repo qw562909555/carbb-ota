@@ -1,13 +1,13 @@
 {
-  "versionCode": 3067,
-  "versionName": "v0.4.47",
-  "url": "https://aka.doubaocdn.com/s/kRAySgNcl6",
+  "versionCode": 3068,
+  "versionName": "v0.4.48",
+  "url": "https://aka.doubaocdn.com/s/GjUtjSq7qM",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.47.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.47.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.47.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.48.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.4.48.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.4.48.apk"
   ],
-  "sha256": "4b9d46a5fdf0ee5d25a64d3dfa8a9709ebf2985a06677b3b5961f84cadc3d293",
-  "size": 19639177,
-  "notes": "1) 修「6 秒没画面就自己退回首页」：改成 12 秒，且只在人看着这块屏时才判，后台拨入不再被自己踢掉。2) 首页状态改成单一数据源：以前视图内部每秒轮询和上层各写一份，状态互相打架；现在 linked 只认真正出画面，别处只读。3) 返回时不再先闪一下旧首页图：新表面 300ms 还没帧才用快照兜底。4) 清掉一批「写了但永远不显示」的死字段（卡片副标题、网络信息等 11 个）。5) USB 按钮按真实插没插变色。"
+  "sha256": "c54c3ab19d8792fb83fd6cf9f77374c6407c0158202731bc8ac14db8868ca01c",
+  "size": 19640198,
+  "notes": "1) 网络完全按用户选择走：上次选局域网——开机就把那个路由器接回来，绝不开热点；上次选热点——开机等几秒就把热点开起来。不再由 App 猜，也不再定死只走一种。2) CarLife 宿主里的等待卡片整套删除（视图不再创建），协议实时动态改到屏上那一行显示。"
 }
