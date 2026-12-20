@@ -1,14 +1,14 @@
 {
-  "versionCode": 3165,
-  "versionName": "0.5.14-fix6",
-  "apk": "Carbb_0.5.14-fix6.apk",
-  "url": "https://aka.doubaocdn.com/s/D9tmwgT25s",
+  "versionCode": 3166,
+  "versionName": "0.5.14-fix7",
+  "apk": "Carbb_0.5.14-fix7.apk",
+  "url": "https://aka.doubaocdn.com/s/b5r7pTG8dV",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-fix6.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-fix6.apk",
-    "https://gcore.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-fix6.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-fix7.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-fix7.apk",
+    "https://gcore.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-fix7.apk"
   ],
-  "size": 19815193,
-  "sha256": "32d00ed157446cc25ef00f1c93b83eaa37e6421ed8afc18971f8bcabf49d0a15",
-  "notes": "彻底修「装上就按不动」：删掉宿主窗口的 FLAG_NOT_TOUCHABLE 整套逻辑（该架构下只会制造死屏）；升级后首次启动不再自动连；首页连接中可点"
+  "size": 19811953,
+  "sha256": "ee0a47037fb0019776c7cd366f39d1a8c1a58417e27649b1efeea975854ad0b2",
+  "notes": "删掉「首页截图伪装层」：不再铺截图、不再切页。之前点连接/授权后看到的那一屏其实是宿主把首页截图铺在自己上面，拉首页失败就成了点不动的假首页。现在连接过程留在这一屏（有步骤/进度/断开），首帧到了直接出画面"
 }

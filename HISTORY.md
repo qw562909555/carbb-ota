@@ -1,3 +1,9 @@
+## 0.5.14-fix7 (3166)
+- 删掉「首页截图伪装层」：buildContentView 不再铺 HostLaunch.homeSnapshot，只保留首页同款底色
+- goBehindHome() 整体停用：不再切到首页那一页。那套「铺截图 + 拉首页」失败时留下的就是一张点不动的假首页
+- 兜底：拉首页 4 次都没到前台就直接 finish 自己，人自然回到真首页
+- CarLife 侧同样兜底：首页没起来时恢复本页触摸，不再停在不可点状态
+
 ## 0.5.14-fix6 (3165)
 - 彻底修「装上就按不动」：删掉 CarPlayHostActivity 里 FLAG_NOT_TOUCHABLE 的 addFlags 全部逻辑（全屏独立 Activity 架构下该旗子无用，goBehindHome 失败时只会造成死屏）；只保留清残留
 - 升级后首次启动跳过 autoConnect（takeVersionChanged），不再一头撞进等待页
