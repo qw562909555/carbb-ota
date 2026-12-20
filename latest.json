@@ -1,14 +1,14 @@
 {
-  "versionCode": 3163,
-  "versionName": "0.5.14-fix4",
-  "apk": "Carbb_0.5.14-fix4.apk",
-  "url": "https://aka.doubaocdn.com/s/jIuffDHXQN",
-  "size": 19817999,
-  "sha256": "d6faa51396c9507e68c1faaadc997ccfb306b46a20859a3eb13999a98f9f8355",
-  "notes": "修「装完按不动」：等待界面按真实窗口焦点判断可点，窗口获得焦点时强制清掉 FLAG_NOT_TOUCHABLE（0.5.14 的 behindHome 判据在等待阶段误判，整屏被设成不可点）",
+  "versionCode": 3165,
+  "versionName": "0.5.14-fix6",
+  "apk": "Carbb_0.5.14-fix6.apk",
+  "url": "https://aka.doubaocdn.com/s/D9tmwgT25s",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-fix4.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-fix4.apk",
-    "https://gcore.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-fix4.apk"
-  ]
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-fix6.apk",
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-fix6.apk",
+    "https://gcore.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-fix6.apk"
+  ],
+  "size": 19815193,
+  "sha256": "32d00ed157446cc25ef00f1c93b83eaa37e6421ed8afc18971f8bcabf49d0a15",
+  "notes": "彻底修「装上就按不动」：删掉宿主窗口的 FLAG_NOT_TOUCHABLE 整套逻辑（该架构下只会制造死屏）；升级后首次启动不再自动连；首页连接中可点"
 }

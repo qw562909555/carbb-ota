@@ -1,3 +1,9 @@
+## 0.5.14-fix6 (3165)
+- 彻底修「装上就按不动」：删掉 CarPlayHostActivity 里 FLAG_NOT_TOUCHABLE 的 addFlags 全部逻辑（全屏独立 Activity 架构下该旗子无用，goBehindHome 失败时只会造成死屏）；只保留清残留
+- 升级后首次启动跳过 autoConnect（takeVersionChanged），不再一头撞进等待页
+- 首页在「连接中」可点：bringCarPlayFront 把宿主叫回前台，替换原来的 Unit 空操作
+- 宿主 onResume 收掉 behindHold 残留，连接面板恢复显示
+
 ## 0.5.14-fix4 (3163)
 - 修「装完按不动」：onWindowFocusChanged(hasFocus) 强制 clearFlags(FLAG_NOT_TOUCHABLE) 并重跑 syncWaitingPanel
 - syncWaitingPanel 判据由 behindHome 改为 inFront = hasWindowFocus() || !behindHome
