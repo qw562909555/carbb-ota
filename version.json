@@ -1,14 +1,6 @@
 {
-  "versionCode": 3139,
-  "versionName": "0.5.19",
-  "publishedAt": "2026-12-20",
-  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.5.19.apk",
-  "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.5.03.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.5.03.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.5.03.apk"
-  ],
-  "sha256": "e606046df432ef286af36883d7746c75e4d3b0d9204567c1daab267b21a6afeb",
-  "size": 19812562,
-  "notes": "1) CarLife 画面里点了没声音：投屏区是 SurfaceView，playSoundEffect 走不到它身上，补回 ACTION_DOWN 那一声（带 120ms 去抖，拖动不会连响）。2) 更新完首次启动仍黑：首页还没画完就抓快照，抓到一张空图铺到宿主上就是黑屏——现在抽样判断空图并丢弃，自动连接也延后到首页画完（900ms）。3) 信道：设置里选的信道现在真的先试它（以前固定从 149 起步，选 165 落 149），起不来的档位记进 crv_hsr.bad，下次不再白试。4) 新增上行探测日志（uplink=... iptables=...），用来判断车机有没有 4G 上行，暂时不改 DHCP 行为。"
+  "versionCode": 3140,
+  "versionName": "0.5.20",
+  "sha256": "1d5bb650037106b883695f734f1e91ded27605104fef9d9c139e9cbd3cbe1ee6",
+  "size": 19813040
 }
