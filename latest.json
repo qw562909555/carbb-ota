@@ -1,13 +1,13 @@
 {
-  "versionCode": 3145,
-  "versionName": "0.5.25",
-  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.25.apk",
+  "versionCode": 3146,
+  "versionName": "0.5.26",
+  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.26.apk",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.25.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.25.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.26.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.26.apk"
   ],
-  "sha256": "ebc5e338c80b0d4834969a20175175561c248e3ee0d9cf45c04e2553904ca24d",
-  "size": 19811033,
-  "notes": "1) 修「连接中整片按不动」：首页在 connecting 状态把点击当空操作吞掉了（onIphone / onOneTap 都直接返 Unit），现在点 CarPlay 卡片或圆环会把宿主叫回前台，能看到步骤、点得到断开/设置。CarLife 一直能按就是因为没有这条分支。2) 宿主被叫回前台时清掉原来的「退到首页后面」状态，连接面板不再被藏起来。",
-  "changelog": "修连接中首页吞点击；回前台恢复进度面板"
+  "sha256": "c09a95efa55da39e1847804916d21d56837f7c06ce81ceb237f790e8d4443598",
+  "size": 19811233,
+  "notes": "根因：无线热点模式是 MANUAL 且 SSID 为空，启动时直接报「必须填写热点 SSID」并 return，链路一步都没跑；界面却已经退到首页后面，停在「连接中」且点不动。1) 默认模式改成「现有 WiFi」（连路由器的场景），手动热点仍可在设置里选。2) 现有 WiFi 模式不再强制要求填 SSID。3) 配置不全时不再挂在「连接中」，直接回到可操作的界面并把原因写出来。",
+  "changelog": "修启动即失败：热点模式默认改现有WiFi；配置不全时复位界面"
 }
