@@ -1,14 +1,14 @@
 {
-  "versionCode": 3133,
-  "versionName": "0.5.13",
-  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.5.13.apk",
+  "versionCode": 3134,
+  "versionName": "0.5.14",
+  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.5.14.apk",
   "altUrls": [
     "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.5.03.apk",
     "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.5.03.apk",
     "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.5.03.apk"
   ],
-  "sha256": "150449ba6206a6d30e0ffae907dd31aca2052807126f8f7cc2137704058d4388",
-  "size": 19811406,
+  "sha256": "d75edfd4b2f426fa505a629d1df1911e3307840b68dbc006a75eb58488d9e46d",
+  "size": 19811817,
   "notes": "1) CarLife 画面里点了没声音：投屏区是 SurfaceView，playSoundEffect 走不到它身上，补回 ACTION_DOWN 那一声（带 120ms 去抖，拖动不会连响）。2) 更新完首次启动仍黑：首页还没画完就抓快照，抓到一张空图铺到宿主上就是黑屏——现在抽样判断空图并丢弃，自动连接也延后到首页画完（900ms）。3) 信道：设置里选的信道现在真的先试它（以前固定从 149 起步，选 165 落 149），起不来的档位记进 crv_hsr.bad，下次不再白试。4) 新增上行探测日志（uplink=... iptables=...），用来判断车机有没有 4G 上行，暂时不改 DHCP 行为。",
-  "changelog": "1) WiFi 不再每次都被断一次：只在 wlan0 上真残留 192.168.43.1 时才重跑 DHCP，干净就直接不动；2) CarLife 优先厂商硬解（不再落软解），输入缓冲多等几轮再判丢帧，减少断链；3) 继承 0.5.10~0.5.11 的地址清理、信道落 149、交接互斥"
+  "changelog": "1) 热点下发完整 DHCP（option 3/6），手机第二次能自动加入；2) 同时 iptables 拒绝 wlan0 转发，探测秒失败，手机立刻用连接助理/智能切换走自己的流量 —— 连着无网热点照样能上网；3) 继承 WiFi 按需重启、信道 149、硬解优先"
 }
