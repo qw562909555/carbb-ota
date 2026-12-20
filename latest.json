@@ -1,13 +1,13 @@
 {
-  "versionCode": 3144,
-  "versionName": "0.5.24",
-  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.24.apk",
+  "versionCode": 3145,
+  "versionName": "0.5.25",
+  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.25.apk",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.24.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.24.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.25.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.25.apk"
   ],
-  "sha256": "68b66f1c787ba654b171a3a0b5cb308b5a52cb6521327060bf3b76a25035f4c3",
-  "size": 19814667,
-  "notes": "1) 修「什么都没有、还按不动」：behindHold 以前跟着 EXTRA_BEHIND 一上来就是 true，连接面板（阶段、步骤、按钮）全被藏掉，屏幕上只剩一张首页截图。现在只有真的退到首页才藏。2) 权限没给全时不再先退到首页（后台弹不出系统权限框，流程会永久卡住）。3) 启动前置没满足时把原因写到界面和日志（等待麦克风/蓝牙/位置权限），不再静默卡住。4) 首页拉不起来时退回宿主自己的进度页，不再留一张静止截图。",
-  "changelog": "修 behindHold 藏面板；权限时序；启动门禁可视化；退首页失败回退"
+  "sha256": "ebc5e338c80b0d4834969a20175175561c248e3ee0d9cf45c04e2553904ca24d",
+  "size": 19811033,
+  "notes": "1) 修「连接中整片按不动」：首页在 connecting 状态把点击当空操作吞掉了（onIphone / onOneTap 都直接返 Unit），现在点 CarPlay 卡片或圆环会把宿主叫回前台，能看到步骤、点得到断开/设置。CarLife 一直能按就是因为没有这条分支。2) 宿主被叫回前台时清掉原来的「退到首页后面」状态，连接面板不再被藏起来。",
+  "changelog": "修连接中首页吞点击；回前台恢复进度面板"
 }
