@@ -1,14 +1,14 @@
 {
-  "versionCode": 3125,
-  "versionName": "0.5.05",
-  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.5.05.apk",
+  "versionCode": 3127,
+  "versionName": "0.5.07",
+  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.5.07.apk",
   "altUrls": [
     "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.5.03.apk",
     "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb-0.5.03.apk",
     "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb-0.5.03.apk"
   ],
-  "sha256": "5db1e9809d49724252e49ffd37dc976a9f9b4432d332bd3105812bc0f2657594",
-  "size": 19808834,
+  "sha256": "743adb4d5337f951fb3f150a47471cb4fc78405657bb7e0c350d1f181b379d3d",
+  "size": 19809493,
   "notes": "1) CarLife 画面里点了没声音：投屏区是 SurfaceView，playSoundEffect 走不到它身上，补回 ACTION_DOWN 那一声（带 120ms 去抖，拖动不会连响）。2) 更新完首次启动仍黑：首页还没画完就抓快照，抓到一张空图铺到宿主上就是黑屏——现在抽样判断空图并丢弃，自动连接也延后到首页画完（900ms）。3) 信道：设置里选的信道现在真的先试它（以前固定从 149 起步，选 165 落 149），起不来的档位记进 crv_hsr.bad，下次不再白试。4) 新增上行探测日志（uplink=... iptables=...），用来判断车机有没有 4G 上行，暂时不改 DHCP 行为。",
-  "changelog": "CarLife 画面马赛克：移植 0.3.17 的参考帧断裂防御（丢帧后拒收非 IDR 帧、等关键帧、画面停在最后完好帧）；帧率维持 30fps"
+  "changelog": "1) 热点信道去掉 165（手机 5GHz 扫描表只到 161，开在 165 谁都搜不到），旧设置自动改到 161；2) CarLife 滑动不再出声（点击判定改为抬手+位移）；3) 修复热点/WiFi 交接时「Carbb 无响应」——关开 WiFi 交给 svc 子进程，不再从应用里同步调 WifiManager"
 }
