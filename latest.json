@@ -1,13 +1,13 @@
 {
-  "versionCode": 3141,
-  "versionName": "0.5.21",
-  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.21.apk",
+  "versionCode": 3144,
+  "versionName": "0.5.24",
+  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.24.apk",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.21.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.21.apk"
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.24.apk",
+    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.24.apk"
   ],
-  "sha256": "ba3d429575e8c2dbe729ebc38eaadbf657810b5f9f3cf9c88adfd0aac20bbd47",
-  "size": 19813720,
-  "notes": "1) 连接过程改成看得见：状态一推进就映射成「第 n/13 步」，首页顶部提示词 + 进度条 + 步骤名同步走，不再卡在一句「正在连接 CarPlay…」。链事件到达后用精确步数覆盖。2) 宿主没退到后面时首页也照样显示步骤。",
-  "changelog": "CarPlay 连接步骤显示在首页（第 n/13 步 + 阶段名）；CarPlay 页触摸修复"
+  "sha256": "68b66f1c787ba654b171a3a0b5cb308b5a52cb6521327060bf3b76a25035f4c3",
+  "size": 19814667,
+  "notes": "1) 定位到一直「什么都没有、按不动」的真因：首页用 EXTRA_BEHIND 把宿主拉起来后，behindHold 从第一帧就是 true，连接面板（阶段、步骤、按钮）被整块 GONE，屏幕上只剩一张首页截图。现在只有真退到首页才藏面板。2) 权限没给齐时不再先退到首页——退到后台后系统权限框弹不出来，启动流程会永久卡住。3) 启动被前置条件挡住时（麦克风/蓝牙/位置/VPN）界面直接写出卡在哪，不再静默。4) 四次拉不起来首页就回到自己的进度页，不再停在静止截图。",
+  "changelog": "修 behindHold 造成的空白静止页；权限时序；启动门可见；CarPlay 页可点"
 }
