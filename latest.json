@@ -1,9 +1,9 @@
 {
-  "versionCode": 3162,
-  "versionName": "0.5.14-fix3",
-  "apk": "Carbb_0.5.14-fix3.apk",
-  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-fix3.apk",
-  "size": 19818168,
-  "sha256": "b1f84e7bc6720fc9faa990b9458b309bacad291780c4aa9de2f476c12cff496a",
-  "notes": "修「连不上」：maybeStartCarPlay 的 transportReady 增加 hasUsableWifiNetwork() 兜底，已连 Wi-Fi 不再被热点权限闸挡住，网络自适应得以执行"
+  "versionCode": 3163,
+  "versionName": "0.5.14-fix4",
+  "apk": "Carbb_0.5.14-fix4.apk",
+  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-fix4.apk",
+  "size": 19817999,
+  "sha256": "d6faa51396c9507e68c1faaadc997ccfb306b46a20859a3eb13999a98f9f8355",
+  "notes": "修「装完按不动」：等待界面按真实窗口焦点判断可点，窗口获得焦点时强制清掉 FLAG_NOT_TOUCHABLE（0.5.14 的 behindHome 判据在等待阶段误判，整屏被设成不可点）"
 }

@@ -1,3 +1,8 @@
+## 0.5.14-fix4 (3163)
+- 修「装完按不动」：onWindowFocusChanged(hasFocus) 强制 clearFlags(FLAG_NOT_TOUCHABLE) 并重跑 syncWaitingPanel
+- syncWaitingPanel 判据由 behindHome 改为 inFront = hasWindowFocus() || !behindHome
+- 根因：0.5.14 等待阶段 behindHome 常为 true，整屏被 addFlags 成不可点
+
 ## 0.5.14-fix3 (3162)
 - 修「连不上」：maybeStartCarPlay 的 transportReady 加 hasUsableWifiNetwork() 兜底
 - 权限未齐但已挂 Wi-Fi 时不再 return，网络自适应（车机热点/手机热点/局域网）得以执行
