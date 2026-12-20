@@ -1,9 +1,9 @@
 {
-  "versionCode": 3150,
-  "versionName": "0.5.30",
-  "apk": "Carbb_0.5.30.apk",
-  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.30.apk",
-  "size": 19816179,
-  "sha256": "ee3d9e20e4c993137b8c4d7be4f8fae2dfe6edca813bfc7f26b1f609f90acc1c",
-  "notes": "CarPlay 宿主改为透明覆盖层：启动即首页，等待也在首页，出画面才盖上来；删除退首页死路径"
+  "versionCode": 3151,
+  "versionName": "0.5.31",
+  "apk": "Carbb_0.5.31.apk",
+  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.31.apk",
+  "size": 19816438,
+  "sha256": "aab9b6053d46845e5051b2ac209f120bb549ab36652d8508e5bc05d025184c4e",
+  "notes": "CarPlay 宿主透明覆盖层（首页即启动页）；OTA 清单兼容数组格式，修好“搜不到更新”"
 }
