@@ -1,14 +1,14 @@
 {
-  "versionCode": 3166,
-  "versionName": "0.5.14-fix7",
-  "apk": "Carbb_0.5.14-fix7.apk",
-  "url": "https://aka.doubaocdn.com/s/b5r7pTG8dV",
+  "versionCode": 3167,
+  "versionName": "0.5.14-fix8",
+  "apk": "Carbb_0.5.14-fix8.apk",
+  "url": "https://aka.doubaocdn.com/s/PiZ9uTVjhU",
   "altUrls": [
     "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-fix7.apk",
     "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-fix7.apk",
     "https://gcore.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-fix7.apk"
   ],
-  "size": 19811953,
-  "sha256": "ee0a47037fb0019776c7cd366f39d1a8c1a58417e27649b1efeea975854ad0b2",
-  "notes": "删掉「首页截图伪装层」：不再铺截图、不再切页。之前点连接/授权后看到的那一屏其实是宿主把首页截图铺在自己上面，拉首页失败就成了点不动的假首页。现在连接过程留在这一屏（有步骤/进度/断开），首帧到了直接出画面"
+  "size": 19812097,
+  "sha256": "11dde3e4572fe0c1f697354b889dc7b49855cd8968319087d915ad03470c310b",
+  "notes": "去掉铺首页截图的伪装层：连接中那一屏自己画深色底+进度条+断开按钮，不再透出黑底，也不再出现像首页却点不动的画面"
 }
