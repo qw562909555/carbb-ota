@@ -1,9 +1,9 @@
 {
-  "versionCode": 3153,
-  "versionName": "0.5.33",
-  "apk": "Carbb_0.5.33.apk",
-  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.33.apk",
-  "size": 19816614,
-  "sha256": "11f3a6f61ec37dbb4966378a47d373c6893730048b5484ab747c287cb581a44f",
-  "notes": "修「点不动」：补上首页引用，触摸默认穿透，不再有隐形窗口吃点击"
+  "versionCode": 3162,
+  "versionName": "0.5.14-fix3",
+  "apk": "Carbb_0.5.14-fix3.apk",
+  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-fix3.apk",
+  "size": 19818168,
+  "sha256": "b1f84e7bc6720fc9faa990b9458b309bacad291780c4aa9de2f476c12cff496a",
+  "notes": "修「连不上」：maybeStartCarPlay 的 transportReady 增加 hasUsableWifiNetwork() 兜底，已连 Wi-Fi 不再被热点权限闸挡住，网络自适应得以执行"
 }

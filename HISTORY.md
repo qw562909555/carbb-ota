@@ -1,3 +1,9 @@
+## 0.5.14-fix3 (3162)
+- 修「连不上」：maybeStartCarPlay 的 transportReady 加 hasUsableWifiNetwork() 兜底
+- 权限未齐但已挂 Wi-Fi 时不再 return，网络自适应（车机热点/手机热点/局域网）得以执行
+- 新增 hasUsableWifiNetwork()：走 ConnectivityManager 判断传输类型，不需运行时权限
+- fix2 保留：DiPlayApplication 改 MultiDexApplication + dex 探针
+
 ## v0.5.03 (vc3123) — 2026-12-20
 
 - CarLife 画面点击没声音：dispatchTouchEvent 里补回 ACTION_DOWN 的 KeyClick。
