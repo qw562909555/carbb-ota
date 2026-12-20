@@ -1,9 +1,9 @@
 {
-  "versionCode": 3152,
-  "versionName": "0.5.32",
-  "apk": "Carbb_0.5.32.apk",
-  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.32.apk",
-  "size": 19816676,
-  "sha256": "0c54c70d6093758942adb244cde35febbdc7531a33d6c491b4b91043bace07b6",
-  "notes": "不再闪切：CarPlay 宿主改回首页同一任务；连接不再因 SSID 为空崩溃"
+  "versionCode": 3153,
+  "versionName": "0.5.33",
+  "apk": "Carbb_0.5.33.apk",
+  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.33.apk",
+  "size": 19816614,
+  "sha256": "11f3a6f61ec37dbb4966378a47d373c6893730048b5484ab747c287cb581a44f",
+  "notes": "修「点不动」：补上首页引用，触摸默认穿透，不再有隐形窗口吃点击"
 }
