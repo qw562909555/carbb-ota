@@ -1,13 +1,11 @@
-{
-  "versionCode": 3146,
-  "versionName": "0.5.26",
-  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.26.apk",
-  "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.26.apk",
-    "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.26.apk"
-  ],
-  "sha256": "c09a95efa55da39e1847804916d21d56837f7c06ce81ceb237f790e8d4443598",
-  "size": 19811233,
-  "notes": "根因：无线热点模式是 MANUAL 且 SSID 为空，启动时直接报「必须填写热点 SSID」并 return，链路一步都没跑；界面却已经退到首页后面，停在「连接中」且点不动。1) 默认模式改成「现有 WiFi」（连路由器的场景），手动热点仍可在设置里选。2) 现有 WiFi 模式不再强制要求填 SSID。3) 配置不全时不再挂在「连接中」，直接回到可操作的界面并把原因写出来。",
-  "changelog": "修启动即失败：热点模式默认改现有WiFi；配置不全时复位界面"
-}
+[
+  {
+    "versionCode": 3150,
+    "versionName": "0.5.30",
+    "apk": "Carbb_0.5.30.apk",
+    "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.30.apk",
+    "size": 19816179,
+    "sha256": "ee3d9e20e4c993137b8c4d7be4f8fae2dfe6edca813bfc7f26b1f609f90acc1c",
+    "notes": "CarPlay 宿主改为透明覆盖层：启动即首页，等待也在首页，出画面才盖上来；删除退首页死路径"
+  }
+]
