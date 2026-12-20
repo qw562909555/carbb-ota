@@ -1,13 +1,13 @@
 {
-  "versionCode": 3168,
-  "versionName": "0.5.14-fix9",
-  "apk": "Carbb_0.5.14-fix9.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-fix9.apk",
+  "versionCode": 3169,
+  "versionName": "0.5.14-fix10",
+  "apk": "Carbb_0.5.14-fix10.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-fix10.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-fix9.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-fix9.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-fix10.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-fix10.apk"
   ],
-  "size": 19811985,
-  "sha256": "019b4855060e85ab38262ffff6921a1d4c761ca84e4efaae3ed621c9be3ac8ba",
-  "notes": "连接中那一屏改成完整卡片：图标+Getting CarPlay ready+步骤行+说明+断开按钮，居中显示，点连接后不再是一屏黑底加一条"
+  "size": 19806864,
+  "sha256": "f71e90828220bd8790ee1648a1b5e0f7230dbf8c3aec6a036a6c22628d562576",
+  "notes": "源码清理：删掉首页快照垫底整套（homeLayer/homeSnapshot/snapshotNow/captureHomeSnapshot/isBlankBitmap）、退到首页后面整套（goBehindHome/pendingBehindHome/comeToFront/comeToFrontFallback/behindHome/behindHold/startedBehindHome/handedToHomeAt）、以及 CarPlay 侧 BEHIND 传参。行为不变，只去掉不起作用的死代码"
 }
