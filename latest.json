@@ -2,11 +2,10 @@
   "versionCode": 3167,
   "versionName": "0.5.14-fix8",
   "apk": "Carbb_0.5.14-fix8.apk",
-  "url": "https://aka.doubaocdn.com/s/PiZ9uTVjhU",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-fix8.apk",
   "altUrls": [
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-fix7.apk",
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-fix7.apk",
-    "https://gcore.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-fix7.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-fix8.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-fix8.apk"
   ],
   "size": 19812097,
   "sha256": "11dde3e4572fe0c1f697354b889dc7b49855cd8968319087d915ad03470c310b",
