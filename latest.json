@@ -1,13 +1,13 @@
 {
-  "versionCode": 3224,
-  "versionName": "0.5.14-single50",
-  "apk": "Carbb_0.5.14-single50.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single50.apk",
+  "versionCode": 3225,
+  "versionName": "0.5.14-single51",
+  "apk": "Carbb_0.5.14-single51.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single51.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single50.apk",
-    "https://gh-proxy.com/raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single50.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single51.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single51.apk"
   ],
-  "size": 19832680,
-  "sha256": "864c1aa8861bf4e31a9a05e795fe050175bde61ea768094083bf9e8ad54c4176",
-  "notes": "single50：名称与密码严格配对（名称读不到不再猜，明确提示去 WiFi 面板连一次；密码只复用同名网络保存过的）。第 2 步（蓝牙握手）加 20 秒看门狗、被自己挡下时自动重试 3 次并写真实原因，不再静默停在“启动控制器”。连续 4 次建链失败时停止自动重试并把首页置为失败态（不再一边报错一边转圈），提示文案按“跟随路由器”改写。iAP2 下发 0x5703 时记录 SSID/密码长度/IP/端口，便于定位“到底推没推”。"
+  "size": 19835048,
+  "sha256": "fbdb02f5747a9200af2d46995213096a921e14d1764574325f3206dd4dbaf035",
+  "notes": "网络名称识别六路并行（连接信息/系统CURRENT配置/networkId/扫描BSSID/网关MAC对扫描/root兜底）；WiFi面板点网络即保存名称与密码，首页直接复用不再重复问"
 }
