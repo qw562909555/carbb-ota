@@ -1,13 +1,13 @@
 {
-  "versionCode": 3200,
-  "versionName": "0.5.14-single26",
-  "apk": "Carbb_0.5.14-single26.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single26.apk",
+  "versionCode": 3204,
+  "versionName": "0.5.14-single30",
+  "apk": "Carbb_0.5.14-single30.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single30.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single26.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single26.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single30.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single30.apk"
   ],
-  "size": 19804961,
-  "sha256": "97dd6306a961b34adaa9c9c8e6481e20fa9615df08a745f3d66065d6fd8c2b2e",
-  "notes": "网络自适应：车机连什么网络就用什么网络推给 iPhone，密码有 root 自动读、读不到弹窗输；首页改为六步链路 ①网络 ②蓝牙握手 ③AirPlay会话 ④控制通道 ⑤视频画面 ⑥出画面"
+  "size": 19805280,
+  "sha256": "53d7126ecf97102bf05a652e924ac17f7e2e7f667e1ebba1b3b611adaa9ba5d6",
+  "notes": "网络只认同一个网络：车机连的路由器（SSID+IP+网段+网关）直接推给iPhone；WiFi没连/连的是车机自己的热点/iPhone不在同网段都直接报失败并提示，绝不回退开车机热点；密码能root读就自动读，读不到弹窗输一次"
 }
