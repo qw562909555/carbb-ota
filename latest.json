@@ -1,13 +1,13 @@
 {
-  "versionCode": 3189,
-  "versionName": "0.5.14-single15",
-  "apk": "Carbb_0.5.14-single15.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single15.apk",
+  "versionCode": 3192,
+  "versionName": "0.5.14-single18",
+  "apk": "Carbb_0.5.14-single18.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single18.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single15.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single15.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single18.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single18.apk"
   ],
-  "size": 19800761,
-  "sha256": "a008fe6163899176e8459b65c1ddcba6f7cb11e0846c61152086594f55b0de1b",
-  "notes": "单页面收口：引导面板不再盖在首页上，链路阶段([x/n]/失败原因)直接画在首页；手动热点在有 root 的机器上改用 CarLife 那套 CrvQuickHotspot 起热点。"
+  "size": 19801123,
+  "sha256": "a01a5bceb7c476ff1b7dd0b7cd5d4badc03fe4ace4b53d086a856733b657f1ba",
+  "notes": "全链路打点(①-⑧画在首页)；旧会话同步清理不再等回调；残留控制器/假 menuOpen 自愈；认证未就绪不再拦启动。"
 }
