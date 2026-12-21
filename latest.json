@@ -1,13 +1,13 @@
 {
-  "versionCode": 3206,
-  "versionName": "0.5.14-single32",
-  "apk": "Carbb_0.5.14-single32.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single32.apk",
+  "versionCode": 3207,
+  "versionName": "0.5.14-single33",
+  "apk": "Carbb_0.5.14-single33.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single33.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single32.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single32.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single33.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single33.apk"
   ],
-  "size": 19805300,
-  "sha256": "a484ab1cb92e397dead5fd3b76eca9b33c843e8e8be0b10fceaa64326736d2c9",
-  "notes": "蓝牙握手指令明确化：第3步直接写出「iPhone 蓝牙列表里没有就先去连一次 <车机蓝牙名>」；RFCOMM/SDP/Bluetooth 原始日志进入诊断报告"
+  "size": 19805209,
+  "sha256": "7aa9faaecb133c2e5515154c40b2ea6fa56e31970f6ec359b2a73e1b70d4dec4",
+  "notes": "清理源码调试残留：删掉首页“已收到点击/按钮已命中”副标题、开机 4 秒自检自动连接；连接进度只保留一套六步，不再和 12 步互相覆盖"
 }
