@@ -1,13 +1,13 @@
 {
-  "versionCode": 3211,
-  "versionName": "0.5.14-single37",
-  "apk": "Carbb_0.5.14-single37.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single37.apk",
+  "versionCode": 3212,
+  "versionName": "0.5.14-single38",
+  "apk": "Carbb_0.5.14-single38.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single38.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single37.apk",
-    "https://gh-proxy.com/raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single37.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single38.apk",
+    "https://gh-proxy.com/raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single38.apk"
   ],
-  "size": 19806433,
-  "sha256": "c8854e1a9f637637366a792f98c124efc47db58aca100cdccac677e79b606123",
-  "notes": "single37：修点击被吞/状态不复位。自动连接被挡或连接在开工前失败时，状态机退回 idle（不再假装连接中），首页圆环立刻停转；第一次点击不再被误判成 retry 空宿主；所有 abort/skip 都打 ui: state -> idle reason=..."
+  "size": 19806655,
+  "sha256": "300b9666449362a91478a933269136735d04a91e2d4c9fc69ba6ab7c0855154b",
+  "notes": "single38：失败态真正停动画。CrvHomeView.failed 从未被赋值导致 wantsAnimation 永远 true，abort 后圆环被 poll 重新拉起、整块重绘吃掉触摸。现在 abort 置 failed=true 彻底静止，poll 不再把 connecting 拉回，重新连接时解除；新增 activity touch 日志区分「系统没投递」与「View 吞点击」。"
 }
