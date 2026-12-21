@@ -1,13 +1,13 @@
 {
-  "versionCode": 3196,
-  "versionName": "0.5.14-single22",
-  "apk": "Carbb_0.5.14-single22.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single22.apk",
+  "versionCode": 3197,
+  "versionName": "0.5.14-single23",
+  "apk": "Carbb_0.5.14-single23.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single23.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single22.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single22.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single23.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single23.apk"
   ],
-  "size": 19801898,
-  "sha256": "b79c63bfabaf44c7c4792bf1902b5263e96a6eb5a71270fd79b1bc43d75605e3",
-  "notes": "照 CarLife 模式：宿主只写 HostLaunch 步骤状态，首页画 [x/12] 步骤名+说明；ticker 真正启动；只把视频/手势接进首页，引导面板不再挂窗口；开机4秒自动自检跑一遍链路。"
+  "size": 19801656,
+  "sha256": "5208e220c961fa8279793a8bfed6e53d644cd6284cb6129096f2cbbfed70e69c",
+  "notes": "修点击后无反应的真因：清理旧会话不再等回调（回调不来链路就停）；界面在网络准备前先响应；去掉会抹掉刚写状态的 clearStage。"
 }
