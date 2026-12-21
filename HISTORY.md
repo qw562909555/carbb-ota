@@ -1,3 +1,9 @@
+
+## 0.5.14-fix13 (vc3172)
+- CarPlay 宿主从「独立整页 Activity」改成「浮窗覆盖层」：`Theme.Xcertplay.Host` 改为 parent `Theme.Translucent.NoTitleBar` + `windowIsFloating=true`，代码里 `window.setLayout(MATCH_PARENT, MATCH_PARENT)` 撑满。
+- 根因：4.2 判定上层页面是否顶掉下层看的是 `windowIsFloating`，只加 `windowIsTranslucent` 时下面首页会被判为不可见直接掀掉 → 点击连接瞬间黑屏。
+- 首页触摸默认穿透（`FLAG_NOT_TOUCHABLE` + `FLAG_NOT_TOUCH_MODAL`），出画面/有面板/需点击才接管。
+- CarLife 与三个设置页改用新建的 `Theme.Xcertplay.Panel`（实色整页），行为不变。
 ## 0.5.14-fix7 (3166)
 - 删掉「首页截图伪装层」：buildContentView 不再铺 HostLaunch.homeSnapshot，只保留首页同款底色
 - goBehindHome() 整体停用：不再切到首页那一页。那套「铺截图 + 拉首页」失败时留下的就是一张点不动的假首页

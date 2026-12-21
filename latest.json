@@ -1,13 +1,13 @@
 {
-  "versionCode": 3170,
-  "versionName": "0.5.14-fix11",
-  "apk": "Carbb_0.5.14-fix11.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-fix11.apk",
+  "versionCode": 3172,
+  "versionName": "0.5.14-fix13",
+  "apk": "Carbb_0.5.14-fix13.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-fix13.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-fix11.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-fix11.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-fix13.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-fix13.apk"
   ],
-  "size": 19807466,
-  "sha256": "6e555fc18393f217723080e665373c08a6bfd2462baa0da4f99196addf0ac2ba",
-  "notes": "照 CarUp 的透明覆盖：宿主窗口透明叠在首页上，等待阶段整窗不接触摸（全给首页，能按来按去），画面出来才收回；补上 HostLaunch.home 赋值（它从来没被赋值过，导致宿主永远认为首页不在、吃光触摸=点不动）"
+  "size": 19805855,
+  "sha256": "36fab967b2131bc5d10613e3f39e7758a9a1df6853c1e2a11e8e2b244af1b647",
+  "notes": "CarPlay 宿主改为浮窗覆盖层：不再顶掉首页，连接全程不黑屏不换页；首页触摸默认穿透，出画面才接管"
 }
