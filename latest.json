@@ -1,13 +1,13 @@
 {
-  "versionCode": 3175,
-  "versionName": "0.5.14-single",
-  "apk": "Carbb_0.5.14-single.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single.apk",
+  "versionCode": 3176,
+  "versionName": "0.5.14-single2",
+  "apk": "Carbb_0.5.14-single2.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single2.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single2.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single2.apk"
   ],
-  "size": 19800783,
-  "sha256": "91cf5b3b91b1393eae53da6020cd5d97c093a779cb6ce15bfd911185a5b0bb1d",
-  "notes": "回到0.5.14基线重做：首页即宿主，根容器由纯黑改透明、彻底去掉首页截图伪装层，点连接原地出画面不切页"
+  "size": 19801297,
+  "sha256": "d9116269d5407d72587bfb4f4ad88f85ea7ed4f52b6e8f5a633ed8201d7b79e3",
+  "notes": "断开不再关掉首页：会话收完只收回画面层，首页留在原地"
 }

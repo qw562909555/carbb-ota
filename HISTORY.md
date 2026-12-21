@@ -1,4 +1,9 @@
 
+## 0.5.14-single2 (vc3176)
+- 修「点断开闪退」：会话结束回调里原本直接 `finish()`，首页就是这一页，关掉它等于退出应用。
+- 新增 `onCarPlaySessionFinished()` 钩子：宿主自己当整页时仍关页，首页接管时只收画面层。
+- `disconnectFromHome()` 在首页模式下不再 `finishAndRemoveTask()`，改为收层 + 停会话。
+
 ## 0.5.14-single (vc3175)
 - 按用户要求回到 0.5.14 干净基线（7e9dc5e5）重做，fix1~fix15 归档在 wip/fix1-fix15 分支。
 - 黑屏根因确认：宿主根容器 `root` 底色是 `Color.BLACK`，且删除首页截图后这块黑底直接露出来。
