@@ -1,13 +1,13 @@
 {
-  "versionCode": 3169,
-  "versionName": "0.5.14-fix10",
-  "apk": "Carbb_0.5.14-fix10.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-fix10.apk",
+  "versionCode": 3170,
+  "versionName": "0.5.14-fix11",
+  "apk": "Carbb_0.5.14-fix11.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-fix11.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-fix10.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-fix10.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-fix11.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-fix11.apk"
   ],
-  "size": 19806864,
-  "sha256": "f71e90828220bd8790ee1648a1b5e0f7230dbf8c3aec6a036a6c22628d562576",
-  "notes": "源码清理：删掉首页快照垫底整套（homeLayer/homeSnapshot/snapshotNow/captureHomeSnapshot/isBlankBitmap）、退到首页后面整套（goBehindHome/pendingBehindHome/comeToFront/comeToFrontFallback/behindHome/behindHold/startedBehindHome/handedToHomeAt）、以及 CarPlay 侧 BEHIND 传参。行为不变，只去掉不起作用的死代码"
+  "size": 19807466,
+  "sha256": "6e555fc18393f217723080e665373c08a6bfd2462baa0da4f99196addf0ac2ba",
+  "notes": "照 CarUp 的透明覆盖：宿主窗口透明叠在首页上，等待阶段整窗不接触摸（全给首页，能按来按去），画面出来才收回；补上 HostLaunch.home 赋值（它从来没被赋值过，导致宿主永远认为首页不在、吃光触摸=点不动）"
 }
