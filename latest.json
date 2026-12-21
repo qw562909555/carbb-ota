@@ -1,13 +1,13 @@
 {
-  "versionCode": 3173,
-  "versionName": "0.5.14-fix14",
-  "apk": "Carbb_0.5.14-fix14.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-fix14.apk",
+  "versionCode": 3175,
+  "versionName": "0.5.14-single",
+  "apk": "Carbb_0.5.14-single.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-fix14.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-fix14.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single.apk"
   ],
-  "size": 19804043,
-  "sha256": "e6ccb930cb857dda842b8e7b2066d9bc17b2528b91f8988cc1d46d92bb6d3a86",
-  "notes": "首页即宿主：CarPlay 连接与画面在首页同一窗口内完成，不再启动第二个页面；纹理层出帧前全透明"
+  "size": 19800783,
+  "sha256": "91cf5b3b91b1393eae53da6020cd5d97c093a779cb6ce15bfd911185a5b0bb1d",
+  "notes": "回到0.5.14基线重做：首页即宿主，根容器由纯黑改透明、彻底去掉首页截图伪装层，点连接原地出画面不切页"
 }

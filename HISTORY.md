@@ -1,4 +1,11 @@
 
+## 0.5.14-single (vc3175)
+- 按用户要求回到 0.5.14 干净基线（7e9dc5e5）重做，fix1~fix15 归档在 wip/fix1-fix15 分支。
+- 黑屏根因确认：宿主根容器 `root` 底色是 `Color.BLACK`，且删除首页截图后这块黑底直接露出来。
+- 修复：`root` 改 `Color.TRANSPARENT`；彻底删除 `homeLayerView`（首页截图伪装层）；纹理 `alpha=0` 出帧才点亮。
+- 首页继承宿主（`DiPlayActivity : CarPlayHostActivity`），连接不再 `startActivity`，画面层挂 decorView 且脱离后自动重挂。
+- 删除"退到首页后面"死路径（`goBehindHome` 空实现、`goBehindHomePull`/`behindHomeAttempt` 移除）。
+
 ## 0.5.14-fix14 (vc3173)
 - 架构归位：首页就是宿主，`DiPlayActivity : CarPlayHostActivity`，一份连接代码两个入口共用，不再复制。
 - 连接不再 `startActivity`：宿主界面以透明层挂在首页窗口的 decorView 上，点连接/出画面/断开全程同一个页面。
