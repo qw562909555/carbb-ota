@@ -1,13 +1,13 @@
 {
-  "versionCode": 3176,
-  "versionName": "0.5.14-single2",
-  "apk": "Carbb_0.5.14-single2.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single2.apk",
+  "versionCode": 3177,
+  "versionName": "0.5.14-single3",
+  "apk": "Carbb_0.5.14-single3.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single3.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single2.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single2.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single3.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single3.apk"
   ],
-  "size": 19801297,
-  "sha256": "d9116269d5407d72587bfb4f4ad88f85ea7ed4f52b6e8f5a633ed8201d7b79e3",
-  "notes": "断开不再关掉首页：会话收完只收回画面层，首页留在原地"
+  "size": 19801644,
+  "sha256": "2742abbd545721d063590938b0b2355aa439ae024728ba52cf48bb5b54afb68c",
+  "notes": "0.5.14-single3：修画布全屏吞触摸（连接/断开点不动）；返回键收画面回首页"
 }
