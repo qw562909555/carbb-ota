@@ -1,13 +1,13 @@
 {
-  "versionCode": 3181,
-  "versionName": "0.5.14-single7",
-  "apk": "Carbb_0.5.14-single7.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single7.apk",
+  "versionCode": 3184,
+  "versionName": "0.5.14-single10",
+  "apk": "Carbb_0.5.14-single10.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single10.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single7.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single7.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single10.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single10.apk"
   ],
-  "size": 19800765,
-  "sha256": "fecbf29cd6d3fc3c8415b392577300f50ac9cddf939c269d064612902c25311e",
-  "notes": "0.5.14-single7：点连接不再走空操作分支；断开按钮常亮可点；尺寸缺失不再静默返回；残留会话自动回收"
+  "size": 19800291,
+  "sha256": "d80a868f19f3dadd208beb277c8098f4250963c69c9abcd4fc15442244cbf82d",
+  "notes": "0.5.14-single10：无线接入补蓝牙触发；没选过手机也照常起控制器；网络复用 CarLife 那段；主题诊断不再刷屏"
 }
