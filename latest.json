@@ -1,13 +1,13 @@
 {
-  "versionCode": 3210,
-  "versionName": "0.5.14-single36",
-  "apk": "Carbb_0.5.14-single36.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single36.apk",
+  "versionCode": 3211,
+  "versionName": "0.5.14-single37",
+  "apk": "Carbb_0.5.14-single37.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single37.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single36.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single36.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single37.apk",
+    "https://gh-proxy.com/raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single37.apk"
   ],
-  "size": 19806787,
-  "sha256": "856a726d2b2778edc930fc7114ba9ad90db62ffb53026b33e03ab714cc04ed04",
-  "notes": "修流畅度衰减：删掉每 500ms 无条件整屏重绘的同步节拍（改成只在状态真的变化时重绘）；待机呼吸从 8fps 降到 3fps，失败态完全静止；热区不再每帧重建"
+  "size": 19806433,
+  "sha256": "c8854e1a9f637637366a792f98c124efc47db58aca100cdccac677e79b606123",
+  "notes": "single37：修点击被吞/状态不复位。自动连接被挡或连接在开工前失败时，状态机退回 idle（不再假装连接中），首页圆环立刻停转；第一次点击不再被误判成 retry 空宿主；所有 abort/skip 都打 ui: state -> idle reason=..."
 }
