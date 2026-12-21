@@ -1,13 +1,13 @@
 {
-  "versionCode": 3207,
-  "versionName": "0.5.14-single33",
-  "apk": "Carbb_0.5.14-single33.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single33.apk",
+  "versionCode": 3208,
+  "versionName": "0.5.14-single34",
+  "apk": "Carbb_0.5.14-single34.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single34.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single33.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single33.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single34.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single34.apk"
   ],
-  "size": 19805209,
-  "sha256": "7aa9faaecb133c2e5515154c40b2ea6fa56e31970f6ec359b2a73e1b70d4dec4",
-  "notes": "清理源码调试残留：删掉首页“已收到点击/按钮已命中”副标题、开机 4 秒自检自动连接；连接进度只保留一套六步，不再和 12 步互相覆盖"
+  "size": 19805173,
+  "sha256": "5df769eae293dc276462ffe790e6307d4f1096b65a046a3f9e03746e44a8de55",
+  "notes": "蓝牙握手：RFCOMM 固定通道兜底不再只试 channel 1，改为按 3→2→4→1 依次尝试（iPhone 的 iAP2 通道不固定，常见为 3）"
 }
