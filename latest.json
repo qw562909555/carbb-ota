@@ -1,13 +1,13 @@
 {
-  "versionCode": 3218,
-  "versionName": "0.5.14-single44",
-  "apk": "Carbb_0.5.14-single44.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single44.apk",
+  "versionCode": 3222,
+  "versionName": "0.5.14-single48",
+  "apk": "Carbb_0.5.14-single48.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single48.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single44.apk",
-    "https://gh-proxy.com/raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single44.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single48.apk",
+    "https://gh-proxy.com/raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single48.apk"
   ],
-  "size": 19805333,
-  "sha256": "7bbace2045a1b19cff8a34d8e10aad478b741380fa66fa4c86efe0f2c271d0b8",
-  "notes": "single44：实测达标的流畅度版本。首页静止/abort后/CarLife发起失败后 10 秒渲染 0 帧（gfxinfo 实测），CPU 5.5-6.1%（模拟器TCG底噪）；abort 后连点 4/4 命中且都是 fresh->connect。修掉了失败态和等手机仍每秒轮询、导致整窗重绘的两个条件。"
+  "size": 19810081,
+  "sha256": "4c0722e6d68285039447aaa28fb20782e18f74b9e65302421bd5c7c41f316916",
+  "notes": "single48：网络判定改为只看硬事实（wlan 网卡拿到 IPv4 且本机不是网关），SSID 读不到不再误报“车机没连到 WiFi”（三级兜底：连接信息/按 networkId 反查/root）。密码三级复用：系统读到的→上次输过保存的→都没有才问一次，换网作废旧密码。返回键：CarLife 页一次返回即回首页（保活）；WiFi/热点/蓝牙面板补按键音与日志；首页第一次返回提示“再按一次返回桌面”；三个面板定时器改为内容变了才重建。"
 }
