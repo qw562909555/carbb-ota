@@ -1,13 +1,13 @@
 {
-  "versionCode": 3178,
-  "versionName": "0.5.14-single4",
-  "apk": "Carbb_0.5.14-single4.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single4.apk",
+  "versionCode": 3179,
+  "versionName": "0.5.14-single5",
+  "apk": "Carbb_0.5.14-single5.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single5.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single4.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single4.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single5.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single5.apk"
   ],
-  "size": 19800073,
-  "sha256": "06a64b4ec73583d8da06f2e517d707a73f2ae84f50cb3a4e42b602b66f10d1d9",
-  "notes": "0.5.14-single4：连接/断开按钮不再置灰，点了必有反应；认证异常只提示不拦路"
+  "size": 19800498,
+  "sha256": "0ef84a87dc78505482500c850a9507b321094110acbe73334e6697ae938d33be",
+  "notes": "0.5.14-single5：按 CarLife 的做法——连接/断开按钮永不置灰（含紧凑布局分支），同页出画面"
 }
