@@ -1,13 +1,13 @@
 {
-  "versionCode": 3225,
-  "versionName": "0.5.14-single51",
-  "apk": "Carbb_0.5.14-single51.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single51.apk",
+  "versionCode": 3226,
+  "versionName": "0.5.14-single52",
+  "apk": "Carbb_0.5.14-single52.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single52.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single51.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single51.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single52.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single52.apk"
   ],
-  "size": 19835048,
-  "sha256": "fbdb02f5747a9200af2d46995213096a921e14d1764574325f3206dd4dbaf035",
-  "notes": "网络名称识别六路并行（连接信息/系统CURRENT配置/networkId/扫描BSSID/网关MAC对扫描/root兜底）；WiFi面板点网络即保存名称与密码，首页直接复用不再重复问"
+  "size": 19835584,
+  "sha256": "6ba8222ec279584a421f7650ac3faa84389fde6a24e31429bb82e65b06da3a79",
+  "notes": "WiFi名称探测失败原因直接显示在首页（哪一步断了）；六路并行探测；面板点网络即存名称与密码"
 }
