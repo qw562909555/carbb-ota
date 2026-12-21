@@ -1,13 +1,13 @@
 {
-  "versionCode": 3226,
-  "versionName": "0.5.14-single52",
-  "apk": "Carbb_0.5.14-single52.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single52.apk",
+  "versionCode": 3227,
+  "versionName": "0.5.14-single53",
+  "apk": "Carbb_0.5.14-single53.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single53.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single52.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single52.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single53.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single53.apk"
   ],
-  "size": 19835584,
-  "sha256": "6ba8222ec279584a421f7650ac3faa84389fde6a24e31429bb82e65b06da3a79",
-  "notes": "WiFi名称探测失败原因直接显示在首页（哪一步断了）；六路并行探测；面板点网络即存名称与密码"
+  "size": 19839346,
+  "sha256": "af94889316e7430b01f88efa546cc3527a257b68c9da538d686dbf4093154cdc",
+  "notes": "WiFi面板顶部现场诊断（WifiManager开关/扫描数/root/iwconfig/wpa_cli原始输出）；新增手动连接网络，名称密码填一次即存，首页直接复用"
 }
