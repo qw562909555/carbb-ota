@@ -1,13 +1,13 @@
 {
-  "versionCode": 3205,
-  "versionName": "0.5.14-single31",
-  "apk": "Carbb_0.5.14-single31.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single31.apk",
+  "versionCode": 3206,
+  "versionName": "0.5.14-single32",
+  "apk": "Carbb_0.5.14-single32.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single32.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single31.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single31.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single32.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single32.apk"
   ],
-  "size": 19805188,
-  "sha256": "36c30cf1cd17690f6ea70ebde238408ffbe5a1a57dadeb08231178981df97914",
-  "notes": "对齐上游 v0.4.18：无线链路全部改用单调时钟（老车机RTC跳变会让蓝牙bootstrap deadline瞬间过期，卡在蓝牙握手）；车机蓝牙设可发现并在首页提示配对；删掉连接时自清活会话的致命逻辑"
+  "size": 19805300,
+  "sha256": "a484ab1cb92e397dead5fd3b76eca9b33c843e8e8be0b10fceaa64326736d2c9",
+  "notes": "蓝牙握手指令明确化：第3步直接写出「iPhone 蓝牙列表里没有就先去连一次 <车机蓝牙名>」；RFCOMM/SDP/Bluetooth 原始日志进入诊断报告"
 }
