@@ -1,13 +1,13 @@
 {
-  "versionCode": 3179,
-  "versionName": "0.5.14-single5",
-  "apk": "Carbb_0.5.14-single5.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single5.apk",
+  "versionCode": 3181,
+  "versionName": "0.5.14-single7",
+  "apk": "Carbb_0.5.14-single7.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single7.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single5.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single5.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single7.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single7.apk"
   ],
-  "size": 19800498,
-  "sha256": "0ef84a87dc78505482500c850a9507b321094110acbe73334e6697ae938d33be",
-  "notes": "0.5.14-single5：按 CarLife 的做法——连接/断开按钮永不置灰（含紧凑布局分支），同页出画面"
+  "size": 19800765,
+  "sha256": "fecbf29cd6d3fc3c8415b392577300f50ac9cddf939c269d064612902c25311e",
+  "notes": "0.5.14-single7：点连接不再走空操作分支；断开按钮常亮可点；尺寸缺失不再静默返回；残留会话自动回收"
 }
