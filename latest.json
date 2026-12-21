@@ -1,13 +1,13 @@
 {
-  "versionCode": 3212,
-  "versionName": "0.5.14-single38",
-  "apk": "Carbb_0.5.14-single38.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single38.apk",
+  "versionCode": 3213,
+  "versionName": "0.5.14-single39",
+  "apk": "Carbb_0.5.14-single39.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single39.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single38.apk",
-    "https://gh-proxy.com/raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single38.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single39.apk",
+    "https://gh-proxy.com/raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single39.apk"
   ],
-  "size": 19806655,
-  "sha256": "300b9666449362a91478a933269136735d04a91e2d4c9fc69ba6ab7c0855154b",
-  "notes": "single38：失败态真正停动画。CrvHomeView.failed 从未被赋值导致 wantsAnimation 永远 true，abort 后圆环被 poll 重新拉起、整块重绘吃掉触摸。现在 abort 置 failed=true 彻底静止，poll 不再把 connecting 拉回，重新连接时解除；新增 activity touch 日志区分「系统没投递」与「View 吞点击」。"
+  "size": 19807152,
+  "sha256": "47818fd3f07a1a089c3fd0573009892f3398e9df576eda5ec42c827cc4e2509e",
+  "notes": "single39：abort 后真正回 fresh（HostLaunch.aborted 旗，abort 后点击不再被当成 retry）；动画只在 connecting/waitingPhone/linked 时跑，待机与失败一律静止，空闲 CPU 回到 0fps。"
 }
