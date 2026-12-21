@@ -1,13 +1,13 @@
 {
-  "versionCode": 3192,
-  "versionName": "0.5.14-single18",
-  "apk": "Carbb_0.5.14-single18.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single18.apk",
+  "versionCode": 3196,
+  "versionName": "0.5.14-single22",
+  "apk": "Carbb_0.5.14-single22.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single22.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single18.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single18.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single22.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single22.apk"
   ],
-  "size": 19801123,
-  "sha256": "a01a5bceb7c476ff1b7dd0b7cd5d4badc03fe4ace4b53d086a856733b657f1ba",
-  "notes": "全链路打点(①-⑧画在首页)；旧会话同步清理不再等回调；残留控制器/假 menuOpen 自愈；认证未就绪不再拦启动。"
+  "size": 19801898,
+  "sha256": "b79c63bfabaf44c7c4792bf1902b5263e96a6eb5a71270fd79b1bc43d75605e3",
+  "notes": "照 CarLife 模式：宿主只写 HostLaunch 步骤状态，首页画 [x/12] 步骤名+说明；ticker 真正启动；只把视频/手势接进首页，引导面板不再挂窗口；开机4秒自动自检跑一遍链路。"
 }
