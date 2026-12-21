@@ -1,13 +1,13 @@
 {
-  "versionCode": 3216,
-  "versionName": "0.5.14-single42",
-  "apk": "Carbb_0.5.14-single42.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single42.apk",
+  "versionCode": 3217,
+  "versionName": "0.5.14-single43",
+  "apk": "Carbb_0.5.14-single43.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single43.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single42.apk",
-    "https://gh-proxy.com/raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single42.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single43.apk",
+    "https://gh-proxy.com/raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single43.apk"
   ],
-  "size": 19805036,
-  "sha256": "f3c7fa1e298c7ca74425309b46d39da4a655007c3455031aa96ea9102217a8bf",
-  "notes": "single42：空闲31%CPU的真凶找到并修掉——DiPlayActivity 的主循环以前每250ms无条件跑，每轮都探测WiFi/蓝牙/热点并重写hint文案触发整屏重绘，4Hz把4.2主线程占满，点击排队1.5s。现在只在连接中/等手机/已连时以1s一轮运行，静止即停。另修模式切换时CarLife旧失败回调覆写CarPlay文案的串台。"
+  "size": 19805374,
+  "sha256": "b6287a63b8d802a48d0b191fb6d64cc518d6e661906e308ea23017b59896908e",
+  "notes": "single43：单页面主控循环改活动期（空闲31%→6%），模式切换不再串文案；新增 anim start/stop 与圆环重绘审计，用于定位剩余 8fps 整窗重绘。"
 }
