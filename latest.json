@@ -1,13 +1,13 @@
 {
-  "versionCode": 3185,
-  "versionName": "0.5.14-single11",
-  "apk": "Carbb_0.5.14-single11.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single11.apk",
+  "versionCode": 3187,
+  "versionName": "0.5.14-single13",
+  "apk": "Carbb_0.5.14-single13.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single13.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single11.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single11.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single13.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single13.apk"
   ],
-  "size": 19800534,
-  "sha256": "656cf85525ba011004efedfaf7fb733499772f64d1fa0850aa2ed9c35dd4aa04",
-  "notes": "0.5.14-single11：蓝牙触发移出关键路径并全捕获，修点连接闪退"
+  "size": 19801483,
+  "sha256": "3d933613f6798dbf87f7e460df8edc816de6d37a221b529e73f624d2401f024b",
+  "notes": "修 vc3185 必崩：手动热点模式缺 SSID 时补默认值并落库；配置构造异常收进首页状态行，不再抛主线程；启动自动连接在没配对手机时不再发起。"
 }
