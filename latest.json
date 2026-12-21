@@ -1,13 +1,13 @@
 {
-  "versionCode": 3229,
-  "versionName": "0.5.14-single55",
-  "apk": "Carbb_0.5.14-single55.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single55.apk",
+  "versionCode": 3232,
+  "versionName": "0.5.14-single58",
+  "apk": "Carbb_0.5.14-single58.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single58.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single55.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single55.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single58.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single58.apk"
   ],
-  "size": 19838779,
-  "sha256": "317af42c5c446728824c0da102ef8a9439995ce707eb16426d1f108e6b7969c4",
-  "notes": "照抄0.4.5的viaConfiguredNetworks：配置列表去重只剩一个就认定是它（不看status/networkId），中文SSID hex解码，conf里唯一WPA2也算；撤掉人工填写弹窗"
+  "size": 19841841,
+  "sha256": "e6cf6ad43062afe2069ee56fc86908bd87c595405694d69e13f392d698ded4f2",
+  "notes": "按上游EXISTING_WIFI语义重做：SSID/密码以设置里那份为准，live SSID读得到才校验、读不到不再拦；CurrentWifi改抄作者四路；删掉自研八路探测"
 }
