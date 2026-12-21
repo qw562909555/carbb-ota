@@ -1,13 +1,13 @@
 {
-  "versionCode": 3209,
-  "versionName": "0.5.14-single35",
-  "apk": "Carbb_0.5.14-single35.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single35.apk",
+  "versionCode": 3210,
+  "versionName": "0.5.14-single36",
+  "apk": "Carbb_0.5.14-single36.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single36.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single35.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single35.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single36.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single36.apk"
   ],
-  "size": 19806877,
-  "sha256": "be2a7797d35a2b4bfca3d6e6236a59c9f269418a9e58fc3ca464e464f56d8ff5",
-  "notes": "修“点了没反应”：圆环动画只在连接中跑，静止首页不再 8fps 全屏重绘；热区只建一次不再每帧重建；连接前失败直接显示在首页；每次点击都留痕（touch hit / tap oneTap）"
+  "size": 19806787,
+  "sha256": "856a726d2b2778edc930fc7114ba9ad90db62ffb53026b33e03ab714cc04ed04",
+  "notes": "修流畅度衰减：删掉每 500ms 无条件整屏重绘的同步节拍（改成只在状态真的变化时重绘）；待机呼吸从 8fps 降到 3fps，失败态完全静止；热区不再每帧重建"
 }
