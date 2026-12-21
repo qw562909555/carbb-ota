@@ -1,13 +1,13 @@
 {
-  "versionCode": 3213,
-  "versionName": "0.5.14-single39",
-  "apk": "Carbb_0.5.14-single39.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single39.apk",
+  "versionCode": 3214,
+  "versionName": "0.5.14-single40",
+  "apk": "Carbb_0.5.14-single40.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single40.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single39.apk",
-    "https://gh-proxy.com/raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single39.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single40.apk",
+    "https://gh-proxy.com/raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single40.apk"
   ],
-  "size": 19807152,
-  "sha256": "47818fd3f07a1a089c3fd0573009892f3398e9df576eda5ec42c827cc4e2509e",
-  "notes": "single39：abort 后真正回 fresh（HostLaunch.aborted 旗，abort 后点击不再被当成 retry）；动画只在 connecting/waitingPhone/linked 时跑，待机与失败一律静止，空闲 CPU 回到 0fps。"
+  "size": 19807000,
+  "sha256": "c12b15515e97dc0bff6b409aaf4495383f6d084d1958b005e0e2df25940480a2",
+  "notes": "single40：三处。①网络检测提到选手机框之前——之前网络已经失败、选择框还盖在首页上，点击全落在对话框窗口里，Activity 连 dispatchTouchEvent 都收不到，这就是abort后整页失灵的根因；②待机彻底零重绘：动画只在连接中/已连跑，poll 在待机时停掉，不再每秒醒一次；③CarLife 从首页发起补反馈：立即打 stage 1/6 + 首页文案，8 秒没 peer 明确报失败，不再poke完就静默。"
 }
