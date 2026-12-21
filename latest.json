@@ -1,13 +1,13 @@
 {
-  "versionCode": 3197,
-  "versionName": "0.5.14-single23",
-  "apk": "Carbb_0.5.14-single23.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single23.apk",
+  "versionCode": 3200,
+  "versionName": "0.5.14-single26",
+  "apk": "Carbb_0.5.14-single26.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single26.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single23.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single23.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single26.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single26.apk"
   ],
-  "size": 19801656,
-  "sha256": "5208e220c961fa8279793a8bfed6e53d644cd6284cb6129096f2cbbfed70e69c",
-  "notes": "修点击后无反应的真因：清理旧会话不再等回调（回调不来链路就停）；界面在网络准备前先响应；去掉会抹掉刚写状态的 clearStage。"
+  "size": 19804961,
+  "sha256": "97dd6306a961b34adaa9c9c8e6481e20fa9615df08a745f3d66065d6fd8c2b2e",
+  "notes": "网络自适应：车机连什么网络就用什么网络推给 iPhone，密码有 root 自动读、读不到弹窗输；首页改为六步链路 ①网络 ②蓝牙握手 ③AirPlay会话 ④控制通道 ⑤视频画面 ⑥出画面"
 }
