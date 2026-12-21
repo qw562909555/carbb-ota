@@ -1,13 +1,13 @@
 {
-  "versionCode": 3228,
-  "versionName": "0.5.14-single54",
-  "apk": "Carbb_0.5.14-single54.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single54.apk",
+  "versionCode": 3229,
+  "versionName": "0.5.14-single55",
+  "apk": "Carbb_0.5.14-single55.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single55.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single54.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single54.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single55.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single55.apk"
   ],
-  "size": 19839918,
-  "sha256": "5613488b227cc2b5b2a1fd71d53b83059f20c49819a0fdc7661c62157b98c34b",
-  "notes": "照抄0.4.5-core.140：LAN的SSID/密码以自己配的为准，不再问系统要名字；currentSsid加wpa_cli/iwgetid兜底；首页填一次路由器名称密码即写wpa_supplicant自动连上"
+  "size": 19838779,
+  "sha256": "317af42c5c446728824c0da102ef8a9439995ce707eb16426d1f108e6b7969c4",
+  "notes": "照抄0.4.5的viaConfiguredNetworks：配置列表去重只剩一个就认定是它（不看status/networkId），中文SSID hex解码，conf里唯一WPA2也算；撤掉人工填写弹窗"
 }
