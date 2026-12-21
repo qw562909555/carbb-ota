@@ -1,13 +1,13 @@
 {
-  "versionCode": 3217,
-  "versionName": "0.5.14-single43",
-  "apk": "Carbb_0.5.14-single43.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single43.apk",
+  "versionCode": 3218,
+  "versionName": "0.5.14-single44",
+  "apk": "Carbb_0.5.14-single44.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single44.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single43.apk",
-    "https://gh-proxy.com/raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single43.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single44.apk",
+    "https://gh-proxy.com/raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single44.apk"
   ],
-  "size": 19805374,
-  "sha256": "b6287a63b8d802a48d0b191fb6d64cc518d6e661906e308ea23017b59896908e",
-  "notes": "single43：单页面主控循环改活动期（空闲31%→6%），模式切换不再串文案；新增 anim start/stop 与圆环重绘审计，用于定位剩余 8fps 整窗重绘。"
+  "size": 19805333,
+  "sha256": "7bbace2045a1b19cff8a34d8e10aad478b741380fa66fa4c86efe0f2c271d0b8",
+  "notes": "single44：实测达标的流畅度版本。首页静止/abort后/CarLife发起失败后 10 秒渲染 0 帧（gfxinfo 实测），CPU 5.5-6.1%（模拟器TCG底噪）；abort 后连点 4/4 命中且都是 fresh->connect。修掉了失败态和等手机仍每秒轮询、导致整窗重绘的两个条件。"
 }
