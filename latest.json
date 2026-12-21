@@ -1,13 +1,13 @@
 {
-  "versionCode": 3215,
-  "versionName": "0.5.14-single41",
-  "apk": "Carbb_0.5.14-single41.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single41.apk",
+  "versionCode": 3216,
+  "versionName": "0.5.14-single42",
+  "apk": "Carbb_0.5.14-single42.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single42.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single41.apk",
-    "https://gh-proxy.com/raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single41.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single42.apk",
+    "https://gh-proxy.com/raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single42.apk"
   ],
-  "size": 19806585,
-  "sha256": "c0b8f6d3a835fc8921feedb5c5f930545abed46cf8bc61b2b881a89975aefc2f",
-  "notes": "single41：所有重绘改走 repaint(reason)，静止态下超过1.5s就写一条 「idle repaint: 触发点」日志，直接定位是谁在刷屏。功能与 single40 一致（abort 4/4、CarLife 反馈链都在）。"
+  "size": 19805036,
+  "sha256": "f3c7fa1e298c7ca74425309b46d39da4a655007c3455031aa96ea9102217a8bf",
+  "notes": "single42：空闲31%CPU的真凶找到并修掉——DiPlayActivity 的主循环以前每250ms无条件跑，每轮都探测WiFi/蓝牙/热点并重写hint文案触发整屏重绘，4Hz把4.2主线程占满，点击排队1.5s。现在只在连接中/等手机/已连时以1s一轮运行，静止即停。另修模式切换时CarLife旧失败回调覆写CarPlay文案的串台。"
 }
