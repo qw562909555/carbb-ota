@@ -1,13 +1,13 @@
 {
-  "versionCode": 3204,
-  "versionName": "0.5.14-single30",
-  "apk": "Carbb_0.5.14-single30.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single30.apk",
+  "versionCode": 3205,
+  "versionName": "0.5.14-single31",
+  "apk": "Carbb_0.5.14-single31.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single31.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single30.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single30.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single31.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single31.apk"
   ],
-  "size": 19805280,
-  "sha256": "53d7126ecf97102bf05a652e924ac17f7e2e7f667e1ebba1b3b611adaa9ba5d6",
-  "notes": "网络只认同一个网络：车机连的路由器（SSID+IP+网段+网关）直接推给iPhone；WiFi没连/连的是车机自己的热点/iPhone不在同网段都直接报失败并提示，绝不回退开车机热点；密码能root读就自动读，读不到弹窗输一次"
+  "size": 19805188,
+  "sha256": "36c30cf1cd17690f6ea70ebde238408ffbe5a1a57dadeb08231178981df97914",
+  "notes": "对齐上游 v0.4.18：无线链路全部改用单调时钟（老车机RTC跳变会让蓝牙bootstrap deadline瞬间过期，卡在蓝牙握手）；车机蓝牙设可发现并在首页提示配对；删掉连接时自清活会话的致命逻辑"
 }
