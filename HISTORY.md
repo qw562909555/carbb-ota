@@ -1,4 +1,11 @@
 
+## 0.5.14-fix14 (vc3173)
+- 架构归位：首页就是宿主，`DiPlayActivity : CarPlayHostActivity`，一份连接代码两个入口共用，不再复制。
+- 连接不再 `startActivity`：宿主界面以透明层挂在首页窗口的 decorView 上，点连接/出画面/断开全程同一个页面。
+- 窗口级 `FLAG_NOT_TOUCHABLE` 全部删除，触摸归属改由视图可见性决定：层收起时点回首页，出画面时手势层接管。
+- 纹理层出帧前 `alpha=0`，杜绝「一有点连接动作就闪一块黑」。
+- 断开/关机时收回覆盖层；删除源码目录里的历史 `.bak` 残留。
+
 ## 0.5.14-fix13 (vc3172)
 - CarPlay 宿主从「独立整页 Activity」改成「浮窗覆盖层」：`Theme.Xcertplay.Host` 改为 parent `Theme.Translucent.NoTitleBar` + `windowIsFloating=true`，代码里 `window.setLayout(MATCH_PARENT, MATCH_PARENT)` 撑满。
 - 根因：4.2 判定上层页面是否顶掉下层看的是 `windowIsFloating`，只加 `windowIsTranslucent` 时下面首页会被判为不可见直接掀掉 → 点击连接瞬间黑屏。
