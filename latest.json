@@ -1,13 +1,13 @@
 {
-  "versionCode": 3222,
-  "versionName": "0.5.14-single48",
-  "apk": "Carbb_0.5.14-single48.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single48.apk",
+  "versionCode": 3224,
+  "versionName": "0.5.14-single50",
+  "apk": "Carbb_0.5.14-single50.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single50.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single48.apk",
-    "https://gh-proxy.com/raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single48.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single50.apk",
+    "https://gh-proxy.com/raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single50.apk"
   ],
-  "size": 19810081,
-  "sha256": "4c0722e6d68285039447aaa28fb20782e18f74b9e65302421bd5c7c41f316916",
-  "notes": "single48：网络判定改为只看硬事实（wlan 网卡拿到 IPv4 且本机不是网关），SSID 读不到不再误报“车机没连到 WiFi”（三级兜底：连接信息/按 networkId 反查/root）。密码三级复用：系统读到的→上次输过保存的→都没有才问一次，换网作废旧密码。返回键：CarLife 页一次返回即回首页（保活）；WiFi/热点/蓝牙面板补按键音与日志；首页第一次返回提示“再按一次返回桌面”；三个面板定时器改为内容变了才重建。"
+  "size": 19832680,
+  "sha256": "864c1aa8861bf4e31a9a05e795fe050175bde61ea768094083bf9e8ad54c4176",
+  "notes": "single50：名称与密码严格配对（名称读不到不再猜，明确提示去 WiFi 面板连一次；密码只复用同名网络保存过的）。第 2 步（蓝牙握手）加 20 秒看门狗、被自己挡下时自动重试 3 次并写真实原因，不再静默停在“启动控制器”。连续 4 次建链失败时停止自动重试并把首页置为失败态（不再一边报错一边转圈），提示文案按“跟随路由器”改写。iAP2 下发 0x5703 时记录 SSID/密码长度/IP/端口，便于定位“到底推没推”。"
 }
