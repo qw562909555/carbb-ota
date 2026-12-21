@@ -1,13 +1,13 @@
 {
-  "versionCode": 3214,
-  "versionName": "0.5.14-single40",
-  "apk": "Carbb_0.5.14-single40.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single40.apk",
+  "versionCode": 3215,
+  "versionName": "0.5.14-single41",
+  "apk": "Carbb_0.5.14-single41.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single41.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single40.apk",
-    "https://gh-proxy.com/raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single40.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single41.apk",
+    "https://gh-proxy.com/raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single41.apk"
   ],
-  "size": 19807000,
-  "sha256": "c12b15515e97dc0bff6b409aaf4495383f6d084d1958b005e0e2df25940480a2",
-  "notes": "single40：三处。①网络检测提到选手机框之前——之前网络已经失败、选择框还盖在首页上，点击全落在对话框窗口里，Activity 连 dispatchTouchEvent 都收不到，这就是abort后整页失灵的根因；②待机彻底零重绘：动画只在连接中/已连跑，poll 在待机时停掉，不再每秒醒一次；③CarLife 从首页发起补反馈：立即打 stage 1/6 + 首页文案，8 秒没 peer 明确报失败，不再poke完就静默。"
+  "size": 19806585,
+  "sha256": "c0b8f6d3a835fc8921feedb5c5f930545abed46cf8bc61b2b881a89975aefc2f",
+  "notes": "single41：所有重绘改走 repaint(reason)，静止态下超过1.5s就写一条 「idle repaint: 触发点」日志，直接定位是谁在刷屏。功能与 single40 一致（abort 4/4、CarLife 反馈链都在）。"
 }
