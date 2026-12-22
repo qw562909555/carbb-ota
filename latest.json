@@ -1,13 +1,13 @@
 {
-  "versionCode": 3238,
-  "versionName": "0.5.15-single64",
-  "apk": "Carbb_0.5.15-single64.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single64.apk",
+  "versionCode": 3239,
+  "versionName": "0.5.15-single65",
+  "apk": "Carbb_0.5.15-single65.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single65.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single64.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single64.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single65.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single65.apk"
   ],
-  "size": 19847803,
-  "sha256": "9626f78b8d72b2215ed129d30f374b9e5479105594a6f7eac12e36c9b37fbebe",
-  "notes": "启动黑屏根因修复：视频容器viewport在未出画面时不再可见（4.2 legacy SurfaceFlinger会保留它的硬件层盖住首页）；收画面时同步隐藏viewport。模拟器真机验证：冷启动4.5s无黑屏、首页800x480正常、8次反复启停0崩溃、返回两次回桌面、四面板进出正常"
+  "size": 19847605,
+  "sha256": "0737518d396d2fbf78864880c8489888c33cca6ed51b646f2448869751ed0896",
+  "notes": "修挂不住后台：返回首页不再销毁视频表面（4.2上表面一销毁codec必须释放、AirPlay会话跟着断），改成把画面层整体平移到屏幕外，表面活着画面不占像素；再进画面直接复用，不重新握手。另修握手收尾卡死导致永久停在'上一次连接没收干净'（15秒看门狗自动恢复）"
 }
