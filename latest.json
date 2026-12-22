@@ -1,13 +1,13 @@
 {
-  "versionCode": 3234,
-  "versionName": "0.5.14-single60",
-  "apk": "Carbb_0.5.14-single60.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single60.apk",
+  "versionCode": 3235,
+  "versionName": "0.5.15-single61",
+  "apk": "Carbb_0.5.15-single61.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single61.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single60.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single60.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single61.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single61.apk"
   ],
-  "size": 19845839,
-  "sha256": "99c9d9d81e38ffbea3d5dfa202e75bc4f19431ed92dc639a0d688ab9eaf2c773",
-  "notes": "连接与握手全走上游作者实现；热点底层仍用CRV root那套(CrvQuickHotspotManager)，信道跟随车机5G设置"
+  "size": 19847584,
+  "sha256": "c749ba9dd84750172ad5fa624c8261aaff1b60ccd152c11818895d4db891c54d",
+  "notes": "修触摸/黑屏：直出SurfaceView没有纹理帧回调，首帧计数永远为0导致画面层与手势层一直GONE。改由解码器出帧驱动reveal；SurfaceView在reveal前GONE不再贴黑盖首页；返回键先收画面回首页"
 }
