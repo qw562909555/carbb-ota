@@ -1,13 +1,13 @@
 {
-  "versionCode": 3237,
-  "versionName": "0.5.15-single63",
-  "apk": "Carbb_0.5.15-single63.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single63.apk",
+  "versionCode": 3238,
+  "versionName": "0.5.15-single64",
+  "apk": "Carbb_0.5.15-single64.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single64.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single63.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single63.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single64.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single64.apk"
   ],
-  "size": 19847777,
-  "sha256": "3d69948dbf2c94135af27d5788de7f9baee15134e9ba34e5abbf62826a757554",
-  "notes": "日志全量分析后的修复：局域网路径不再重置蓝牙栈（这是RFCOMM-SDP失败的根因）；SDP失败时重置一次栈再重试；返回首页后不再被launcher/onResume自动拉回画面"
+  "size": 19847803,
+  "sha256": "9626f78b8d72b2215ed129d30f374b9e5479105594a6f7eac12e36c9b37fbebe",
+  "notes": "启动黑屏根因修复：视频容器viewport在未出画面时不再可见（4.2 legacy SurfaceFlinger会保留它的硬件层盖住首页）；收画面时同步隐藏viewport。模拟器真机验证：冷启动4.5s无黑屏、首页800x480正常、8次反复启停0崩溃、返回两次回桌面、四面板进出正常"
 }
