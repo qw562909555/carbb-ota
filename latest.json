@@ -1,13 +1,13 @@
 {
-  "versionCode": 3241,
-  "versionName": "0.5.15-single67",
-  "apk": "Carbb_0.5.15-single67.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single67.apk",
+  "versionCode": 3242,
+  "versionName": "0.5.15-single68",
+  "apk": "Carbb_0.5.15-single68.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single68.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single67.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single67.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single68.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single68.apk"
   ],
-  "size": 19858734,
-  "sha256": "221d3a05755d195467b200b8a26a7a553e8707e56f865c4f64ea58ef48b55842",
-  "notes": "1) 开机/回首页不再无条件拉 CarPlay：按蓝牙 MAC 记忆判定平台，识别到 iOS 才起无线 CarPlay、识别到安卓只把 CarLife 端口打开等手机拨进来，没设备就停在待连接（手机晚连上蓝牙会补一次判断）。2) 蓝牙面板新增「记住的手机」：可改标签、删单条、清空全部。3) Root 热点改名「5G 热点（root）」并默认打开，信道默认 149、校验放宽到 36..165，与热点面板共用一份 SSID/密码，首页已开的热点直接复用。4) 连接方式只认一个来源，选局域网时网络名锁定只填密码。"
+  "size": 19855201,
+  "sha256": "a8ed2424f97c802911130911bcb15f53683ad196af9c1abd253c5302e43f9006",
+  "notes": "1) 修清空数据后第一次连接读不到 WiFi 名字：dumpsys 输出被抹成 unknown 时显式再走 root、新增按 networkId 回查已保存配置、新增按当前 BSSID 在扫描结果里找同一台路由器、WifiManager 直读超时 1.5s→2.5s。读懂名字后就弹密码框（网络名锁定），不再要求先去 WiFi 面板走一遍。2) 首页「配置就绪」这一步直接写出本次协商的尺寸（车机尺寸 → 发给手机的尺寸），画面不铺满时一眼能定位是尺寸报错还是别的。"
 }
