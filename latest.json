@@ -1,13 +1,13 @@
 {
-  "versionCode": 3239,
-  "versionName": "0.5.15-single65",
-  "apk": "Carbb_0.5.15-single65.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single65.apk",
+  "versionCode": 3240,
+  "versionName": "0.5.15-single66",
+  "apk": "Carbb_0.5.15-single66.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single66.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single65.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single65.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single66.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single66.apk"
   ],
-  "size": 19847605,
-  "sha256": "0737518d396d2fbf78864880c8489888c33cca6ed51b646f2448869751ed0896",
-  "notes": "修挂不住后台：返回首页不再销毁视频表面（4.2上表面一销毁codec必须释放、AirPlay会话跟着断），改成把画面层整体平移到屏幕外，表面活着画面不占像素；再进画面直接复用，不重新握手。另修握手收尾卡死导致永久停在'上一次连接没收干净'（15秒看门狗自动恢复）"
+  "size": 19847294,
+  "sha256": "460adb2b24a38ee676b4c9936dbe8890966b22515c829133b5419849174902d0",
+  "notes": "修复无线 CarPlay 每几十秒被 RST 断连：WiFi 高性能锁从未被调用，导致 802.11 省电攒帧→TCP 超时。会话期持锁，重连不断锁。"
 }
