@@ -1,13 +1,13 @@
 {
-  "versionCode": 3235,
-  "versionName": "0.5.15-single61",
-  "apk": "Carbb_0.5.15-single61.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single61.apk",
+  "versionCode": 3236,
+  "versionName": "0.5.15-single62",
+  "apk": "Carbb_0.5.15-single62.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single62.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single61.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single61.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single62.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single62.apk"
   ],
-  "size": 19847584,
-  "sha256": "c749ba9dd84750172ad5fa624c8261aaff1b60ccd152c11818895d4db891c54d",
-  "notes": "修触摸/黑屏：直出SurfaceView没有纹理帧回调，首帧计数永远为0导致画面层与手势层一直GONE。改由解码器出帧驱动reveal；SurfaceView在reveal前GONE不再贴黑盖首页；返回键先收画面回首页"
+  "size": 19847347,
+  "sha256": "b1424d9fcb9d6a6de09be279907de9ef24dcb3b8f3ecdf142ac2a5ef0536f027",
+  "notes": "触摸/黑屏/后台保活：直出SurfaceView无纹理帧回调导致首帧计数为0，画面层手势层一直GONE；收画面时主屏解码器改为park保住会话，返回再进不重连；蓝牙服务发现失败不再重放超时直接走Wi-Fi"
 }
