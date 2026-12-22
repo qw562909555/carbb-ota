@@ -1,13 +1,13 @@
 {
-  "versionCode": 3233,
-  "versionName": "0.5.14-single59",
-  "apk": "Carbb_0.5.14-single59.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single59.apk",
+  "versionCode": 3234,
+  "versionName": "0.5.14-single60",
+  "apk": "Carbb_0.5.14-single60.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single60.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single59.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single59.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.14-single60.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.14-single60.apk"
   ],
-  "size": 19846127,
-  "sha256": "7c38390b3da37c730f42c12697939a976dc636aa963c1877af00b68d01ec7f3d",
-  "notes": "连接与握手全部换回上游作者实现：恢复CarPlayController原版+WirelessCarPlayConnection/WiredCarPlayConnection/WirelessBluetoothHandoff/CarPlayBluetoothBootstrap/CarPlayMfiAuthenticator/ControllerTeardown，去掉合并进控制器的自研代码"
+  "size": 19845839,
+  "sha256": "99c9d9d81e38ffbea3d5dfa202e75bc4f19431ed92dc639a0d688ab9eaf2c773",
+  "notes": "连接与握手全走上游作者实现；热点底层仍用CRV root那套(CrvQuickHotspotManager)，信道跟随车机5G设置"
 }
