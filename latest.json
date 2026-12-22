@@ -1,13 +1,13 @@
 {
-  "versionCode": 3240,
-  "versionName": "0.5.15-single66",
-  "apk": "Carbb_0.5.15-single66.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single66.apk",
+  "versionCode": 3241,
+  "versionName": "0.5.15-single67",
+  "apk": "Carbb_0.5.15-single67.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single67.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single66.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single66.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single67.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single67.apk"
   ],
-  "size": 19847294,
-  "sha256": "460adb2b24a38ee676b4c9936dbe8890966b22515c829133b5419849174902d0",
-  "notes": "修复无线 CarPlay 每几十秒被 RST 断连：WiFi 高性能锁从未被调用，导致 802.11 省电攒帧→TCP 超时。会话期持锁，重连不断锁。"
+  "size": 19858734,
+  "sha256": "221d3a05755d195467b200b8a26a7a553e8707e56f865c4f64ea58ef48b55842",
+  "notes": "1) 开机/回首页不再无条件拉 CarPlay：按蓝牙 MAC 记忆判定平台，识别到 iOS 才起无线 CarPlay、识别到安卓只把 CarLife 端口打开等手机拨进来，没设备就停在待连接（手机晚连上蓝牙会补一次判断）。2) 蓝牙面板新增「记住的手机」：可改标签、删单条、清空全部。3) Root 热点改名「5G 热点（root）」并默认打开，信道默认 149、校验放宽到 36..165，与热点面板共用一份 SSID/密码，首页已开的热点直接复用。4) 连接方式只认一个来源，选局域网时网络名锁定只填密码。"
 }
