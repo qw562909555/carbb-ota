@@ -1,13 +1,13 @@
 {
-  "versionCode": 3252,
-  "versionName": "0.5.15-single78",
-  "apk": "Carbb_0.5.15-single78.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single78.apk",
+  "versionCode": 3253,
+  "versionName": "0.5.15-single79",
+  "apk": "Carbb_0.5.15-single79.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single79.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single78.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single78.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single79.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single79.apk"
   ],
-  "size": 19879053,
-  "sha256": "5f8c8a07ecc66e6f39ece37d1134ab70dcce590ba085fe60a1a7c123c4e5690d",
-  "notes": "分步提示重做：六步白话（连网络/连蓝牙/建会话/通通道/解码画面/出画面），每步独立超时并直说卡在哪；CarLife 只开端口等手机，不再假失败；收尾慢自动重置不再让你点断开；连接方式弹窗去掉、改按网络自动认；对话框文字颜色修好"
+  "size": 19879171,
+  "sha256": "563b1d8bf5da82ad42a0db8232f5dc14b22bcabc35c174646228914fc7146173",
+  "notes": "- 修「点断开后开始连接点不动」：定位权限不再挡路，断开后的空会话不再当成已连接\n- 更新弹窗内容超出屏幕、按钮被裁掉：内容区限高 30% 可滚动，按钮永远看得见\n- 软件升级页去掉「选择你的 iPhone」卡\n- 语言只留简体中文 / 繁體中文 / English，并放在「关于」上方"
 }
