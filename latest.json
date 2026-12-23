@@ -1,13 +1,13 @@
 {
-  "versionCode": 3270,
-  "versionName": "0.5.15-single96",
-  "apk": "Carbb_0.5.15-single96.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single96.apk",
+  "versionCode": 3271,
+  "versionName": "0.5.15-single97",
+  "apk": "Carbb_0.5.15-single97.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single97.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single96.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single96.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single97.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single97.apk"
   ],
-  "size": 19877423,
-  "sha256": "4af250cbc56c8c571611d35df7e4d410c3317b90cdd27d6de534b78a2ba3fe05",
-  "notes": "1. 网络自适应改成以「车机此刻真正连着的那个网」为准：保存的名字对不上不再判失败，直接跟着实时网络走。\n2. 连的是有密码的 Wi-Fi（手机开的热点从来读不到密码）不再直接判死，先建链路；iPhone 只要也在同一个网里就不需要再下发密码。\n3. 没有手机连着蓝牙、但车机自己已经在一个网里（连着路由器或手机热点）时，启动后自动按这个网起 CarPlay，不用再手点一次；这种局域网模式本来就不靠蓝牙认手机。\n4. 一点网都没有（热点模式）仍停在待连接，不会空转。"
+  "size": 19876794,
+  "sha256": "b5eb591fccc273af84f797a0c68d8f4f5458913ae4e9acc7e996a3b3d7e0dd56",
+  "notes": "1. 判失败但没写原因的步骤，现在自动带上最近一次真实失败的那句话，不再只有一条红条。\n2. 复用开机预热好的热点时只跑一次 su 读 SSID+口令（以前两行读两次，每次最多 6 秒）。\n3. 60 帧仍在设置里可选，默认 30；选 60 的说明里标了代价（电视/老车机会掉帧甚至断流）。\n4. 清掉 single72 那版「默认 60 帧/多等一轮/NVIDIA 硬解」留下的注释与死代码。"
 }
