@@ -1,13 +1,13 @@
 {
-  "versionCode": 3243,
-  "versionName": "0.5.15-single69",
-  "apk": "Carbb_0.5.15-single69.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single69.apk",
+  "versionCode": 3244,
+  "versionName": "0.5.15-single70",
+  "apk": "Carbb_0.5.15-single70.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single70.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single69.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single69.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single70.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single70.apk"
   ],
-  "size": 19865057,
-  "sha256": "fe0cb976423c00b6472defccd384529a9a60d0b93f346b47b7263c86e7fed140",
-  "notes": "1) 没有 root 也能用：读当前 WiFi 名字改走官方接口（连接前先申请定位权限，允许后不碰 root 即可读出），顺序改成 WifiInfo → networkId 回查配置 → BSSID 对扫描 → 保存网络唯一，root 只作最后兜底；记住最后读到的名字，读不到也不再误报「没连到 WiFi」。2) 没有 root 也能开热点：hostapd 那条路没 su 时自动改用系统便携热点，框点开关状态也认框架热点，开关点得动、界面不再误报。3) 不再强制替换你的选择：连接方式、信道一律按你选的走，不再偷偷降级或改写；5G 热点卡去掉了「(root)」字样。4) 首次使用（或清空数据后）点连接时先让你选一次连接方式（局域网 / 车机自带热点 / 5G 热点），选完记住，之后开机按这次的选择连；手动从热点切到 WiFi 就用 WiFi，切到热点就用热点。"
+  "size": 19865023,
+  "sha256": "4e2c0d307e72d96a8f938f62202b16fdf722c865021a43001a17f6aa8f73aec0",
+  "notes": "1) 返回首页后不再被自动拉回画面：会话挂不住后台时，以前回首页会立刻重新起宿主跳进去，现在「用户自己回了首页」记在进程级（宿主被回收也还在），只有亲手点「开始连接」才再出画面。2) 画面层两次返回：CarPlay / CarLife / 首页上的画面层，按一次提示「再按一次返回首页」，3 秒内再按才真正回首页，避免方向盘或触摸误触直接退出。其余同 single69（无 root 可用、连接方式完全跟用户选）。"
 }
