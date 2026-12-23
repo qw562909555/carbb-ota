@@ -1,13 +1,13 @@
 {
-  "versionCode": 3249,
-  "versionName": "0.5.15-single75",
-  "apk": "Carbb_0.5.15-single75.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single75.apk",
+  "versionCode": 3250,
+  "versionName": "0.5.15-single76",
+  "apk": "Carbb_0.5.15-single76.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single76.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single75.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single75.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single76.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single76.apk"
   ],
-  "size": 19875629,
-  "sha256": "56ec6e01d0c3c2256b0f5854040387e66794ad8fbdc08245663bccd9f9ea86fe",
-  "notes": "没标签的手机蓝牙接入时，首页画完 800ms 后弹出「这台手机是？」：iPhone（走 CarPlay）/ 安卓（走 CarLife）/ 先不选。选了立刻给这个 MAC 打标签并按新标签重判（iPhone 续无线 CarPlay，安卓直接开 CarLife 端口）；不选就停在首页自己点卡片，下次接入再问一次。顺带修掉 setPhonePlatform 只更新已有条目、新手机点了也写不进去的坑。同一 MAC 一次开机只问一次。其余沿用 single74：清最近任务不再断会话、闹钟兜底、亮屏健康检查、native QUICKACK+RCVBUF、60 帧与低帧看门狗、CarPlay/CarLife 都开 SystemTuning。"
+  "size": 19878539,
+  "sha256": "42eeb27ea22e102992eb7a3a59560abbadbdac6bf534b9c9641507f07ad5d708",
+  "notes": "修「弹窗一直弹」：蓝牙 enable 加 60 秒节流（Android 13+ 每次 enable 都会弹系统确认框，握手重连循环里每次都在请求它），握手路径被节流时不再白等 3 秒；「先选一次连接方式」点稍后或按返回后本次开机不再自动弹，首页留「先选连接方式：点圆环选局域网或热点」提示，导航/重连路径不再强迫你选。另修：亮屏接收器 targetSdk 37 必须显式 NOT_EXPORTED（否则 SecurityException）；native SO_RCVBUF 只放大不缩小（原来会把控制通道缓冲压小）；FpsWatchdog 绑定弱引用，宿主销毁解绑；CarPlay/CarLife 的性能钩子各持一次各还一次，不再互相抢锁。"
 }
