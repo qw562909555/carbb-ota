@@ -1,13 +1,13 @@
 {
-  "versionCode": 3244,
-  "versionName": "0.5.15-single70",
-  "apk": "Carbb_0.5.15-single70.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single70.apk",
+  "versionCode": 3245,
+  "versionName": "0.5.15-single71",
+  "apk": "Carbb_0.5.15-single71.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single71.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single70.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single70.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single71.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single71.apk"
   ],
-  "size": 19865023,
-  "sha256": "4e2c0d307e72d96a8f938f62202b16fdf722c865021a43001a17f6aa8f73aec0",
-  "notes": "1) 返回首页后不再被自动拉回画面：会话挂不住后台时，以前回首页会立刻重新起宿主跳进去，现在「用户自己回了首页」记在进程级（宿主被回收也还在），只有亲手点「开始连接」才再出画面。2) 画面层两次返回：CarPlay / CarLife / 首页上的画面层，按一次提示「再按一次返回首页」，3 秒内再按才真正回首页，避免方向盘或触摸误触直接退出。其余同 single69（无 root 可用、连接方式完全跟用户选）。"
+  "size": 19865897,
+  "sha256": "689c5da71d5b73835eb5383da606a459edee9f35dd909e142bb4b68fff644189",
+  "notes": "画面尺寸按屏幕实时分辨率自适应：方向反了或超出屏幕一律按比例修正，不再出现 2400x2160 / 2400x3240 被手机当竖屏；界面只保留一套 800x480 车机数值，其他分辨率靠密度等比缩放（800x480 比例 1.00 原样）；WirelessActive 归到第 3 步，不再卡在“蓝牙握手 2/6”；重连时收回“上一次连接没收干净”；收尾两个资源超时 3s 缩到 1.2s，重连少等 6 秒"
 }
