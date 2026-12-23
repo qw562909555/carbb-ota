@@ -1,13 +1,13 @@
 {
-  "versionCode": 3265,
-  "versionName": "0.5.15-single91",
-  "apk": "Carbb_0.5.15-single91.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single91.apk",
+  "versionCode": 3267,
+  "versionName": "0.5.15-single93",
+  "apk": "Carbb_0.5.15-single93.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single93.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single91.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single91.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single93.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single93.apk"
   ],
-  "size": 19879801,
-  "sha256": "ccf4be207e2509373ed1584227d069f50b600339aeffb50aea8481ddd59326c7",
-  "notes": "1. 首页一露面就预热蓝牙栈（蓝牙已开时拉起 Hybrid 栈），点连接后不用现开\n2. 全链路耗时埋点：日志里 timing 一行给出 每一步 +毫秒 和 first frame +毫秒，一眼看出慢在哪\n3. 其余同上一版：端口永久开、CarPlay 中手机拨进来会问你、弹窗与步骤文案修正"
+  "size": 19876752,
+  "sha256": "e600cf81866c56ec748b579432a41efe805f279bade5338aef86ee3b63e282ca",
+  "notes": "1. 开机即预加载网络：车机一开机（BOOT_COMPLETED）就按上次选的连接方式准备网络，选了 Wi-Fi 就打开 WLAN，选了热点就把 5G 热点起好，不再等你打开软件。\n2. 断开不再拆热点：用户选了热点就一直开着，下次连接直接复用，省掉重启 hostapd 的 40~60 秒；切成 Wi-Fi 或切去 CarLife 时自动关掉。\n3. 新增两个开关：5G 热点面板「开机自动开热点」、WiFi 面板「开机自动打开 WLAN」。\n4. CarLife 端口与 7999 广播开机就常开（阻塞零唤醒），手机拨进来直接出画面。\n5. Wi-Fi 模式：车机一个网络都没有时 6 秒内直说去连 Wi-Fi，不再干等 15 秒；蓝牙与热点启动并行，少等一段。"
 }
