@@ -1,13 +1,13 @@
 {
-  "versionCode": 3271,
-  "versionName": "0.5.15-single97",
-  "apk": "Carbb_0.5.15-single97.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single97.apk",
+  "versionCode": 3272,
+  "versionName": "0.5.15-single98",
+  "apk": "Carbb_0.5.15-single98.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single98.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single97.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single97.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single98.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single98.apk"
   ],
-  "size": 19876794,
-  "sha256": "b5eb591fccc273af84f797a0c68d8f4f5458913ae4e9acc7e996a3b3d7e0dd56",
-  "notes": "1. 判失败但没写原因的步骤，现在自动带上最近一次真实失败的那句话，不再只有一条红条。\n2. 复用开机预热好的热点时只跑一次 su 读 SSID+口令（以前两行读两次，每次最多 6 秒）。\n3. 60 帧仍在设置里可选，默认 30；选 60 的说明里标了代价（电视/老车机会掉帧甚至断流）。\n4. 清掉 single72 那版「默认 60 帧/多等一轮/NVIDIA 硬解」留下的注释与死代码。"
+  "size": 19876796,
+  "sha256": "a6358dd8825997b232cebdf94467d2772e618ee14c2ffa3c202295dad82f0636",
+  "notes": "0.5.15-single98: CarPlay 默认帧率恢复 60（与同源 Cplay 0.0.9 一致），解码跟不上时由低帧看门狗在本会话自动降到 30 并重配一次，不动保存的设置；60 fps 文案同步说明自动降级。"
 }
