@@ -1,13 +1,13 @@
 {
-  "versionCode": 3245,
-  "versionName": "0.5.15-single71",
-  "apk": "Carbb_0.5.15-single71.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single71.apk",
+  "versionCode": 3248,
+  "versionName": "0.5.15-single74",
+  "apk": "Carbb_0.5.15-single74.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single74.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single71.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single71.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single74.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single74.apk"
   ],
-  "size": 19865897,
-  "sha256": "689c5da71d5b73835eb5383da606a459edee9f35dd909e142bb4b68fff644189",
-  "notes": "画面尺寸按屏幕实时分辨率自适应：方向反了或超出屏幕一律按比例修正，不再出现 2400x2160 / 2400x3240 被手机当竖屏；界面只保留一套 800x480 车机数值，其他分辨率靠密度等比缩放（800x480 比例 1.00 原样）；WirelessActive 归到第 3 步，不再卡在“蓝牙握手 2/6”；重连时收回“上一次连接没收干净”；收尾两个资源超时 3s 缩到 1.2s，重连少等 6 秒"
+  "size": 19875755,
+  "sha256": "28205c4dac4474c792782970f96ca6da0c48e97b5a9b13b7904c64674d1eb487",
+  "notes": "后台不再被划掉就断：清最近任务只保留会话，不再 CarPlayBackgroundSession.stop()，服务真被连带停掉时 1.5 秒后闹钟拉回；亮屏做一次会话健康检查，控制器空了就地重连（不抢前台、不跳界面）。socket 层首次走 native：TCP_QUICKACK + 按 socket 的 SO_RCVBUF（libxcertplay_net.so，参考同源 Cplay），六条连接全部接线。帧率上限与 30 秒持续低帧检测（FpsWatchdog）：真卡了只把本次会话降到 30 帧重连，设置里的帧率不动。SystemTuning 从“写了没接线”变成真生效：关 Wi-Fi 省电、governor=performance、四核全开、socket 缓冲、tcp_low_latency、动画 0；CarLife 侧也接上同一套（以前一个都没有）。默认帧率 60，解码器优先原厂 nvidia/tegra 硬解。"
 }

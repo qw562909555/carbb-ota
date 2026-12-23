@@ -1,3 +1,10 @@
+## 0.5.15-single74 (3248)
+- 后台保活：清最近任务不再停 CarPlay 会话；AlarmManager 1.5s 兜底拉回前台服务；亮屏会话健康检查就地重连
+- socket 层：native libxcertplay_net.so（TCP_QUICKACK + per-socket SO_RCVBUF），6 条 accept 接线
+- FpsWatchdog：帧率上限记录 + 30 秒持续低帧只降本次会话到 30
+- SystemTuning 真正接线：CarPlay 与 CarLife 都开（关 Wi-Fi 省电、governor=performance、四核全开、缓冲放大、tcp_low_latency）
+- 默认 60 帧；AapVideoDecoder 优先 nvidia/tegra 硬解，缓冲等待 6/4
+
 
 ## 0.5.14-single2 (vc3176)
 - 修「点断开闪退」：会话结束回调里原本直接 `finish()`，首页就是这一页，关掉它等于退出应用。
