@@ -1,13 +1,13 @@
 {
-  "versionCode": 3268,
-  "versionName": "0.5.15-single94",
-  "apk": "Carbb_0.5.15-single94.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single94.apk",
+  "versionCode": 3269,
+  "versionName": "0.5.15-single95",
+  "apk": "Carbb_0.5.15-single95.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single95.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single94.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single94.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single95.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single95.apk"
   ],
-  "size": 19876766,
-  "sha256": "8182d4389f45beed546ee9859484e97c132cd99c17f5db91a0362371f6ec4250",
-  "notes": "1. 切到 CarLife 不再关热点：CarLife 走的就是同一个 AP，直接复用已经起来的那个，省掉它再花几十秒重起一遍。\n2. 只有你切到 Wi-Fi 模式、或者在 5G 热点面板里把「开机自动开热点」关掉，热点才真正关闭。\n3. 其余同 single93：开机预加载网络、CarLife 端口开机常开、Wi-Fi 模式 6 秒直说去连网。"
+  "size": 19874490,
+  "sha256": "093882435e4d803e8e08e5a1ef0e1d2d13e6248b59be72c85daaec5f210f4a86",
+  "notes": "1. 修「进画面又断开、来回反复跳」：默认帧率回 30（single72 起默认改成 60，电视/电视类解码器跟不上就整条流被掐），硬解仍优先厂商实现但不再强指 NVIDIA，解码缓冲等待回 5/3 轮。\n2. 修「连不上」：热点不再跳过整套 hostapd/DHCP 配置去复用旧对象；开机预热起的 AP 只在真的在跑、SSID/口令/信道都读得到时才复用，读不到就走完整流程。\n3. 蓝牙开启不再被 60 秒节流直接短路（以前被节流时干脆不等适配器起来）。\n4. Wi-Fi 模式不再 6 秒就报错，回到原来的等待。\n5. 切 CarLife 仍不关热点，CarLife 复用同一个 AP。"
 }
