@@ -1,18 +1,13 @@
 {
-  "versionCode": 3256,
-  "versionName": "0.5.15-single82",
-  "apk": "Carbb_0.5.15-single82.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single82.apk",
+  "versionCode": 3260,
+  "versionName": "0.5.15-single86",
+  "apk": "Carbb_0.5.15-single86.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single86.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single82.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single82.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single86.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single86.apk"
   ],
-  "size": 19879296,
-  "sha256": "c164f621eaa2d7c2ae968238f0298440f60e84a5861407085d2de587ae2c5f7b",
-  "notes": [
-    "步骤严格串行：上一步没通不会跳到下一步",
-    "只有真失败才显示红色，进行中是蓝色",
-    "蓝牙那行不再显示车机自己的名字",
-    "蓝牙这一步等待时间放宽到 45 秒"
-  ]
+  "size": 19883090,
+  "sha256": "316805e50bb53884ee951df355265486ecc423c4d856ef3a1383cb4214bfc2d6",
+  "notes": "1. 更新弹窗内容不再显示成一串带引号的 JSON，进度弹窗不再裁掉最后一步\n2. 首页步骤严格串行：上一步没通不会跳到下一步，只有真失败才是红色\n3. CarPlay 出画面后停掉 CarLife 常驻监听与后台诊断刷新，回首页自动恢复\n4. CarLife 首页不再显示「已等 N 秒」和端口个数（端口常开，手机随时能连）\n5. 蓝牙那行不再显示车机自己的名字，等待时间放宽到 45 秒"
 }
