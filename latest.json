@@ -1,13 +1,13 @@
 {
-  "versionCode": 3274,
-  "versionName": "0.5.15-single100",
-  "apk": "Carbb_0.5.15-single100.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single100.apk",
+  "versionCode": 3275,
+  "versionName": "0.5.15-single101",
+  "apk": "Carbb_0.5.15-single101.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single101.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single100.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single100.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single101.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single101.apk"
   ],
-  "size": 19866255,
-  "sha256": "80e9defab00b354720f8990592d20fb82451c61072e55eabcc73e2340265a181",
-  "notes": "0.5.15-single100: ①网络自适应回来了——车机此刻连着哪个 WiFi 就按哪个走，保存过的名字不再拿来挡人，热点读不到密码也不再判死；②删掉「先选一次连接方式」弹窗，按实时网络自动识别；③点「断开」是真空断——自动拉起（开机、蓝牙一连上、CarLife 端口被拨）全部让路，直到你下次亲手点连接。"
+  "size": 19866434,
+  "sha256": "4b7f6640cedc578d1835c67ea5c1f3c9aa179247baabc57d30a6276732442249",
+  "notes": "0.5.15-single101: CarPlay 侧补上「断开」闸门——宿主自动启动(maybeStartCarPlay)、启动失败自动重试、掉线/预算耗尽自动重连(restartCarPlay) 三处都先查用户是否按过断开；按过就一直让路，直到下次亲手点连接。"
 }
