@@ -1,13 +1,13 @@
 {
-  "versionCode": 3264,
-  "versionName": "0.5.15-single90",
-  "apk": "Carbb_0.5.15-single90.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single90.apk",
+  "versionCode": 3265,
+  "versionName": "0.5.15-single91",
+  "apk": "Carbb_0.5.15-single91.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single91.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single90.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single90.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single91.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single91.apk"
   ],
-  "size": 19880521,
-  "sha256": "092c8eb09b5020681e11ed190a69044ea4e55f100cf4577f1c41e66d9cf93e65",
-  "notes": "1. CarLife 端口永久开着，CarPlay 期间也不再关（手机主动拨号是唯一可靠方向，关了连「想连」都收不到）\n2. CarPlay 运行中手机拨进来：切断这条连接并弹窗问「切到 CarLife / 继续 CarPlay」，不自己抢屏\n3. 同一台手机 10 分钟内只问一次\n4. 后台诊断刷新 2 秒一次，不再 500ms 一次"
+  "size": 19879801,
+  "sha256": "ccf4be207e2509373ed1584227d069f50b600339aeffb50aea8481ddd59326c7",
+  "notes": "1. 首页一露面就预热蓝牙栈（蓝牙已开时拉起 Hybrid 栈），点连接后不用现开\n2. 全链路耗时埋点：日志里 timing 一行给出 每一步 +毫秒 和 first frame +毫秒，一眼看出慢在哪\n3. 其余同上一版：端口永久开、CarPlay 中手机拨进来会问你、弹窗与步骤文案修正"
 }

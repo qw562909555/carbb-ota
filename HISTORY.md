@@ -1,3 +1,8 @@
+## 0.5.15-single91 (3265)
+- 首页 onResume 预热射频：蓝牙已开时把 Hybrid 栈拉起（不弹系统框，蓝牙没开就不动）
+- 全链路耗时埋点：HostLaunch 在步骤变化时写 timing 日志（stage=n/6 +毫秒），首帧上屏再写 first frame +毫秒
+- 用于定位「连接慢」到底卡在连蓝牙（iPhone 侧）还是建会话（车机广播发现）
+
 ## 0.5.15-single90 (3264)
 - 端口永久开放：CarPlay 期间也不再关 CarLife 监听（手机主动拨号是 CarLife 无线唯一可靠方向，关了就收不到「想连」这件事）
 - CarPlay 运行中手机拨进来：先切断这条排队连接（dropPendingPeer），再弹窗问「切到 CarLife / 继续 CarPlay」，绝不自动抢屏
