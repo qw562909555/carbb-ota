@@ -1,4 +1,13 @@
 ## 0.5.15-single76 (3250)
+- 「先选一次连接方式」稍后/返回键后本次开机不再弹，首页给可点提示
+- 蓝牙 enable 60 秒节流，修系统确认框反复弹
+- native SO_RCVBUF 只放大不缩小
+- 性能钩子引用计数去重（CarPlay / CarLife 不互相抢锁）
+- FpsWatchdog 弱引用绑定 + 宿主销毁解绑
+- registerReceiver 带 RECEIVER_NOT_EXPORTED（targetSdk 34+）
+- 亮屏会话健康检查、清任务不停会话（沿用 single74）
+
+## 0.5.15-single76 (3250)
 - 蓝牙 enable 节流 60s（Android 13+ 系统确认框不再反复弹），被节流时握手不白等
 - 「先选一次连接方式」稍后/返回后本进程不再自动弹，首页留可点提示
 - 亮屏接收器补 RECEIVER_NOT_EXPORTED（targetSdk 37 硬要求）

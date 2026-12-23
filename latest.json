@@ -9,5 +9,5 @@
   ],
   "size": 19878539,
   "sha256": "42eeb27ea22e102992eb7a3a59560abbadbdac6bf534b9c9641507f07ad5d708",
-  "notes": "修「弹窗一直弹」：蓝牙 enable 加 60 秒节流（Android 13+ 每次 enable 都会弹系统确认框，握手重连循环里每次都在请求它），握手路径被节流时不再白等 3 秒；「先选一次连接方式」点稍后或按返回后本次开机不再自动弹，首页留「先选连接方式：点圆环选局域网或热点」提示，导航/重连路径不再强迫你选。另修：亮屏接收器 targetSdk 37 必须显式 NOT_EXPORTED（否则 SecurityException）；native SO_RCVBUF 只放大不缩小（原来会把控制通道缓冲压小）；FpsWatchdog 绑定弱引用，宿主销毁解绑；CarPlay/CarLife 的性能钩子各持一次各还一次，不再互相抢锁。"
+  "notes": "全量自检后的修复版：①「先选一次连接方式」点「稍后」/返回键后本次开机不再弹，首页改成可点提示（以前每次重连都弹一次）；②蓝牙开关加了 60 秒节流，不会再让系统「请求开启/关闭蓝牙」确认框反复弹（Android 13+ enable() 会弹框）；③清最近任务不再断 CarPlay 会话，服务被连带停掉时闹钟 1.5 秒拉回；④亮屏做会话健康检查；⑤native SO_RCVBUF 改为只放大不缩小（原来可能把控制通道压小）；⑥性能钩子改成拿一次还一次，CarPlay 与 CarLife 不再互相抢锁；⑦帧率看门狗改为弱引用绑定，宿主销毁即解绑；⑧registerReceiver 按 targetSdk 34+ 要求带 NOT_EXPORTED。"
 }
