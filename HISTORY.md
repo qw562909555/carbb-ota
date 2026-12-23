@@ -1,3 +1,9 @@
+## 0.5.15-single88 (3262)
+- CarPlay 出画面后只停 CarLife 的 TCP 端口，7999 广播保留（无限阻塞、零唤醒）
+- CarPlay 运行中手机发起 CarLife：弹窗「切到 CarLife / 继续 CarPlay」，绝不自动抢屏；选切才停 CarPlay 并把模式记成 CarLife
+- CarPlay 宿主收掉后自动恢复 CarLife 监听
+- 端口开关只由 CarPlay 宿主一处决定，避免首页与宿主互相开关抖动
+
 ## 0.5.15-single87 (3261)
 - 7999 广播接收从 1 秒超时改成无限阻塞：没有包就完全不唤醒，可以长期常开、代价为零
 - 其余同 single86（投屏暂停 CarLife 监听、去掉已等秒数、弹窗修正、步骤串行）

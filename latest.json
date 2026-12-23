@@ -1,13 +1,13 @@
 {
-  "versionCode": 3261,
-  "versionName": "0.5.15-single87",
-  "apk": "Carbb_0.5.15-single87.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single87.apk",
+  "versionCode": 3262,
+  "versionName": "0.5.15-single88",
+  "apk": "Carbb_0.5.15-single88.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single88.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single87.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single87.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single88.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single88.apk"
   ],
-  "size": 19883205,
-  "sha256": "65b63cc29dac53c8f39761dbb0e3de27783ca99a494263837121b390797fa11e",
-  "notes": "1. CarLife 7999 广播改成无限阻塞接收：没有包就零唤醒，可以长期常开不占性能\n2. CarPlay 出画面后暂停 CarLife 监听与后台诊断刷新，回首页自动恢复\n3. CarLife 首页去掉已等秒数和端口个数\n4. 更新弹窗内容不再显示成 JSON，进度弹窗不再裁最后一步\n5. 首页步骤严格串行，只有真失败才红色"
+  "size": 19882003,
+  "sha256": "7e5259381635f1a4abdc11fe86e3d3d63ba38e1f7cd76f730e5f0027032e1823",
+  "notes": "1. CarPlay 出画面后只关 CarLife 的 TCP 监听口，7999 广播一直留着（无限阻塞、零唤醒）\n2. CarPlay 运行中手机发起 CarLife 会弹窗问：切到 CarLife / 继续 CarPlay，绝不自己抢屏\n3. 宿主退出回到首页，CarLife 监听自动恢复，手机随时能连\n4. 7999 广播从每秒唤醒改成无限阻塞，长期常开不占性能"
 }
