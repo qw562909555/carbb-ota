@@ -1,3 +1,10 @@
+## 0.5.15-single90 (3264)
+- 端口永久开放：CarPlay 期间也不再关 CarLife 监听（手机主动拨号是 CarLife 无线唯一可靠方向，关了就收不到「想连」这件事）
+- CarPlay 运行中手机拨进来：先切断这条排队连接（dropPendingPeer），再弹窗问「切到 CarLife / 继续 CarPlay」，绝不自动抢屏
+- 同一台手机 10 分钟内只问一次，避免反复弹窗
+- 后台诊断刷新从 500ms 改成 2 秒（首页可见）/5 秒（不可见），只更新缓存不碰 UI 线程
+- 删掉上一版的 pause/resume 机制（那一套会让手机彻底连不上）
+
 ## 0.5.15-single89 (3263)
 - 修 single88 的时机 bug：端口让出原来挂在「步骤到 6」，而首帧上屏走的是 revealCarPlayVideo 直接报完成，那条判断永远不成立 —— 改成首帧上屏时让出
 - CarPlay 断开/回首页（shutdown）立刻恢复 CarLife 端口，不再只等宿主销毁
