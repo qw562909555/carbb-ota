@@ -1,13 +1,13 @@
 {
-  "versionCode": 3248,
-  "versionName": "0.5.15-single74",
-  "apk": "Carbb_0.5.15-single74.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single74.apk",
+  "versionCode": 3249,
+  "versionName": "0.5.15-single75",
+  "apk": "Carbb_0.5.15-single75.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single75.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single74.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single74.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single75.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single75.apk"
   ],
-  "size": 19875755,
-  "sha256": "28205c4dac4474c792782970f96ca6da0c48e97b5a9b13b7904c64674d1eb487",
-  "notes": "后台不再被划掉就断：清最近任务只保留会话，不再 CarPlayBackgroundSession.stop()，服务真被连带停掉时 1.5 秒后闹钟拉回；亮屏做一次会话健康检查，控制器空了就地重连（不抢前台、不跳界面）。socket 层首次走 native：TCP_QUICKACK + 按 socket 的 SO_RCVBUF（libxcertplay_net.so，参考同源 Cplay），六条连接全部接线。帧率上限与 30 秒持续低帧检测（FpsWatchdog）：真卡了只把本次会话降到 30 帧重连，设置里的帧率不动。SystemTuning 从“写了没接线”变成真生效：关 Wi-Fi 省电、governor=performance、四核全开、socket 缓冲、tcp_low_latency、动画 0；CarLife 侧也接上同一套（以前一个都没有）。默认帧率 60，解码器优先原厂 nvidia/tegra 硬解。"
+  "size": 19875629,
+  "sha256": "56ec6e01d0c3c2256b0f5854040387e66794ad8fbdc08245663bccd9f9ea86fe",
+  "notes": "没标签的手机蓝牙接入时，首页画完 800ms 后弹出「这台手机是？」：iPhone（走 CarPlay）/ 安卓（走 CarLife）/ 先不选。选了立刻给这个 MAC 打标签并按新标签重判（iPhone 续无线 CarPlay，安卓直接开 CarLife 端口）；不选就停在首页自己点卡片，下次接入再问一次。顺带修掉 setPhonePlatform 只更新已有条目、新手机点了也写不进去的坑。同一 MAC 一次开机只问一次。其余沿用 single74：清最近任务不再断会话、闹钟兜底、亮屏健康检查、native QUICKACK+RCVBUF、60 帧与低帧看门狗、CarPlay/CarLife 都开 SystemTuning。"
 }

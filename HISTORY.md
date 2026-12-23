@@ -1,3 +1,8 @@
+## 0.5.15-single75 (3249)
+- 没标签的手机蓝牙接入 → 首页弹「这台手机是？」iPhone / 安卓 / 先不选；选了按新标签立刻重判通道，不选停在首页自己选
+- setPhonePlatform 支持新增手机（原来只更新已有条目，新手机点了写不进去）
+- 同一 MAC 一次开机只问一次
+
 ## 0.5.15-single74 (3248)
 - 后台保活：清最近任务不再停 CarPlay 会话；AlarmManager 1.5s 兜底拉回前台服务；亮屏会话健康检查就地重连
 - socket 层：native libxcertplay_net.so（TCP_QUICKACK + per-socket SO_RCVBUF），6 条 accept 接线
