@@ -1,13 +1,13 @@
 {
-  "versionCode": 3262,
-  "versionName": "0.5.15-single88",
-  "apk": "Carbb_0.5.15-single88.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single88.apk",
+  "versionCode": 3263,
+  "versionName": "0.5.15-single89",
+  "apk": "Carbb_0.5.15-single89.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single89.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single88.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single88.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single89.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single89.apk"
   ],
-  "size": 19882003,
-  "sha256": "7e5259381635f1a4abdc11fe86e3d3d63ba38e1f7cd76f730e5f0027032e1823",
-  "notes": "1. CarPlay 出画面后只关 CarLife 的 TCP 监听口，7999 广播一直留着（无限阻塞、零唤醒）\n2. CarPlay 运行中手机发起 CarLife 会弹窗问：切到 CarLife / 继续 CarPlay，绝不自己抢屏\n3. 宿主退出回到首页，CarLife 监听自动恢复，手机随时能连\n4. 7999 广播从每秒唤醒改成无限阻塞，长期常开不占性能"
+  "size": 19882151,
+  "sha256": "0cc8ff8bed492613f03ed6c78e5e91d8aecd00bbd2e74276f52d843c41b85752",
+  "notes": "1. 修上一版的时机错误：CarLife 端口改成 CarPlay 首帧上屏才让出（原来判断的条件永远不成立，等于一直开着）\n2. CarPlay 断开/回首页立刻把端口还回去（原来只在宿主销毁时恢复）\n3. CarPlay 一进入就把 CarLife 端口让出来，连接期间不会被抢屏\n4. 同一台手机只问一次「要不要切到 CarLife」，不再每 60 秒弹一遍"
 }

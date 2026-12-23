@@ -1,3 +1,9 @@
+## 0.5.15-single89 (3263)
+- 修 single88 的时机 bug：端口让出原来挂在「步骤到 6」，而首帧上屏走的是 revealCarPlayVideo 直接报完成，那条判断永远不成立 —— 改成首帧上屏时让出
+- CarPlay 断开/回首页（shutdown）立刻恢复 CarLife 端口，不再只等宿主销毁
+- CarPlay 一进入就暂停 CarLife 端口，连接过程不被抢屏；失败退出自动还回来
+- 「要不要切到 CarLife」同一台手机只问一次（原来 60 秒一次会反复弹）
+
 ## 0.5.15-single88 (3262)
 - CarPlay 出画面后只停 CarLife 的 TCP 端口，7999 广播保留（无限阻塞、零唤醒）
 - CarPlay 运行中手机发起 CarLife：弹窗「切到 CarLife / 继续 CarPlay」，绝不自动抢屏；选切才停 CarPlay 并把模式记成 CarLife
