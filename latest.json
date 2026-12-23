@@ -1,13 +1,13 @@
 {
-  "versionCode": 3267,
-  "versionName": "0.5.15-single93",
-  "apk": "Carbb_0.5.15-single93.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single93.apk",
+  "versionCode": 3268,
+  "versionName": "0.5.15-single94",
+  "apk": "Carbb_0.5.15-single94.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single94.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single93.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single93.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single94.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single94.apk"
   ],
-  "size": 19876752,
-  "sha256": "e600cf81866c56ec748b579432a41efe805f279bade5338aef86ee3b63e282ca",
-  "notes": "1. 开机即预加载网络：车机一开机（BOOT_COMPLETED）就按上次选的连接方式准备网络，选了 Wi-Fi 就打开 WLAN，选了热点就把 5G 热点起好，不再等你打开软件。\n2. 断开不再拆热点：用户选了热点就一直开着，下次连接直接复用，省掉重启 hostapd 的 40~60 秒；切成 Wi-Fi 或切去 CarLife 时自动关掉。\n3. 新增两个开关：5G 热点面板「开机自动开热点」、WiFi 面板「开机自动打开 WLAN」。\n4. CarLife 端口与 7999 广播开机就常开（阻塞零唤醒），手机拨进来直接出画面。\n5. Wi-Fi 模式：车机一个网络都没有时 6 秒内直说去连 Wi-Fi，不再干等 15 秒；蓝牙与热点启动并行，少等一段。"
+  "size": 19876766,
+  "sha256": "8182d4389f45beed546ee9859484e97c132cd99c17f5db91a0362371f6ec4250",
+  "notes": "1. 切到 CarLife 不再关热点：CarLife 走的就是同一个 AP，直接复用已经起来的那个，省掉它再花几十秒重起一遍。\n2. 只有你切到 Wi-Fi 模式、或者在 5G 热点面板里把「开机自动开热点」关掉，热点才真正关闭。\n3. 其余同 single93：开机预加载网络、CarLife 端口开机常开、Wi-Fi 模式 6 秒直说去连网。"
 }
