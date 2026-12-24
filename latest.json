@@ -1,13 +1,13 @@
 {
-  "versionCode": 3277,
-  "versionName": "0.5.15-single103",
-  "apk": "Carbb_0.5.15-single103.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single103.apk",
+  "versionCode": 3278,
+  "versionName": "0.5.15-single104",
+  "apk": "Carbb_0.5.15-single104.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single104.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single103.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single103.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single104.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single104.apk"
   ],
-  "size": 19866698,
-  "sha256": "e2f9858a3dc689ada9c1a23b90238924f60d4af5cf1eb66d051ccfdd4b325245",
-  "notes": "返回键统一按上一页走（遥控器/方向盘返回不再直接回桌面）；回到画面时恢复手势层，三指下滑打开设置继续可用；首页放大、CarLife 等待不判红、会话常驻、固定深色"
+  "size": 19866106,
+  "sha256": "6cd2ea613ba859293933614a1202dd4dec315c0ab61e267e632dd9fb67d8e7a7",
+  "notes": "画面层按返回改为回首页（不再退回桌面）：车机遥控返回被系统吃掉时由无障碍服务过滤后交回 App 处理；房子键回桌面、桌面进画面层保持原样"
 }

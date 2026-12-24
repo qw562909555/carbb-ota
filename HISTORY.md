@@ -958,3 +958,8 @@ RFCOMM 直连 channel 3 优先
 - 返回键统一按「上一页」走：DiPlayActivity / CarPlay 宿主 / CarLife 宿主都显式接管 BACK 与 ESCAPE，不再依赖系统 dispatcher，某些车机 ROM 上「按返回直接回桌面」不再发生
 - 回到画面时恢复手势层：返回首页时 gestureOverlay 被置 GONE，重进画面没人恢复，导致画面点不动、三指下滑打开设置失效
 - 记录所有按键 keyCode（日志 key down=）便于定位遥控器实际发的码
+
+## 0.5.15-single104 (vc3278)
+- 画面层按返回 = 回首页：遥控返回若被系统直接处理成退出到桌面（Activity 收不到），由 WheelKeyService 过滤 KEYCODE_BACK 并交回 App 按「上一页」处理
+- 房子键 HOME 保持原样：画面层按房子键回桌面、桌面点图标直接进画面层，都不改
+- 撤掉上一版对 HOME 的改判 (vc3277 的 filtered HOME 逻辑)
