@@ -1,13 +1,13 @@
 {
-  "versionCode": 3290,
-  "versionName": "0.5.15-single116",
-  "apk": "Carbb_0.5.15-single116.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single116.apk",
+  "versionCode": 3291,
+  "versionName": "0.5.15-single117",
+  "apk": "Carbb_0.5.15-single117.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single117.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single116.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single116.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single117.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single117.apk"
   ],
-  "size": 19866976,
-  "sha256": "844dd584214dcf8dd326a5d801a7ba74c189b61d30b066a709a6d2a9d7052ceb",
-  "notes": "single116: 纹理尺寸不再当屏幕尺寸，尺寸超出本屏一律钳回；握手后不再被尺寸变化重启"
+  "size": 19867033,
+  "sha256": "21acd6dc1c6f904649379fa4f7da9f6f0fb7ade8883336b5762dd83f37ae0259",
+  "notes": "single117: 返回首页后首帧不再把画面层拉回来（userLeftToHome 闸门挡住 reveal）"
 }

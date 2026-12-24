@@ -976,3 +976,7 @@ RFCOMM 直连 channel 3 优先
 - 改为只取 videoView 的布局尺寸；scheduleDisplaySize 入口再钳进本屏。
 - Android 16 上 defaultDisplay.getRealMetrics 不可信（报回 2400x21600），改用 WindowMetrics bounds，并在
   createAirPlayConfig / recordDetectedMaximum 里钳制，避免错尺寸发给 iPhone。
+
+## vc3291 / 0.5.15-single117
+- 返回首页后画面层又被拉回：revealCarPlayVideo 缺 userLeftToHome 闸门，会话没拆、帧继续出，
+  3 帧后自己把画面盖回来。补上闸门后只有用户亲手进画面/开始连接才清除。
