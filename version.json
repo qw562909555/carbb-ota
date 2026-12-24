@@ -1,13 +1,13 @@
 {
-  "versionCode": 3281,
-  "versionName": "0.5.15-single107",
-  "apk": "Carbb_0.5.15-single107.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single107.apk",
+  "versionCode": 3284,
+  "versionName": "0.5.15-single110",
+  "apk": "Carbb_0.5.15-single110.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single110.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single107.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single107.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single110.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single110.apk"
   ],
-  "size": 19866713,
-  "sha256": "af1d222a9a155bca9a580977f4356d072928b7dbccc89e5f79a250b829819a6f",
-  "notes": "画面层按遥控返回：被系统打回桌面时自动回到 App 首页（房子键回桌面保持原样）；连接中按断开生效"
+  "size": 19867980,
+  "sha256": "d272e873bdcd07a3c259a5bde6c99e207fe72413d5b70b66c2783a1b7576f2dd",
+  "notes": "手机端断开 CarLife 后回待连接（不再标红失败）；记录按键码到日志用于定位遥控返回；画面层被系统打回桌面时自动回首页"
 }
