@@ -1,13 +1,15 @@
 {
-  "versionCode": 3287,
-  "versionName": "0.5.15-single113",
-  "apk": "Carbb_0.5.15-single113.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single113.apk",
+  "versionCode": 3288,
+  "versionName": "0.5.15-single114",
+  "apk": "Carbb_0.5.15-single114.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single114.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single113.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single113.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single114.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single114.apk"
   ],
-  "size": 19866902,
-  "sha256": "59086807c99f671f273b6d4efb0aa538dc963f6905cb031d41e68d260b7bfba7",
-  "notes": "CarLife 期间挂最高优先级媒体键接收器：方控的媒体/方向/接听键被原厂 mediacenter 吃掉时先抢过来转发给手机；CarPlay 在用时仍优先给 CarPlay"
+  "size": 19865480,
+  "sha256": "98b06da73cd5c7ce856ecba051377c16680c6941d4dccf3995bee1b8659fbf2a",
+  "notes": [
+    "single114: 方控键归属按当前占屏的一路决定；CarLife 出画面时 CarPlay 让位；Kotlin 堆降到 1350m 防 4G 机换页卡死"
+  ]
 }

@@ -963,3 +963,9 @@ RFCOMM 直连 channel 3 优先
 - 画面层按返回 = 回首页：遥控返回若被系统直接处理成退出到桌面（Activity 收不到），由 WheelKeyService 过滤 KEYCODE_BACK 并交回 App 按「上一页」处理
 - 房子键 HOME 保持原样：画面层按房子键回桌面、桌面点图标直接进画面层，都不改
 - 撤掉上一版对 HOME 的改判 (vc3277 的 filtered HOME 逻辑)
+
+## vc3288 / 0.5.15-single114
+- 方控媒体键归属改为「看当前占屏的是哪一路」，不再无条件先问 CarPlay
+- CarLife 出首帧时让 CarPlay 让位（LiveSessions.carPlay=false + 停后台会话）
+- CarPlay 出首帧时把 LiveSessions.carLife 置 false，键归属跟随屏幕
+- 构建：4G 机器上 Kotlin daemon 压到 1350m，避免与其它 daemon 叠加换页卡死
