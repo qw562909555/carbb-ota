@@ -1,15 +1,15 @@
 {
-  "versionCode": 3288,
-  "versionName": "0.5.15-single114",
-  "apk": "Carbb_0.5.15-single114.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single114.apk",
+  "versionCode": 3290,
+  "versionName": "0.5.15-single116",
+  "apk": "Carbb_0.5.15-single116.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single116.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single114.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single114.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single116.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single116.apk"
   ],
-  "size": 19865480,
-  "sha256": "98b06da73cd5c7ce856ecba051377c16680c6941d4dccf3995bee1b8659fbf2a",
+  "size": 19866976,
+  "sha256": "844dd584214dcf8dd326a5d801a7ba74c189b61d30b066a709a6d2a9d7052ceb",
   "notes": [
-    "single114: 方控键归属按当前占屏的一路决定；CarLife 出画面时 CarPlay 让位；Kotlin 堆降到 1350m 防 4G 机换页卡死"
+    "single116: 纹理尺寸不再当屏幕尺寸，尺寸超出本屏一律钳回；握手后不再被尺寸变化重启"
   ]
 }

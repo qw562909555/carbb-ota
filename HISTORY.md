@@ -969,3 +969,10 @@ RFCOMM 直连 channel 3 优先
 - CarLife 出首帧时让 CarPlay 让位（LiveSessions.carPlay=false + 停后台会话）
 - CarPlay 出首帧时把 LiveSessions.carLife 置 false，键归属跟随屏幕
 - 构建：4G 机器上 Kotlin daemon 压到 1350m，避免与其它 daemon 叠加换页卡死
+
+## vc3290 / 0.5.15-single116（修「连上就卡在 3/6」）
+- 根因：TextureView 的 onSurfaceTextureAvailable/SizeChanged 把「画面纹理尺寸」当成屏幕尺寸传给 scheduleDisplaySize，
+  iPhone 每换一次画面尺寸就被判成屏幕变化 → restartCarPlay 把刚握完手的会话拆掉，首页永远停在「AirPlay 会话」。
+- 改为只取 videoView 的布局尺寸；scheduleDisplaySize 入口再钳进本屏。
+- Android 16 上 defaultDisplay.getRealMetrics 不可信（报回 2400x21600），改用 WindowMetrics bounds，并在
+  createAirPlayConfig / recordDetectedMaximum 里钳制，避免错尺寸发给 iPhone。
