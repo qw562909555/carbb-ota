@@ -1,13 +1,13 @@
 {
-  "versionCode": 3294,
-  "versionName": "0.5.15-single120",
-  "apk": "Carbb_0.5.15-single120.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single120.apk",
+  "versionCode": 3295,
+  "versionName": "0.5.15-single121",
+  "apk": "Carbb_0.5.15-single121.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single121.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single120.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single120.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single121.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single121.apk"
   ],
-  "size": 19867559,
-  "sha256": "40db683d5666bdc48dd367102b36de3a0033e3e3681fe4de788e1dcd2d4536c3",
-  "notes": "single120: 会话还活着时点进画面=继续观看，不再被判定成「上一次连接没收干净」红字"
+  "size": 19866607,
+  "sha256": "345eb08d7d724954e9bb5c23975ff11940e46d090003113cee23ce207c619fe9",
+  "notes": "single121: 更新弹窗整体限高（所有弹窗一套）；通知栏改中文；返回提示 1.2 秒撤且回首页即撤；设置首页只留 语言→检测升级→关于"
 }
