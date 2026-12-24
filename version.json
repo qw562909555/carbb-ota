@@ -1,15 +1,15 @@
 {
-  "versionCode": 3297,
-  "versionName": "0.5.15-single123",
-  "apk": "Carbb_0.5.15-single123.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single123.apk",
+  "versionCode": 3299,
+  "versionName": "0.5.15-single125",
+  "apk": "Carbb_0.5.15-single125.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single125.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single123.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single123.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single125.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single125.apk"
   ],
-  "size": 19869547,
-  "sha256": "c486e64120969a3c68765515fc72ca39d8f5b2ed872496ecc9fe442244253427",
+  "size": 19870130,
+  "sha256": "a22ca6b3bc2d99b181a5817368d75ac3c4d3a21849a6b5621688a96c5e1a8f90",
   "notes": [
-    "single123: 会话已断时不再拦自动重连（启动自动连接、断线自恢复）；方控/遥控键归属改按画面是否真在屏上，返回主页不再按不动"
+    "single125: 回首页也自动连接（不再停在正在连接CarPlay…）、残留会话对象不再挡住启动、按键归属按画面是否在屏、源码去第三方标注"
   ]
 }
