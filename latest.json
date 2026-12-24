@@ -1,13 +1,13 @@
 {
-  "versionCode": 3278,
-  "versionName": "0.5.15-single104",
-  "apk": "Carbb_0.5.15-single104.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single104.apk",
+  "versionCode": 3280,
+  "versionName": "0.5.15-single106",
+  "apk": "Carbb_0.5.15-single106.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single106.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single104.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single104.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single106.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single106.apk"
   ],
-  "size": 19866106,
-  "sha256": "6cd2ea613ba859293933614a1202dd4dec315c0ab61e267e632dd9fb67d8e7a7",
-  "notes": "画面层按返回改为回首页（不再退回桌面）：车机遥控返回被系统吃掉时由无障碍服务过滤后交回 App 处理；房子键回桌面、桌面进画面层保持原样"
+  "size": 19865095,
+  "sha256": "a9875aba9ee8fde932edc7ff400ec6d5d8bab9c43dbf23a6a56332db07f29ee6",
+  "notes": "修复连接过程中按「断开」没反应（画面层手势层全屏吃掉首页触摸）；修复遥控「返回」在画面层被系统直接结束时补回 App 首页（房子键回桌面保持不变）"
 }
