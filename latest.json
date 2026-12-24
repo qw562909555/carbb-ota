@@ -1,13 +1,13 @@
 {
-  "versionCode": 3293,
-  "versionName": "0.5.15-single119",
-  "apk": "Carbb_0.5.15-single119.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single119.apk",
+  "versionCode": 3294,
+  "versionName": "0.5.15-single120",
+  "apk": "Carbb_0.5.15-single120.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single120.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single119.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single119.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single120.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single120.apk"
   ],
-  "size": 19867355,
-  "sha256": "83cb9e89ba6b78269df04c0496fa73c7918714e51475aa6e6d68266cd3f95246",
-  "notes": "single119: 选 CarLife 不再被自动启动改判成 CarPlay；桌面点图标回 CarLife 画面层；回首页后按键归首页；无障碍服务不再自动强开"
+  "size": 19867559,
+  "sha256": "40db683d5666bdc48dd367102b36de3a0033e3e3681fe4de788e1dcd2d4536c3",
+  "notes": "single120: 会话还活着时点进画面=继续观看，不再被判定成「上一次连接没收干净」红字"
 }

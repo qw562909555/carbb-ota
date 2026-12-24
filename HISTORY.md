@@ -987,3 +987,7 @@ RFCOMM 直连 channel 3 优先
 - 回首页后 WheelKeyService 不再把键转给 iPhone（userLeftToHome 直接放行），首页按键恢复可用。
 - 无障碍服务不再启动时用 adb 无条件强开，只在用户自己开了方向盘按键/通话控制时才恢复。
 - 画面层挪出屏幕按 max(层高, 屏幕高) 计算，避免剩一半吃掉首页触摸。
+
+## vc3294 / 0.5.15-single120
+- 首页红字「上一次连接没收干净：点断开再点连接」误报：会话还活着时 controller != null 挡住 startCarPlay，
+  重试 3 次后写红。改为会话活着直接把画面层挪回来（=继续观看），清 startRetries，不重启链路。
