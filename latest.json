@@ -1,13 +1,13 @@
 {
-  "versionCode": 3296,
-  "versionName": "0.5.15-single122",
-  "apk": "Carbb_0.5.15-single122.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single122.apk",
+  "versionCode": 3297,
+  "versionName": "0.5.15-single123",
+  "apk": "Carbb_0.5.15-single123.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single123.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single122.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single122.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single123.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single123.apk"
   ],
-  "size": 19869332,
-  "sha256": "1ee21d005394e8368269199ce335b49758e4187663065cb47d7c3ae21e7bbb78",
-  "notes": "single122: 软件升级首页去掉重复的检查更新，关于卡内改为 检查更新→关于；CarLife 页换成 CarLife 专用内容（清理 iPhone 蓝牙/主力平台/手机类型）；默认车标与名称改本田；会话结束后重连直接出画面不再要求点继续观看"
+  "size": 19869547,
+  "sha256": "c486e64120969a3c68765515fc72ca39d8f5b2ed872496ecc9fe442244253427",
+  "notes": "single123: 会话已断时不再拦自动重连（启动自动连接、断线自恢复）；方控/遥控键归属改按画面是否真在屏上，返回主页不再按不动"
 }
