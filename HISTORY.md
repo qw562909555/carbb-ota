@@ -980,3 +980,10 @@ RFCOMM 直连 channel 3 优先
 ## vc3291 / 0.5.15-single117
 - 返回首页后画面层又被拉回：revealCarPlayVideo 缺 userLeftToHome 闸门，会话没拆、帧继续出，
   3 帧后自己把画面盖回来。补上闸门后只有用户亲手进画面/开始连接才清除。
+
+## vc3293 / 0.5.15-single119
+- 自动启动尊重首页选择：选了 CarLife 时不再 saveHomeMode(0) 强起 CarPlay（这就是"选 CarLife 跑 CarPlay"）。
+- launcher 回 App 时按 CarLifeActivity 是否存活回画面层，不再依赖 LiveSessions.carLife。
+- 回首页后 WheelKeyService 不再把键转给 iPhone（userLeftToHome 直接放行），首页按键恢复可用。
+- 无障碍服务不再启动时用 adb 无条件强开，只在用户自己开了方向盘按键/通话控制时才恢复。
+- 画面层挪出屏幕按 max(层高, 屏幕高) 计算，避免剩一半吃掉首页触摸。

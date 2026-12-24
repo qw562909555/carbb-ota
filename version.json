@@ -1,15 +1,15 @@
 {
-  "versionCode": 3291,
-  "versionName": "0.5.15-single117",
-  "apk": "Carbb_0.5.15-single117.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single117.apk",
+  "versionCode": 3293,
+  "versionName": "0.5.15-single119",
+  "apk": "Carbb_0.5.15-single119.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single119.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single117.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single117.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single119.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single119.apk"
   ],
-  "size": 19867033,
-  "sha256": "21acd6dc1c6f904649379fa4f7da9f6f0fb7ade8883336b5762dd83f37ae0259",
+  "size": 19867355,
+  "sha256": "83cb9e89ba6b78269df04c0496fa73c7918714e51475aa6e6d68266cd3f95246",
   "notes": [
-    "single117: 返回首页后首帧不再把画面层拉回来（userLeftToHome 闸门挡住 reveal）"
+    "single119: 选 CarLife 不再被自动启动改判成 CarPlay；桌面点图标回 CarLife 画面层；回首页后按键归首页；无障碍服务不再自动强开"
   ]
 }
