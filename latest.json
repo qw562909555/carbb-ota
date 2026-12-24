@@ -1,13 +1,13 @@
 {
-  "versionCode": 3286,
-  "versionName": "0.5.15-single112",
-  "apk": "Carbb_0.5.15-single112.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single112.apk",
+  "versionCode": 3287,
+  "versionName": "0.5.15-single113",
+  "apk": "Carbb_0.5.15-single113.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single113.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single112.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single112.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single113.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single113.apk"
   ],
-  "size": 19865793,
-  "sha256": "3b6e0aeedb626636104e1e99b9b746ed9b0709bb0bc67914d4305c1b0374bbbb",
-  "notes": "CarLife 方控/硬键：首页在前台时也转发给 CarLife 会话，出画面即转发（不再等 projected）；补 CarLife 键码日志"
+  "size": 19866902,
+  "sha256": "59086807c99f671f273b6d4efb0aa538dc963f6905cb031d41e68d260b7bfba7",
+  "notes": "CarLife 期间挂最高优先级媒体键接收器：方控的媒体/方向/接听键被原厂 mediacenter 吃掉时先抢过来转发给手机；CarPlay 在用时仍优先给 CarPlay"
 }
