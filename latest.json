@@ -1,13 +1,13 @@
 {
-  "versionCode": 3275,
-  "versionName": "0.5.15-single101",
-  "apk": "Carbb_0.5.15-single101.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single101.apk",
+  "versionCode": 3276,
+  "versionName": "0.5.15-single102",
+  "apk": "Carbb_0.5.15-single102.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single102.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single101.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single101.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single102.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single102.apk"
   ],
-  "size": 19866434,
-  "sha256": "4b7f6640cedc578d1835c67ea5c1f3c9aa179247baabc57d30a6276732442249",
-  "notes": "0.5.15-single101: CarPlay 侧补上「断开」闸门——宿主自动启动(maybeStartCarPlay)、启动失败自动重试、掉线/预算耗尽自动重连(restartCarPlay) 三处都先查用户是否按过断开；按过就一直让路，直到下次亲手点连接。"
+  "size": 19866676,
+  "sha256": "2696344969a642cf84cd14e7903c6ebb51853fb7f173fbed722e2e42a49fcece",
+  "notes": "首页整体放大边距收紧；CarLife 等待不再误判失败；后台常驻（START_STICKY，划掉任务不断流）；返回首页后宿主不再自动重连把画面拉回；全应用固定深色"
 }
