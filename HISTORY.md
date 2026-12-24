@@ -953,3 +953,8 @@ RFCOMM 直连 channel 3 优先
 - 后台常驻：会话服务改 START_STICKY；从最近任务划掉不再断开会话（真断开只认通知里的 Disconnect 和首页「断开」）
 - 返回首页后宿主不再自动重连把画面拉回：maybeStartCarPlay / restartCarPlay 都尊重「用户在首页」意图（这是首页和画面来回切的根因）
 - 全应用固定深色：WiFi / 蓝牙 / 热点 三个面板与首页配色不再跟随系统日夜模式（白天不再刷成白底），App 主题默认 DARK
+
+## 0.5.15-single103 (vc3277)
+- 返回键统一按「上一页」走：DiPlayActivity / CarPlay 宿主 / CarLife 宿主都显式接管 BACK 与 ESCAPE，不再依赖系统 dispatcher，某些车机 ROM 上「按返回直接回桌面」不再发生
+- 回到画面时恢复手势层：返回首页时 gestureOverlay 被置 GONE，重进画面没人恢复，导致画面点不动、三指下滑打开设置失效
+- 记录所有按键 keyCode（日志 key down=）便于定位遥控器实际发的码

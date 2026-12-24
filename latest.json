@@ -1,13 +1,13 @@
 {
-  "versionCode": 3276,
-  "versionName": "0.5.15-single102",
-  "apk": "Carbb_0.5.15-single102.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single102.apk",
+  "versionCode": 3277,
+  "versionName": "0.5.15-single103",
+  "apk": "Carbb_0.5.15-single103.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single103.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single102.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single102.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single103.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single103.apk"
   ],
-  "size": 19866676,
-  "sha256": "2696344969a642cf84cd14e7903c6ebb51853fb7f173fbed722e2e42a49fcece",
-  "notes": "首页整体放大边距收紧；CarLife 等待不再误判失败；后台常驻（START_STICKY，划掉任务不断流）；返回首页后宿主不再自动重连把画面拉回；全应用固定深色"
+  "size": 19866698,
+  "sha256": "e2f9858a3dc689ada9c1a23b90238924f60d4af5cf1eb66d051ccfdd4b325245",
+  "notes": "返回键统一按上一页走（遥控器/方向盘返回不再直接回桌面）；回到画面时恢复手势层，三指下滑打开设置继续可用；首页放大、CarLife 等待不判红、会话常驻、固定深色"
 }
