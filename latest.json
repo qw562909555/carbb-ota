@@ -1,13 +1,13 @@
 {
-  "versionCode": 3299,
-  "versionName": "0.5.15-single125",
-  "apk": "Carbb_0.5.15-single125.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single125.apk",
+  "versionCode": 3300,
+  "versionName": "0.5.15-single126",
+  "apk": "Carbb_0.5.15-single126.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single126.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single125.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single125.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single126.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single126.apk"
   ],
-  "size": 19870130,
-  "sha256": "a22ca6b3bc2d99b181a5817368d75ac3c4d3a21849a6b5621688a96c5e1a8f90",
-  "notes": "single125: 回首页也自动连接（不再停在正在连接CarPlay…）、残留会话对象不再挡住启动、按键归属按画面是否在屏、源码去第三方标注"
+  "size": 19869069,
+  "sha256": "7c3577f3ad74efefa21c260ed4a517213d1d2f9ee998419cb16196b6e89b7950",
+  "notes": "0.5.15-single126：修「打开就一直正在连接 CarPlay…、整页按不动」。网络探测（读 root / wpa_cli / dumpsys）从主线程移到后台线程，首页立刻可操作；自动连接不再弹「选择手机」对话框（对话框窗口会盖在上面吃掉全部触摸）；首页判定日志开始落盘到 diplay.log，随云端日志一起上来。"
 }
