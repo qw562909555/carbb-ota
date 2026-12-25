@@ -1042,3 +1042,9 @@ RFCOMM 直连 channel 3 优先
 - 热点/WiFi 互斥：热点 up 期间每 5 秒核对，wifi_on 亮则压灭显示
 - WiFi 真连上网络（wpa_state=COMPLETED）→ 热点让位，不再两边抢 wlan0
 - 沿用 single131：网络只认用户最后一次手动选择
+
+## 0.5.15-single134 (vc3308)
+- CarLife 解码输入：普通帧不再等缓冲（leanInput），只有关键帧/重配置才重试
+- 每帧日志不再落盘，降频到 300 帧
+- 首页每秒同步只在 page=home 时执行
+- 新增实际接收帧率日志 carlife video rx Nfps

@@ -1,13 +1,13 @@
 {
-  "versionCode": 3307,
-  "versionName": "0.5.15-single133",
-  "apk": "Carbb_0.5.15-single133.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single133.apk",
+  "versionCode": 3308,
+  "versionName": "0.5.15-single134",
+  "apk": "Carbb_0.5.15-single134.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single134.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single133.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single133.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single134.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single134.apk"
   ],
-  "size": 19871071,
-  "sha256": "e9025b053745f0d3af82606dbc6deba4f0a6866866059466bd9cda736294c4b6",
-  "notes": "0.5.15-single133：热点与 WiFi 真互斥——热点开着时 WiFi 开关压灭；真当 STA 连上网络就把热点让出来；网络方式只认你最后一次手动选的，开机只恢复它。"
+  "size": 19870696,
+  "sha256": "39fe4a4794d9f7ff71d1d198425b0a714a0a221e506e8e3c24c1c1bc4283c1b9",
+  "notes": "0.5.15-single134：CarLife 滑动/翻页不丝滑的针对性优化——普通帧不再在解码输入侧等缓冲（消除 30ms 级节奏抖动）、每帧日志不再写盘、首页每秒刷新只在首页可见时跑；并新增「手机实际发来多少帧」日志（carlife video rx Nfps），便于判断是手机出图帧率还是车机侧抖动。"
 }
