@@ -1,13 +1,13 @@
 {
-  "versionCode": 3309,
-  "versionName": "0.5.15-single135",
-  "apk": "Carbb_0.5.15-single135.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single135.apk",
+  "versionCode": 3310,
+  "versionName": "0.5.15-single136",
+  "apk": "Carbb_0.5.15-single136.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single136.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single135.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single135.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single136.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single136.apk"
   ],
-  "size": 19868836,
-  "sha256": "b1a8d02750225b342957a5e9ab669267787d3dace08a8b1f3f57f1dba3b8146a",
-  "notes": "0.5.15-single135：CarLife 抗抖动（照 CarPlay 那套移植）——① 队列里超过 800ms 的非关键帧直接丢，画面停在上一帧等 IDR，不再越滑越落后；② 断链只催关键帧，不再每秒让手机重启编码器（原来丢包→重建→再丢包的自我放大）；③ 两次重建解码器之间 3 秒闸门；④ 出画后挂画面静默守夜：静 10 秒两次催帧无回应才动手，控制通道还在说话就只重建解码器，全静才收会话（回桌面时只重建不收）；⑤ 收包与解码分线程 + 6 帧有界队列，网络抖动不再直接变成解码抖动；⑥ 日志带 ceil/queue drops，实测上限只记录不降帧（删掉自动降到 30 帧那段）。方控：键值改成百度真实枚举 15/16/31/32/33/34/30，加私有广播 PLAY/PAUSE/PREV/NEXT、20 秒重注册抢键、120ms 去重，无投屏会话时自动把键还给原厂。清理：删掉哈曼车机全屏（实验项、本田车机无效，且会在投屏时 300/800/1500ms 重排三次窗口）、蓝牙页 400ms 周期全屏守护，全屏统一成真全屏窗口；删掉工程里 4 个解包残留 dex（22MB）。"
+  "size": 19869263,
+  "sha256": "311dec6e9ba4e42736bc1992ec37ae2c61b9603533f0bd3d03fdf6000f7ef0d8",
+  "notes": "0.5.15-single136：CarLife 从桌面回画面层（照 CarPlay 的机制补齐）——① 桌面点图标回到的首页，只要 CarLife 画面窗还活着、且真出过画，就直接把它叫回前台（REORDER_TO_FRONT + NEW_TASK），不再停在首页；② launcher 分支原来只判 CarPlay 会话，纯 CarLife 永远进不去，现已扩到 CarLife；onResume 也补了对称兜底（1 秒节流）；③ 手机每 20 秒一次的 inbound 广播不再误置「用户已离开画面」闸门（原来会把闸门永久关死，导致从桌面回画面再也不触发）；④ 用户按返回离开画面时置闸门、点卡片/点图标回画面时清闸门，与 CarPlay 的 userLeftToHome 语义对齐。行为：房子键回桌面 → 点图标直接回画面；画面里按返回回首页 → 点图标停在首页，点 CarLife 卡片回画面。"
 }

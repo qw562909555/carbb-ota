@@ -1,3 +1,9 @@
+## 0.5.15-single136 (3310)
+- CarLife：桌面点图标回画面层（照 CarPlay 补齐 launcher 分支 + onResume 兜底，只认真出过画的窗）
+- CarLife：intentForResume 补 NEW_TASK（4.2 上只 REORDER_TO_FRONT 提不动整个任务）
+- CarLife：手机 inbound 心跳不再误置 userLeftToHome（原来会把「从桌面回画面」永久闸死）
+- CarLife：返回离开画面置闸门、点回来清闸门，与 CarPlay 的 userLeftToHome 语义对齐
+
 ## 0.5.15-single135 (3309)
 - CarLife：帧年龄丢帧(800ms)、只催关键帧、重建闸门(3s)、出画后静默守夜(10s/4s/2次，离屏只重建不收会话)
 - CarLife：收包与解码分线程 + 6 帧有界队列；日志带 ceil/queue drops，实测上限只记录不降帧（删掉自动降 30 帧）
