@@ -1,13 +1,13 @@
 {
-  "versionCode": 3304,
-  "versionName": "0.5.15-single130",
-  "apk": "Carbb_0.5.15-single130.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single130.apk",
+  "versionCode": 3305,
+  "versionName": "0.5.15-single131",
+  "apk": "Carbb_0.5.15-single131.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single131.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single130.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single130.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single131.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single131.apk"
   ],
-  "size": 19870508,
-  "sha256": "dfe18f4c87806dfb5cc2cc7aff76330ca18619d2fd45aadf97821fdd14ba4a3f",
-  "notes": "0.5.15-single130：① 方控左右键改成系统级媒体键注册（静态接收器无条件启用 + registerMediaButtonEventReceiver），单看广播抢不到就交给系统直接把键送过来；② 返回键只响一声（去抖 120→400ms，两条触发路径统一）；③ 首页 CarPlay/CarLife 跟随真实链路自动切换，不再出现「连着 CarLife、界面停在 CarPlay」；④ 热点在用时不再被连接流程关掉（沿用 128）。"
+  "size": 19870704,
+  "sha256": "deb00d97520d21d6b1601fa975218002bf571e02c2b9f6bbfcd499ee4dd7819b",
+  "notes": "0.5.15-single131：网络只认你最后一次手动选的那一样——热点还是 WiFi，代码不再探测、不再自动切换、不再让位；你手动关掉热点，开机就保持关着。另含 single130 的方控媒体键系统注册、返回键只响一声、首页跟随真实链路。"
 }
