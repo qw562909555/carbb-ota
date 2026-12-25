@@ -1,3 +1,8 @@
+## 0.5.15-single137 (3311)
+- 修 CarPlay 返回首页再进画面：画面层与首页一起按不动（全屏空容器吞触摸）
+- 画面容器永不 clickable，交互开关只作用于手势层，且与层位置同生共死
+- 新增 carPlayEverPainted：会话出过画就直接把层摆回屏内，不再等 3 帧（画面静止时永远等不到）
+
 ## 0.5.15-single136 (3310)
 - CarLife：桌面点图标回画面层（照 CarPlay 补齐 launcher 分支 + onResume 兜底，只认真出过画的窗）
 - CarLife：intentForResume 补 NEW_TASK（4.2 上只 REORDER_TO_FRONT 提不动整个任务）

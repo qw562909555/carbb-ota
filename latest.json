@@ -1,13 +1,13 @@
 {
-  "versionCode": 3310,
-  "versionName": "0.5.15-single136",
-  "apk": "Carbb_0.5.15-single136.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single136.apk",
+  "versionCode": 3311,
+  "versionName": "0.5.15-single137",
+  "apk": "Carbb_0.5.15-single137.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single137.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single136.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single136.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single137.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single137.apk"
   ],
-  "size": 19869263,
-  "sha256": "311dec6e9ba4e42736bc1992ec37ae2c61b9603533f0bd3d03fdf6000f7ef0d8",
-  "notes": "0.5.15-single136：CarLife 从桌面回画面层（照 CarPlay 的机制补齐）——① 桌面点图标回到的首页，只要 CarLife 画面窗还活着、且真出过画，就直接把它叫回前台（REORDER_TO_FRONT + NEW_TASK），不再停在首页；② launcher 分支原来只判 CarPlay 会话，纯 CarLife 永远进不去，现已扩到 CarLife；onResume 也补了对称兜底（1 秒节流）；③ 手机每 20 秒一次的 inbound 广播不再误置「用户已离开画面」闸门（原来会把闸门永久关死，导致从桌面回画面再也不触发）；④ 用户按返回离开画面时置闸门、点卡片/点图标回画面时清闸门，与 CarPlay 的 userLeftToHome 语义对齐。行为：房子键回桌面 → 点图标直接回画面；画面里按返回回首页 → 点图标停在首页，点 CarLife 卡片回画面。"
+  "size": 19869921,
+  "sha256": "e0da171093a77f6e76ae70e86274b64f8714132b18f789ddbd4edeb31c9d64f0",
+  "notes": "0.5.15-single137：修「CarPlay 返回首页再进画面、画面层和主页一起按不动」——① 全屏画面容器（carPlayLayer）不再 clickable：以前层回屏时会把它设成可点，而手势层还没恢复，整屏触摸被这个空容器吞掉，既没转给手机也没落到首页，所以画面和首页一起点不动。现在交互开关只作用于手势层；② 手势层可见性与层的位置同生共死：层回屏即恢复 VISIBLE，不再依赖首帧回调，杜绝「画面在但点不动」；③ 新增 carPlayEverPainted：会话跑过、表面里还有最后一帧时，再进画面直接把层摆回屏内，不再「出屏等 3 帧」（手机画面静止不发帧时永远等不到）；首次连接仍守「表面累计≥3 帧才出画面」，不破坏原规矩。"
 }
