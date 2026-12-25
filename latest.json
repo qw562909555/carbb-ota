@@ -1,13 +1,13 @@
 {
-  "versionCode": 3311,
-  "versionName": "0.5.15-single137",
-  "apk": "Carbb_0.5.15-single137.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single137.apk",
+  "versionCode": 3312,
+  "versionName": "0.5.15-single138",
+  "apk": "Carbb_0.5.15-single138.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single138.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single137.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single137.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single138.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single138.apk"
   ],
-  "size": 19869921,
-  "sha256": "e0da171093a77f6e76ae70e86274b64f8714132b18f789ddbd4edeb31c9d64f0",
-  "notes": "0.5.15-single137：修「CarPlay 返回首页再进画面、画面层和主页一起按不动」——① 全屏画面容器（carPlayLayer）不再 clickable：以前层回屏时会把它设成可点，而手势层还没恢复，整屏触摸被这个空容器吞掉，既没转给手机也没落到首页，所以画面和首页一起点不动。现在交互开关只作用于手势层；② 手势层可见性与层的位置同生共死：层回屏即恢复 VISIBLE，不再依赖首帧回调，杜绝「画面在但点不动」；③ 新增 carPlayEverPainted：会话跑过、表面里还有最后一帧时，再进画面直接把层摆回屏内，不再「出屏等 3 帧」（手机画面静止不发帧时永远等不到）；首次连接仍守「表面累计≥3 帧才出画面」，不破坏原规矩。"
+  "size": 19870337,
+  "sha256": "4d9693f7c821bd264abaf12f7a9f02d0c0bd2511a1fba8a61202f38099f69e80",
+  "notes": "0.5.15-single138：① CarLife 花屏治本——CarLife 以前从没握高性能 WiFi 锁（全仓只有 CarPlay 调），射频跑 802.11 省电后视频成串到达，实测只收到 7~18fps（请求 60）、一分钟队列丢帧 500+、解码器反复重建 14 次，屏幕上就是花一下冻一下。现在会话一起来就握锁、结束即放；视频队列 6→16 吸收突发；队列满时若新帧是关键帧则清空保留它，不再把 IDR 丢掉导致后续 P 帧全解错；输入饥饿但仍在出帧时只催一个关键帧，不再盲目重建解码器。② CarPlay 黑屏——会话记录（stopAction）还在、但一帧都没推过表面的残尸会话，以前被当成「活着的会话」直接 reveal，露出的是一块空 surface（日志 `FIRST FRAME after 0 frames on surface`）。现在先看真帧：最近 8 秒还在推帧才直接回画面，否则按残尸清掉、老老实实重新起一遍，最坏也是首页显示卡在哪一步，不再给黑屏。③ 点 CarPlay 却跳到 CarLife——以前 connect() 无条件按「记住的平台」改道，蓝牙一探到那台安卓机就把人弹回 CarLife，必须关蓝牙才躲开。现在只有非用户手点（开机自动连）才按记忆改道，你亲手点 CarPlay 就走 CarPlay。"
 }
