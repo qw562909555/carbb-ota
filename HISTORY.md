@@ -1037,3 +1037,8 @@ RFCOMM 直连 channel 3 优先
 - 删除开机 stationNetwork 探测；用户手动关热点后开机保持关闭
 - 两套模式存储互相同步，不再各说各话
 - 含 single130：方控媒体键系统注册、返回键单响、首页模式跟随链路
+
+## 0.5.15-single133 (vc3307)
+- 热点/WiFi 互斥：热点 up 期间每 5 秒核对，wifi_on 亮则压灭显示
+- WiFi 真连上网络（wpa_state=COMPLETED）→ 热点让位，不再两边抢 wlan0
+- 沿用 single131：网络只认用户最后一次手动选择

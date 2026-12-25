@@ -1,13 +1,13 @@
 {
-  "versionCode": 3305,
-  "versionName": "0.5.15-single131",
-  "apk": "Carbb_0.5.15-single131.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single131.apk",
+  "versionCode": 3307,
+  "versionName": "0.5.15-single133",
+  "apk": "Carbb_0.5.15-single133.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single133.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single131.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single131.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single133.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single133.apk"
   ],
-  "size": 19870704,
-  "sha256": "deb00d97520d21d6b1601fa975218002bf571e02c2b9f6bbfcd499ee4dd7819b",
-  "notes": "0.5.15-single131：网络只认你最后一次手动选的那一样——热点还是 WiFi，代码不再探测、不再自动切换、不再让位；你手动关掉热点，开机就保持关着。另含 single130 的方控媒体键系统注册、返回键只响一声、首页跟随真实链路。"
+  "size": 19871071,
+  "sha256": "e9025b053745f0d3af82606dbc6deba4f0a6866866059466bd9cda736294c4b6",
+  "notes": "0.5.15-single133：热点与 WiFi 真互斥——热点开着时 WiFi 开关压灭；真当 STA 连上网络就把热点让出来；网络方式只认你最后一次手动选的，开机只恢复它。"
 }
