@@ -1023,3 +1023,9 @@ RFCOMM 直连 channel 3 优先
 ## 0.5.15-single128 (vc3302)
 - 0.5.15-single128：① 方控键统一走进程级最高优先级接收器（CarPlay/CarLife 都能收，含 KeyEvent 直投兜底），修「百度方控无效」；② 车机自己的热点开着时不再被连接流程关掉、也不再去连站（修「热点连上一会自己断」）；③ 首页判定日志继续落盘。
 - size=19869764 sha256=59242b42d5a5813b01ce62c7772f83f94487a65c9a300a2c9e756b57546c1193
+
+## 0.5.15-single130 (vc3304)
+- 方控：静态接收器无条件启用 + AudioManager.registerMediaButtonEventReceiver，左右键走系统媒体键通道
+- 返回键去抖 400ms，全应用只响一声
+- 首页模式跟随真实链路（CarLife 在跑就切 CarLife）
+- 热点在用时不再被关（沿用 single128）
