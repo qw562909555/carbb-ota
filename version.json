@@ -1,13 +1,13 @@
 {
-  "versionCode": 3322,
-  "versionName": "0.5.15-single148",
-  "apk": "Carbb_0.5.15-single148.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single148.apk",
+  "versionCode": 3323,
+  "versionName": "0.5.15-single149",
+  "apk": "Carbb_0.5.15-single149.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single149.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single148.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single148.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single149.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single149.apk"
   ],
-  "size": 19895025,
-  "sha256": "aed10d2ebad32e5cad38d5c5cd36c4ea2420a2dbb9ba916e305fd83dc9173688",
-  "notes": "有线等 iPhone 加了 45 秒上限：超时就明确报「没检测到 USB 连接的 iPhone」并停止轮询，不再无限占后台、不再把首页按在「连接中」；首页步骤文案按栏位隔离，CarPlay 在后台等待时不会再顶掉 CarLife 那栏的显示"
+  "size": 19895010,
+  "sha256": "4ed6d256df7dc7f5d757df60cbd3becda6f95c6f7b1b859432a8a93a93bf22c3",
+  "notes": "修「没插 USB 却一直等 USB 手机」：首页点连接时把这次选的路（无线/有线）写死给宿主，不再让宿主按旧的持久化开关自己走去有线；有线等 iPhone 45 秒封顶；首页步骤条按栏位隔离"
 }
