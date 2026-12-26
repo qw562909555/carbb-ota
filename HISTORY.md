@@ -1,3 +1,10 @@
+## 0.5.15-single152 (3326)
+
+- 常驻不掉线：回首页时把视频解码「停放」到离屏丢弃（`ParkingOutput` 那套本来就有的机制，以前只在 Surface 真被销毁时才启动）。现在回首页第一件事就是 park：解码器、会话、控制通道全留着，手机照常推流，我们照常收、照常解、每帧渲到离屏 ImageReader 立刻丢。手机端发送缓冲不会堆满，也就不会超时断流。
+- 回画面时 unpark：把解码输出接回真表面并要一个关键帧（`refreshPicture`），立刻有画，不用重新握手。
+- CarPlay 界面里的「车机图标」改为回本 App 首页（以前发 `ACTION_MAIN/CATEGORY_HOME`，直接把人丢到系统桌面，会话还在跑却要重新点进来）。
+- 没帧时不再把画面层提到最前，避免刚 resume 时一层黑把首页盖住（「进去还黑屏」）。
+
 ## 0.5.15-single150 (3324)
 
 - 修「回首页必断联」：之前回首页是把 CarPlay 画面层 topMargin 挪成 -屏高、整层移到屏幕上边外面。在 4.2 上这等于让 SurfaceView 离开父容器可见区，Surface 失效 → 必须 releaseDecoder → AirPlay 控制通道随即报 `control I/O failed: Software caused connection abort`，日志固定形态是「FIRST FRAME → 回首页 → 3 秒后 abort」。现在层原地不动，只把首页 content 提到它上面（`carplay layer kept in place; home raised above it`），表面全程不销毁。

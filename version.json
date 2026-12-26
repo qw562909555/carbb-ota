@@ -1,13 +1,13 @@
 {
-  "versionCode": 3324,
-  "versionName": "0.5.15-single150",
-  "apk": "Carbb_0.5.15-single150.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single150.apk",
+  "versionCode": 3326,
+  "versionName": "0.5.15-single152",
+  "apk": "Carbb_0.5.15-single152.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single152.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single150.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single150.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single152.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single152.apk"
   ],
-  "size": 19898193,
-  "sha256": "fdbd04fd37f02ed36cfafaa2f934829bef0f511d6350be13db573c8e32b44243",
-  "notes": "回首页不再断联：以前回首页靠把画面层挪到屏幕外，4.2 上等于让 Surface 失效，codec 释放后 AirPlay 3 秒报 connection abort。现在层留在原位、把首页盖上去，表面不销毁。另：首页「USB线」点开就是有线总开关（默认关），关着时任何入口都不去等 USB 手机"
+  "size": 19897501,
+  "sha256": "3d833ffc3c6d21c1b680ef353d52b4d83f563ac1111deffe12d2b2d9ab357ccb",
+  "notes": "常驻不掉线：回首页不再销毁画面，改成「解码继续、帧丢掉」的离屏停放，手机不用重连；CarPlay 里的车机图标改为回本 App 首页（以前直接丢到系统桌面，回来还黑屏）；没帧时不把画面层提上来（不再黑屏盖住首页）"
 }
