@@ -1,13 +1,13 @@
 {
-  "versionCode": 3314,
-  "versionName": "0.5.15-single140",
-  "apk": "Carbb_0.5.15-single140.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single140.apk",
+  "versionCode": 3315,
+  "versionName": "0.5.15-single141",
+  "apk": "Carbb_0.5.15-single141.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single141.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single140.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single140.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single141.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single141.apk"
   ],
-  "size": 19866757,
-  "sha256": "f4c75dee16d40023a8571ffe271af53a1768578cba64556f4b935b42d49755a0",
-  "notes": "0.5.15-single140：这次按因果链一次修四条，不再一条一条补。① 断联/保持不了会话：布局把画面视图撑到 2400x2160（屏的 2 倍高），车机等比缩成 1200x1080，5:3 被算成 10:9，画面层偏移半个屏；迁移之后音视频同时停流、控制通道还活着，18 秒后被看门狗判死回首页。现在超出屏幕的撑高尺寸一律不采信，直接用屏幕真值，画面层不再迁移。② 启动慢：以前拿已配对的安卓机（iQOO 10）当 iPhone 去开 iAP2 RFCOMM，服务发现必然失败，失败后还把整个蓝牙协议栈重置一遍，重试 4 次每次 30 秒，实测整轮 110~130 秒才 fallback。现在只对已知 iPhone 做蓝牙引导，已知全是安卓就直接走 Wi-Fi 发现；SDP 失败不再重置蓝牙栈（重置会顺手把已连的会话弄断）。③ 连接失败进不了画面：同上，蓝牙那条死路不再拖住整轮。④ 两条链路互踩：首页「步骤 n/N」现在只有一个写者，CarLife 后台写不进 CarPlay 的步骤；「用户回首页」闸门记住是谁立的，CarLife 按返回不再挡住 CarPlay 的首帧。"
+  "size": 19867349,
+  "sha256": "9a7bfdc221e8f2618620736be613c6608371d6ca5327559a79e6ccfef90c2c1a",
+  "notes": "0.5.15-single141：这次只修「每次打开都要手点一下」和它背后的两个真因。① 不自动连：开机那一刻车机蓝牙上还没有手机（判定拿到 NONE），WiFi 也还没拿到 IP，而旧逻辑只在这一刻判一次，之后没人再试——所以永远停在「待连接」。现在首页待着时每 12 秒复查一次（最多 10 轮，约两分钟）：认出手机且网络已有地址才发起，缺哪一样就继续等，不弹错误、不打扰；进画面层就停，你按过断开或正看画面时也不介入。② 手动点了也会被掐断：点连接时若 WiFi 还没拿到地址，以前直接中止并提示，现在由复查接手，地址一到位自己就开始连。③「连上却黑屏/进不了画面」的又一条根：车机把物理 2400x1080 的横屏上报成竖的 1080x2400，报给 iPhone 的尺寸成了 157x2400，手机会直接丢画面。现在屏幕真值以当前界面方向为准，横屏下报成竖的一律交换回来。"
 }
