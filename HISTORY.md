@@ -1,3 +1,9 @@
+## 0.5.15-single139 (3313)
+- 修「连接后按不动」：宿主 comeToFront() 不再 moveTaskToFront 空任务窗（视图已在首页窗口里），空窗盖首页会吃掉整页触摸；首页日志零 touch、CarPlay 侧 touch2frame n=0 为证
+- reveal 被「用户留在首页」闸门挡下时把画面层收回屏外，不留看得见首页却吃触摸的空壳
+- 修反复弹「Carbb 请求开启/关闭蓝牙」：enable() 先查真实电源状态，已开不再 btPowerOn，也不再白等 1.5s binder（连接变慢同因）
+- 新增触摸诊断：画面层 DOWN 时打坐标/content 矩形/controller 状态，方便定位「没到 View」还是「判成 content 外」
+
 ## 0.5.15-single138 (3312)
 - CarLife 花屏治本：会话一起来就握高性能 WiFi 锁（以前全仓只有 CarPlay 调），结束即放——射频跑 802.11 省电时视频成串到达，实测 7~18fps（请求 60）、队列一分钟丢 500+ 帧、解码器重建 14 次
 - CarLife：视频队列 6→16 吸收突发；队列满时若新帧是关键帧则清空队列保留它，不再丢 IDR 让后续 P 帧全解错

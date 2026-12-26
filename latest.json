@@ -1,13 +1,13 @@
 {
-  "versionCode": 3312,
-  "versionName": "0.5.15-single138",
-  "apk": "Carbb_0.5.15-single138.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single138.apk",
+  "versionCode": 3313,
+  "versionName": "0.5.15-single139",
+  "apk": "Carbb_0.5.15-single139.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single139.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single138.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single138.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single139.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single139.apk"
   ],
-  "size": 19870337,
-  "sha256": "4d9693f7c821bd264abaf12f7a9f02d0c0bd2511a1fba8a61202f38099f69e80",
-  "notes": "0.5.15-single138：① CarLife 花屏治本——CarLife 以前从没握高性能 WiFi 锁（全仓只有 CarPlay 调），射频跑 802.11 省电后视频成串到达，实测只收到 7~18fps（请求 60）、一分钟队列丢帧 500+、解码器反复重建 14 次，屏幕上就是花一下冻一下。现在会话一起来就握锁、结束即放；视频队列 6→16 吸收突发；队列满时若新帧是关键帧则清空保留它，不再把 IDR 丢掉导致后续 P 帧全解错；输入饥饿但仍在出帧时只催一个关键帧，不再盲目重建解码器。② CarPlay 黑屏——会话记录（stopAction）还在、但一帧都没推过表面的残尸会话，以前被当成「活着的会话」直接 reveal，露出的是一块空 surface（日志 `FIRST FRAME after 0 frames on surface`）。现在先看真帧：最近 8 秒还在推帧才直接回画面，否则按残尸清掉、老老实实重新起一遍，最坏也是首页显示卡在哪一步，不再给黑屏。③ 点 CarPlay 却跳到 CarLife——以前 connect() 无条件按「记住的平台」改道，蓝牙一探到那台安卓机就把人弹回 CarLife，必须关蓝牙才躲开。现在只有非用户手点（开机自动连）才按记忆改道，你亲手点 CarPlay 就走 CarPlay。"
+  "size": 19865698,
+  "sha256": "20f1b13bedf480fc3baf39166318ab51c3e36077db12ee2b9a63794daa2bce2b",
+  "notes": "0.5.15-single139：① 连接后「按不动」——CarPlay 宿主的 comeToFront() 里会 am.moveTaskToFront(taskId)，可视图早被搬进首页窗口了，被提上来的是宿主自己的空任务窗：它盖在首页上，把整页触摸全吃掉。日志实证：首页连续 7 分钟一条 touch 都没有，CarPlay 侧 touch2frame n=0、touchSendMax=0ms，视频却一直 30fps 在解。现在合并模式不再提任务，只把画面层挪回；reveal 被「用户留在首页」闸门挡下时把层收回屏外，不留吃触摸的空壳。② 反复弹「Carbb 请求开启/关闭蓝牙」——enable() 不看电源状态就调 HSAE 的 btPowerOn()，每连一次弹一次并挂 7 秒倒计时，还要先等 1.5 秒 binder，连接因此变慢。现在 Hybrid 与 HSAE 两层都先查 isEnabled()，已开直接返回。③ 新增触摸诊断日志：画面层收到 DOWN 时打一次坐标/content/controller 状态，下次现场能直接看出是没到 View 还是被 content 区域判成外部。"
 }
