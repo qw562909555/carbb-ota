@@ -1,13 +1,13 @@
 {
-  "versionCode": 3313,
-  "versionName": "0.5.15-single139",
-  "apk": "Carbb_0.5.15-single139.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single139.apk",
+  "versionCode": 3314,
+  "versionName": "0.5.15-single140",
+  "apk": "Carbb_0.5.15-single140.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single140.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single139.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single139.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single140.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single140.apk"
   ],
-  "size": 19865698,
-  "sha256": "20f1b13bedf480fc3baf39166318ab51c3e36077db12ee2b9a63794daa2bce2b",
-  "notes": "0.5.15-single139：① 连接后「按不动」——CarPlay 宿主的 comeToFront() 里会 am.moveTaskToFront(taskId)，可视图早被搬进首页窗口了，被提上来的是宿主自己的空任务窗：它盖在首页上，把整页触摸全吃掉。日志实证：首页连续 7 分钟一条 touch 都没有，CarPlay 侧 touch2frame n=0、touchSendMax=0ms，视频却一直 30fps 在解。现在合并模式不再提任务，只把画面层挪回；reveal 被「用户留在首页」闸门挡下时把层收回屏外，不留吃触摸的空壳。② 反复弹「Carbb 请求开启/关闭蓝牙」——enable() 不看电源状态就调 HSAE 的 btPowerOn()，每连一次弹一次并挂 7 秒倒计时，还要先等 1.5 秒 binder，连接因此变慢。现在 Hybrid 与 HSAE 两层都先查 isEnabled()，已开直接返回。③ 新增触摸诊断日志：画面层收到 DOWN 时打一次坐标/content/controller 状态，下次现场能直接看出是没到 View 还是被 content 区域判成外部。"
+  "size": 19866757,
+  "sha256": "f4c75dee16d40023a8571ffe271af53a1768578cba64556f4b935b42d49755a0",
+  "notes": "0.5.15-single140：这次按因果链一次修四条，不再一条一条补。① 断联/保持不了会话：布局把画面视图撑到 2400x2160（屏的 2 倍高），车机等比缩成 1200x1080，5:3 被算成 10:9，画面层偏移半个屏；迁移之后音视频同时停流、控制通道还活着，18 秒后被看门狗判死回首页。现在超出屏幕的撑高尺寸一律不采信，直接用屏幕真值，画面层不再迁移。② 启动慢：以前拿已配对的安卓机（iQOO 10）当 iPhone 去开 iAP2 RFCOMM，服务发现必然失败，失败后还把整个蓝牙协议栈重置一遍，重试 4 次每次 30 秒，实测整轮 110~130 秒才 fallback。现在只对已知 iPhone 做蓝牙引导，已知全是安卓就直接走 Wi-Fi 发现；SDP 失败不再重置蓝牙栈（重置会顺手把已连的会话弄断）。③ 连接失败进不了画面：同上，蓝牙那条死路不再拖住整轮。④ 两条链路互踩：首页「步骤 n/N」现在只有一个写者，CarLife 后台写不进 CarPlay 的步骤；「用户回首页」闸门记住是谁立的，CarLife 按返回不再挡住 CarPlay 的首帧。"
 }
