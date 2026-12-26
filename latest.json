@@ -1,13 +1,13 @@
 {
-  "versionCode": 3318,
-  "versionName": "0.5.15-single144",
-  "apk": "Carbb_0.5.15-single144.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single144.apk",
+  "versionCode": 3319,
+  "versionName": "0.5.15-single145",
+  "apk": "Carbb_0.5.15-single145.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single145.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single144.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single144.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single145.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single145.apk"
   ],
-  "size": 19867615,
-  "sha256": "788b4cb75a19da5b68d8784f8299b7c6a164ead4ec310ccd5ab8cc9db274a66f",
-  "notes": "0.5.15-single144：自动启动真的会连了（上一版已经能起连接），这次修它起错方向——以前按「用户上次选的连接方式」决定有线还是无线，默认是有线，于是每次开机都去等一根永远不插的 USB 线，首页停在「正在等待 USB 连接的 iPhone」。现在按物理事实选：USB 上真的插着 iPhone 才走有线，没插就走无线。另外首页那个「USB线」按钮以前只是跳去设置页，现在直接按有线发起连接（有线这条路是通的），已在跑别的会话时先停干净再切，避免两条会话打架。"
+  "size": 19893250,
+  "sha256": "d3c7cdd1250a6d9131d2882d7470a755ed8da52fa7c522ca94cf205dc9f6d2e5",
+  "notes": "画面层尺寸钉回屏幕真值（原来被撑到 2400x9720，回首页挪动时把 Surface 重建，画面必断）；会话结束立刻熄灭首页「已连接」，不再出现绿环配「等待 USB」；App 内回首页不再被当成意外离开而重复拉起首页；USB线按钮按首页当前链路分流，CarLife 也走有线（AOA）"
 }
