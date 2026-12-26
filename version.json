@@ -1,13 +1,13 @@
 {
-  "versionCode": 3327,
-  "versionName": "0.5.15-single153",
-  "apk": "Carbb_0.5.15-single153.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single153.apk",
+  "versionCode": 3328,
+  "versionName": "0.5.15-single154",
+  "apk": "Carbb_0.5.15-single154.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single154.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single153.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single153.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single154.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single154.apk"
   ],
-  "size": 19897684,
-  "sha256": "c84ddc911bc6ae603a885af226cc75cd35893dfa8c02467b0647dae8b33f470c",
-  "notes": "修回不了首页：回首页仍然把画面层真的移出屏幕（4.2 的 SurfaceView 是窗口下层挖洞，盖不住，盖了也还是画面），同时保留「解码继续、帧丢掉」的离屏停放，所以既能回首页又不断流"
+  "size": 19906302,
+  "sha256": "6f7b87a3f97af66077c07b81fe70c531b15b028d897d28241af7df5dbb6e456b",
+  "notes": "CarLife 投屏帧率三档（自适应/60/45）：请求固定60，本地按目标间隔丢帧，自适应跑不满自动落45、队列干净升回60；删除5个零调用函数；修正帧率回落假注释"
 }

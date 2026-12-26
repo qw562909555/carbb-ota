@@ -4,6 +4,12 @@
 - 断流由 park 解决，不靠保住表面：移出前先把解码切到离屏丢弃（single152 的 `parkVideoForHome`），表面被销毁也无所谓；回来时 `surfaceCreated` 重新 attach 再要一个关键帧。
 - 回画面时 `topMargin` 归 0 并置顶，`hasPicture` 为假时仍留在屏外，不会出现一层黑盖住首页。
 
+## 0.5.15-single154 (3328)
+- CarLife 投屏帧率三档：自适应 / 60 帧 / 45 帧，请求帧率固定 60，切档立即生效
+- 自适应：渲染掉到 45 以下且队列持续丢帧才落 45，队列干净 12 秒升回满帧
+- 删除 5 个零调用函数（sameNetwork / refreshDiag / lastVideoInboundNanos / forgetSsid / startMfi）
+- 修正「连续两次 stall 自动回落 30」的假注释，实际只让手机重置编码器
+
 ## 0.5.15-single152 (3326)
 
 - 常驻不掉线：回首页时把视频解码「停放」到离屏丢弃（`ParkingOutput` 那套本来就有的机制，以前只在 Surface 真被销毁时才启动）。现在回首页第一件事就是 park：解码器、会话、控制通道全留着，手机照常推流，我们照常收、照常解、每帧渲到离屏 ImageReader 立刻丢。手机端发送缓冲不会堆满，也就不会超时断流。
