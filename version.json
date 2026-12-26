@@ -1,13 +1,13 @@
 {
-  "versionCode": 3323,
-  "versionName": "0.5.15-single149",
-  "apk": "Carbb_0.5.15-single149.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single149.apk",
+  "versionCode": 3324,
+  "versionName": "0.5.15-single150",
+  "apk": "Carbb_0.5.15-single150.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single150.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single149.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single149.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single150.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single150.apk"
   ],
-  "size": 19895010,
-  "sha256": "4ed6d256df7dc7f5d757df60cbd3becda6f95c6f7b1b859432a8a93a93bf22c3",
-  "notes": "修「没插 USB 却一直等 USB 手机」：首页点连接时把这次选的路（无线/有线）写死给宿主，不再让宿主按旧的持久化开关自己走去有线；有线等 iPhone 45 秒封顶；首页步骤条按栏位隔离"
+  "size": 19898193,
+  "sha256": "fdbd04fd37f02ed36cfafaa2f934829bef0f511d6350be13db573c8e32b44243",
+  "notes": "回首页不再断联：以前回首页靠把画面层挪到屏幕外，4.2 上等于让 Surface 失效，codec 释放后 AirPlay 3 秒报 connection abort。现在层留在原位、把首页盖上去，表面不销毁。另：首页「USB线」点开就是有线总开关（默认关），关着时任何入口都不去等 USB 手机"
 }

@@ -1,3 +1,9 @@
+## 0.5.15-single150 (3324)
+
+- 修「回首页必断联」：之前回首页是把 CarPlay 画面层 topMargin 挪成 -屏高、整层移到屏幕上边外面。在 4.2 上这等于让 SurfaceView 离开父容器可见区，Surface 失效 → 必须 releaseDecoder → AirPlay 控制通道随即报 `control I/O failed: Software caused connection abort`，日志固定形态是「FIRST FRAME → 回首页 → 3 秒后 abort」。现在层原地不动，只把首页 content 提到它上面（`carplay layer kept in place; home raised above it`），表面全程不销毁。
+- 首页「USB 线」入口改成有线总开关：点开弹设置，默认关闭。关着时首页有线条目、自动启动、宿主 transport 三处都不会进有线分支，也不会去等一根没插的数据线。
+- 设置 → 自动连接里同步提供「USB 有线连接」开关；关掉时若残留「有线」选择会一并切回无线。
+
 ## 0.5.15-single149 (3323)
 
 - 修根因：首页点「连接」只把无线当本地参数用（蓝牙握手、网络探测都按无线走），真正启动投屏时宿主读的是自己持久化的连接方式开关。那个开关若还是「有线」，前面几步全白做，宿主直接进有线分支等 USB 手机——用户没插线，首页就永久停在「AirPlay 会话 / 正在等待 USB 连接的 iPhone」，每次重跑一遍，表现成「挂不住后台、老是重连」。
