@@ -1,13 +1,13 @@
 {
-  "versionCode": 3326,
-  "versionName": "0.5.15-single152",
-  "apk": "Carbb_0.5.15-single152.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single152.apk",
+  "versionCode": 3327,
+  "versionName": "0.5.15-single153",
+  "apk": "Carbb_0.5.15-single153.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single153.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single152.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single152.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single153.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single153.apk"
   ],
-  "size": 19897501,
-  "sha256": "3d833ffc3c6d21c1b680ef353d52b4d83f563ac1111deffe12d2b2d9ab357ccb",
-  "notes": "常驻不掉线：回首页不再销毁画面，改成「解码继续、帧丢掉」的离屏停放，手机不用重连；CarPlay 里的车机图标改为回本 App 首页（以前直接丢到系统桌面，回来还黑屏）；没帧时不把画面层提上来（不再黑屏盖住首页）"
+  "size": 19897684,
+  "sha256": "c84ddc911bc6ae603a885af226cc75cd35893dfa8c02467b0647dae8b33f470c",
+  "notes": "修回不了首页：回首页仍然把画面层真的移出屏幕（4.2 的 SurfaceView 是窗口下层挖洞，盖不住，盖了也还是画面），同时保留「解码继续、帧丢掉」的离屏停放，所以既能回首页又不断流"
 }
