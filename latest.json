@@ -1,13 +1,13 @@
 {
-  "versionCode": 3321,
-  "versionName": "0.5.15-single147",
-  "apk": "Carbb_0.5.15-single147.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single147.apk",
+  "versionCode": 3322,
+  "versionName": "0.5.15-single148",
+  "apk": "Carbb_0.5.15-single148.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single148.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single147.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single147.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single148.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single148.apk"
   ],
-  "size": 19895047,
-  "sha256": "8b0e6c9be77cd1468907b10ac0ae06df6ac7b1bbdf632112a4dcbdb7a79aebaa",
-  "notes": "无线连接不再只报「连接中」：每 10 秒核对「报给手机的 IP/端口 vs 本机实际 IP/端口是否还在监听」，并把结果写成一句人话放到首页第 2 步提示区（端口没起来/地址变了/等手机发起连接/已连上正在协商）；第 2 步提示改为按真实判据刷新，不再固定一句猜的；新增 /proc/net/tcp 监听自检，不占用真实连接"
+  "size": 19895025,
+  "sha256": "aed10d2ebad32e5cad38d5c5cd36c4ea2420a2dbb9ba916e305fd83dc9173688",
+  "notes": "有线等 iPhone 加了 45 秒上限：超时就明确报「没检测到 USB 连接的 iPhone」并停止轮询，不再无限占后台、不再把首页按在「连接中」；首页步骤文案按栏位隔离，CarPlay 在后台等待时不会再顶掉 CarLife 那栏的显示"
 }
