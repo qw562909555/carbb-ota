@@ -1,13 +1,13 @@
 {
-  "versionCode": 3316,
-  "versionName": "0.5.15-single142",
-  "apk": "Carbb_0.5.15-single142.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single142.apk",
+  "versionCode": 3317,
+  "versionName": "0.5.15-single143",
+  "apk": "Carbb_0.5.15-single143.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single143.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single142.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single142.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single143.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single143.apk"
   ],
-  "size": 19867695,
-  "sha256": "91fe103ac5ff3e77ae1a32b4f058bd5d1b5d8537531f77f693fb9548fc156ed7",
-  "notes": "0.5.15-single142：「打开 Carbb 就连接」这次真的是打开就连接。① 以前蓝牙那头没认出手机（iPhone 还没连上车机蓝牙，或这代车机读不到已连设备）就直接不起链路，首页停在静止的「待连接」——这是「每次打开都不自动连、非要点一下」的第一根。现在认不出也照样起无线连接，蓝牙那一步只用来决定走 CarPlay 还是 CarLife，不再拦住连接本身。② 人工断开留下的标记以前一路带到下一次着车，只有手点连接才清。现在它只压住「这一次停留」：离开前台超过 5 秒再回来就算新一次打开；断开后 10 秒内退回首页不会立刻又连上，不跟你的意图打架；10 分钟兜底过期。③ 启动 Intent 带 page=home 之类参数时也不再跳过自动连接（只跳过 onboarding / settings 这两个明确去处）。④ 开机时 WiFi 还没拿到地址不再直接中止：自动连接保持连接态等地址，地址一到自己开始连。⑤ 屏幕真值不再跟着上报翻：这块屏会在 2400x1080 和 1080x2400 之间来回报，以前同一秒能算出两个屏幕，报给 iPhone 会成 157x2400 导致不出画面；现在一律取长边为宽。"
+  "size": 19867105,
+  "sha256": "fbfa9b7c610b629f6413358379daf365e78b3242c787989ada4ff8fba5252e06",
+  "notes": "0.5.15-single143：照上游作者那一版把自动启动做回最简单的形态——开关开着，打开 Carbb 就直接 connect，不先探蓝牙、不判会话残留、不看上次按过断开、不改道。我们之前在这一步堆了一串前置判断，任何一条不满足就整条链路都不起，这就是「自动启动一次都没成功过」。另外：自动连接不再被「申请定位权限 / 先识别手机 / 按记忆改道」拦住（直接进连接主体）；网络探测线程异常时 20 秒自动复位，首页不会再永久卡在「检查网络」；启动 4 秒后再打一行 RUNNING build 版本日志，云端能直接看出车机上跑的是哪一版。"
 }
