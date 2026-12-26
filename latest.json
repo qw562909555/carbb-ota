@@ -1,13 +1,13 @@
 {
-  "versionCode": 3319,
-  "versionName": "0.5.15-single145",
-  "apk": "Carbb_0.5.15-single145.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single145.apk",
+  "versionCode": 3320,
+  "versionName": "0.5.15-single146",
+  "apk": "Carbb_0.5.15-single146.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single146.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single145.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single145.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single146.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single146.apk"
   ],
-  "size": 19893250,
-  "sha256": "d3c7cdd1250a6d9131d2882d7470a755ed8da52fa7c522ca94cf205dc9f6d2e5",
-  "notes": "画面层尺寸钉回屏幕真值（原来被撑到 2400x9720，回首页挪动时把 Surface 重建，画面必断）；会话结束立刻熄灭首页「已连接」，不再出现绿环配「等待 USB」；App 内回首页不再被当成意外离开而重复拉起首页；USB线按钮按首页当前链路分流，CarLife 也走有线（AOA）"
+  "size": 19896036,
+  "sha256": "ea53cffe7dc8b6845a0edc2b178fe11654389110dae902d82ca44f7ac164bd7b",
+  "notes": "三指左划/右划开关仪表盘投屏（首页、设置页、CarPlay 画面、CarLife 画面都认）；打开时绑定原厂 ExternalDisplayApService 并把结果写日志；启动 6 秒输出全部 Display 列表（仪表盘探测）"
 }
