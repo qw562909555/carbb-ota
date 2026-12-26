@@ -1,13 +1,13 @@
 {
-  "versionCode": 3317,
-  "versionName": "0.5.15-single143",
-  "apk": "Carbb_0.5.15-single143.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single143.apk",
+  "versionCode": 3318,
+  "versionName": "0.5.15-single144",
+  "apk": "Carbb_0.5.15-single144.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single144.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single143.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single143.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single144.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single144.apk"
   ],
-  "size": 19867105,
-  "sha256": "fbfa9b7c610b629f6413358379daf365e78b3242c787989ada4ff8fba5252e06",
-  "notes": "0.5.15-single143：照上游作者那一版把自动启动做回最简单的形态——开关开着，打开 Carbb 就直接 connect，不先探蓝牙、不判会话残留、不看上次按过断开、不改道。我们之前在这一步堆了一串前置判断，任何一条不满足就整条链路都不起，这就是「自动启动一次都没成功过」。另外：自动连接不再被「申请定位权限 / 先识别手机 / 按记忆改道」拦住（直接进连接主体）；网络探测线程异常时 20 秒自动复位，首页不会再永久卡在「检查网络」；启动 4 秒后再打一行 RUNNING build 版本日志，云端能直接看出车机上跑的是哪一版。"
+  "size": 19867615,
+  "sha256": "788b4cb75a19da5b68d8784f8299b7c6a164ead4ec310ccd5ab8cc9db274a66f",
+  "notes": "0.5.15-single144：自动启动真的会连了（上一版已经能起连接），这次修它起错方向——以前按「用户上次选的连接方式」决定有线还是无线，默认是有线，于是每次开机都去等一根永远不插的 USB 线，首页停在「正在等待 USB 连接的 iPhone」。现在按物理事实选：USB 上真的插着 iPhone 才走有线，没插就走无线。另外首页那个「USB线」按钮以前只是跳去设置页，现在直接按有线发起连接（有线这条路是通的），已在跑别的会话时先停干净再切，避免两条会话打架。"
 }
