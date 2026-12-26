@@ -1,13 +1,13 @@
 {
-  "versionCode": 3329,
-  "versionName": "0.5.15-single155",
-  "apk": "Carbb_0.5.15-single155.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single155.apk",
+  "versionCode": 3330,
+  "versionName": "0.5.15-single156",
+  "apk": "Carbb_0.5.15-single156.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single156.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single155.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single155.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single156.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single156.apk"
   ],
-  "size": 19907167,
-  "sha256": "6053c0d8d43132baf9ba4854b1615cd8e32fc72355f35a99b597099d2ad07e4d",
-  "notes": "CarLife 投屏帧率四档：自适应/60/45/30；30 仅手动选择，自适应最低只落 45"
+  "size": 19914601,
+  "sha256": "d84fd9ad2aad50fc2b21d314fe14d89bb2fb4001f86adbc8d3eb5174ec0df136",
+  "notes": "点击延迟修复：触摸改为异步写队列（不再在主线程写 socket）；TCP 调优（控制/事件/音频 NODELAY，视频 512KB 接收缓冲）；触摸调试日志不再写盘"
 }
