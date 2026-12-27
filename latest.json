@@ -1,13 +1,13 @@
 {
-  "versionCode": 3339,
-  "versionName": "0.5.15-single165",
-  "apk": "Carbb_0.5.15-single165.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single165.apk",
+  "versionCode": 3340,
+  "versionName": "0.5.15-single166",
+  "apk": "Carbb_0.5.15-single166.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single166.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single165.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single165.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single166.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single166.apk"
   ],
-  "size": 19904409,
-  "sha256": "b160dec6de8eada988926c166782e8c2be261d0537675c16f7c3a40eaeac12e9",
-  "notes": "会话与界面分离第一步：把寄居在宿主里的会话单例抽成独立单元，控制器改成单一真源（界面不再自持一份副本），为后面把创建/销毁搬进会话层铺路。功能行为不变"
+  "size": 19905002,
+  "sha256": "d8131c72e0dfdd3a0141e5c79855688d13cac25873353b31b076ad8ffe409bb1",
+  "notes": "会话与界面分离完成：建会话的整条顺序（造渲染器→挂表面/首帧→造解码→造控制器→挂媒体键→记录→起前台→start）从宿主搬进会话对象，宿主只剩一个调用并交出「怎么造」的能力；sink/display 也收成单一真源，转屏改走会话回写。功能行为不变"
 }
