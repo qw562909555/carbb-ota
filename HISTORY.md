@@ -1,3 +1,12 @@
+## 0.5.15-single162 (3336)
+
+- 新增投屏会话租约（`ProjectionLease`）：照 QPlay 的 `ProjectionArbiter` 语义，进程内只允许一条链路持有投屏会话，**不排队、不等待**
+- 为什么需要：CarPlay 与 CarLife 抢的是同一批物理资源（画面层、音频焦点、Wi-Fi 射频/热点、蓝牙通道），此前只有 `LiveSessions` 两个布尔互相置 false——标记改了，对方的网络、解码器、音频一个都没停，于是谁都能在对方活着时再起一份，表现就是「一条好的状态下点另一条，两条都不正常」
+- 接入点：CarPlay 在 `connectInner` 入口、CarLife 在 `startFrom` 入口申请；被拒即停下并提示「XX 正在投屏，先断开再切」
+- 归还是自动的：`LiveSessions` 置 false 时同步归还，覆盖全部既有清零点，不用担心漏调
+- 建链宽限 120 秒：正在连接、还没出画面的链路不会被另一条抢走；超过宽限期仍未出画面才判定陈旧并回收，漏归还也不会把 App 永久锁死
+- 清掉 CarLink 遗留的 `libusbio` stub（`Android.mk` 的 usbio 模块与 `iccoa_usbio_stub.c`），so 从包内彻底移除
+
 ## 0.5.15-single161 (3335)
 
 - 修 AirPlay 事件通道双写者：`runEventRead` 给 iPhone 的 200 OK 与 `drainEventQueue` 的 HID 报告曾并发写同一个 socket，且各自调 `cipher.encrypt`（writeCounter 非原子）——密文流交织、nonce 乱序，对端解密失败，表现为点击不响应、画面停住、会话定期 RST

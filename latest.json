@@ -1,13 +1,13 @@
 {
-  "versionCode": 3335,
-  "versionName": "0.5.15-single161",
-  "apk": "Carbb_0.5.15-single161.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single161.apk",
+  "versionCode": 3336,
+  "versionName": "0.5.15-single162",
+  "apk": "Carbb_0.5.15-single162.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single162.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single161.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single161.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single162.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single162.apk"
   ],
-  "size": 19916588,
-  "sha256": "7e28a3e5cd0a8b8191ed49c10174ddab4cf49ad3f179652d45b49b3e5df4237c",
-  "notes": "修 AirPlay 事件通道双写者：给 iPhone 的响应和 HID 报告曾并发写同一 socket 且各自加密，密文交织、nonce 乱序，导致点击不响应、画面停住、会话被断开；现在只留一个写者。CarLink 自检整体撤出（4.2 上崩在系统 linker），包体减小约 2.9MB"
+  "size": 19905642,
+  "sha256": "23720f1fdbd33fe08ec300960a7e4629c2e72b230ad6454cb7a5643a88815fa4",
+  "notes": "新增投屏会话租约：CarPlay 与 CarLife 抢的是同一批物理资源（画面层、音频焦点、Wi-Fi 射频、蓝牙通道），以前只有两个布尔互相置 false——标记改了，但对方的网络、解码器、音频一个都没停，于是谁都能在对方活着时再起一份。现在同一时刻只许一条链路持有会话，另一条发起时直接停下并提示「XX 正在投屏，先断开再切」，不再两条一起建链。顺带清掉 CarLink 遗留的 libusbio stub"
 }
