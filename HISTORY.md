@@ -1,3 +1,12 @@
+## 0.5.15-single163 (3337)
+
+- 修首页状态串栏：CarPlay 在后台自动重连时写「正在重新连接 iPhone」，会跑到 CarLife 那一栏变成「步骤 2/6 + iPhone 文案」。根因是 `HostLaunch.report` 不看 `stageOwner`，而且 `CrvHomeView.drawHome` 每次绘制都无条件读阶段字段，绕过了 `stageMatchesHome`
+- 阶段字段加所有权：`report(...)` 新增 `owner` 参数，不属于自己的写入直接丢弃；CarPlay 的 6 处、CarLife 的 5 处、首页代 CarLife 的 4 处全部带上归属
+- `drawHome` 只显示本栏对应的那条链路；另一条链路的阶段一律清空，不再借用
+- 用户在首页点 CarLife 时 `claimStage("carlife")`，步骤写入权跟着人走
+- 圆环不再把「手机已接入、正在建画面」（`ringState==2`）写成「已连接」，改为「正在建画面」——以前和进度条的「连接中断，正在重试」同屏显示两个相反状态
+- 租约补最后一块：CarPlay 后台重连（`restartCarPlay`）前先看会话归属，另一条链路已接管就停手并记日志，不再一边重连一边让 CarLife 跑
+
 ## 0.5.15-single162 (3336)
 
 - 新增投屏会话租约（`ProjectionLease`）：照 QPlay 的 `ProjectionArbiter` 语义，进程内只允许一条链路持有投屏会话，**不排队、不等待**

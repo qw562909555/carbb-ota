@@ -1,13 +1,13 @@
 {
-  "versionCode": 3336,
-  "versionName": "0.5.15-single162",
-  "apk": "Carbb_0.5.15-single162.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single162.apk",
+  "versionCode": 3337,
+  "versionName": "0.5.15-single163",
+  "apk": "Carbb_0.5.15-single163.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single163.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single162.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single162.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single163.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single163.apk"
   ],
-  "size": 19905642,
-  "sha256": "23720f1fdbd33fe08ec300960a7e4629c2e72b230ad6454cb7a5643a88815fa4",
-  "notes": "新增投屏会话租约：CarPlay 与 CarLife 抢的是同一批物理资源（画面层、音频焦点、Wi-Fi 射频、蓝牙通道），以前只有两个布尔互相置 false——标记改了，但对方的网络、解码器、音频一个都没停，于是谁都能在对方活着时再起一份。现在同一时刻只许一条链路持有会话，另一条发起时直接停下并提示「XX 正在投屏，先断开再切」，不再两条一起建链。顺带清掉 CarLink 遗留的 libusbio stub"
+  "size": 19905895,
+  "sha256": "1a049e719f29b9528f765f7135311e0de719e8a9d781ce80f7a3e238913597ea",
+  "notes": "修首页状态串栏：CarPlay 在后台自动重连时写的「正在重新连接 iPhone」会跑到 CarLife 那一栏，变成步骤 2/6 + iPhone 文案；同时圆环把「手机已接入、正在建画面」也写成「已连接」，和进度条上的「连接中断，正在重试」互相打脸。现在阶段字段带所有权、页面只显示本栏那条链路的状态，圆环按真实相显示「正在建画面」。另外补上租约的最后一块：CarPlay 后台重连前要看会话归属，另一条链路已经接管就停手"
 }
