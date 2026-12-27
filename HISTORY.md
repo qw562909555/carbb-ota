@@ -1,3 +1,8 @@
+## 0.5.15-single178 (vc3352)
+- `HostLaunch.report` 的阶梯判定对两条链路都生效；`claimStage` 两条都重置起点（CarLife 步序单调，重连靠这里归零）。
+- 新增 `media/H264Sps`：从 SPS 解析真实宽高（含 frame crop、去 emulation prevention）；`AapVideoDecoder.startIfReady` 改按 SPS 尺寸 `configure`，解析失败退回协商值。
+- `H264SpsTest` 4 条；单测合计 37 条全过。
+
 ## 0.5.15-single177 (vc3351)
 - 新增 `policy/CarPlayStages`：六步名称表、`TOTAL`、`clamp`、`isFinal` 单一真源；`CarPlayHostActivity.CARPLAY_STAGES` 改指向它，`reportCarPlayStage` 不再自带名称 when 分支。
 - 新增 `CarPlayStagesTest` 4 条，单测合计 33 条全过。

@@ -1,13 +1,13 @@
 {
-  "versionCode": 3351,
-  "versionName": "0.5.15-single177",
-  "apk": "Carbb_0.5.15-single177.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single177.apk",
+  "versionCode": 3352,
+  "versionName": "0.5.15-single178",
+  "apk": "Carbb_0.5.15-single178.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single178.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single177.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single177.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single178.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single178.apk"
   ],
-  "size": 19908678,
-  "sha256": "b9810e2c272cdd39ce50f2a98e4776e16a27a3aefca00470a87d248007eda5cc",
-  "notes": "阶段定义从宿主里搬出来：六步的名称表、步数、钳位只在 policy.CarPlayStages 有一份，首页、会话、诊断共用；宿主只留看门狗和界面刷新。行为不变，补 4 条单测（共 33 条全过）。"
+  "size": 19908898,
+  "sha256": "3eda5e198f5990cc30e88711ad23fd193c951de51a38cbce2c0e3567055ba6e8",
+  "notes": "CarLife 两处：① 步骤条也套「只许前进」（它的步序本来就是单调 1→6，重连走重置起点，不需要靠「不加约束」回避）；② 解码器改按流里 SPS 的真实分辨率配置，不再用协商尺寸——两边不一致时 4.2 的厂商硬解会按错的宽高分配输出缓冲，表现就是花屏/错行。SPS 解析不出来一律退回协商值。新增 4 条 SPS 单测，合计 37 条全过。"
 }
