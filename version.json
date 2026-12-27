@@ -1,13 +1,13 @@
 {
-  "versionCode": 3333,
-  "versionName": "0.5.15-single159",
-  "apk": "Carbb_0.5.15-single159.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single159.apk",
+  "versionCode": 3334,
+  "versionName": "0.5.15-single160",
+  "apk": "Carbb_0.5.15-single160.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single160.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single159.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single159.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single160.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single160.apk"
   ],
-  "size": 19914346,
-  "sha256": "dcaa0a247386a0600d4b8c322cc263b79eb70def7ed076fb269a76957ff5c99a",
-  "notes": "静止画面不再被当成断流（控制通道活跃时推迟探针到30秒）；网卡计数读不到不再记故障；方控抢注册失败静默降级"
+  "size": 22839498,
+  "sha256": "6d81e4f7ae9bff00afba341719f6197afbe4963a7472f2d446705fddb73ef01b",
+  "notes": "CarLink（ICCOA）SDK 自检：仅后台探测 native 库/关键类加载情况并写诊断日志，界面与 CarPlay/CarLife 流程完全未改动"
 }

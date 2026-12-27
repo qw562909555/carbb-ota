@@ -1,3 +1,8 @@
+## 0.5.15-single160 (3334)
+
+- 新增 CarLink（ICCOA）SDK 自检：启动时后台探测 libqatfork/libovmsink/libusbio 加载、DexClassLoader 建立、7 个关键类是否存在、UCarAdapter 静态入口，结果写入诊断日志 `iccoa` 分类
+- 本版只验证可行性，无界面入口，不影响首页与 CarPlay/CarLife
+
 ## 0.5.15-single159 (3333)
 
 - 视频守夜：主屏静止且控制通道活跃时不再每 10 秒要关键帧，推迟到 30 秒（静止画面是常态，不是断流）
