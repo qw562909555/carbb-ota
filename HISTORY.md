@@ -1233,3 +1233,8 @@ RFCOMM 直连 channel 3 优先
 - 每帧日志不再落盘，降频到 300 帧
 - 首页每秒同步只在 page=home 时执行
 - 新增实际接收帧率日志 carlife video rx Nfps
+
+### 0.5.15-single166 (3340)
+- 会话与界面分离收口：建会话的整条顺序搬进 `CarPlayBackgroundSession.start(ui, w, h, display)`，宿主只调一次并交出「怎么造」的能力（`SessionUi`：newSink / attachSink / newMedia / buildController / attachController / reportStage / startForegroundService / handleStopRequest / onStartFailed）
+- `sink`、`sessionDisplay` 一并收成单一真源（只读视图），转屏的两处本地 copy 改为 `updateDisplay()` 回写会话，不再各存一份
+- 行为不变，为后续「策略类 + 单测」腾出边界
