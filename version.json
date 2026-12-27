@@ -1,13 +1,13 @@
 {
-  "versionCode": 3344,
-  "versionName": "0.5.15-single170",
-  "apk": "Carbb_0.5.15-single170.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single170.apk",
+  "versionCode": 3345,
+  "versionName": "0.5.15-single171",
+  "apk": "Carbb_0.5.15-single171.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single171.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single170.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single170.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single171.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single171.apk"
   ],
-  "size": 19909059,
-  "sha256": "573860968af687a734606e38f363ca2d7ce438c71e04f5999528bf111592e679",
-  "notes": "修复重连卡在步骤 2/6「清理旧会话」：清理旧会话现在会真正关闭旧会话（以前只丢句柄，旧控制器还在后台占着 AirPlay 端口与蓝牙通道，新会话起不来），并给收尾加了异常兜底，闸门不会再卡住。设置页字号/图标/间距全部还原（16sp/26dp/10dp）。"
+  "size": 19908954,
+  "sha256": "ca716508372145d07fe16c24124e5a33be60c9e93a30b46248f3e163703228e4",
+  "notes": "重连卡 2/6「清理旧会话」修复：清理旧会话现在真正关闭旧会话并等它关干净再重起（以前只丢句柄，旧控制器仍占着 AirPlay 端口与蓝牙通道）；收尾异常兜底，闸门不会再卡死。另外把「上一次会话怎么处置」抽成带单测的策略（8 条用例全过）。设置页字号/图标/间距保持原样 16sp/26dp/10dp。"
 }
