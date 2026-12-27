@@ -1,13 +1,13 @@
 {
-  "versionCode": 3342,
-  "versionName": "0.5.15-single168",
-  "apk": "Carbb_0.5.15-single168.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single168.apk",
+  "versionCode": 3344,
+  "versionName": "0.5.15-single170",
+  "apk": "Carbb_0.5.15-single170.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single170.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single168.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single168.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single170.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single170.apk"
   ],
-  "size": 19905879,
-  "sha256": "0c4afefee21ce99d03bd9a369c05904c231d609e9281264e316edac9e53b72c7",
-  "notes": "出画面之后进度条不再停在 3/6：首帧直接写第 6 步，收到画面格式报第 4 步、首包报第 5 步。设置页窄栏英文类别名不再是 Connectio…（降到 13sp、图标与间距收窄）。"
+  "size": 19909059,
+  "sha256": "573860968af687a734606e38f363ca2d7ce438c71e04f5999528bf111592e679",
+  "notes": "修复重连卡在步骤 2/6「清理旧会话」：清理旧会话现在会真正关闭旧会话（以前只丢句柄，旧控制器还在后台占着 AirPlay 端口与蓝牙通道，新会话起不来），并给收尾加了异常兜底，闸门不会再卡住。设置页字号/图标/间距全部还原（16sp/26dp/10dp）。"
 }
