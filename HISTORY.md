@@ -1282,3 +1282,11 @@ RFCOMM 直连 channel 3 优先
 
 ## 0.5.15-single180 (3354)
 - AndroidMediaSink.setSurface 幂等：surfaces[type] 已是同一块面时直接返回，不再 discardFrames。
+
+- changeSurface 本身对同一块面早返回，那次清帧是纯损失（回来后必须等下一个关键帧 = 回来黑一下）。
+- beginSurfaceDetach 会把面从 surfaces 移除，真需要重绑（表面销毁重建）的路径不受影响。
+
+## 0.5.15-single181 (3355)
+- 新增 `policy/VideoStallCausePolicy`：停顿先归因，分 PHONE_IDLE / STARVED_OF_KEYFRAME / STALLED 三类（饥饿上限 15s）。
+- `AndroidMediaSink`：记录最近输入时间、以及「关键帧是否产出过输出」（看渲染晚于喂入，不看喂没喂）；饥饿只补关键帧、不消耗重建配额，手机停流完全不动解码器。
+- 日志停顿带 `cause=`，5 条归因单测，合计 42 条全过。

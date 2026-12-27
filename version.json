@@ -1,13 +1,13 @@
 {
-  "versionCode": 3354,
-  "versionName": "0.5.15-single180",
-  "apk": "Carbb_0.5.15-single178.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single178.apk",
+  "versionCode": 3355,
+  "versionName": "0.5.15-single181",
+  "apk": "Carbb_0.5.15-single181.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single181.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single178.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single178.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single181.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single181.apk"
   ],
-  "size": 19908898,
-  "sha256": "3eda5e198f5990cc30e88711ad23fd193c951de51a38cbce2c0e3567055ba6e8",
-  "notes": "CarLife 两处：① 步骤条也套「只许前进」（它的步序本来就是单调 1→6，重连走重置起点，不需要靠「不加约束」回避）；② 解码器改按流里 SPS 的真实分辨率配置，不再用协商尺寸——两边不一致时 4.2 的厂商硬解会按错的宽高分配输出缓冲，表现就是花屏/错行。SPS 解析不出来一律退回协商值。新增 4 条 SPS 单测，合计 37 条全过。"
+  "size": 19910348,
+  "sha256": "aa9b9fd518f5c17c1770c2b6af40cf10c6f2bf949a1fe6e01b58ba081a6db83c",
+  "notes": "停顿时先归因再动手：把「手机侧停了」「喂了关键帧但一帧没解出来（饥饿）」「真卡死」三类分开。以前只要输入在来、输出没有，就按卡死走重建；而饥饿时重建会让解码器从下一个 P 帧开始、同样解不出，再把等待重新计时，越修越黑。现在饥饿只补关键帧、不消耗重建配额，并给 15 秒饥饿上限（超过才按真卡死处理）；手机侧停流则完全不动解码器。日志里停顿会带上 cause=PHONE_IDLE/STARVED_OF_KEYFRAME/STALLED，黑屏能直接看出是哪一段。新增 5 条归因单测，合计 42 条全过。叠加 179/180。"
 }
