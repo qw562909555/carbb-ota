@@ -1,13 +1,13 @@
 {
-  "versionCode": 3353,
-  "versionName": "0.5.15-single179",
-  "apk": "Carbb_0.5.15-single179.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single179.apk",
+  "versionCode": 3354,
+  "versionName": "0.5.15-single180",
+  "apk": "Carbb_0.5.15-single180.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single180.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single179.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single179.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single180.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single180.apk"
   ],
-  "size": 19909269,
-  "sha256": "7b368e7573f222abab9224026a5019b4335200f89aa2100398eb73f2b62e0aff",
-  "notes": "回首页不再释放解码器（真正的断联重建根因）。原来回首页一律 beginSurfaceDetach(parkMain=true)，API17 没有 setOutputSurface，PARKED 被降级成 RELEASED，解码器当场释放→手机端断流→回来重建重握手。而画面层只是用 topMargin 挪出屏幕，表面根本没销毁，压根不需要 detach。现在回首页保持解码器继续往这块面渲，手机端照常收到消费确认；只有真离开（切后台/锁屏）才仍 park。"
+  "size": 19909310,
+  "sha256": "e276e8f187695eba63a0e0d7e9f512a8a9b8fe2409b93a908fdcdbc0b955b3ce",
+  "notes": "setSurface 加幂等：同一块面重复下发不再先清帧队列。以前每次重复 setSurface 会 discardFrames，回来后必须等下一个关键帧，就是「回来黑一下」。解码器被 park 时会从 surfaces 里移除，真需要重绑的路径不受影响。叠加 179 的「回首页不释放解码器」。"
 }

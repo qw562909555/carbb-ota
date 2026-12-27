@@ -1279,3 +1279,6 @@ RFCOMM 直连 channel 3 优先
 - 回首页不再调用 beginSurfaceDetach(parkMain=true)：API17 上 PARKED 会降级 RELEASED 并释放解码器，是「连上返回主页就断联重建」的根因。
 - 画面层只是 topMargin 挪出屏幕，表面未销毁，解码器继续渲、手机端继续收消费确认。
 - 只有 onPause（切后台/锁屏）仍 park，保持原逻辑；表面真销毁仍走 surfaceDestroyed 的 detach。
+
+## 0.5.15-single180 (3354)
+- AndroidMediaSink.setSurface 幂等：surfaces[type] 已是同一块面时直接返回，不再 discardFrames。
