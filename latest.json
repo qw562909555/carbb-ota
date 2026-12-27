@@ -1,13 +1,13 @@
 {
-  "versionCode": 3330,
-  "versionName": "0.5.15-single156",
-  "apk": "Carbb_0.5.15-single156.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single156.apk",
+  "versionCode": 3332,
+  "versionName": "0.5.15-single158",
+  "apk": "Carbb_0.5.15-single158.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single158.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single156.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single156.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single158.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single158.apk"
   ],
-  "size": 19914601,
-  "sha256": "d84fd9ad2aad50fc2b21d314fe14d89bb2fb4001f86adbc8d3eb5174ec0df136",
-  "notes": "点击延迟修复：触摸改为异步写队列（不再在主线程写 socket）；TCP 调优（控制/事件/音频 NODELAY，视频 512KB 接收缓冲）；触摸调试日志不再写盘"
+  "size": 19914419,
+  "sha256": "65cec45d04f2118829921ba4c3da0afe47e1f41e1b83d1397951fcdb54de6ec2",
+  "notes": "修复触摸发送回归：事件通道不再丢包（流式加密丢一包会整条失效），滑动位移帧在明文层合并、按下抬起帧一律保留；画面层不在屏上时不再吃触摸"
 }
