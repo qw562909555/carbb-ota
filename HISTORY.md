@@ -1,3 +1,12 @@
+## 0.5.15-single161 (3335)
+
+- 修 AirPlay 事件通道双写者：`runEventRead` 给 iPhone 的 200 OK 与 `drainEventQueue` 的 HID 报告曾并发写同一个 socket，且各自调 `cipher.encrypt`（writeCounter 非原子）——密文流交织、nonce 乱序，对端解密失败，表现为点击不响应、画面停住、会话定期 RST
+- 事件通道现在只有一个写者（airplay-event-writer），响应也走同一队列，加密串行执行
+- 队列满时优先丢可合并的移动帧，不再连响应/按下帧一起丢
+- 连接建立瞬间 writer 先于 cipher 启动时，等待就绪而不是把已出队的帧扔掉
+- CarLink（ICCOA）自检整体撤出主包：在 Android 4.2 上崩在系统 linker（SIGSEGV，runCatching 抓不住），每次启动都可能闪退；dex 与 so 留档在 tools/carlink/removed/
+- 包体由 22.8MB 降到 19.9MB
+
 ## 0.5.15-single160 (3334)
 
 - 新增 CarLink（ICCOA）SDK 自检：启动时后台探测 libqatfork/libovmsink/libusbio 加载、DexClassLoader 建立、7 个关键类是否存在、UCarAdapter 静态入口，结果写入诊断日志 `iccoa` 分类

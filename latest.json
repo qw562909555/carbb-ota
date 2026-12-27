@@ -1,13 +1,13 @@
 {
-  "versionCode": 3334,
-  "versionName": "0.5.15-single160",
-  "apk": "Carbb_0.5.15-single160.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single160.apk",
+  "versionCode": 3335,
+  "versionName": "0.5.15-single161",
+  "apk": "Carbb_0.5.15-single161.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single161.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single160.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single160.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single161.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single161.apk"
   ],
-  "size": 22839498,
-  "sha256": "6d81e4f7ae9bff00afba341719f6197afbe4963a7472f2d446705fddb73ef01b",
-  "notes": "CarLink（ICCOA）SDK 自检：仅后台探测 native 库/关键类加载情况并写诊断日志，界面与 CarPlay/CarLife 流程完全未改动"
+  "size": 19916588,
+  "sha256": "7e28a3e5cd0a8b8191ed49c10174ddab4cf49ad3f179652d45b49b3e5df4237c",
+  "notes": "修 AirPlay 事件通道双写者：给 iPhone 的响应和 HID 报告曾并发写同一 socket 且各自加密，密文交织、nonce 乱序，导致点击不响应、画面停住、会话被断开；现在只留一个写者。CarLink 自检整体撤出（4.2 上崩在系统 linker），包体减小约 2.9MB"
 }
