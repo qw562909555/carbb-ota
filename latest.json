@@ -1,13 +1,13 @@
 {
-  "versionCode": 3341,
-  "versionName": "0.5.15-single167",
-  "apk": "Carbb_0.5.15-single167.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single167.apk",
+  "versionCode": 3342,
+  "versionName": "0.5.15-single168",
+  "apk": "Carbb_0.5.15-single168.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single168.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single167.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single167.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single168.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single168.apk"
   ],
-  "size": 19905145,
-  "sha256": "b11b6522d0e405d6ce4c33fd7bb6d86a03a5522ca8a3c5be283f449c586d9f92",
-  "notes": "修两处会直接导致出不了画面的问题：1) 上一版把渲染器存进会话太晚，挂表面时拿到空，表面挂不上就一帧都出不去；2) 热点起来时不再重启蓝牙协议栈，避免把正在握手的通道剪断。另外车机邀请手机后主动下发一次 Wi-Fi 配置，不再干等手机来要；诊断里的配置计数改成前缀匹配，不再恒为 0"
+  "size": 19905879,
+  "sha256": "0c4afefee21ce99d03bd9a369c05904c231d609e9281264e316edac9e53b72c7",
+  "notes": "出画面之后进度条不再停在 3/6：首帧直接写第 6 步，收到画面格式报第 4 步、首包报第 5 步。设置页窄栏英文类别名不再是 Connectio…（降到 13sp、图标与间距收窄）。"
 }
