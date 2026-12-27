@@ -1,3 +1,7 @@
+## 0.5.15-single175 (vc3349)
+- QPlay 三步里的第 1 项落地：`onPause` 在 Surface 还活着时先 `parkVideoForHome("paused")`，不再把换面留到 `surfaceDestroyed`；`onResume` 调 `unparkVideoForPicture()` 接回面并要关键帧。
+- 4.2 没有 PixelCopy（API 24），缩略图探非黑在 API17 不可行；等价判据沿用「解码真出帧且累计 ≥3 帧才让路」。
+
 ## 0.5.15-single174 (vc3348)
 - 回首页断流根因：`AndroidMediaSink.detach` 在 API<23 把 park 降级为 `releaseDecoder`，且 `beginSurfaceDetach` 只是往解码队列排一个 detach，队列里积压的帧继续灌进没有输出面的解码器，累到阈值判成 `output stalled`，之后每帧等关键帧，链路被拖死。
 - 修法（对齐 Open Headunit `DecoderStopPolicy` 语义）：`requestDetach` 在调用线程就落闸 `parkWithoutSurface` 并 `queue.discardFrames()`；`feed()` 落闸期只丢不喂、禁止在此重建；`changeSurface` 拿到有效 surface 自动解闸并重新 configure + 要关键帧。

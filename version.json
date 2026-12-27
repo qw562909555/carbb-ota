@@ -1,13 +1,13 @@
 {
-  "versionCode": 3348,
-  "versionName": "0.5.15-single174",
-  "apk": "Carbb_0.5.15-single174.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single174.apk",
+  "versionCode": 3349,
+  "versionName": "0.5.15-single175",
+  "apk": "Carbb_0.5.15-single175.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single175.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single174.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single174.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single175.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single175.apk"
   ],
-  "size": 19909722,
-  "sha256": "47cf90bff055c0bd497cf65ec877611c48d683acb7b4b5738f8162db84bf32a3",
-  "notes": "回首页不再断流：4.2（API 17）没有 setOutputSurface，park 只能退化成释放解码器，而排队中的几十帧仍会灌进一个没有输出面的解码器，累到阈值就判成 output stalled，之后每帧都等关键帧，整条流被拖死——这就是「返回主页几秒后断联重建」。现在按参考实现（Open Headunit 的 DecoderStopPolicy 语义）在 surface 一离开就落闸停喂、当场清空积压，回画面时重新接面并要关键帧。另带入视频饥饿计数：连续三次握手过却没出过一帧，云端日志里会写明链路吞吐压不住当前画质。单测 29 条全过。"
+  "size": 19909399,
+  "sha256": "42fa173659bd7f601d4c9227dfcbe2a4befd157841465c8f7c3b735146b9b54d",
+  "notes": "按参考实现的固定顺序，把「换面」提前到 Surface 还活着的时候：onPause 先把解码输出摘下来（此时面还在），surfaceDestroyed 到达时已经没有画面依赖它了；onResume 立刻接回这块面并要一个关键帧，不用等下一次 IDR。这一版连同上一版的「落闸停喂 + 清积压」一起，治「回首页/切页断流、再进来黑一段」。"
 }
