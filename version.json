@@ -1,13 +1,13 @@
 {
-  "versionCode": 3346,
-  "versionName": "0.5.15-single172",
-  "apk": "Carbb_0.5.15-single172.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single172.apk",
+  "versionCode": 3347,
+  "versionName": "0.5.15-single173",
+  "apk": "Carbb_0.5.15-single173.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single173.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single172.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single172.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single173.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single173.apk"
   ],
-  "size": 19907594,
-  "sha256": "048dbbbce0deaabaa089366c33000257790ff2f9d26ba4515090942240676c33",
-  "notes": "首页步骤条只许前进：画面已经出来之后，后台旧路径不再把进度拖回 3/6；重新开始一次连接才把阶梯放回起点。会话处置与步骤阶梯都抽成带单测的策略（14 条用例全过）。重连卡 2/6「清理旧会话」修复继续保留。"
+  "size": 19906740,
+  "sha256": "553191229efcfecbfb3134c058f151d5057270f81f9ff51d3415dac6513d6308",
+  "notes": "方控按键不再重复触发：一次按键会从有序广播、方控接收器、原厂私有广播、窗口事件四路进来，以前只有「最后一个键+120ms」压不住，一次按键发两个动作。现在按事件身份精确判重，无身份按 600ms/300ms 窗口，按住超 2 秒的卡键放行。这一步 23 条单测全过。"
 }
