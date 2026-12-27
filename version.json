@@ -1,13 +1,13 @@
 {
-  "versionCode": 3332,
-  "versionName": "0.5.15-single158",
-  "apk": "Carbb_0.5.15-single158.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single158.apk",
+  "versionCode": 3333,
+  "versionName": "0.5.15-single159",
+  "apk": "Carbb_0.5.15-single159.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single159.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single158.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single158.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single159.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single159.apk"
   ],
-  "size": 19914419,
-  "sha256": "65cec45d04f2118829921ba4c3da0afe47e1f41e1b83d1397951fcdb54de6ec2",
-  "notes": "修复触摸发送回归：事件通道不再丢包（流式加密丢一包会整条失效），滑动位移帧在明文层合并、按下抬起帧一律保留；画面层不在屏上时不再吃触摸"
+  "size": 19914346,
+  "sha256": "dcaa0a247386a0600d4b8c322cc263b79eb70def7ed076fb269a76957ff5c99a",
+  "notes": "静止画面不再被当成断流（控制通道活跃时推迟探针到30秒）；网卡计数读不到不再记故障；方控抢注册失败静默降级"
 }
