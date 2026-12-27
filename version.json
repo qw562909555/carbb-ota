@@ -1,13 +1,13 @@
 {
-  "versionCode": 3365,
-  "versionName": "0.5.15-cluster191",
-  "apk": "Carbb_0.5.15-cluster191.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-cluster191.apk",
+  "versionCode": 3366,
+  "versionName": "0.5.15-cluster192",
+  "apk": "Carbb_0.5.15-cluster192.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-cluster192.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-cluster191.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-cluster191.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-cluster192.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-cluster192.apk"
   ],
-  "size": 19917091,
-  "sha256": "bde7d5f7389bd3a07edbf8f0cdc8fcff117c379e1aef0becca9904a4c0ede7d2",
-  "notes": "仪表投屏（cluster191）：新增设置页左侧「仪表」入口，把 iPhone 导航画面投到仪表盘中间那块内容区。①CarPlay 走协议原生仪表流（stream 111，800×300，30fps，颜色与中控同源），不再截屏镜像；②落点为新建 CrvClusterOverlay：display 1（HDMI 屏 800×480）+ 窗口 type 2006 + Ridge switchSource(66) 切源，三段齐才出画面；③CarLife 同样投仪表：同一路视频再解一份送仪表，按比例居中、两侧留黑，操作仍在中控屏；④设置页分类新增「仪表」（蓝牙·显示·音频·导航·仪表·车辆·诊断·CarLife），仪表卡内含开关与说明；⑤修英文 settings_cluster_summary 撇号导致的资源编译失败。叠加 182~190。"
+  "size": 19917141,
+  "sha256": "2f3cb6da2f4c5b6a18426c04c93c34de866e37a7c9908f2a7858799a1f539bea",
+  "notes": "仪表投屏并进「导航」页（cluster192）：①左侧栏不新增分类，「导航」页第一张卡就是仪表投屏，原来那句「此车机不支持比亚迪仪表盘和HUD」在本田上不再显示；②CarPlay 与 CarLife 拆成两个独立开关，互不牵连；③CarLife 画面层三指左滑直接开/右滑收回仪表，不再走死掉的原厂 AIDL 桥；④CarPlay 画面层三指左滑开仪表（会重连一次拿 stream 111），右滑立刻收回；⑤本田上隐藏比亚迪专属的 ADB 仪表模式与 OEM 保持项，按钮不再点了没反应。叠加 182~191。"
 }
