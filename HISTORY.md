@@ -1,3 +1,10 @@
+## 0.5.15-single164 (3338)
+
+- 阶段状态改成两条链路各持一份（照 QPlay 的结构）：`HostLaunch` 原来只有一份 `stageStep/stageTotal/stageText/stageHint/stageFailed`，两条链路抢着写，靠 `stageOwner`/`claimStage`/`mayWriteStage` 三层门控 + 绘制处再挡一次。层数越多越容易漏，漏一处就是「CarLife 栏里跳出正在重新连接 iPhone」
+- 现在：`carplayStage` 与 `carlifeStage` 两个独立 `LinkStage`。每条链路只写自己那份（`HostLaunch.carplayStage.text = ...` / `carlifeStage.text = ...`），首页 `drawHome` / `syncHostStage` / 状态节拍都按当前栏 `stageOf(mode)` 直读
+- 串栏、串步数、串提示词这一整类问题从结构上消失，不再依赖门控兜
+- 圆环文案：「手机已接入、正在建画面」显示「正在建画面」，不再写成「已连接」
+
 ## 0.5.15-single163 (3337)
 
 - 修首页状态串栏：CarPlay 在后台自动重连时写「正在重新连接 iPhone」，会跑到 CarLife 那一栏变成「步骤 2/6 + iPhone 文案」。根因是 `HostLaunch.report` 不看 `stageOwner`，而且 `CrvHomeView.drawHome` 每次绘制都无条件读阶段字段，绕过了 `stageMatchesHome`

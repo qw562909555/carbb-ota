@@ -1,13 +1,13 @@
 {
-  "versionCode": 3337,
-  "versionName": "0.5.15-single163",
-  "apk": "Carbb_0.5.15-single163.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single163.apk",
+  "versionCode": 3338,
+  "versionName": "0.5.15-single164",
+  "apk": "Carbb_0.5.15-single164.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single164.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single163.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single163.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single164.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single164.apk"
   ],
-  "size": 19905895,
-  "sha256": "1a049e719f29b9528f765f7135311e0de719e8a9d781ce80f7a3e238913597ea",
-  "notes": "修首页状态串栏：CarPlay 在后台自动重连时写的「正在重新连接 iPhone」会跑到 CarLife 那一栏，变成步骤 2/6 + iPhone 文案；同时圆环把「手机已接入、正在建画面」也写成「已连接」，和进度条上的「连接中断，正在重试」互相打脸。现在阶段字段带所有权、页面只显示本栏那条链路的状态，圆环按真实相显示「正在建画面」。另外补上租约的最后一块：CarPlay 后台重连前要看会话归属，另一条链路已经接管就停手"
+  "size": 19905775,
+  "sha256": "71da60f0b77f72d251c485ef2184855b2b4958e03a33b1d1caba9a4b4fb2a9f4",
+  "notes": "阶段状态改成两条链路各持一份（QPlay 的结构）：不再共用一份全局字段靠门控去挡，而是 CarPlay 和 CarLife 各有自己的 LinkStage，首页按当前那一栏直接读对应那份——串栏从结构上消失。圆环同步：「手机已接入、正在建画面」显示「正在建画面」，不再写成已连接"
 }
