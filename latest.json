@@ -1,13 +1,13 @@
 {
-  "versionCode": 3340,
-  "versionName": "0.5.15-single166",
-  "apk": "Carbb_0.5.15-single166.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single166.apk",
+  "versionCode": 3341,
+  "versionName": "0.5.15-single167",
+  "apk": "Carbb_0.5.15-single167.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single167.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single166.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single166.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single167.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single167.apk"
   ],
-  "size": 19905002,
-  "sha256": "d8131c72e0dfdd3a0141e5c79855688d13cac25873353b31b076ad8ffe409bb1",
-  "notes": "会话与界面分离完成：建会话的整条顺序（造渲染器→挂表面/首帧→造解码→造控制器→挂媒体键→记录→起前台→start）从宿主搬进会话对象，宿主只剩一个调用并交出「怎么造」的能力；sink/display 也收成单一真源，转屏改走会话回写。功能行为不变"
+  "size": 19905145,
+  "sha256": "b11b6522d0e405d6ce4c33fd7bb6d86a03a5522ca8a3c5be283f449c586d9f92",
+  "notes": "修两处会直接导致出不了画面的问题：1) 上一版把渲染器存进会话太晚，挂表面时拿到空，表面挂不上就一帧都出不去；2) 热点起来时不再重启蓝牙协议栈，避免把正在握手的通道剪断。另外车机邀请手机后主动下发一次 Wi-Fi 配置，不再干等手机来要；诊断里的配置计数改成前缀匹配，不再恒为 0"
 }

@@ -1238,3 +1238,11 @@ RFCOMM 直连 channel 3 优先
 - 会话与界面分离收口：建会话的整条顺序搬进 `CarPlayBackgroundSession.start(ui, w, h, display)`，宿主只调一次并交出「怎么造」的能力（`SessionUi`：newSink / attachSink / newMedia / buildController / attachController / reportStage / startForegroundService / handleStopRequest / onStartFailed）
 - `sink`、`sessionDisplay` 一并收成单一真源（只读视图），转屏的两处本地 copy 改为 `updateDisplay()` 回写会话，不再各存一份
 - 行为不变，为后续「策略类 + 单测」腾出边界
+
+### 0.5.15-single167 (3341)
+- 修 single166 的致命回归：渲染器存进会话的时机晚于挂表面，`sink` 读到空，表面没挂上 → 零帧、首页永远 3/6
+- 会话挂载挪到会话记录之后，仪表盘地图可见性等回读控制器的上报不再被跳过
+- 热点就绪后不再 `svc bluetooth disable/enable` 重置蓝牙协议栈（那一刻 iAP2 正在握手，重置会剪断通道，日志里的 handshake interrupted 就是它）
+- 车机发出 carplay-start-session 后，若一次 Wi-Fi 配置都没下发过，主动补发一次 0x5703（此前只在手机索取时给）
+- 0x5703 日志统一带 ssid/ips/port/channel/security；诊断计数改前缀匹配，`wifiConfigs` 不再恒为 0
+- 首页六步与状态文案去掉协议术语（AirPlay 会话 / 控制通道 / iAP2 等）
