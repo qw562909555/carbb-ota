@@ -1,3 +1,9 @@
+## 0.5.15-single165 (3339)
+
+- 会话与界面分离 · 第一步：`CarPlayBackgroundSession` 从 `CarPlayHostActivity.kt` 文件末尾抽成独立文件 `CarPlayBackgroundSession.kt`（纯移动，零行为变化）
+- 控制器改成单一真源：`CarPlayHostActivity` 原来自己持有一份 `controller`，和会话单例各存一个副本，5 处清空 + 2 处赋值必须两边都记，漏一处就「会话没了界面还以为活着」。现在界面侧是只读视图 `get() = CarPlayBackgroundSession.currentController()`，单例新增 `currentController()` / `currentSink()` 访问器
+- `sink` / `sessionDisplay` 暂不动：`sessionDisplay` 有两处本地改（`display.copy(rotation=…)`）不写回单例，要先补写回接口才能收口，留到下一步和创建段一起搬
+
 ## 0.5.15-single164 (3338)
 
 - 阶段状态改成两条链路各持一份（照 QPlay 的结构）：`HostLaunch` 原来只有一份 `stageStep/stageTotal/stageText/stageHint/stageFailed`，两条链路抢着写，靠 `stageOwner`/`claimStage`/`mayWriteStage` 三层门控 + 绘制处再挡一次。层数越多越容易漏，漏一处就是「CarLife 栏里跳出正在重新连接 iPhone」

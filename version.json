@@ -1,13 +1,13 @@
 {
-  "versionCode": 3338,
-  "versionName": "0.5.15-single164",
-  "apk": "Carbb_0.5.15-single164.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single164.apk",
+  "versionCode": 3339,
+  "versionName": "0.5.15-single165",
+  "apk": "Carbb_0.5.15-single165.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single165.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single164.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single164.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single165.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single165.apk"
   ],
-  "size": 19905775,
-  "sha256": "71da60f0b77f72d251c485ef2184855b2b4958e03a33b1d1caba9a4b4fb2a9f4",
-  "notes": "阶段状态改成两条链路各持一份（QPlay 的结构）：不再共用一份全局字段靠门控去挡，而是 CarPlay 和 CarLife 各有自己的 LinkStage，首页按当前那一栏直接读对应那份——串栏从结构上消失。圆环同步：「手机已接入、正在建画面」显示「正在建画面」，不再写成已连接"
+  "size": 19904409,
+  "sha256": "b160dec6de8eada988926c166782e8c2be261d0537675c16f7c3a40eaeac12e9",
+  "notes": "会话与界面分离第一步：把寄居在宿主里的会话单例抽成独立单元，控制器改成单一真源（界面不再自持一份副本），为后面把创建/销毁搬进会话层铺路。功能行为不变"
 }
