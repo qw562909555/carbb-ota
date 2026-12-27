@@ -1,3 +1,9 @@
+## 0.5.15-single174 (vc3348)
+- 回首页断流根因：`AndroidMediaSink.detach` 在 API<23 把 park 降级为 `releaseDecoder`，且 `beginSurfaceDetach` 只是往解码队列排一个 detach，队列里积压的帧继续灌进没有输出面的解码器，累到阈值判成 `output stalled`，之后每帧等关键帧，链路被拖死。
+- 修法（对齐 Open Headunit `DecoderStopPolicy` 语义）：`requestDetach` 在调用线程就落闸 `parkWithoutSurface` 并 `queue.discardFrames()`；`feed()` 落闸期只丢不喂、禁止在此重建；`changeSurface` 拿到有效 surface 自动解闸并重新 configure + 要关键帧。
+- 带入 `VideoStarvationPolicy`：连续 3 次握过手却一帧未出时写云端日志（只计数不降档）。
+- 单测 29 条全过（会话处置 8 / 步骤阶梯 6 / 按键去重 9 / 视频饥饿 6）。
+
 ## 0.5.15-single165 (3339)
 
 - 会话与界面分离 · 第一步：`CarPlayBackgroundSession` 从 `CarPlayHostActivity.kt` 文件末尾抽成独立文件 `CarPlayBackgroundSession.kt`（纯移动，零行为变化）

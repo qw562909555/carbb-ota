@@ -1,13 +1,13 @@
 {
-  "versionCode": 3347,
-  "versionName": "0.5.15-single173",
-  "apk": "Carbb_0.5.15-single173.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single173.apk",
+  "versionCode": 3348,
+  "versionName": "0.5.15-single174",
+  "apk": "Carbb_0.5.15-single174.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single174.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single173.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single173.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single174.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single174.apk"
   ],
-  "size": 19906740,
-  "sha256": "553191229efcfecbfb3134c058f151d5057270f81f9ff51d3415dac6513d6308",
-  "notes": "方控按键不再重复触发：一次按键会从有序广播、方控接收器、原厂私有广播、窗口事件四路进来，以前只有「最后一个键+120ms」压不住，一次按键发两个动作。现在按事件身份精确判重，无身份按 600ms/300ms 窗口，按住超 2 秒的卡键放行。这一步 23 条单测全过。"
+  "size": 19909722,
+  "sha256": "47cf90bff055c0bd497cf65ec877611c48d683acb7b4b5738f8162db84bf32a3",
+  "notes": "回首页不再断流：4.2（API 17）没有 setOutputSurface，park 只能退化成释放解码器，而排队中的几十帧仍会灌进一个没有输出面的解码器，累到阈值就判成 output stalled，之后每帧都等关键帧，整条流被拖死——这就是「返回主页几秒后断联重建」。现在按参考实现（Open Headunit 的 DecoderStopPolicy 语义）在 surface 一离开就落闸停喂、当场清空积压，回画面时重新接面并要关键帧。另带入视频饥饿计数：连续三次握手过却没出过一帧，云端日志里会写明链路吞吐压不住当前画质。单测 29 条全过。"
 }
