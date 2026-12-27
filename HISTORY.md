@@ -1,3 +1,7 @@
+## 0.5.15-single176 (vc3350)
+- `CarPlayBackgroundSession.closeHandle(controller, timeoutMs, onSinkClose)`：会话拆除顺序（先控制器、再渲染器，异常不外泄）收进会话对象。
+- `shutdown()` 与 `disposeStaleThenStart()` 两处重复编排改为调用它；行为不变，出口唯一。
+
 ## 0.5.15-single175 (vc3349)
 - QPlay 三步里的第 1 项落地：`onPause` 在 Surface 还活着时先 `parkVideoForHome("paused")`，不再把换面留到 `surfaceDestroyed`；`onResume` 调 `unparkVideoForPicture()` 接回面并要关键帧。
 - 4.2 没有 PixelCopy（API 24），缩略图探非黑在 API17 不可行；等价判据沿用「解码真出帧且累计 ≥3 帧才让路」。

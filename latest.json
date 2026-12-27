@@ -1,13 +1,13 @@
 {
-  "versionCode": 3349,
-  "versionName": "0.5.15-single175",
-  "apk": "Carbb_0.5.15-single175.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single175.apk",
+  "versionCode": 3350,
+  "versionName": "0.5.15-single176",
+  "apk": "Carbb_0.5.15-single176.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single176.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single175.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single175.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single176.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single176.apk"
   ],
-  "size": 19909399,
-  "sha256": "42fa173659bd7f601d4c9227dfcbe2a4befd157841465c8f7c3b735146b9b54d",
-  "notes": "按参考实现的固定顺序，把「换面」提前到 Surface 还活着的时候：onPause 先把解码输出摘下来（此时面还在），surfaceDestroyed 到达时已经没有画面依赖它了；onResume 立刻接回这块面并要一个关键帧，不用等下一次 IDR。这一版连同上一版的「落闸停喂 + 清积压」一起，治「回首页/切页断流、再进来黑一段」。"
+  "size": 19909218,
+  "sha256": "b46705a2469f8980783ce23412c000f926cd1a652f6c3db43f1acc2a9f466133",
+  "notes": "把「关会话」的顺序收回会话对象：控制器先关、关不干净也要继续收渲染器，界面只决定什么时候调。以前这段在「断开」和「清理旧会话」里各写一遍，两边写歪一点就出现「UI 说断开了、声音还在跑」或「重连卡在清理旧会话」。功能行为不变，改的是拆解顺序只有一个出口。"
 }
