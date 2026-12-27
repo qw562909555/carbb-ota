@@ -1296,3 +1296,8 @@ RFCOMM 直连 channel 3 优先
 - 首页返回不再 `startActivity(HOME)` 跳原厂桌面，改为停在首页并提示「已在首页」。
 - 删掉恒为 false 的 `HostLaunch.exitingByUser` 死标记与相关「再按一次」注释，不留新旧两套。
 - 叠加 182/184/185/186/187/188：WiFi 页死状态、冷启动假连接态、连接去重只挡 UI 双热区（内部三条续跑放行）、断开作废排队阶段反馈。
+
+## 0.5.15-single190 (3364)
+- 蓝牙连接/断开改走原厂 `com.hsae.bluetoothservice`（connectA2dp/connectHfp/disConnect/disConnectA2dp），框架反射只作回退。
+- 蓝牙页补 Android 12+ 运行时权限（SCAN/CONNECT/ADVERTISE）；manifest 补 BLUETOOTH_ADVERTISE。
+- 修「回首页→再进画面→返回直接回桌面」：用户点卡片回画面时清「已回首页」闸门（openProjection byUserTouch）。

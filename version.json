@@ -1,13 +1,13 @@
 {
-  "versionCode": 3363,
-  "versionName": "0.5.15-single189",
-  "apk": "Carbb_0.5.15-single189.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single189.apk",
+  "versionCode": 3364,
+  "versionName": "0.5.15-single190",
+  "apk": "Carbb_0.5.15-single190.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single190.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single189.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single189.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single190.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single190.apk"
   ],
-  "size": 19910384,
-  "sha256": "53aa6b121b5057d102a763818b35154f2af527e2182743f36140ab88e4b98ba9",
-  "notes": "返回键语义改成「一次到位」：CarPlay 画面层、CarPlay 宿主、CarLife 画面三处原来都要 3 秒内按两次才回首页（第一次只弹一句），现在按一次直接回首页且会话保活（socket/解码都不动，点卡片画面就回来）；首页再按不再 startActivity(HOME) 跳原厂桌面，只提示「已在首页」。同时清掉恒为 false 的 exitingByUser 死标记与各处「再按一次」注释。叠加 182/184/185/186/187/188：删 WiFi 页死状态「诊断读取中…」、冷启动假连接态（HostLaunch.connecting 不看 aborted）、连接去重只挡 UI 双热区点击（放到 connectFromTap，内部蓝牙识别/定位权限/网络探测三条续跑一律放行，否则流程停在 detected mode=HOSTAPD 不动）、断开时 connectEpoch++ 作废排队中的 3s/8s 阶段反馈（否则断开 4 秒后横幅又被写回「等待手机上的 CarLife」）。"
+  "size": 19910111,
+  "sha256": "b000d7ef68e2158ae6545fed77ffd580d90eb14492a18074dd8962f0a50f45e5",
+  "notes": "蓝牙「连不上/断不开」按根因修：①连接与断开不再走框架反射（BluetoothA2dp.connect/disconnect 是 @hide + BLUETOOTH_PRIVILEGED，第三方永远拿不到），改走原厂 com.hsae.bluetoothservice 的 IBluetoothManager（connectA2dp/connectHfp/disConnect/disConnectA2dp，它在自己进程里跑，自带系统权限），原厂服务不可用才回退框架；②蓝牙页补 Android 12+ 运行时权限请求（BLUETOOTH_SCAN/CONNECT/ADVERTISE），没有它整页读不到设备；③manifest 补 BLUETOOTH_ADVERTISE。另修「回首页→再进画面→按返回直接回桌面」：用户点卡片/连接手机回画面时清掉「已回首页」闸门（openProjection(byUserTouch)，不清则 reveal 被挡、画面进不去、返回键还按首页处理），返回键三处统一为一次直达首页且首页不再跳原厂桌面。叠加 182~189。"
 }
