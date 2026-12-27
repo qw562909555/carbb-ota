@@ -1274,3 +1274,8 @@ RFCOMM 直连 channel 3 优先
 - 六步推进对齐首页：首帧写第 6 步（原来写的是全链路 13/17 步，画出来了进度条还停在 3/6）；收到画面格式报 4「准备画面」、首包报 5「接收画面」，各只报一次
 - 设置页窄栏：英文类别名从 16sp 降到 13sp、图标 26→22、图标间距 10→6，184dp 栏宽下不再出现「Connectio…」
 - `CARBB_必保改动.md` 补齐 single163~168，含 single163（门控思路被 164 取代）与 single166（回归）两条教训
+
+## 0.5.15-single179 (3353)
+- 回首页不再调用 beginSurfaceDetach(parkMain=true)：API17 上 PARKED 会降级 RELEASED 并释放解码器，是「连上返回主页就断联重建」的根因。
+- 画面层只是 topMargin 挪出屏幕，表面未销毁，解码器继续渲、手机端继续收消费确认。
+- 只有 onPause（切后台/锁屏）仍 park，保持原逻辑；表面真销毁仍走 surfaceDestroyed 的 detach。
