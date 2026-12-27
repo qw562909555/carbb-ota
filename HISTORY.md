@@ -1290,3 +1290,9 @@ RFCOMM 直连 channel 3 优先
 - 新增 `policy/VideoStallCausePolicy`：停顿先归因，分 PHONE_IDLE / STARVED_OF_KEYFRAME / STALLED 三类（饥饿上限 15s）。
 - `AndroidMediaSink`：记录最近输入时间、以及「关键帧是否产出过输出」（看渲染晚于喂入，不看喂没喂）；饥饿只补关键帧、不消耗重建配额，手机停流完全不动解码器。
 - 日志停顿带 `cause=`，5 条归因单测，合计 42 条全过。
+
+## 0.5.15-single189 (3363)
+- 返回键一次到位：CarPlay 画面层 / CarPlay 宿主 / CarLife 画面三处不再「3 秒内按两次」，按一次直接回首页，会话保活。
+- 首页返回不再 `startActivity(HOME)` 跳原厂桌面，改为停在首页并提示「已在首页」。
+- 删掉恒为 false 的 `HostLaunch.exitingByUser` 死标记与相关「再按一次」注释，不留新旧两套。
+- 叠加 182/184/185/186/187/188：WiFi 页死状态、冷启动假连接态、连接去重只挡 UI 双热区（内部三条续跑放行）、断开作废排队阶段反馈。

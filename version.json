@@ -1,13 +1,13 @@
 {
-  "versionCode": 3355,
-  "versionName": "0.5.15-single181",
-  "apk": "Carbb_0.5.15-single181.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single181.apk",
+  "versionCode": 3363,
+  "versionName": "0.5.15-single189",
+  "apk": "Carbb_0.5.15-single189.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single189.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single181.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single181.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single189.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single189.apk"
   ],
-  "size": 19910348,
-  "sha256": "aa9b9fd518f5c17c1770c2b6af40cf10c6f2bf949a1fe6e01b58ba081a6db83c",
-  "notes": "停顿时先归因再动手：把「手机侧停了」「喂了关键帧但一帧没解出来（饥饿）」「真卡死」三类分开。以前只要输入在来、输出没有，就按卡死走重建；而饥饿时重建会让解码器从下一个 P 帧开始、同样解不出，再把等待重新计时，越修越黑。现在饥饿只补关键帧、不消耗重建配额，并给 15 秒饥饿上限（超过才按真卡死处理）；手机侧停流则完全不动解码器。日志里停顿会带上 cause=PHONE_IDLE/STARVED_OF_KEYFRAME/STALLED，黑屏能直接看出是哪一段。新增 5 条归因单测，合计 42 条全过。叠加 179/180。"
+  "size": 19910384,
+  "sha256": "53aa6b121b5057d102a763818b35154f2af527e2182743f36140ab88e4b98ba9",
+  "notes": "返回键语义改成「一次到位」：CarPlay 画面层、CarPlay 宿主、CarLife 画面三处原来都要 3 秒内按两次才回首页（第一次只弹一句），现在按一次直接回首页且会话保活（socket/解码都不动，点卡片画面就回来）；首页再按不再 startActivity(HOME) 跳原厂桌面，只提示「已在首页」。同时清掉恒为 false 的 exitingByUser 死标记与各处「再按一次」注释。叠加 182/184/185/186/187/188：删 WiFi 页死状态「诊断读取中…」、冷启动假连接态（HostLaunch.connecting 不看 aborted）、连接去重只挡 UI 双热区点击（放到 connectFromTap，内部蓝牙识别/定位权限/网络探测三条续跑一律放行，否则流程停在 detected mode=HOSTAPD 不动）、断开时 connectEpoch++ 作废排队中的 3s/8s 阶段反馈（否则断开 4 秒后横幅又被写回「等待手机上的 CarLife」）。"
 }
