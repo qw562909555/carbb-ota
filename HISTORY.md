@@ -1,3 +1,7 @@
+## 0.5.15-single177 (vc3351)
+- 新增 `policy/CarPlayStages`：六步名称表、`TOTAL`、`clamp`、`isFinal` 单一真源；`CarPlayHostActivity.CARPLAY_STAGES` 改指向它，`reportCarPlayStage` 不再自带名称 when 分支。
+- 新增 `CarPlayStagesTest` 4 条，单测合计 33 条全过。
+
 ## 0.5.15-single176 (vc3350)
 - `CarPlayBackgroundSession.closeHandle(controller, timeoutMs, onSinkClose)`：会话拆除顺序（先控制器、再渲染器，异常不外泄）收进会话对象。
 - `shutdown()` 与 `disposeStaleThenStart()` 两处重复编排改为调用它；行为不变，出口唯一。

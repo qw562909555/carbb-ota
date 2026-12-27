@@ -1,13 +1,13 @@
 {
-  "versionCode": 3350,
-  "versionName": "0.5.15-single176",
-  "apk": "Carbb_0.5.15-single176.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single176.apk",
+  "versionCode": 3351,
+  "versionName": "0.5.15-single177",
+  "apk": "Carbb_0.5.15-single177.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single177.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single176.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single176.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-single177.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-single177.apk"
   ],
-  "size": 19909218,
-  "sha256": "b46705a2469f8980783ce23412c000f926cd1a652f6c3db43f1acc2a9f466133",
-  "notes": "把「关会话」的顺序收回会话对象：控制器先关、关不干净也要继续收渲染器，界面只决定什么时候调。以前这段在「断开」和「清理旧会话」里各写一遍，两边写歪一点就出现「UI 说断开了、声音还在跑」或「重连卡在清理旧会话」。功能行为不变，改的是拆解顺序只有一个出口。"
+  "size": 19908678,
+  "sha256": "b9810e2c272cdd39ce50f2a98e4776e16a27a3aefca00470a87d248007eda5cc",
+  "notes": "阶段定义从宿主里搬出来：六步的名称表、步数、钳位只在 policy.CarPlayStages 有一份，首页、会话、诊断共用；宿主只留看门狗和界面刷新。行为不变，补 4 条单测（共 33 条全过）。"
 }
