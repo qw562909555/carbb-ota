@@ -1,9 +1,9 @@
 {
-  "versionCode": 3376,
-  "versionName": "0.5.15-cluster200",
-  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-cluster200.apk",
-  "size": 19922947,
-  "sha256": "c47ffcad117ac5a5d2c21409d3c84403b5d08c759d8cea58fb3105b91729f2c4",
+  "versionCode": 3377,
+  "versionName": "0.5.15-cluster201",
+  "url": "https://aka.doubaocdn.com/s/coeb7nqJXz",
+  "size": 19922585,
+  "sha256": "6df743878dec1e3b49add40b4a29a5607fd393763394f069a7952f1baddf1ba9",
   "notes": [
     "CarLife 关键帧请求加 force：解码器重建后的 IDR 请求不再被 1.5 秒节流挡掉（日志实测每次丢 15~17 帧才等到关键帧）",
     "解码器候选排除 secure：OMX.Nvidia.h264.decode.secure 只能输出受保护缓冲，配普通 Surface 会花屏/绿屏",

@@ -1320,3 +1320,8 @@ RFCOMM 直连 channel 3 优先
 ## 0.5.15-cluster200 (3376)
 - requestVideoReset(force)：重建后的 IDR 请求只挡 400ms，不再被 1.5s 节流吃掉
 - pickHardwareDecoder 排除 .secure（花屏/绿屏来源）
+
+## 0.5.15-cluster201 (3377)
+- 解码输入缓冲统一等 5×10ms：普通帧不再「拿不到就丢」，避免断参考链后等 IDR 丢 15~17 帧
+- 收包/解码线程提到 URGENT_DISPLAY：滑动动画期间不被系统降级
+- 上屏节流窗口改半帧：4.2 SurfaceFlinger 每 VSYNC 只合成一次，成串到达的帧不再被整串丢掉（右划卡片过渡跳格的直接原因）
