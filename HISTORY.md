@@ -1,3 +1,8 @@
+## 0.5.15-cluster216 (3392)
+- 回首页不再移动画面层：DiPlayActivity.onCarPlayLayerVisible(false) 由 moveCarPlayLayerOffScreen(layer,true) 改为 bringHomeToFront()（把除画面层外的可见子 View 提到最前），层保持 VISIBLE、位置不变，手势层 GONE。
+- 根因（来自 15:09 实车段）：层用 topMargin 移出屏幕后，Android 7+ 会断开 SurfaceView 的 buffer queue，解码器 releaseOutputBuffer 阻塞，输入线程 readMaxMs=1024ms，手机收不到消费确认，16.8 秒后 control I/O failed: Software caused connection abort。两次会话都是 16.4/16.8 秒固定断。
+- 附带：同段确认 seg 分段上传通道工作正常（15:09:25 cloud: segment seg-1228-150924.log 31KB -> ok）。
+
 ## 0.5.15-cluster215 (3391)
 - LogSegmentUploader：间隔 60s→20s，单段 600KB→128KB。原因：diplay.log 到 512KB 就被 SessionLogFile 轮转成 previous.log 并清空，一分钟 300KB 的日志量很容易撞在轮转上。
 - 轮转安全：发现 diplay.log 变短（length < offset）时不重置游标，改为把游标搬到 previous.log 同一字节位置继续读（rotate 是 copyTo，内容一一对应），读完再回新文件头。修复"日志缺一段"。
