@@ -1,3 +1,9 @@
+## 0.5.15-cluster217 (3393)
+- RECORD 前补时间同步协商（关键）：NtpClock.negotiate() 连发 5 个 RTCP 风格 timing 请求（0x80/0xD2/0x00/0x07，发送时间戳在 24..31），间隔 100ms，最多等 2000ms 收回响应，然后才回 RECORD 200。依据无线 CarPlay 接收端实现说明（会话流程 §16-18：Timing negotiation 必须在回答 RECORD 之前完成）。
+- timingPort 解析兼容字符串（原来只吃 Number，被解析成字符串时静默变 0，sender 根本不启动）。
+- NtpClock 接 debugLog：listening/peer/每 30 秒收发统计（txReq/rxResp/rxReq/txResp/synced）。
+- 回首页不再推出画面层（沿用 216），强制横屏（沿用 213）。
+
 ## 0.5.15-cluster216 (3392)
 - 回首页不再移动画面层：DiPlayActivity.onCarPlayLayerVisible(false) 由 moveCarPlayLayerOffScreen(layer,true) 改为 bringHomeToFront()（把除画面层外的可见子 View 提到最前），层保持 VISIBLE、位置不变，手势层 GONE。
 - 根因（来自 15:09 实车段）：层用 topMargin 移出屏幕后，Android 7+ 会断开 SurfaceView 的 buffer queue，解码器 releaseOutputBuffer 阻塞，输入线程 readMaxMs=1024ms，手机收不到消费确认，16.8 秒后 control I/O failed: Software caused connection abort。两次会话都是 16.4/16.8 秒固定断。

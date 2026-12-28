@@ -1,11 +1,11 @@
 {
-  "versionCode": "3392",
-  "versionName": "0.5.15-cluster216",
-  "url": "https://aka.doubaocdn.com/s/oG5321BH0a",
-  "size": "19940031",
-  "sha256": "7a6b6ac20e85d78241ce5d9318885155dd77d990e61be12a2784f691fa48190a",
+  "versionCode": "3393",
+  "versionName": "0.5.15-cluster217",
+  "url": "https://aka.doubaocdn.com/s/6QToG7CBgP",
+  "size": "19940677",
+  "sha256": "d0fa1f46b39e76ddd9fc30741e96f5f17ca60c9cceb7ef0cee3b53b47f8a59fd",
   "notes": [
-    "修回首页必断流：不再把画面层 topMargin 推出屏幕，改成把首页提到层前面盖住",
-    "原因：层离开可见区后系统断开 SurfaceView 的 buffer queue，解码器 render 阻塞、读输入卡 1024ms，手机端 16 秒后 RST"
+    "按无线 CarPlay 接收端的标准顺序：回答 RECORD 之前先做时间同步协商（5 个 timing 请求、100ms 间隔、等 2 秒）",
+    "timingPort 兼容字符串解析，并在没启动时明确写日志；NTP 收发统计每 30 秒一行"
   ]
 }
