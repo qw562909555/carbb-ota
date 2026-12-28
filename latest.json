@@ -1,12 +1,12 @@
 {
-  "versionCode": 3368,
-  "versionName": "0.5.15-cluster194",
-  "apk": "Carbb_0.5.15-cluster194.apk",
-  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-cluster194.apk",
+  "versionCode": 3370,
+  "versionName": "0.5.15-cluster195",
+  "apk": "Carbb_0.5.15-cluster195.apk",
+  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-cluster195.apk",
   "altUrls": [
     "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-cluster194.apk"
   ],
-  "size": 19918630,
-  "sha256": "dd442c0e4615332dcffc3d43399c3892d30c4371e416d95a5537f9795faed4b1",
-  "notes": "cluster194：\n1. CarLife 仪表改走软解（第二路硬解在这台 4.2 车机上起不来，所以仪表一直空），并主动向手机要一个关键帧；仪表按铺满裁剪显示地图。\n2. 返回键改回按两次：第一次提示「再按一次返回首页」，第二次才回。\n3. 没标签的手机不再当成 iPhone，不再自动起 CarPlay；只开 CarLife 端口等手机自己拨入。\n4. CarPlay 仪表链路不变。"
+  "size": 19920864,
+  "sha256": "0bdfebe661f2a590dab4a113f50fd9cc23dd2ba513fea497d436fdec0484a85b",
+  "notes": "cluster195：\n1. 按键音只留系统那一声（返回键/设置页不再响两声）。\n2. 设置页里点东西不再被后台状态顶回首页。\n3. CarLife 端口常开：断开后手机再拨进来直接进，不用先点开始连接再点手机连接；开机就挂上。\n4. CarLife 连着时 CarPlay 不再自己抢通道（手点 CarPlay 卡片仍可切）。\n5. CarLife 仪表镜像本版先关掉：它和主画面抢同一颗解码器，开着会花屏卡顿。\n6. 音频缓冲加大到 400ms、播放线程提优先级，听歌不再一顿一顿。\n7. 关掉系统连通性检测：WiFi 连着不再被标『无法访问互联网』。"
 }
