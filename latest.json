@@ -4,5 +4,11 @@
   "url": "https://aka.doubaocdn.com/s/pu1TaZtBxj",
   "size": 19920288,
   "sha256": "c8f50d4496459a1f85a6b293454eef16f4fa088e05bf5c40a72031d941711e13",
-  "notes": "cluster206 代码审计清理（清理死代码/失效设置，行为与 205 一致）：\n1) 删掉整套失效的「投屏帧率」三档设置（自适应/60/45/30）——205 之后它只写 prefs、没有任何消费者，\n   容易让人以为调了有用；帧率现在只由锅里存货闭环决定。设置页、prefs API、字符串一并删除。\n2) 删掉解码器里恒为 0 的 throttledFrames 计数与日志段（本地早就一帧不丢）。\n3) 删掉 leanInput 死参数（输入侧统一 5×10ms 柔等待）、空 if 块、dropDelta/lastQueueDrops 无用统计。\n4) CarPlay 侧无需同步这套锅：它已有 500ms 输入等待 + 参考链校验 + 不按帧率丢输出帧，\n   且 AirPlay 协议没有 FRAME_RATE_CHANGE 消息，只能靠 TCP 背压，风险大于收益（详见交付说明）。"
+  "notes": [
+    "代码审计清理（行为与 205 完全一致，不引入新逻辑）：清掉一批新旧并存的死代码",
+    "删掉整套失效的「投屏帧率」三档设置（自适应/60/45/30）：205 之后它只写 prefs、没有任何消费者，留着只会让人以为调了有用。设置 UI、prefs API、字符串全部删除",
+    "删掉解码器里恒为 0 的 throttledFrames 计数与日志段（本地早已一帧不丢）",
+    "删掉 leanInput 死参数（输入侧统一 5×10ms 柔等待）、空 if 块、dropDelta/lastQueueDrops 无用统计",
+    "CarPlay 侧结论：不同步这套锅——它已有 500ms 输入等待 + 参考链校验 + 输出不按帧率丢帧，且 AirPlay 没有帧率变更消息，只能靠 TCP 背压，风险大于收益"
+  ]
 }
