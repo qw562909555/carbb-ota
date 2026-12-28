@@ -1,13 +1,13 @@
 {
-  "versionCode": 3366,
-  "versionName": "0.5.15-cluster192",
-  "apk": "Carbb_0.5.15-cluster192.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-cluster192.apk",
+  "versionCode": 3367,
+  "versionName": "0.5.15-cluster193",
+  "apk": "Carbb_0.5.15-cluster193.apk",
+  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-cluster193.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-cluster192.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-cluster192.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-cluster193.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-cluster193.apk"
   ],
-  "size": 19917141,
-  "sha256": "2f3cb6da2f4c5b6a18426c04c93c34de866e37a7c9908f2a7858799a1f539bea",
-  "notes": "仪表投屏并进「导航」页（cluster192）：①左侧栏不新增分类，「导航」页第一张卡就是仪表投屏，原来那句「此车机不支持比亚迪仪表盘和HUD」在本田上不再显示；②CarPlay 与 CarLife 拆成两个独立开关，互不牵连；③CarLife 画面层三指左滑直接开/右滑收回仪表，不再走死掉的原厂 AIDL 桥；④CarPlay 画面层三指左滑开仪表（会重连一次拿 stream 111），右滑立刻收回；⑤本田上隐藏比亚迪专属的 ADB 仪表模式与 OEM 保持项，按钮不再点了没反应。叠加 182~191。"
+  "size": 19918317,
+  "sha256": "85f84d27bb6913382108d35ad594feca654be104d46c2a2632ddf533c9fc8f9d",
+  "notes": "稳定性修复（cluster193）：①CarLife 等首帧不再 12 秒一刀切踢回首页——手机还在说话就一直等（最多 5 轮），之前「进画面→自己跳回主页→再进」就是这条；判死后锁拨入从 15 秒降到 3 秒。②仪表改成「真有画面才切源」：CarLife 要等第二解码器出过帧才让 Ridge 切 66，8 秒等不到就自动收回，不再出现「切过去一片空白/原厂提示」。③关仪表开关立刻把仪表交回原厂（静态 turnOff），Activity 已退也能收。④修「开 CarLife 却提示 CarPlay 正在投屏」：租约存活判据不再用 120 秒固定宽限，改看真实会话对象，CarPlay 早退了就能直接连。⑤返回键按键音去抖 400→900ms，不再连响两声。⑥CarPlay 与 CarLife 独立开关；仪表并入导航页第一张卡；画面层三指左滑开、右滑收。叠加 182~192。"
 }
