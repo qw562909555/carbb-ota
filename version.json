@@ -1,12 +1,14 @@
 {
-  "versionCode": 3399,
-  "versionName": "0.5.15-cluster223",
-  "url": "https://aka.doubaocdn.com/s/pLJ8UnPhh1",
-  "size": 19942718,
-  "sha256": "9d49a96aaeca12de82a08be3df51984a59a26b333f4b17ab1df43cab49e012f8",
+  "versionCode": 3400,
+  "versionName": "0.5.15-cluster224-base",
+  "url": "https://aka.doubaocdn.com/s/yHDFmniRyk",
+  "size": 19935893,
+  "sha256": "6b507ff9a210c909f715b327f6ffa297d7700a10a223568442433fd8d1e6bf34",
   "notes": [
-    "回首页/切后台不再切输出面：TextureView 下 park 与 unpark 全部跳过，帧继续进同一张纹理，会话与解码器零重建",
-    "补 WAKE_LOCK 权限，Wi-Fi 高性能锁 + CPU 唤醒锁真正生效",
-    "首页/画面层/桌面三态互切；首连不再把画面层推出屏"
-  ]
+    "回退到干净基线：撤销 cluster216~223 的全部治断流补丁",
+    "恢复层随会话进出挪位、park/unpark 走原始 detach 逻辑",
+    "去掉 targetSdk=23、WAKE_LOCK、额外 Wi-Fi 锁与三态改动",
+    "保留：强制横屏锁定、分段日志上云、诊断页"
+  ],
+  "publishedAt": "2026-12-28T17:51:57+08:00"
 }

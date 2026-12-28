@@ -1,3 +1,8 @@
+## 0.5.15-cluster224-base (3400)
+- 回退到干净基线：撤销 216~223 的治断流补丁，恢复原始层/park 逻辑
+- 保留强制横屏、分段日志、诊断页
+- https://aka.doubaocdn.com/s/yHDFmniRyk
+
 ## 0.5.15-cluster217 (3393)
 - RECORD 前补时间同步协商（关键）：NtpClock.negotiate() 连发 5 个 RTCP 风格 timing 请求（0x80/0xD2/0x00/0x07，发送时间戳在 24..31），间隔 100ms，最多等 2000ms 收回响应，然后才回 RECORD 200。依据无线 CarPlay 接收端实现说明（会话流程 §16-18：Timing negotiation 必须在回答 RECORD 之前完成）。
 - timingPort 解析兼容字符串（原来只吃 Number，被解析成字符串时静默变 0，sender 根本不启动）。
