@@ -1,15 +1,15 @@
 {
-  "versionCode": 3401,
-  "versionName": "0.5.15-cluster225",
-  "url": "https://aka.doubaocdn.com/s/Gthd9cCAE8",
-  "size": 16842989,
-  "sha256": "78c65069e2df0b2a3e5e1d84e6435be874b74d6218034ab332bcc8aaaa57622a",
+  "versionCode": 3402,
+  "versionName": "0.5.15-cluster226",
+  "url": "https://aka.doubaocdn.com/s/k7pxVjDZai",
+  "size": 16841655,
+  "sha256": "156bf0e48846e44e5eed2c5b823413b0e35feba95d95be05d965427f05bf9b78",
   "notes": [
-    "包体瘦身：18.88MB -> 15.93MB",
-    "删掉 x86/x86_64 原生库（只给模拟器用）",
-    "排除 BouncyCastle 后量子测试向量（1MB，运行时不加载）",
-    "删除 11 个零引用类",
-    "功能无改动，会话逻辑与 224-base 完全一致"
+    "更新流程：删除 canRequestPackageInstalls() 预判框，直接交系统安装器",
+    "220 降 targetSdk 打开的老分支不再拦更新",
+    "授权返回后直接进安装器，省掉二次确认",
+    "新增 install request 日志（authorized 值）便于复核",
+    "会话/画面逻辑与 224-base 一致"
   ],
-  "publishedAt": "2026-12-28T18:47:47+08:00"
+  "publishedAt": "2026-12-28T21:17:21+08:00"
 }

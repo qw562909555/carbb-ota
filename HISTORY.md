@@ -1,3 +1,8 @@
+## 0.5.15-cluster226 (3402)
+- 删掉 canRequestPackageInstalls() 预判框（220 降 targetSdk 后被打通的老分支），直接交系统安装器
+- 授权返回即进安装器，不再二次确认
+- https://aka.doubaocdn.com/s/k7pxVjDZai
+
 ## 0.5.15-cluster225 (3401)
 - 瘦身 18.88MB -> 15.93MB：去 x86/x86_64、排除 bouncycastle 后量子测试向量、删 11 个零引用类
 - 会话/画面逻辑与 224-base 一致
