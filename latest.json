@@ -1,12 +1,13 @@
 {
-  "versionCode": 3380,
-  "versionName": "0.5.15-cluster204",
-  "url": "https://aka.doubaocdn.com/s/JTmsViMZXm",
-  "size": 19924924,
-  "sha256": "98a72178f18ab761b21e1bca50f90cd867d42d246dce668daa7f7f407abf3097",
+  "versionCode": 3381,
+  "versionName": "0.5.15-cluster205",
+  "url": "https://aka.doubaocdn.com/s/ACAlzcGV4u",
+  "size": 19924328,
+  "sha256": "c6e91785df36d273eb7d695de0dad3ad01d2eaf6088013f171b1fbf2cc50c60f",
   "notes": [
-    "删掉本地全部按帧率节流/降档：日志实测手机送 37fps、本地 45 档只上屏 15fps（throttled 累计 6300+ 帧），米送来了锅还在往外倒",
-    "新增「告诉手机我是大锅」：收到手机自报帧率低于 60 时，发 VIDEO_ENCODER_FRAME_RATE_CHANGE 请求 60fps，并把手机回的 DONE 记进日志",
-    "保留：收包/解码分档（解码 URGENT_DISPLAY）、码流队列 10 帧、关键帧插队绝不丢 IDR、日志带 queue=n/10"
+    "锅加深到 32 帧（约 0.53s 存货）：手机一次 burst 七八帧能全放下；手机过热/来不及送时靠存货续画面，不会当场冻住",
+    "水位节拍：队列超过 8 帧就按 60fps 节拍匀速出画（削峰）；没超就立即喂，不加延迟",
+    "挖锅底：积压超过 16 帧且正好来 IDR 时，清掉旧的从关键帧重开，把延迟一次拉回 0",
+    "闭环流控（少要取多要）：锅满>=20帧 向手机要 24fps、半锅 12~19 要 40fps、见底<=2 要 60fps；同值不重发、3 秒最小间隔"
   ]
 }
