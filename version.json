@@ -1,14 +1,14 @@
 {
-  "versionCode": 3387,
-  "versionName": "0.5.15-cluster211",
-  "url": "https://aka.doubaocdn.com/s/NPhNd2ZO3p",
-  "size": 19938039,
-  "sha256": "039be6ab61f570a8e921ab44995c9243e4f3d901098fa877c981fd677395e474",
+  "versionCode": 3388,
+  "versionName": "0.5.15-cluster212",
+  "url": "https://aka.doubaocdn.com/s/mLS1RbYVb9",
+  "size": 19935873,
+  "sha256": "ac25b6f5cf7ca84233aff6fc63289ac17b04fbd7725445d5d49b51cb6506d80b",
   "notes": [
-    "启动即自动存档：应用进程一起来就开一个 90 秒全量日志窗口，写 connect-MMdd-HHmmss.log，封盘后 gzip 压成附件自动推到云端（ntfy 附件实测 288KB 一次 PUT 成功，不受 4096 字节文本限制），我这边直接下载整份，不用你发",
-    "连接也自动存档：日志里出现 CarPlay/CarLife 的 connect/session/stage 行，同样自动开 90 秒全量窗口并上传；车机本地留最近 5 份",
-    "为什么这就够：你说的问题都在刚连上那几十秒，而内存环只有 4000 行、文件按 512KB 轮转，事后去取早就被冲掉；现在是当场封盘上传，永远留得住",
-    "局域网仍是随时可拉：http://车机IP:8008/connect 列存档并下载单份，/mem 内存环，/log 文件全量",
-    "云端文本通道继续跑关键行 + 20 秒心跳（209 已修好 4KB 切包与常驻），作为低成本实时流"
+    "修「装了十版还是一直提示已是最新」：CDN 清单有 12 小时缓存，实测 cdn.jsdelivr 仍返回 3355/single181、gcore 返回 3365/cluster191，车机又刚好只有这两个源能连上，于是判定不更新。现在每次查询给 CDN 入口带分钟级时间戳参数，强制回源拿当次真实清单",
+    "含 211：启动/连接后 90 秒全量日志自动存档（gzip 附件上云，我直接下载，不用你发）",
+    "含 209：云端文本通道按 UTF-8 字节切 3.7KB、常驻推送、关键行过滤 + 20 秒心跳",
+    "含 207：设置-诊断页显示本机日志 http://车机IP:8008/log，/mem 内存环 4000 行零磁盘 IO",
+    "含 206：删掉失效的投屏帧率三档、throttledFrames、leanInput 等死代码"
   ]
 }

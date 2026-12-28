@@ -1361,3 +1361,6 @@ RFCOMM 直连 channel 3 优先
 - 连接触发同样开窗：日志命中 carplay/carlife + connect/session/stage/pair/开始 等组合词即开始存档，本地保留最近 5 份。
 - 后台 10 秒 tick 保证没人写日志时也按时封盘上传；存档 < 8KB 不传。
 - 局域网 /connect 可列档与下载单份。
+
+## 0.5.15-cluster212 (3388)
+- OTA 清单缓存破除：CDN 入口带分钟级 t= 参数强制回源。实测 cdn.jsdelivr=3355/single181、gcore=3365/cluster191、fastly/raw=3387，车机只连得上旧 CDN 时永远判"已是最新"。
