@@ -1316,3 +1316,7 @@ RFCOMM 直连 channel 3 优先
 - RFCOMM 建链 20s 总预算，不再卡死「正在连接蓝牙 5/6」
 - 首页硬键放行：只转方向盘/媒体键给 CarLife；BACK/HOME 可退回原厂桌面
 - hsr.sh：热点 DHCP 三次自愈（补地址 + 重起 dnsmasq）
+
+## 0.5.15-cluster200 (3376)
+- requestVideoReset(force)：重建后的 IDR 请求只挡 400ms，不再被 1.5s 节流吃掉
+- pickHardwareDecoder 排除 .secure（花屏/绿屏来源）

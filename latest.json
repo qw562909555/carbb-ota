@@ -1,16 +1,12 @@
 {
-  "versionCode": 3375,
-  "versionName": "0.5.15-cluster199",
-  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-cluster199.apk",
-  "size": 19922810,
-  "sha256": "c38b397f0437a0ab06f25754bf17ee126ff8d5786ac68a3f48f43d0d06afc707",
+  "versionCode": 3376,
+  "versionName": "0.5.15-cluster200",
+  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-cluster200.apk",
+  "size": 19922947,
+  "sha256": "c47ffcad117ac5a5d2c21409d3c84403b5d08c759d8cea58fb3105b91729f2c4",
   "notes": [
-    "CarPlay 不再抢 CarLife 的蓝牙：无线流程拿到目标设备后按 MAC 查平台，是安卓机就直接结束这一轮，不开 iAP2 RFCOMM",
-    "蓝牙身份识别修掉缓存冒充：真探一轮没探到就清空上次的 MAC（换机后不再拿旧 iPhone 的 MAC 当现役设备）",
-    "开机自动接回上次那台手机的蓝牙（A2DP+免提，按记住的 MAC 排序，已连不动），没保存过的设备仍需手动连一次",
-    "RFCOMM 建链加 20 秒总预算：secure/insecure/4 个固定通道不再一条条各等 10 秒，界面不会卡死在「正在连接蓝牙 5/6」",
-    "车机面板硬键恢复：首页只把方向盘/媒体键转给 CarLife，HOME/MAP/AUDIO/TEL/音量留在车机；首页按返回/HOME 可退回原厂桌面",
-    "5G 热点 DHCP 自愈：dnsmasq 绑不上 67 端口或网卡丢地址时最多重试三次，手机不再停在「正在获取 IP」",
-    "WLAN 页 SSID 0x 乱码还原真名；显示网关/DNS/外网；关联后自检租约缺了就自动重连"
+    "CarLife 关键帧请求加 force：解码器重建后的 IDR 请求不再被 1.5 秒节流挡掉（日志实测每次丢 15~17 帧才等到关键帧）",
+    "解码器候选排除 secure：OMX.Nvidia.h264.decode.secure 只能输出受保护缓冲，配普通 Surface 会花屏/绿屏",
+    "其余保持 199：CarPlay 按 MAC 不抢 CarLife 蓝牙、首页硬键放行、热点 DHCP 自愈"
   ]
 }
