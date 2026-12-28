@@ -1,11 +1,12 @@
 {
-  "versionCode": "3389",
-  "versionName": "0.5.15-cluster213",
-  "url": "https://aka.doubaocdn.com/s/VsLX44w11L",
-  "size": "19935953",
-  "sha256": "5e50b91daad14f11647bd6fe0effe9be3f3f3d441a80f7f3e7bb305effcd9b90",
+  "versionCode": "3390",
+  "versionName": "0.5.15-cluster214",
+  "url": "https://aka.doubaocdn.com/s/8UQa7QQUsB",
+  "size": "19939423",
+  "sha256": "adcbac52725194afe21a9b3e4f2320f31ac531caf5068e0380e4800382e75b15",
   "notes": [
-    "强制横屏锁定：主界面/CarPlay/CarLife 全部改为 landscape，不再跟随传感器旋转",
-    "「随屏幕旋转 CarPlay」开关彻底停用（面板本来就是横的 2400x1080，跟传感器转只会把画面拧成竖的）"
+    "日志改成秒级可见：每 60 秒把新增日志整段压缩成附件上传，不再受 4KB 文本限制，也不会因为一块失败整段丢失",
+    "修回首页后每帧刷日志/每帧重排画面层：70 秒内 2000 多行冗余日志和卡顿消失",
+    "强制横屏锁定（沿用 213）"
   ]
 }

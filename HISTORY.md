@@ -1,3 +1,8 @@
+## 0.5.15-cluster214 (3390)
+- 新增 LogSegmentUploader：每 60 秒把 diplay.log 的增量整段（不过滤、不截断，单段上限 600KB）gzip 成附件上传，文件走 attachments 通道不受 4KB 限制；失败不推进 offset，下一轮重试不丢行。
+- 修 revealCarPlayVideo 的每帧循环：回首页被闸门挡下后加幂等标志 revealHeldByHome，不再每帧重新 park + 搬画面层。实测存档里 14:23:27~14:24:36 共 70 秒刷了 2000+ 行 "reveal held back"/"video parked"/"layer moved off screen"，并在每帧重置 Surface 层 layout。
+- startCarPlay 与 onCarPlayLayerVisible(true) 路径清闸门，保证用户点"继续观看"能立刻出画面。
+
 ## 0.5.15-cluster213 (3389)
 - 强制横屏锁定：DiPlayActivity 由无方向约束改为 landscape；CarPlayHostActivity / CarLifeActivity / CarPlayVideoActivity / ImageCropActivity 由 fullSensor 全部改为 landscape。
 - CarPlayRotation.enabled 硬返回 false：「随屏幕旋转 CarPlay」从此不生效，画布只按横屏 2400x1080 组装。
