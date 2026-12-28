@@ -1308,3 +1308,11 @@ RFCOMM 直连 channel 3 优先
 - 开机自动接回上次那台手机的蓝牙；未保存过的设备仍需手动连
 - 修播放中突然静音：暂停后恢复走 resume；MEDIA_STOP 观察窗 600ms→3s
 - WLAN 页 SSID 0x 乱码按 UTF-8 还原真名；显示网关/DNS/外网；DHCP 缺租约自动重连
+
+## 0.5.15-cluster199 (3375)
+- CarPlay 按 MAC 校验目标设备，安卓机（CarLife）直接跳过，不再抢它的蓝牙
+- probe 在 force 且未命中时清空缓存 MAC，修「换机后被当成旧 iPhone」
+- 开机 BtAutoConnect：按记住的 MAC 顺序接回蓝牙
+- RFCOMM 建链 20s 总预算，不再卡死「正在连接蓝牙 5/6」
+- 首页硬键放行：只转方向盘/媒体键给 CarLife；BACK/HOME 可退回原厂桌面
+- hsr.sh：热点 DHCP 三次自愈（补地址 + 重起 dnsmasq）

@@ -1,15 +1,16 @@
 {
-  "versionCode": 3374,
-  "versionName": "0.5.15-cluster198",
-  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-cluster198.apk",
-  "size": 19927511,
-  "sha256": "81e7d1060f8911535456a3c379b488e553f4bf9e78cac1935461a6f064c3839c",
+  "versionCode": 3375,
+  "versionName": "0.5.15-cluster199",
+  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-cluster199.apk",
+  "size": 19922810,
+  "sha256": "c38b397f0437a0ab06f25754bf17ee126ff8d5786ac68a3f48f43d0d06afc707",
   "notes": [
-    "没认出蓝牙 MAC 就一步都不动：删掉 197 里「打开就连接」的盲启动，回归按蓝牙 MAC 认身份，没有 iPhone 蓝牙在连就不建热点、不连 RFCOMM、不起 AirPlay",
-    "后台自动拉起预算从 10 轮降到 2 轮、冷却从 5 分钟拉到 10 分钟：不再每 12 秒拆一次蓝牙/热点/音频轨",
-    "开机自动接回上次那台手机的蓝牙（A2DP+免提，按记住的 MAC 排序，已连就不动），没保存过的设备仍要手动连一次",
-    "修「放着歌突然没声」：暂停后恢复用 resume 而不是 start（start 见到 running 直接返回，声音再也回不来）；停止观察窗 600ms 拉到 3s",
-    "WLAN 页当前连接不再显示 0x：4.2 对中文 SSID 返回十六进制，按 UTF-8 还原真名（已保存网络、附近网络同步）",
-    "WLAN 页显示网关/DNS/外网可达性；关联成功 4 秒后自检 DHCP 租约，缺租约自动重连一次（等价于手动关开一次 WLAN）"
+    "CarPlay 不再抢 CarLife 的蓝牙：无线流程拿到目标设备后按 MAC 查平台，是安卓机就直接结束这一轮，不开 iAP2 RFCOMM",
+    "蓝牙身份识别修掉缓存冒充：真探一轮没探到就清空上次的 MAC（换机后不再拿旧 iPhone 的 MAC 当现役设备）",
+    "开机自动接回上次那台手机的蓝牙（A2DP+免提，按记住的 MAC 排序，已连不动），没保存过的设备仍需手动连一次",
+    "RFCOMM 建链加 20 秒总预算：secure/insecure/4 个固定通道不再一条条各等 10 秒，界面不会卡死在「正在连接蓝牙 5/6」",
+    "车机面板硬键恢复：首页只把方向盘/媒体键转给 CarLife，HOME/MAP/AUDIO/TEL/音量留在车机；首页按返回/HOME 可退回原厂桌面",
+    "5G 热点 DHCP 自愈：dnsmasq 绑不上 67 端口或网卡丢地址时最多重试三次，手机不再停在「正在获取 IP」",
+    "WLAN 页 SSID 0x 乱码还原真名；显示网关/DNS/外网；关联后自检租约缺了就自动重连"
   ]
 }
