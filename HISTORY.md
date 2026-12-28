@@ -1,3 +1,8 @@
+## 0.5.15-cluster213 (3389)
+- 强制横屏锁定：DiPlayActivity 由无方向约束改为 landscape；CarPlayHostActivity / CarLifeActivity / CarPlayVideoActivity / ImageCropActivity 由 fullSensor 全部改为 landscape。
+- CarPlayRotation.enabled 硬返回 false：「随屏幕旋转 CarPlay」从此不生效，画布只按横屏 2400x1080 组装。
+- 原因：面板物理横向 2400x1080，但框架把 DisplayMetrics 报成竖屏 1080x2400，跟随传感器旋转会让画布、安全区、画面层反复按竖屏重算。
+
 ## 0.5.15-single178 (vc3352)
 - `HostLaunch.report` 的阶梯判定对两条链路都生效；`claimStage` 两条都重置起点（CarLife 步序单调，重连靠这里归零）。
 - 新增 `media/H264Sps`：从 SPS 解析真实宽高（含 frame crop、去 emulation prevention）；`AapVideoDecoder.startIfReady` 改按 SPS 尺寸 `configure`，解析失败退回协商值。

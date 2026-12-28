@@ -1,14 +1,11 @@
 {
-  "versionCode": 3388,
-  "versionName": "0.5.15-cluster212",
-  "url": "https://aka.doubaocdn.com/s/mLS1RbYVb9",
-  "size": 19935873,
-  "sha256": "ac25b6f5cf7ca84233aff6fc63289ac17b04fbd7725445d5d49b51cb6506d80b",
+  "versionCode": "3389",
+  "versionName": "0.5.15-cluster213",
+  "url": "https://aka.doubaocdn.com/s/VsLX44w11L",
+  "size": "19935953",
+  "sha256": "5e50b91daad14f11647bd6fe0effe9be3f3f3d441a80f7f3e7bb305effcd9b90",
   "notes": [
-    "修「装了十版还是一直提示已是最新」：CDN 清单有 12 小时缓存，实测 cdn.jsdelivr 仍返回 3355/single181、gcore 返回 3365/cluster191，车机又刚好只有这两个源能连上，于是判定不更新。现在每次查询给 CDN 入口带分钟级时间戳参数，强制回源拿当次真实清单",
-    "含 211：启动/连接后 90 秒全量日志自动存档（gzip 附件上云，我直接下载，不用你发）",
-    "含 209：云端文本通道按 UTF-8 字节切 3.7KB、常驻推送、关键行过滤 + 20 秒心跳",
-    "含 207：设置-诊断页显示本机日志 http://车机IP:8008/log，/mem 内存环 4000 行零磁盘 IO",
-    "含 206：删掉失效的投屏帧率三档、throttledFrames、leanInput 等死代码"
+    "强制横屏锁定：主界面/CarPlay/CarLife 全部改为 landscape，不再跟随传感器旋转",
+    "「随屏幕旋转 CarPlay」开关彻底停用（面板本来就是横的 2400x1080，跟传感器转只会把画面拧成竖的）"
   ]
 }
