@@ -1355,3 +1355,9 @@ RFCOMM 直连 channel 3 优先
 - 常驻化：CloudLogDaemon 单例，Application.onCreate 启动，不再依赖进设置页。
 - 关键行过滤 + 20s 心跳，避免免费额度被 ui: key 噪音打满。
 - 新增 LogRing（4000 行内存环），LogHttpServer 增 /mem 与 /mem?n=N，零磁盘 IO。
+
+## 0.5.15-cluster211 (3387)
+- 启动即开 90 秒全量日志窗口（ConnectionSnapshot.beginStartup），封盘后 gzip 附件 PUT 上 ntfy（实测附件通道 288KB 可用，绕开 4096 字节文本限制）。
+- 连接触发同样开窗：日志命中 carplay/carlife + connect/session/stage/pair/开始 等组合词即开始存档，本地保留最近 5 份。
+- 后台 10 秒 tick 保证没人写日志时也按时封盘上传；存档 < 8KB 不传。
+- 局域网 /connect 可列档与下载单份。
