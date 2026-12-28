@@ -1,15 +1,12 @@
 {
-  "versionCode": 3372,
-  "versionName": "0.5.15-cluster196",
-  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-cluster196.apk",
-  "size": 19924825,
-  "sha256": "9fc6d1bb6c0eb760bd1652f9d8e8501d3870279c8f4a5beb3cbb5dc691dfc90c",
+  "versionCode": 3373,
+  "versionName": "0.5.15-cluster197",
+  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-cluster197.apk",
+  "size": 19922872,
+  "sha256": "3ca43c57b63f14b2311baa8d430266ffda44ecbd72b8e56aa254970f7f55ae1c",
   "notes": [
-    "CarPlay 后台每 30 秒无限重连（诊断报告 attempt 到 114）已修：失败 10 次后冷却 5 分钟，用户手动点连接即清零",
-    "车机已连着 WiFi 时不再去重连「上次的路由器」，不再把手机热点链路切走",
-    "瞬时丢音频焦点只压低不静音，按键提示音不再让音乐断 1.6 秒",
-    "音频参数未变不重建轨道，MEDIA_STOP 延迟 600ms，按键不再让音乐断一下",
-    "CarLife 抢屏判断改为「CarPlay 无真实会话就让路」，不再被首页模式挡住",
-    "日志输出开关切换立即生效，进诊断页自动按当前设置刷新"
+    "修复 CarLife 彻底无声：判断轨道\"在播\"改用 playState，暂停后不再复用静音轨（196 用了 running 标志，暂停后仍为 true，数据全写进静音轨）",
+    "瞬时丢音频焦点不再静音、也不再压低音量，按键提示音不再让音乐断续或变小声",
+    "保持 196 其余修复：CarPlay 后台无限重连、已连 WiFi 不再切网、音频轨道幂等、CarLife 抢屏、日志开关即时生效"
   ]
 }
