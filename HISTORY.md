@@ -1,3 +1,11 @@
+## 0.5.15-cluster229 (3405)
+- cluster229：修「刚连上就被拆」的无限重启（日志实测 attempt=1→2→3 每 1.5 秒一轮）
+- 新增握手宽限：会话建立 12 秒内且一帧未出，判为正在握手，不拆不重启
+- 会话年龄由 CarPlayBackgroundSession 记录，超过宽限仍无帧才当残尸处理
+- hasSession 改看 controller，不再被 clear(keepOwner) 残留的 stopAction 粘住
+- 更新下载/安装不再因 CarPlay 会话弹「请先断开」：下载直接下，安装交系统安装器
+- https://aka.doubaocdn.com/s/Bh88nQvgJ5
+
 ## 0.5.15-cluster228 (3404)
 - cluster228：回首页不再切解码输出面，改为「解但不上屏」
 - 新增 renderPaused：回首页/层被盖住时 releaseOutputBuffer 走 false，缓冲立即归还
