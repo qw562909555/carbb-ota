@@ -1,12 +1,12 @@
 {
-  "versionCode": "3390",
-  "versionName": "0.5.15-cluster214",
-  "url": "https://aka.doubaocdn.com/s/8UQa7QQUsB",
-  "size": "19939423",
-  "sha256": "adcbac52725194afe21a9b3e4f2320f31ac531caf5068e0380e4800382e75b15",
+  "versionCode": "3391",
+  "versionName": "0.5.15-cluster215",
+  "url": "https://aka.doubaocdn.com/s/ck2CQaWkZo",
+  "size": "19939250",
+  "sha256": "9f088bda6a7cf55d4b02722ac27c6f4263fcaa4c3dcb19be74af1e696edb2ae2",
   "notes": [
-    "日志改成秒级可见：每 60 秒把新增日志整段压缩成附件上传，不再受 4KB 文本限制，也不会因为一块失败整段丢失",
-    "修回首页后每帧刷日志/每帧重排画面层：70 秒内 2000 多行冗余日志和卡顿消失",
-    "强制横屏锁定（沿用 213）"
+    "日志分段上传改 20 秒一段、每段 128KB，避开 diplay.log 512KB 轮转",
+    "轮转时游标跟着搬到 previous.log 接着读，不再丢轮转前那几十 KB",
+    "每段上传结果写一行 cloud: segment ... -> ok/fail，拉不到能立刻分清是没切段还是 PUT 被拒"
   ]
 }

@@ -1,3 +1,8 @@
+## 0.5.15-cluster215 (3391)
+- LogSegmentUploader：间隔 60s→20s，单段 600KB→128KB。原因：diplay.log 到 512KB 就被 SessionLogFile 轮转成 previous.log 并清空，一分钟 300KB 的日志量很容易撞在轮转上。
+- 轮转安全：发现 diplay.log 变短（length < offset）时不重置游标，改为把游标搬到 previous.log 同一字节位置继续读（rotate 是 copyTo，内容一一对应），读完再回新文件头。修复"日志缺一段"。
+- 每段上传结果写一行 `cloud: segment seg-xxx.log NKB -> ok/fail` 进 diplay.log，远端从文本通道即可判断通道是否工作。
+
 ## 0.5.15-cluster214 (3390)
 - 新增 LogSegmentUploader：每 60 秒把 diplay.log 的增量整段（不过滤、不截断，单段上限 600KB）gzip 成附件上传，文件走 attachments 通道不受 4KB 限制；失败不推进 offset，下一轮重试不丢行。
 - 修 revealCarPlayVideo 的每帧循环：回首页被闸门挡下后加幂等标志 revealHeldByHome，不再每帧重新 park + 搬画面层。实测存档里 14:23:27~14:24:36 共 70 秒刷了 2000+ 行 "reveal held back"/"video parked"/"layer moved off screen"，并在每帧重置 Surface 层 layout。
