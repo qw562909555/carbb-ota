@@ -1,12 +1,15 @@
 {
-  "versionCode": 3370,
-  "versionName": "0.5.15-cluster195",
-  "apk": "Carbb_0.5.15-cluster195.apk",
-  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-cluster195.apk",
-  "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-cluster194.apk"
-  ],
-  "size": 19920864,
-  "sha256": "0bdfebe661f2a590dab4a113f50fd9cc23dd2ba513fea497d436fdec0484a85b",
-  "notes": "cluster195：\n1. 按键音只留系统那一声（返回键/设置页不再响两声）。\n2. 设置页里点东西不再被后台状态顶回首页。\n3. CarLife 端口常开：断开后手机再拨进来直接进，不用先点开始连接再点手机连接；开机就挂上。\n4. CarLife 连着时 CarPlay 不再自己抢通道（手点 CarPlay 卡片仍可切）。\n5. CarLife 仪表镜像本版先关掉：它和主画面抢同一颗解码器，开着会花屏卡顿。\n6. 音频缓冲加大到 400ms、播放线程提优先级，听歌不再一顿一顿。\n7. 关掉系统连通性检测：WiFi 连着不再被标『无法访问互联网』。"
+  "versionCode": 3372,
+  "versionName": "0.5.15-cluster196",
+  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-cluster196.apk",
+  "size": 19924825,
+  "sha256": "9fc6d1bb6c0eb760bd1652f9d8e8501d3870279c8f4a5beb3cbb5dc691dfc90c",
+  "notes": [
+    "CarPlay 后台每 30 秒无限重连（诊断报告 attempt 到 114）已修：失败 10 次后冷却 5 分钟，用户手动点连接即清零",
+    "车机已连着 WiFi 时不再去重连「上次的路由器」，不再把手机热点链路切走",
+    "瞬时丢音频焦点只压低不静音，按键提示音不再让音乐断 1.6 秒",
+    "音频参数未变不重建轨道，MEDIA_STOP 延迟 600ms，按键不再让音乐断一下",
+    "CarLife 抢屏判断改为「CarPlay 无真实会话就让路」，不再被首页模式挡住",
+    "日志输出开关切换立即生效，进诊断页自动按当前设置刷新"
+  ]
 }
