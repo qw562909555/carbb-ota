@@ -1,3 +1,8 @@
+## 0.5.15-cluster227 (3403)
+- 诊断报告加权限自检（WRITE_SETTINGS/悬浮窗/安装未知应用/通知）
+- 热点/开机自启/悬浮卡片权限失败时写明缺哪个授权
+- https://aka.doubaocdn.com/s/QMDyrEZBnL
+
 ## 0.5.15-cluster226 (3402)
 - 删掉 canRequestPackageInstalls() 预判框（220 降 targetSdk 后被打通的老分支），直接交系统安装器
 - 授权返回即进安装器，不再二次确认
