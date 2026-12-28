@@ -1399,3 +1399,8 @@ RFCOMM 直连 channel 3 优先
 ## 0.5.15-cluster219 (vc3395, 2026-12-28)
 - Wi-Fi 高性能锁 + PARTIAL_WAKE_LOCK 全平台常开（原 API>19 跳过）
 - sha256 489e0341cb999101a134c1add6488656d8541de11bbd349e4406e178f44271a1
+
+## 0.5.15-cluster220 (vc3396, 2026-12-28)
+- targetSdk 降到 23，绕过后台执行限制
+- Wi-Fi 高性能锁 + PARTIAL_WAKE_LOCK 全平台常开
+- sha256 4ffcb673a7dc722e827489e364c45dee17ce152309e697fb6f2d73150f5fa6b7

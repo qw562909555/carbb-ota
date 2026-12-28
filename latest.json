@@ -1,12 +1,12 @@
 {
-  "versionCode": 3395,
-  "versionName": "0.5.15-cluster219",
-  "url": "https://aka.doubaocdn.com/s/inv3hnMlDX",
-  "size": 19945471,
-  "sha256": "489e0341cb999101a134c1add6488656d8541de11bbd349e4406e178f44271a1",
+  "versionCode": 3396,
+  "versionName": "0.5.15-cluster220",
+  "url": "https://aka.doubaocdn.com/s/CUlzJW947D",
+  "size": 19942756,
+  "sha256": "4ffcb673a7dc722e827489e364c45dee17ce152309e697fb6f2d73150f5fa6b7",
   "notes": [
-    "会话期间真正握住 Wi-Fi 高性能锁 + CPU 唤醒锁（以前 API>19 直接跳过，现代平台从没锁过）",
-    "针对切后台后 readMaxMs=1010、4.7 秒只收到 27 个视频包、iPhone 报 connection abort",
-    "API 29+ 追加 WIFI_MODE_FULL_LOW_LATENCY"
+    "targetSdk 37->23：不再受后台执行限制、前台服务类型强制等现代约束（对照 Cplay 商业包 targetSdk=17 的做法）",
+    "会话期间真的握住 Wi-Fi 高性能锁 + PARTIAL_WAKE_LOCK（此前 API>19 直接跳过）",
+    "启动日志新增 session locks 一行，便于确认锁是否握住"
   ]
 }
