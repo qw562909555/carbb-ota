@@ -1,14 +1,14 @@
 {
-  "versionCode": 3405,
-  "versionName": "0.5.15-cluster229",
-  "url": "https://aka.doubaocdn.com/s/Bh88nQvgJ5",
-  "size": 16840133,
-  "sha256": "002df9de38c00e18c7b52b3185384ed0331e35c42f540f7aeceaac9a59818aee",
+  "versionCode": 3406,
+  "versionName": "0.5.15-cluster230",
+  "url": "https://aka.doubaocdn.com/s/2U72vyPC0G",
+  "size": 16839971,
+  "sha256": "03a61b98e7a58f8315958cd9b08fd29a35ced771cd5a741163ff79a53131df4f",
   "notes": [
-    "cluster229：修「刚连上就被拆」的无限重启（日志实测 attempt=1→2→3 每 1.5 秒一轮）",
-    "新增握手宽限：会话建立 12 秒内且一帧未出，判为正在握手，不拆不重启",
-    "会话年龄由 CarPlayBackgroundSession 记录，超过宽限仍无帧才当残尸处理",
-    "hasSession 改看 controller，不再被 clear(keepOwner) 残留的 stopAction 粘住",
-    "更新下载/安装不再因 CarPlay 会话弹「请先断开」：下载直接下，安装交系统安装器"
+    "修复点击后 6~7 秒无响应：/command 的 modesChanged 现在回 appStates body（此前空 body，iPhone 反复重发 4 次后 RST 断链）",
+    "画面层常驻：删掉会话断开时把 alpha 置零的逻辑，断链不再抽走画面层",
+    "新增海报层：断链/park 前把当前帧抓成 Bitmap（半尺寸）垫在画面层底下，断开期间显示静态画面而非黑屏或露首页",
+    "握手宽限 12 秒：新建会话一帧未出不再被判为残尸反复重建",
+    "触摸后 1.8 秒无新帧主动 refreshPicture 要关键帧"
   ]
 }
