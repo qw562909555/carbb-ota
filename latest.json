@@ -1,13 +1,8 @@
 {
-  "versionCode": 3381,
-  "versionName": "0.5.15-cluster205",
-  "url": "https://aka.doubaocdn.com/s/ACAlzcGV4u",
-  "size": 19924328,
-  "sha256": "c6e91785df36d273eb7d695de0dad3ad01d2eaf6088013f171b1fbf2cc50c60f",
-  "notes": [
-    "锅加深到 32 帧（约 0.53s 存货）：手机一次 burst 七八帧能全放下；手机过热/来不及送时靠存货续画面，不会当场冻住",
-    "水位节拍：队列超过 8 帧就按 60fps 节拍匀速出画（削峰）；没超就立即喂，不加延迟",
-    "挖锅底：积压超过 16 帧且正好来 IDR 时，清掉旧的从关键帧重开，把延迟一次拉回 0",
-    "闭环流控（少要取多要）：锅满>=20帧 向手机要 24fps、半锅 12~19 要 40fps、见底<=2 要 60fps；同值不重发、3 秒最小间隔"
-  ]
+  "versionCode": 3382,
+  "versionName": "0.5.15-cluster206",
+  "url": "https://aka.doubaocdn.com/s/pu1TaZtBxj",
+  "size": 19920288,
+  "sha256": "c8f50d4496459a1f85a6b293454eef16f4fa088e05bf5c40a72031d941711e13",
+  "notes": "cluster206 代码审计清理（清理死代码/失效设置，行为与 205 一致）：\n1) 删掉整套失效的「投屏帧率」三档设置（自适应/60/45/30）——205 之后它只写 prefs、没有任何消费者，\n   容易让人以为调了有用；帧率现在只由锅里存货闭环决定。设置页、prefs API、字符串一并删除。\n2) 删掉解码器里恒为 0 的 throttledFrames 计数与日志段（本地早就一帧不丢）。\n3) 删掉 leanInput 死参数（输入侧统一 5×10ms 柔等待）、空 if 块、dropDelta/lastQueueDrops 无用统计。\n4) CarPlay 侧无需同步这套锅：它已有 500ms 输入等待 + 参考链校验 + 不按帧率丢输出帧，\n   且 AirPlay 协议没有 FRAME_RATE_CHANGE 消息，只能靠 TCP 背压，风险大于收益（详见交付说明）。"
 }

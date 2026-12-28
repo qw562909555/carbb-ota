@@ -1338,3 +1338,8 @@ RFCOMM 直连 channel 3 优先
 ## 0.5.15-cluster205 (3381)
 - 帧池加深到 32 帧 + 水位节拍摊平突发 + IDR 处挖锅底拉回延迟
 - 闭环流控：按池内存货向手机要 24/40/60fps（少要取多要告知），同值不重发
+
+## 0.5.15-cluster206 (3382)
+- 代码审计清理：删失效「投屏帧率」三档（设置 UI / prefs API / 字符串）、恒 0 的 throttledFrames、leanInput 死参数、空 if 块、dropDelta/lastQueueDrops。
+- 行为与 205 一致，不引入新逻辑；目的是一次性把新旧并存的那批死代码清干净。
+- CarPlay 侧结论：已有 500ms 输入等待 + reference chain 校验 + 输出不按帧率丢帧；AirPlay 无 FRAME_RATE_CHANGE，故不同步「锅」，只保留现有的不丢帧策略。
