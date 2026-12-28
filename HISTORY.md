@@ -1330,3 +1330,7 @@ RFCOMM 直连 channel 3 优先
 - 收包线程 DISPLAY 档 / 解码线程 URGENT_DISPLAY：解码优先，队列不长期积压
 - pendingVideo 队列 16 -> 10，降延迟；满时仍保留「关键帧插队、绝不丢 IDR」
 - 日志新增 queue=n/10，用来区分「解码吃不下」还是「手机送得慢」
+
+## 0.5.15-cluster204 (3380)
+- 删除本地全部帧率节流与 45/自适应降档：实测输入 37fps 被压到 15fps 上屏
+- 新增 VIDEO_ENCODER_FRAME_RATE_CHANGE 请求 60fps（手机自报低帧率时主动抬），记录手机 DONE 应答
