@@ -1349,3 +1349,9 @@ RFCOMM 直连 channel 3 优先
 - 设置-诊断页显示「本机日志：http://<ip>:8008/log」；诊断报告弹窗内也显示；剪贴板不可用时提示改用该地址。
 - 依据：ntfy.sh 最后一条 05:06、ntfy.envs.net 05:09，车机侧已停止推送；云端源限流 + 大包抢上行，不适合作为实时日志通道。
 - 含 cluster206 的全部清理（失效帧率三档、throttledFrames、leanInput、空 if、无用统计）。
+
+## 0.5.15-cluster209 (3385)
+- 云端日志真凶：单条 48KB 超 ntfy 4096 字节上限 → 413 → 队列卡在队首 → 05:0x 起完全停推。改为按 UTF-8 字节切 ≤3.7KB、一轮 4 块、4xx 减半重试、指数退避封顶 30s。
+- 常驻化：CloudLogDaemon 单例，Application.onCreate 启动，不再依赖进设置页。
+- 关键行过滤 + 20s 心跳，避免免费额度被 ui: key 噪音打满。
+- 新增 LogRing（4000 行内存环），LogHttpServer 增 /mem 与 /mem?n=N，零磁盘 IO。
