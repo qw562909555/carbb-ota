@@ -1,13 +1,12 @@
 {
-  "versionCode": 3367,
-  "versionName": "0.5.15-cluster193",
-  "apk": "Carbb_0.5.15-cluster193.apk",
-  "url": "https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-cluster193.apk",
+  "versionCode": 3368,
+  "versionName": "0.5.15-cluster194",
+  "apk": "Carbb_0.5.15-cluster194.apk",
+  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-cluster194.apk",
   "altUrls": [
-    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-cluster193.apk",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/qw562909555/carbb-ota/main/Carbb_0.5.15-cluster193.apk"
+    "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-cluster194.apk"
   ],
-  "size": 19918317,
-  "sha256": "85f84d27bb6913382108d35ad594feca654be104d46c2a2632ddf533c9fc8f9d",
-  "notes": "稳定性修复（cluster193）：①CarLife 等首帧不再 12 秒一刀切踢回首页——手机还在说话就一直等（最多 5 轮），之前「进画面→自己跳回主页→再进」就是这条；判死后锁拨入从 15 秒降到 3 秒。②仪表改成「真有画面才切源」：CarLife 要等第二解码器出过帧才让 Ridge 切 66，8 秒等不到就自动收回，不再出现「切过去一片空白/原厂提示」。③关仪表开关立刻把仪表交回原厂（静态 turnOff），Activity 已退也能收。④修「开 CarLife 却提示 CarPlay 正在投屏」：租约存活判据不再用 120 秒固定宽限，改看真实会话对象，CarPlay 早退了就能直接连。⑤返回键按键音去抖 400→900ms，不再连响两声。⑥CarPlay 与 CarLife 独立开关；仪表并入导航页第一张卡；画面层三指左滑开、右滑收。叠加 182~192。"
+  "size": 19918630,
+  "sha256": "dd442c0e4615332dcffc3d43399c3892d30c4371e416d95a5537f9795faed4b1",
+  "notes": "cluster194：\n1. CarLife 仪表改走软解（第二路硬解在这台 4.2 车机上起不来，所以仪表一直空），并主动向手机要一个关键帧；仪表按铺满裁剪显示地图。\n2. 返回键改回按两次：第一次提示「再按一次返回首页」，第二次才回。\n3. 没标签的手机不再当成 iPhone，不再自动起 CarPlay；只开 CarLife 端口等手机自己拨入。\n4. CarPlay 仪表链路不变。"
 }
