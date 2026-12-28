@@ -1301,3 +1301,10 @@ RFCOMM 直连 channel 3 优先
 - 蓝牙连接/断开改走原厂 `com.hsae.bluetoothservice`（connectA2dp/connectHfp/disConnect/disConnectA2dp），框架反射只作回退。
 - 蓝牙页补 Android 12+ 运行时权限（SCAN/CONNECT/ADVERTISE）；manifest 补 BLUETOOTH_ADVERTISE。
 - 修「回首页→再进画面→返回直接回桌面」：用户点卡片回画面时清「已回首页」闸门（openProjection byUserTouch）。
+
+## 0.5.15-cluster198 (3374)
+- 删掉 197 的「打开就连接」盲启动，回归按蓝牙 MAC 认身份：没认出手机就一步不动
+- 后台自动拉起 2 轮 / 冷却 10 分钟（原 10 轮 / 5 分钟），不再每 12 秒拆网络
+- 开机自动接回上次那台手机的蓝牙；未保存过的设备仍需手动连
+- 修播放中突然静音：暂停后恢复走 resume；MEDIA_STOP 观察窗 600ms→3s
+- WLAN 页 SSID 0x 乱码按 UTF-8 还原真名；显示网关/DNS/外网；DHCP 缺租约自动重连

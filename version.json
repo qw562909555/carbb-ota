@@ -1,12 +1,15 @@
 {
-  "versionCode": 3373,
-  "versionName": "0.5.15-cluster197",
-  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-cluster197.apk",
-  "size": 19922872,
-  "sha256": "3ca43c57b63f14b2311baa8d430266ffda44ecbd72b8e56aa254970f7f55ae1c",
+  "versionCode": 3374,
+  "versionName": "0.5.15-cluster198",
+  "url": "https://cdn.jsdelivr.net/gh/qw562909555/carbb-ota@main/Carbb_0.5.15-cluster198.apk",
+  "size": 19927511,
+  "sha256": "81e7d1060f8911535456a3c379b488e553f4bf9e78cac1935461a6f064c3839c",
   "notes": [
-    "修复 CarLife 彻底无声：判断轨道\"在播\"改用 playState，暂停后不再复用静音轨（196 用了 running 标志，暂停后仍为 true，数据全写进静音轨）",
-    "瞬时丢音频焦点不再静音、也不再压低音量，按键提示音不再让音乐断续或变小声",
-    "保持 196 其余修复：CarPlay 后台无限重连、已连 WiFi 不再切网、音频轨道幂等、CarLife 抢屏、日志开关即时生效"
+    "没认出蓝牙 MAC 就一步都不动：删掉 197 里「打开就连接」的盲启动，回归按蓝牙 MAC 认身份，没有 iPhone 蓝牙在连就不建热点、不连 RFCOMM、不起 AirPlay",
+    "后台自动拉起预算从 10 轮降到 2 轮、冷却从 5 分钟拉到 10 分钟：不再每 12 秒拆一次蓝牙/热点/音频轨",
+    "开机自动接回上次那台手机的蓝牙（A2DP+免提，按记住的 MAC 排序，已连就不动），没保存过的设备仍要手动连一次",
+    "修「放着歌突然没声」：暂停后恢复用 resume 而不是 start（start 见到 running 直接返回，声音再也回不来）；停止观察窗 600ms 拉到 3s",
+    "WLAN 页当前连接不再显示 0x：4.2 对中文 SSID 返回十六进制，按 UTF-8 还原真名（已保存网络、附近网络同步）",
+    "WLAN 页显示网关/DNS/外网可达性；关联成功 4 秒后自检 DHCP 租约，缺租约自动重连一次（等价于手动关开一次 WLAN）"
   ]
 }
