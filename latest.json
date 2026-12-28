@@ -1,12 +1,13 @@
 {
-  "versionCode": 3396,
-  "versionName": "0.5.15-cluster220",
-  "url": "https://aka.doubaocdn.com/s/CUlzJW947D",
-  "size": 19942756,
-  "sha256": "4ffcb673a7dc722e827489e364c45dee17ce152309e697fb6f2d73150f5fa6b7",
+  "versionCode": 3398,
+  "versionName": "0.5.15-cluster222",
+  "url": "https://aka.doubaocdn.com/s/WpOUr4D9Sd",
+  "size": 19943221,
+  "sha256": "cd2675f4d02a9abdb32ba508d42d1450cf8b85a473baa898dbfa271873969962",
   "notes": [
-    "targetSdk 37->23：不再受后台执行限制、前台服务类型强制等现代约束（对照 Cplay 商业包 targetSdk=17 的做法）",
-    "会话期间真的握住 Wi-Fi 高性能锁 + PARTIAL_WAKE_LOCK（此前 API>19 直接跳过）",
-    "启动日志新增 session locks 一行，便于确认锁是否握住"
+    "补上 WAKE_LOCK 权限：此前 Wi-Fi 高性能锁与 CPU 唤醒锁全部静默失败（日志 session locks: wifi=0 wake=false）",
+    "首页与画面层、桌面三处随意互切：从首页按 HOME 出去，回来仍落首页，不再被当成跳窗直跳画面层",
+    "首连不再把画面层推出屏，避免 SurfaceView 离开可见区导致解码器堵死",
+    "去重 unpark 日志"
   ]
 }

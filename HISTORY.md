@@ -1404,3 +1404,9 @@ RFCOMM 直连 channel 3 优先
 - targetSdk 降到 23，绕过后台执行限制
 - Wi-Fi 高性能锁 + PARTIAL_WAKE_LOCK 全平台常开
 - sha256 4ffcb673a7dc722e827489e364c45dee17ce152309e697fb6f2d73150f5fa6b7
+
+## 0.5.15-cluster222 (vc3398, 2026-12-28)
+- WAKE_LOCK 权限补上，锁真正生效
+- 首页/画面层/桌面三态互切，首页去桌面回来仍落首页
+- 首连不推层出屏
+- sha256 cd2675f4d02a9abdb32ba508d42d1450cf8b85a473baa898dbfa271873969962
