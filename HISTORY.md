@@ -1343,3 +1343,9 @@ RFCOMM 直连 channel 3 优先
 - 代码审计清理：删失效「投屏帧率」三档（设置 UI / prefs API / 字符串）、恒 0 的 throttledFrames、leanInput 死参数、空 if 块、dropDelta/lastQueueDrops。
 - 行为与 205 一致，不引入新逻辑；目的是一次性把新旧并存的那批死代码清干净。
 - CarPlay 侧结论：已有 500ms 输入等待 + reference chain 校验 + 输出不按帧率丢帧；AirPlay 无 FRAME_RATE_CHANGE，故不同步「锅」，只保留现有的不丢帧策略。
+
+## 0.5.15-cluster207 (3383)
+- 新增本机日志口 LogHttpServer：8008 端口，`/log` 全量分段、`/tail` 最近 400 行、`/` 索引页；只走内网，不占外网上行。
+- 设置-诊断页显示「本机日志：http://<ip>:8008/log」；诊断报告弹窗内也显示；剪贴板不可用时提示改用该地址。
+- 依据：ntfy.sh 最后一条 05:06、ntfy.envs.net 05:09，车机侧已停止推送；云端源限流 + 大包抢上行，不适合作为实时日志通道。
+- 含 cluster206 的全部清理（失效帧率三档、throttledFrames、leanInput、空 if、无用统计）。

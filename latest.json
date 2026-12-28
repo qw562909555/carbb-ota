@@ -1,14 +1,14 @@
 {
-  "versionCode": 3382,
-  "versionName": "0.5.15-cluster206",
-  "url": "https://aka.doubaocdn.com/s/pu1TaZtBxj",
-  "size": 19920288,
-  "sha256": "c8f50d4496459a1f85a6b293454eef16f4fa088e05bf5c40a72031d941711e13",
+  "versionCode": 3383,
+  "versionName": "0.5.15-cluster207",
+  "url": "https://aka.doubaocdn.com/s/RSm3pNnkrt",
+  "size": 19924012,
+  "sha256": "e82c7d915ed27bcd7f8614c110ae82a51db5b41961cc7f5c816ee64c7d8b9339",
   "notes": [
-    "代码审计清理（行为与 205 完全一致，不引入新逻辑）：清掉一批新旧并存的死代码",
-    "删掉整套失效的「投屏帧率」三档设置（自适应/60/45/30）：205 之后它只写 prefs、没有任何消费者，留着只会让人以为调了有用。设置 UI、prefs API、字符串全部删除",
-    "删掉解码器里恒为 0 的 throttledFrames 计数与日志段（本地早已一帧不丢）",
-    "删掉 leanInput 死参数（输入侧统一 5×10ms 柔等待）、空 if 块、dropDelta/lastQueueDrops 无用统计",
-    "CarPlay 侧结论：不同步这套锅——它已有 500ms 输入等待 + 参考链校验 + 输出不按帧率丢帧，且 AirPlay 没有帧率变更消息，只能靠 TCP 背压，风险大于收益"
+    "日志不用再靠云端：设置-诊断页新增「本机日志：http://<车机IP>:8008/log」，手机连同一个热点/Wi-Fi，浏览器直接打开就有全量日志（/tail 是最近 400 行，最快）",
+    "复制全部在本机失效时（4.2.2 车机没有剪贴板服务），提示会直接给出这个本机地址，不用再瞎点",
+    "原因说明：云端 ntfy 两路最后一条都停在 05:0x，车机侧已经 8 小时没推上去；推送要过公网、免费源限流、还和投屏抢 5G 上行，所以本地取日志才是零延迟那条路",
+    "同时把 206 的代码审计清理带上：删失效帧率三档设置、恒 0 的 throttledFrames、leanInput 死参数、空 if 块、无用统计（行为与 205 一致）",
+    "CarPlay 不做帧率协商：AirPlay 没有帧率变更消息，靠 TCP 背压风险大于收益；它本身已有 500ms 输入等待与不丢输出帧"
   ]
 }
