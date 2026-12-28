@@ -1,14 +1,13 @@
 {
-  "versionCode": 3403,
-  "versionName": "0.5.15-cluster227",
-  "url": "https://aka.doubaocdn.com/s/QMDyrEZBnL",
-  "size": 16842833,
-  "sha256": "3b706a2c7ead11a1f6c4b3884808b7a77bef6d811ca2646ed44090525ba43b90",
+  "versionCode": 3404,
+  "versionName": "0.5.15-cluster228",
+  "url": "https://aka.doubaocdn.com/s/4ZvhNBPOfE",
+  "size": 16840063,
+  "sha256": "caf4f62111097e8e4125795d29fd728804c8c986c0835a994d0551855029b0c0",
   "notes": [
-    "诊断报告新增权限自检：WRITE_SETTINGS / 悬浮窗 / 安装未知应用 / 通知",
-    "热点、开机自启、悬浮卡片的权限判定在失败时写明缺哪个授权",
-    "修复「功能静默失效查不出原因」的问题",
-    "会话与画面逻辑不变"
-  ],
-  "publishedAt": "2026-12-28T21:28:46+08:00"
+    "cluster228：回首页不再切解码输出面，改为「解但不上屏」",
+    "新增 renderPaused：回首页/层被盖住时 releaseOutputBuffer 走 false，缓冲立即归还",
+    "修复：之前像素层没人消费导致输出堆积、输入读不到、对端十几秒 RST",
+    "回画面时置回 false 并要关键帧，纹理不重建"
+  ]
 }

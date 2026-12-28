@@ -1,3 +1,10 @@
+## 0.5.15-cluster228 (3404)
+- cluster228：回首页不再切解码输出面，改为「解但不上屏」
+- 新增 renderPaused：回首页/层被盖住时 releaseOutputBuffer 走 false，缓冲立即归还
+- 修复：之前像素层没人消费导致输出堆积、输入读不到、对端十几秒 RST
+- 回画面时置回 false 并要关键帧，纹理不重建
+- https://aka.doubaocdn.com/s/4ZvhNBPOfE
+
 ## 0.5.15-cluster227 (3403)
 - 诊断报告加权限自检（WRITE_SETTINGS/悬浮窗/安装未知应用/通知）
 - 热点/开机自启/悬浮卡片权限失败时写明缺哪个授权
