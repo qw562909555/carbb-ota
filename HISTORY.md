@@ -1410,3 +1410,7 @@ RFCOMM 直连 channel 3 优先
 - 首页/画面层/桌面三态互切，首页去桌面回来仍落首页
 - 首连不推层出屏
 - sha256 cd2675f4d02a9abdb32ba508d42d1450cf8b85a473baa898dbfa271873969962
+
+## 0.5.15-cluster223 (vc3399, 2026-12-28)
+- 回首页零重建：TextureView 路径不 park 不 unpark
+- sha256 9d49a96aaeca12de82a08be3df51984a59a26b333f4b17ab1df43cab49e012f8

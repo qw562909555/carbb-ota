@@ -1,13 +1,12 @@
 {
-  "versionCode": 3398,
-  "versionName": "0.5.15-cluster222",
-  "url": "https://aka.doubaocdn.com/s/WpOUr4D9Sd",
-  "size": 19943221,
-  "sha256": "cd2675f4d02a9abdb32ba508d42d1450cf8b85a473baa898dbfa271873969962",
+  "versionCode": 3399,
+  "versionName": "0.5.15-cluster223",
+  "url": "https://aka.doubaocdn.com/s/pLJ8UnPhh1",
+  "size": 19942718,
+  "sha256": "9d49a96aaeca12de82a08be3df51984a59a26b333f4b17ab1df43cab49e012f8",
   "notes": [
-    "补上 WAKE_LOCK 权限：此前 Wi-Fi 高性能锁与 CPU 唤醒锁全部静默失败（日志 session locks: wifi=0 wake=false）",
-    "首页与画面层、桌面三处随意互切：从首页按 HOME 出去，回来仍落首页，不再被当成跳窗直跳画面层",
-    "首连不再把画面层推出屏，避免 SurfaceView 离开可见区导致解码器堵死",
-    "去重 unpark 日志"
+    "回首页/切后台不再切输出面：TextureView 下 park 与 unpark 全部跳过，帧继续进同一张纹理，会话与解码器零重建",
+    "补 WAKE_LOCK 权限，Wi-Fi 高性能锁 + CPU 唤醒锁真正生效",
+    "首页/画面层/桌面三态互切；首连不再把画面层推出屏"
   ]
 }
