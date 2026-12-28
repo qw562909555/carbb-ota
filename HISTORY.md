@@ -1390,3 +1390,8 @@ RFCOMM 直连 channel 3 优先
 
 ## 0.5.15-cluster212 (3388)
 - OTA 清单缓存破除：CDN 入口带分钟级 t= 参数强制回源。实测 cdn.jsdelivr=3355/single181、gcore=3365/cluster191、fastly/raw=3387，车机只连得上旧 CDN 时永远判"已是最新"。
+
+## 0.5.15-cluster218 (vc3394, 2026-12-28)
+- 回首页 park 到离屏：setOutputSurface 到离屏 consumer，帧继续消费，UDP 不积压
+- unpark 时强制重新 attachSurface
+- sha256 da9d8d34955db33245a2333b44cc5aebc0e628ab8135f4759366a68905c8ab4b
