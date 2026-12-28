@@ -1395,3 +1395,7 @@ RFCOMM 直连 channel 3 优先
 - 回首页 park 到离屏：setOutputSurface 到离屏 consumer，帧继续消费，UDP 不积压
 - unpark 时强制重新 attachSurface
 - sha256 da9d8d34955db33245a2333b44cc5aebc0e628ab8135f4759366a68905c8ab4b
+
+## 0.5.15-cluster219 (vc3395, 2026-12-28)
+- Wi-Fi 高性能锁 + PARTIAL_WAKE_LOCK 全平台常开（原 API>19 跳过）
+- sha256 489e0341cb999101a134c1add6488656d8541de11bbd349e4406e178f44271a1

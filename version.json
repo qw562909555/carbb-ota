@@ -1,12 +1,12 @@
 {
-  "versionCode": 3394,
-  "versionName": "0.5.15-cluster218",
-  "url": "https://aka.doubaocdn.com/s/eTbWii6CW2",
-  "size": 19939632,
-  "sha256": "da9d8d34955db33245a2333b44cc5aebc0e628ab8135f4759366a68905c8ab4b",
+  "versionCode": 3395,
+  "versionName": "0.5.15-cluster219",
+  "url": "https://aka.doubaocdn.com/s/inv3hnMlDX",
+  "size": 19945471,
+  "sha256": "489e0341cb999101a134c1add6488656d8541de11bbd349e4406e178f44271a1",
   "notes": [
-    "回首页时把 CarPlay 解码输出真正切到离屏，帧继续被消费，不再堵在解码器里",
-    "回来时重新接回画面：park 过就重新 attach 表面，不再黑屏",
-    "针对回首页后 rx 从 57fps 掉到 21fps、读 UDP 卡 1.1 秒、三秒后 ended 的现场"
+    "会话期间真正握住 Wi-Fi 高性能锁 + CPU 唤醒锁（以前 API>19 直接跳过，现代平台从没锁过）",
+    "针对切后台后 readMaxMs=1010、4.7 秒只收到 27 个视频包、iPhone 报 connection abort",
+    "API 29+ 追加 WIFI_MODE_FULL_LOW_LATENCY"
   ]
 }
