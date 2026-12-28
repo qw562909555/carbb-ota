@@ -1,13 +1,12 @@
 {
-  "versionCode": 3377,
-  "versionName": "0.5.15-cluster201",
-  "url": "https://aka.doubaocdn.com/s/coeb7nqJXz",
-  "size": 19922585,
-  "sha256": "6df743878dec1e3b49add40b4a29a5607fd393763394f069a7952f1baddf1ba9",
+  "versionCode": 3378,
+  "versionName": "0.5.15-cluster202",
+  "url": "https://aka.doubaocdn.com/s/gpKs4iUIm5",
+  "size": 19922835,
+  "sha256": "4fa835f18867df3073115c7a076f5cd367816b5abc32bf90c3411d6890329202",
   "notes": [
-    "保帧率一：解码输入缓冲统一等 5×10ms，普通帧不再拿不到就丢（丢一帧断参考链、要等 IDR 丢 15~17 帧）",
-    "保帧率二：收包/解码线程提到 URGENT_DISPLAY，滑动动画期间不被系统降级",
-    "保帧率三：上屏节流窗口从「满帧」改「半帧」——4.2 SurfaceFlinger 每 VSYNC 只合成一次，成串到达的帧不再被整串丢掉（右划卡片过渡跳格的直接原因）",
-    "继承 200：关键帧请求带 force、候选解码器排除 .secure（花屏）"
+    "收包与解码彻底分工：收包线程降为 DISPLAY 档（只负责把字节读进来入队），解码线程独占 URGENT_DISPLAY（整条链路的节拍器）",
+    "待解码队列 16 -> 10：少囤 6 帧约 100~200ms 的延迟，画面更跟手；满时仍只让关键帧插队、绝不丢 IDR",
+    "每 2 秒日志新增 queue=n/10：队列长期满 = 解码吃不下，长期空 = 手机送得慢，一眼分开是哪一头的问题"
   ]
 }
