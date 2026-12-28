@@ -1,14 +1,15 @@
 {
-  "versionCode": 3400,
-  "versionName": "0.5.15-cluster224-base",
-  "url": "https://aka.doubaocdn.com/s/yHDFmniRyk",
-  "size": 19935893,
-  "sha256": "6b507ff9a210c909f715b327f6ffa297d7700a10a223568442433fd8d1e6bf34",
+  "versionCode": 3401,
+  "versionName": "0.5.15-cluster225",
+  "url": "https://aka.doubaocdn.com/s/Gthd9cCAE8",
+  "size": 16842989,
+  "sha256": "78c65069e2df0b2a3e5e1d84e6435be874b74d6218034ab332bcc8aaaa57622a",
   "notes": [
-    "回退到干净基线：撤销 cluster216~223 的全部治断流补丁",
-    "恢复层随会话进出挪位、park/unpark 走原始 detach 逻辑",
-    "去掉 targetSdk=23、WAKE_LOCK、额外 Wi-Fi 锁与三态改动",
-    "保留：强制横屏锁定、分段日志上云、诊断页"
+    "包体瘦身：18.88MB -> 15.93MB",
+    "删掉 x86/x86_64 原生库（只给模拟器用）",
+    "排除 BouncyCastle 后量子测试向量（1MB，运行时不加载）",
+    "删除 11 个零引用类",
+    "功能无改动，会话逻辑与 224-base 完全一致"
   ],
-  "publishedAt": "2026-12-28T17:51:57+08:00"
+  "publishedAt": "2026-12-28T18:47:47+08:00"
 }
