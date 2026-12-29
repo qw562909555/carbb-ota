@@ -1,12 +1,12 @@
 {
-  "versionCode": 3477,
-  "versionName": "0.5.15-cluster249r2",
-  "url": "https://aka.doubaocdn.com/s/UVmHtS2X5w",
-  "size": 16865798,
-  "sha256": "f58b72af5a1defff2dd8ca715c0f57478d046e72261c1f6ce43ff711caf95acd",
+  "versionCode": 3478,
+  "versionName": "0.5.15-cluster300",
+  "url": "https://aka.doubaocdn.com/s/LGFSjE8Zox",
+  "size": 16863151,
+  "sha256": "a09ad3fd82fd6f94fa583faba56de5ddc155edb0755c9ff8d1f4a2a224dcb18e",
   "notes": [
-    "用你给的 cluster249 APK 反汇编比对，把 250/251/253/255 加的逻辑按 APK 里的实际代码撤掉，不是猜的。",
-    "撤掉六处：CarLife 出画面时真停 CarPlay（改回只让标记，249 原文 CarPlay yields the screen to CarLife）；切换时 shutdownAll + 等租约（249 没有 awaitLeaseFree，直接起）；startCarPlay 与 maybeStartCarPlay 两道租约准入闸（249 反汇编里没有这两个字符串）；7999 广播的 8 秒弹窗去重（249 没有这个常量）。",
-    "核对结果：249 原版与这一版在 8 个特征字符串上完全一致——真停/fully stopped/handover to CarPlay/lease free/stands down/refused/CONFLICT_ASK 全部为 0，让画面那句为 1。"
+    "设置页遥控器按不动：三个吞键点都修了——CarLife 会话还活着时 19..23 一律转发给手机并拦下（现在只剩首页和画面层转发）；首页自绘焦点 handleKey 不管你在一页都执行（现在只在首页走）；非首页 setContentView 后没有焦点落点（现在给第一个可聚焦控件）。",
+    "一连接就闪退的真因：CarPlayHostActivity.onResume 里两个 early return 排在 super.onResume() 前面，首页继承它，通道被占时直接 return，系统抛 SuperNotCalledException 当场杀进程。super.onResume() 已提到最前面（云端日志 05:30 那条 FATAL 就是这个）。",
+    "没有引入新的互斥逻辑、没有加地址判断、没有改拨号目标，连接路径保持 249 的样子。"
   ]
 }

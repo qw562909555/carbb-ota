@@ -1,3 +1,10 @@
+## 0.5.15-cluster300
+- url: https://aka.doubaocdn.com/s/LGFSjE8Zox
+- size: 16863151
+- sha256: a09ad3fd82fd6f94fa583faba56de5ddc155edb0755c9ff8d1f4a2a224dcb18e
+- 设置页遥控器按不动：修三个吞键点（CarLife 转发抢走 19..23、首页 handleKey 跨页执行、非首页没有焦点落点）。
+- 一连接就闪退：CarPlayHostActivity.onResume 的 early return 排在 super.onResume() 之前，SuperNotCalledException 直接杀进程，已把 super 提到最前。
+
 ## 0.5.15-cluster297
 - url: https://aka.doubaocdn.com/s/WT2d2TUUHQ
 - size: 16875746
