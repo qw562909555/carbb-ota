@@ -1,13 +1,12 @@
 {
-  "versionCode": 3452,
-  "versionName": "0.5.15-cluster276",
-  "url": "https://aka.doubaocdn.com/s/B5INgkscPd",
-  "size": 16868525,
-  "sha256": "196aa8d7d76ebcc552792f02691afcebbeff153523c3b1a3129b1bd387e13564",
+  "versionCode": 3454,
+  "versionName": "0.5.15-cluster278",
+  "url": "https://aka.doubaocdn.com/s/LV0iHigj7Y",
+  "size": 16868795,
+  "sha256": "fa65ead1daabf4084fe9831cad642a77def30a27bab9eb11eba086b06dddbd5a",
   "notes": [
-    "手机喊 CarLife 时不再无条件封 CarPlay：只开 30 秒「正在接入」窗口，CarPlay 若已在跑（含握手期）一律先弹窗",
-    "握手期也算「在跑」：修掉「CarPlay 正在连却被 CarLife 一下砍断」",
-    "弹窗改到最上层宿主上弹：CarPlay 出画面时也能看到「取消/切换」，不再被丢弃",
-    "误发/取消零副作用：不 block、不硬停，CarLife 起不来 30 秒后 CarPlay 自动恢复"
+    "自动发起加闸：CarLife 在跑/持有通道/手机正在接入/本通道已让位时，CarPlay 连宿主都不拉",
+    "断开时不再只 finish 宿主：改由宿主走完整收尾真关控制器与无线栈（原来 hardStop 拿到的是空引用）",
+    "前台服务第一句就占位，堵掉 ForegroundServiceDidNotStartInTime 闪退（CarLife 建链途中崩的那条）"
   ]
 }
