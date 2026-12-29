@@ -1,14 +1,15 @@
 {
-  "versionCode": 3411,
-  "versionName": "0.5.15-cluster235",
-  "url": "https://aka.doubaocdn.com/s/VSLXoJo8Kh",
-  "size": 16857984,
-  "sha256": "ef582bcd2b552014c7213666b7af661fdec305cc7ae0ff7a1dd10e95cfe4cb93",
+  "versionCode": 3416,
+  "versionName": "0.5.15-cluster240",
+  "url": "https://aka.doubaocdn.com/s/Ceh7XoGb2W",
+  "size": 16856483,
+  "sha256": "4ab60ba7194a42b000589e1f9447a1930853d1444a628cd3f0221a2ac0e558f2",
   "notes": [
-    "开机自启打通：不只认 BOOT_COMPLETED，同时收 QUICKBOOT_POWERON / LOCKED_BOOT_COMPLETED / USER_PRESENT 四种开机广播，同一次开机只放行一次",
-    "首页右上角新增系统设置入口（齿轮图标，不带文字），直连车机系统设置页",
-    "USB 入口面板 + 车载 U 盘播放（扫描可移动卷、列表点播、上下首/暂停）",
-    "通道互斥统一租约 + 切换确认弹窗（左取消右切换），取消零副作用",
-    "画面层常驻 + 海报帧兜底；modesChanged 回 appStates body"
+    "手动断开真正生效：断开标记落盘、不再10分钟自动过期，只有手动点连接才解除",
+    "自动连接统一总闸：蓝牙认出iPhone、首页兜底复查、回前台、USB自动全部先过这一道",
+    "切到 CarLife 通道也算一次表态，CarPlay 不再抢蓝牙；网络抖动/RST 等意外断线仍照常重连",
+    "通道互斥落到会话层：会话建立本身要过租约，不再只是按按钮时拦",
+    "切换确认弹窗改为窗口 attach 后再弹（之前 onCreate 里弹，出来的是一张看不见的对话框）",
+    "宿主被自动拉起时若用户已断开，直接退回首页"
   ]
 }
