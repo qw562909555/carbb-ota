@@ -1,14 +1,12 @@
 {
-  "versionCode": 3422,
-  "versionName": "0.5.15-cluster246",
-  "url": "https://aka.doubaocdn.com/s/ECEjVS0vzf",
-  "size": 16860816,
-  "sha256": "6bc2472dcf861cd5561289205be0fe868940152589416fa3c69222a8ebea867c",
+  "versionCode": 3424,
+  "versionName": "0.5.15-cluster248",
+  "url": "https://aka.doubaocdn.com/s/vtWY5vPoSf",
+  "size": 16863322,
+  "sha256": "15ef8df8e0e0712479933bb2f7366ebc0351e465a2ff1adc8c51142cb5b2531a",
   "notes": [
-    "修弹窗切换点下去闪退：原来在 onCreate 里 super 之前 finish，抛 SuperNotCalledException",
-    "修弹窗切来闪去：只在首页弹一个，宿主被拒时安静退回，不再两个窗口各弹一个",
-    "点 CarPlay 前先判通道：CarLife 在跑就直接弹，不再先拉起 CarPlay 宿主",
-    "切换/取消两个按钮改成左右平分、中间留缝，对称不再挤右下角",
-    "切换按钮改成品牌蓝底白字（原来是深灰底压近黑字，看着像禁用）"
+    "回首页只要按一次返回：两个通道都去掉「再按一次」的二次确认，不再需要连按三四下",
+    "修弹窗不出现：CarLife 出画后宿主被回收时会话还活着，不再提前交出租约，所以点 CarPlay 一定被拒并弹窗",
+    "CarPlay 宿主被占时安静退回首页，不在后台自己弹窗"
   ]
 }
