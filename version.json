@@ -1,16 +1,15 @@
 {
-  "versionCode": 3440,
-  "versionName": "0.5.15-cluster264",
-  "url": "https://aka.doubaocdn.com/s/mci33drKkE",
-  "size": 16864650,
-  "sha256": "00c35f6c39564b87c8b305e212ae4b3ee545b3637a57a2a23a3d33f0f9d5c462",
+  "versionCode": 3443,
+  "versionName": "0.5.15-cluster267",
+  "url": "https://aka.doubaocdn.com/s/XJ9zwlrx6e",
+  "size": 16867775,
+  "sha256": "137f737920a30f9f1547a84aed0c667bdeb5c8f0b302e85695aa2fe5bbbbd3b5",
   "notes": [
-    "重做：点了切换就立刻停掉当前通道的一切，再开目标通道，不等出画面才让位",
-    "修：CarLife 一发起就占住通道（LiveSessions.carLife 立刻置位），CarPlay 的申请一律被拒，不再出现「连 CarLife 出 CarPlay 画面」",
-    "修：让位改成同步硬停 —— 直接 close 控制器 + 关 sink + 清会话记录 + 当场还租约，不再把收尾丢给宿主 UI 线程，CarPlay 不会在后台继续握手抢帧率",
-    "修：租约空着也判对方会话是否还活着，空租约不再等于通道空闲",
-    "修：CarPlay 的后台自动重连（restartCarPlay）改走同一裁决点，租约写着自己也不再无条件放行",
-    "修：CarLife 让位改成立即 stopSession（socket/监听端口/解码器/音频/租约/前台服务全停），不再 post 到主线程「等会儿收」",
-    "修：首页磁贴改由真实链路状态每秒双向对齐，谁在跑亮谁，不再依赖切换回调"
+    "核心：切换 = 手动断开。让位那一刻把对方入口焊死，自动发起连问都不问，直接当它不存在",
+    "修：被让位的通道在租约层就被 block，acquire 一律失败 —— 不再出现「点切换却进了 CarPlay 界面」",
+    "修：被 block 的通道不再享受 5 秒建链宽限，切换后不会二次弹窗、不会切不过去",
+    "修：CarPlay 会话被让位关掉后，onSessionEnded / onTransportError / reconnectAfterLoss 三条自救路径全部拦住，不再「停了又自己连回来」",
+    "修：解封只认人的动作 —— 手动点 CarPlay / 手动点 CarLife / 手机端主动发起 CarLife",
+    "新增可核对凭证：日志 carplay-standdown 记录 controller 有无、close 是否成功、awaitClosed 结果、剩余 owner"
   ]
 }

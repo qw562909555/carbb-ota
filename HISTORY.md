@@ -1,3 +1,11 @@
+## 0.5.15-cluster267 (3443)
+- 切换 = 手动断开：让位即焊死对方入口，自动发起一律当它不存在
+- 修：租约层 block，杜绝「点切换却进了 CarPlay」
+- 修：被 block 的通道不再享受 5 秒建链宽限
+- 修：会话被让位关掉后 onSessionEnded / onTransportError / reconnectAfterLoss 全拦
+- 修：解封只认人的动作
+- 新增 carplay-standdown 日志凭证
+
 ## 0.5.15-cluster264 (3440)
 - 重做：点了切换就立刻停掉当前通道的一切再开目标通道（不再「等出画面才让位」）
 - 修：CarLife 一发起就占住通道，CarPlay 申请一律被拒 —— 根治「连 CarLife 出 CarPlay 画面」
