@@ -1,12 +1,12 @@
 {
-  "versionCode": 3424,
-  "versionName": "0.5.15-cluster248",
-  "url": "https://aka.doubaocdn.com/s/vtWY5vPoSf",
-  "size": 16863322,
-  "sha256": "15ef8df8e0e0712479933bb2f7366ebc0351e465a2ff1adc8c51142cb5b2531a",
+  "versionCode": 3425,
+  "versionName": "0.5.15-cluster249",
+  "url": "https://aka.doubaocdn.com/s/qerPAUVM5h",
+  "size": 16858730,
+  "sha256": "43b789c0dad1f637f22ddf6a712228b30ff59137ea0512d83881e19089d2113c",
   "notes": [
-    "回首页只要按一次返回：两个通道都去掉「再按一次」的二次确认，不再需要连按三四下",
-    "修弹窗不出现：CarLife 出画后宿主被回收时会话还活着，不再提前交出租约，所以点 CarPlay 一定被拒并弹窗",
-    "CarPlay 宿主被占时安静退回首页，不在后台自己弹窗"
+    "修「连着 CarLife 点 CarPlay 直接进 CarLife 画面」：首页那个分支原来是 bringCarLifeFront()，现在改为弹切换确认",
+    "反向同理：CarPlay 连着时点 CarLife，先弹窗问，不再默默把 CarPlay 掐掉",
+    "恢复二次返回防误触（跟游戏一致），提示窗口从 2 秒放宽到 3 秒，不再出现按了没反应"
   ]
 }
