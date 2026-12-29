@@ -1,15 +1,16 @@
 {
-  "versionCode": 3460,
-  "versionName": "0.5.15-cluster284",
-  "url": "https://aka.doubaocdn.com/s/Gkvfa0lZlv",
-  "size": 16871643,
-  "sha256": "3d7c91034977c09edd7cc3dd7c37c2a6489e60ec0cdaf39c0c06611bfb43718a",
+  "versionCode": 3461,
+  "versionName": "0.5.15-cluster285",
+  "url": "https://aka.doubaocdn.com/s/9tVm5DCg7x",
+  "size": 16871729,
+  "sha256": "41dc43180636590c02c9d243aa7e483a6d3c7409ff6a35d664bdf6e24620240c",
   "notes": [
-    "CarLife 不再被流控降档：锅满只本地丢帧，不再向手机要 24/40fps（实测会让它一路砍到 10fps 回不来）",
-    "表面销毁先等 800ms 再离屏，不再每次布局重建都把分辨率降到 1280x720",
-    "CarPlay 画面层在 CarLife 活着时一律不 reveal，首帧也一样",
-    "系统侧拉起 CarPlay 的入口收敛成一个 openFromSystem，先判通道再 startActivity",
-    "切换后磁贴方向锁 4 秒，不被对方残留状态拽回去",
-    "断开不再被「离开首页 5 秒回来」自动解除"
+    "修「进首页切屏三下然后闪退」：磁贴方向锁只按住不跟随，不再每次 sync 强行改磁贴并重排整屏（两处互相覆盖会造成重绘循环）",
+    "手机发起 CarLife 不再 200ms 自动退到首页等首帧：那会让窗口每 1~2 秒抖一次、收到 0 帧、手机端 Connection reset 退出；现在直接占屏显示 6 步进度，出画面就地揭示",
+    "撤掉 park/让位到后台那条路（实测同样让手机连不上），CarLife 窗口不再来回切",
+    "CarLife 不再被流控降档：锅满只本地丢帧，不向手机要 24/40fps",
+    "表面销毁先等 800ms 再离屏，不再每次布局重建都降分辨率",
+    "CarPlay 画面层在 CarLife 活着时一律不 reveal",
+    "断开不再被「离开首页 5 秒回来」自动解除；切换 = 手动断开，不重连"
   ]
 }
