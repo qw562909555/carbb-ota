@@ -1,11 +1,12 @@
 {
-  "versionCode": 3427,
-  "versionName": "0.5.15-cluster251",
-  "url": "https://aka.doubaocdn.com/s/LmWYg4bFVj",
-  "size": 16858949,
-  "sha256": "77efc1c5eb896eb0f1579396c0f1c461bc7567190c900f0364448d3ee6931a99",
+  "versionCode": 3429,
+  "versionName": "0.5.15-cluster253",
+  "url": "https://aka.doubaocdn.com/s/27oTjAY0Uh",
+  "size": 16859248,
+  "sha256": "bb499c712784eaa2b2af582ccd79e60e9bcf6d313cd47ef0b24b8ebb6f889cb6",
   "notes": [
-    "修「点切换整个 App 闪退到桌面」：停 CarPlay 的完成回调跑在 teardown 线程上，直接在那里起 CarLife 会崩，现在切回主线程再走",
-    "修「画面里按返回直接回桌面、没回首页」：叫首页时补 NEW_TASK，首页任务退到后面时也能叫回来"
+    "修「切来切去都连不上」：通道没人持有时被自己当成「被别人占着」拒掉了，CarPlay 一旦丢了通道就再也起不来（日志里 stands down: 无人 正在占用通道）",
+    "补「切换后卡死」：没有会话可停时故意不还通道，导致 CarLife 被自己那把没还的通道拒掉，切过去又断开",
+    "保留上一版：点切换闪退（回调跑在 teardown 线程）、返回回桌面（首页叫不回来）"
   ]
 }
