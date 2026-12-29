@@ -1,3 +1,11 @@
+## 0.5.15-cluster263 (3439)
+
+- 修：从 CarLife 切到 CarPlay，画面是 CarPlay 但左侧磁贴/顶部 pill 还停在 CarLife。现在切换成功会同步首页模式（saveHomeMode + cover.mode + 重绘）
+- 修：让位时只 park 不解码，CarPlay 的 sink 还占着硬件解码器，CarLife 期间被抢帧率。现在 standDown 会连 sink 一起关掉，下次 CarPlay 起来重新建
+- 自检日志：CarLife 发起后 CarPlay 的 acquire 直接被拒（refused: CARLIFE 持有中），不再有任何连接动作
+- 下载：https://aka.doubaocdn.com/s/R442Mz5A7l
+- sha256：a2b477401f54612fd637e4e06ef55ead7dabd15178145bf07692b5e592cdbb1c
+
 ## 0.5.15-cluster262 (3438)
 
 - CarLife 一发起连接就停 CarPlay：不再是等 CarLife 出首帧才让位（那十几秒 CarPlay 还在占蓝牙/射频，手机根本连不上）

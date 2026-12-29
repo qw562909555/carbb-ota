@@ -1,15 +1,13 @@
 {
-  "versionCode": 3438,
-  "versionName": "0.5.15-cluster262",
-  "url": "https://aka.doubaocdn.com/s/5hpr36Vm0R",
-  "size": 16860794,
-  "sha256": "89ae44ff5d421b75a48b1ed65df4c9c4ed60d21cb50b306d827b6d670f669afb",
+  "versionCode": 3439,
+  "versionName": "0.5.15-cluster263",
+  "url": "https://aka.doubaocdn.com/s/R442Mz5A7l",
+  "size": 16862277,
+  "sha256": "a2b477401f54612fd637e4e06ef55ead7dabd15178145bf07692b5e592cdbb1c",
   "notes": [
-    "CarLife 一发起连接就停 CarPlay：不再是等 CarLife 出首帧才让位（那十几秒 CarPlay 还在占蓝牙/射频，手机根本连不上）",
-    "停 CarPlay 时连带关掉正在握手的连接控制器，链路真断，不是只还租约",
-    "CarLife 会话期间 CarPlay 的自动发起静默放弃（当自己不存在）；手动点 CarPlay 仍弹 取消/切换",
-    "手机端发起 CarLife 且 CarPlay 在跑：只弹 取消/切换，取消零副作用，切换立即停 CarPlay 全部让出",
-    "修闪退：弹窗判断窗口是否挂上改用 windowToken；前台服务进入即挂最简通知，避免 5 秒超时崩"
+    "修：从 CarLife 切到 CarPlay，画面是 CarPlay 但左侧磁贴/顶部 pill 还停在 CarLife。现在切换成功会同步首页模式（saveHomeMode + cover.mode + 重绘）",
+    "修：让位时只 park 不解码，CarPlay 的 sink 还占着硬件解码器，CarLife 期间被抢帧率。现在 standDown 会连 sink 一起关掉，下次 CarPlay 起来重新建",
+    "自检日志：CarLife 发起后 CarPlay 的 acquire 直接被拒（refused: CARLIFE 持有中），不再有任何连接动作"
   ],
   "history": null
 }
