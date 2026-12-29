@@ -1,3 +1,11 @@
+## 0.5.15-cluster290
+- url: https://aka.doubaocdn.com/s/khDzhnE1Ls
+- size: 16874580
+- sha256: 4316330075b09b5fdaacbeba190f8277444553be84d21fba39140927a7551222
+- 首次出画面前的催帧从 300ms 延后到 2.5 秒：手机自己 init 编码器要 1 秒左右，300ms 就催等于打断它。
+- VIDEO_ENCODER_START 整场只发一次：以前认证回包、前台通知、0 帧催帧、编码器确认各发一遍，同一会话里最少三次。
+- 删掉认证结果和前台通知里提前催编码器那两条，只等手机自己报 INIT_DONE。
+
 ## 0.5.15-cluster289
 - url: https://aka.doubaocdn.com/s/eUW4deWvUN
 - size: 16874542
