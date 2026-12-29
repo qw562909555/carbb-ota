@@ -1,13 +1,11 @@
 {
-  "versionCode": 3426,
-  "versionName": "0.5.15-cluster250",
-  "url": "https://aka.doubaocdn.com/s/apxrab8JMV",
-  "size": 16858460,
-  "sha256": "3e3dd42afd2e7d653735e8576eed2e48bf8b0d8c3e44e83d98cf2bb902966711",
+  "versionCode": 3427,
+  "versionName": "0.5.15-cluster251",
+  "url": "https://aka.doubaocdn.com/s/LmWYg4bFVj",
+  "size": 16858949,
+  "sha256": "77efc1c5eb896eb0f1579396c0f1c461bc7567190c900f0364448d3ee6931a99",
   "notes": [
-    "通道改成严格单活：非活动那一方完全静止，不再空转重建（CarLife 连着时 CarPlay 一分钟重建 48 次、把帧率压到 12fps 的问题）",
-    "切换改为先真停对方、等它把通道还回来再起自己；停的时候不置「用户不想用」标记，切完还能自动连",
-    "CarPlay 会话一结束，CarLife 立刻恢复可接（不再等 6~8 秒的节流）",
-    "手机要连 CarLife 的询问改成 8 秒窗去重：同一批重试包只问一次，后面用户再手动发起照问（手机只自动发起一次，整场只问一次等于让用户连不上）"
+    "修「点切换整个 App 闪退到桌面」：停 CarPlay 的完成回调跑在 teardown 线程上，直接在那里起 CarLife 会崩，现在切回主线程再走",
+    "修「画面里按返回直接回桌面、没回首页」：叫首页时补 NEW_TASK，首页任务退到后面时也能叫回来"
   ]
 }
