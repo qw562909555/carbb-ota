@@ -1537,3 +1537,9 @@ RFCOMM 直连 channel 3 优先
 - 修 SuperNotCalledException 导致的「连 CarLife 闪切两三下后闪退」
 - 首页不再登记为 CarPlay 宿主、不再占 CarPlay 租约（消除误弹窗）
 - hardStop / clear / tearDownForHandover 三套收尾合并为一套
+
+## 0.5.15-cluster275 (vc3451) 2026-12-29
+- 7999 收到即封 CarPlay（堵住 9 秒空窗）
+- startCarPlay 成为唯一启动闸门（userStop / suppressed / arbiter）
+- 断开全部改硬停；clear 清 stopping 残留
+- 删除无限轮询与看门狗自拉起
