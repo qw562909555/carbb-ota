@@ -1,12 +1,12 @@
 {
-  "versionCode": 3478,
-  "versionName": "0.5.15-cluster300",
-  "url": "https://aka.doubaocdn.com/s/LGFSjE8Zox",
-  "size": 16863151,
-  "sha256": "a09ad3fd82fd6f94fa583faba56de5ddc155edb0755c9ff8d1f4a2a224dcb18e",
+  "versionCode": 3479,
+  "versionName": "0.5.15-cluster301",
+  "url": "https://aka.doubaocdn.com/s/1kRKeSinUC",
+  "size": 16862588,
+  "sha256": "265b09317cf462e381eab26efb8faae5cdffcd3cfc435437b6167298b8bb4dc1",
   "notes": [
-    "设置页遥控器按不动：三个吞键点都修了——CarLife 会话还活着时 19..23 一律转发给手机并拦下（现在只剩首页和画面层转发）；首页自绘焦点 handleKey 不管你在一页都执行（现在只在首页走）；非首页 setContentView 后没有焦点落点（现在给第一个可聚焦控件）。",
-    "一连接就闪退的真因：CarPlayHostActivity.onResume 里两个 early return 排在 super.onResume() 前面，首页继承它，通道被占时直接 return，系统抛 SuperNotCalledException 当场杀进程。super.onResume() 已提到最前面（云端日志 05:30 那条 FATAL 就是这个）。",
-    "没有引入新的互斥逻辑、没有加地址判断、没有改拨号目标，连接路径保持 249 的样子。"
+    "前台服务超时杀进程（云端日志 05:30:37 实证）：DiPlaySessionService.onStartCommand 里「旧 intent 直接 return」和 ACTION_STOP 都排在 startForeground 之前，startForegroundService 拉起后 5 秒没进前台，系统抛 ForegroundServiceDidNotStartInTimeException 直接杀进程——这就是「一连接就闪退」。改成 enterForeground() 在方法第一行无条件执行。",
+    "云端日志看不到按键细节：filterLines 只按关键词留行，ui: / key: dispatch 这类行一个词都不占，只能从心跳尾巴捡几行。白名单补上 page= 和 focus 两个词，以后按键进哪一页、有没有焦点落点都能直接看到。",
+    "上一版（300）里的设置页三处吞键修复和 onResume SuperNotCalled 修复都在这一版里。"
   ]
 }

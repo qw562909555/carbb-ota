@@ -1,3 +1,10 @@
+## 0.5.15-cluster301
+- url: https://aka.doubaocdn.com/s/1kRKeSinUC
+- size: 16862588
+- sha256: 265b09317cf462e381eab26efb8faae5cdffcd3cfc435437b6167298b8bb4dc1
+- 修前台服务 5 秒超时杀进程：DiPlaySessionService 的 startForeground 提到 onStartCommand 第一行，后面怎么 return 都不影响。
+- 云端日志白名单补 page= / focus，按键进哪页、焦点有没有落点能直接看到。
+
 ## 0.5.15-cluster300
 - url: https://aka.doubaocdn.com/s/LGFSjE8Zox
 - size: 16863151
