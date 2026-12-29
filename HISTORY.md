@@ -1557,3 +1557,6 @@ RFCOMM 直连 channel 3 优先
 
 ## 0.5.15-cluster281 (vc3457) 2026-12-29
 - 修 gate 同步递归；CarLife 询问重入锁
+
+## 0.5.15-cluster282 (vc3458) 2026-12-29
+- 宿主缺失时撤画面层；断开清 active

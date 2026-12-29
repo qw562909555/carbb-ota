@@ -1,12 +1,11 @@
 {
-  "versionCode": 3457,
-  "versionName": "0.5.15-cluster281",
-  "url": "https://aka.doubaocdn.com/s/7y9doBUaax",
-  "size": 16869859,
-  "sha256": "5bda4417143ebdec793a3e66a007ecebbbdcd11228bf07f5b27ffa0fa04e2c02",
+  "versionCode": 3458,
+  "versionName": "0.5.15-cluster282",
+  "url": "https://aka.doubaocdn.com/s/YSsww9rUuU",
+  "size": 16872366,
+  "sha256": "15625e0dbd36a376b9c9939358cf282ba02f36215831a55c1b08dec9a5588693",
   "notes": [
-    "修复 280 的同步死循环：gate 把「租约在别人手上」也算占住，不再判空闲后立刻回调导致递归",
-    "CarLife 加「正在问人」重入锁与三次上限，问的过程中不重复询问",
-    "弹窗被同秒节流吞掉时 6 秒自动放开，不会僵在等待"
+    "修「点了断开画面还在」：宿主已销毁时没人撤画面层，现在直接让首页撤层",
+    "断开后清 active 标记，诊断/主题不再误判 CarPlay 仍在运行"
   ]
 }
