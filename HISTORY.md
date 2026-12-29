@@ -1,3 +1,11 @@
+## 0.5.15-cluster289
+- url: https://aka.doubaocdn.com/s/eUW4deWvUN
+- size: 16874542
+- sha256: 482e91d3ec1a9259f9a02b8b85c05edc0c01aebd7e74472b87f541895437f672
+- CarLife 后台线程崩溃已修：音频看门狗往断链 socket 写命令会抛 SocketException 直接崩进程（19:49:27 FATAL），现在就地收住并安静退出。
+- 命令通道写失败不再冒到线程顶层：nudge、帧率请求、音频重试全部共用 sendCmd，以前任一处断链就是闪退。
+- 删掉编码器确认后重复发送的前台指令，只保留开始编码；三次 reset 全部发生在这些重复指令之后。
+
 ## cluster288 (vc3464)
 
 - 修 FATAL：stopService 在 startForegroundService 5 秒窗口内停服务被系统判超时；改 ACTION_STOP

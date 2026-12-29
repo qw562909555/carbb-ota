@@ -1,14 +1,7 @@
 {
-  "versionCode": 3464,
-  "versionName": "0.5.15-cluster288",
-  "url": "https://aka.doubaocdn.com/s/iBkvuK8y79",
-  "size": 16873837,
-  "sha256": "22a430b23d94688025f8bce78c8924991935a6e619949c086d74363cbe7dc432",
-  "notes": [
-    "修闪退真因（19:38:36 抓到 FATAL）：forceStop/stopIfOwner 用 stopService 停服务，而它前面 5 秒内刚 startForegroundService 过，系统按「启动了没进前台」结算超时并杀进程；改为发 ACTION_STOP 让服务自己先进前台再 stopSelf",
-    "前台服务只用 connectedDevice 类型，不再带 microphone/location（后台启动这两类会抛 SecurityException）",
-    "Android 4.2.2 兼容：通知构造器按版本分支（API 26 以下没有双参重载，直接写会 NoSuchMethodError）",
-    "崩溃三路上报 + 启动补报 FATAL-PREV，且这一次不自动拉起 CarPlay",
-    "CarPlay 握手期算占用，手机发起 CarLife 必弹窗"
-  ]
+  "versionCode": 3465,
+  "versionName": "0.5.15-cluster289",
+  "url": "https://aka.doubaocdn.com/s/eUW4deWvUN",
+  "size": 16874542,
+  "sha256": "482e91d3ec1a9259f9a02b8b85c05edc0c01aebd7e74472b87f541895437f672"
 }
