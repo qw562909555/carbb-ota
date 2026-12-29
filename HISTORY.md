@@ -1543,3 +1543,7 @@ RFCOMM 直连 channel 3 优先
 - startCarPlay 成为唯一启动闸门（userStop / suppressed / arbiter）
 - 断开全部改硬停；clear 清 stopping 残留
 - 删除无限轮询与看门狗自拉起
+
+## 0.5.15-cluster276 (vc3452) 2026-12-29
+- 7999 不再无条件封 CarPlay，改 30 秒接入窗口
+- carPlayBusy 含握手期；弹窗上移到最上层宿主

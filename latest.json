@@ -1,14 +1,13 @@
 {
-  "versionCode": 3451,
-  "versionName": "0.5.15-cluster275",
-  "url": "https://aka.doubaocdn.com/s/MGGkKVCN52",
-  "size": 16868225,
-  "sha256": "56274a57104dd98197075895c634f3b6a35d7243b953d73719288ebf09b95760",
+  "versionCode": 3452,
+  "versionName": "0.5.15-cluster276",
+  "url": "https://aka.doubaocdn.com/s/B5INgkscPd",
+  "size": 16868525,
+  "sha256": "196aa8d7d76ebcc552792f02691afcebbeff153523c3b1a3129b1bd387e13564",
   "notes": [
-    "手机发起 CarLife 的那一刻（7999）就封死 CarPlay，不再等 CarLife 界面起来（实测差 9 秒，被 CarPlay 抢走会话）",
-    "startCarPlay 补齐三道闸：用户断开 / 已让位 / 通道归属，8 个启动入口统一归到这一处",
-    "断开改硬停（三处按钮），不再依赖宿主 UI 线程收尾；断开后不会再自己连回来",
-    "clear() 清 stopping：会话收了 hasSession 不再残留，闸门不再被旧状态骗过",
-    "删除无限自我轮询：接棒旧会话最多 6 次，握手看门狗不再自己拉起连接"
+    "手机喊 CarLife 时不再无条件封 CarPlay：只开 30 秒「正在接入」窗口，CarPlay 若已在跑（含握手期）一律先弹窗",
+    "握手期也算「在跑」：修掉「CarPlay 正在连却被 CarLife 一下砍断」",
+    "弹窗改到最上层宿主上弹：CarPlay 出画面时也能看到「取消/切换」，不再被丢弃",
+    "误发/取消零副作用：不 block、不硬停，CarLife 起不来 30 秒后 CarPlay 自动恢复"
   ]
 }
