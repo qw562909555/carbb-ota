@@ -1,3 +1,11 @@
+## 0.5.15-cluster258 (3434) — 从 249 基线重做
+- 准入判断收敛为唯一裁决点 ChannelArbiter（policy + 6 条单测）
+- CarLife 占屏：CarPlay 自动发起静默拒，手动按才弹窗
+- CarPlay 占屏：CarLife 只留 7999 端口，手机发起才弹窗（不再偷着拉起）
+- 切换唯一路径 handOver：真停对方 → 等租约 → 起自己
+- CarLife 出画面真停 CarPlay（修"界面一直显示已连接"）
+- 端口留不住 3 秒重试，对方让位立即重开
+- 每次切换都不置用户停止标记
 ## 0.5.15-cluster255 (3431)
 - CarLife 出画面 → 真正停掉 CarPlay 会话（以前只清标记，CarPlay 一直显示已连接、两边同跑）
 - CarPlay 出画面 → 同样真停 CarLife，出画即独占

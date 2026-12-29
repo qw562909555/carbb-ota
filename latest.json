@@ -1,13 +1,17 @@
 {
-  "versionCode": 3431,
-  "versionName": "0.5.15-cluster255",
-  "url": "https://aka.doubaocdn.com/s/3iIFybUKLU",
-  "size": 16860611,
-  "sha256": "bc12a79b5224e3e2e3f3eafc7b6118e7e00cb1759027906c41b6f8526b14c7e1",
+  "versionCode": 3434,
+  "versionName": "0.5.15-cluster258",
+  "url": "https://aka.doubaocdn.com/s/7pnj6FvKr4",
+  "size": 16859611,
+  "sha256": "bcc4738adbd720a4e07f8f710a10dc31527b4124b85ee51ad015764e28cd9de6",
   "notes": [
-    "CarLife 出画面时**真正停掉 CarPlay**：以前只清「在投屏」标记，CarPlay 的会话/iAP2/AirPlay/蓝牙全留着，所以它界面一直显示「已连接」、两边同时吃解码器",
-    "CarPlay 出画面时同样真停 CarLife，谁出画谁独占，不再两边各留一份以为自己还连着",
-    "停对方走的是会话 stop（不置「用户主动停止」），所以之后照样能自动连回来",
-    "顺带修掉首页手势层残留：CarLife 占屏时不再挂全屏 clickable 层，首页卡片能按了"
+    "从 cluster249 基线重做：CarPlay/CarLife 的准入判断收敛到一个裁决点（ChannelArbiter），六处散落的判断全部拆掉，不再有新老逻辑并存",
+    "CarLife 占屏时 CarPlay 停止一切动作：自动连接静默拒绝（不弹窗、不进重试链），手动按 CarPlay 才弹「取消 / 切换」",
+    "CarPlay 占屏时 CarLife 只开 7999 端口等手机敲门，其他一律不启动；手机发起就弹窗问，以前是记条日志然后照样拉起",
+    "切换只有一套动作：真停对方会话（解码器/音频/iAP2/AirPlay/TCP 全放）→ 等租约归还 → 再起自己；不再「关个窗口 + 手动还租约 + 定时重连」",
+    "CarLife 出画面时 CarPlay 真停，不再只清标记——这是「对方界面一直显示已连接」的根因",
+    "7999 端口留不住时按约定：3 秒重试（上限 20 次），对方让位时立刻重开",
+    "切换永远不置「用户主动停止」标记，只有点「断开」才置",
+    "新增 6 条单测锁住裁决规则（通道空/对方持有/会话残留 × 自动/手动），common 全部 48 条单测通过"
   ]
 }
