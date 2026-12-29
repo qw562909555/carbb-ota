@@ -1,14 +1,12 @@
 {
-  "versionCode": 3418,
-  "versionName": "0.5.15-cluster242",
-  "url": "https://aka.doubaocdn.com/s/viVrk5PS42",
-  "size": 16856329,
-  "sha256": "3e5240dc84ce6fb8c1a0b7fa66cdae75cb18374c7bace35377847fca15c3cd59",
+  "versionCode": 3419,
+  "versionName": "0.5.15-cluster243",
+  "url": "https://aka.doubaocdn.com/s/n3uWDGNKQQ",
+  "size": 16856079,
+  "sha256": "e0364a8ce307f6d16f94dfd08dd756557c043d6657aec07009c40a93136a6ab1",
   "notes": [
-    "手动断开只在本次运行内有效，不再落盘；熄火/冷启动后照设置恢复自动连（iPhone 蓝牙还在就照常连）",
-    "CarLife 在跑时点 CarPlay，一定弹切换弹窗；CarPlay 在跑时手机发起 CarLife，也一定弹",
-    "弹窗文案改成先问误触：取消＝两边都不动，切换＝把对方整条断开再交接",
-    "防乱弹：同一目标 1.5 秒内只弹一次；手机持续喊 CarLife 也只在一场 CarPlay 会话里问一次",
-    "意外断线（RST/WiFi 掉/超时）不置断开标记，照常自动重连"
+    "切换弹窗统一成一句问句：CarPlay 正在运行，是否切换到 CarLife？下面左取消右切换",
+    "两个方向共用同一句话，只换链路名，不再另加解释段落",
+    "左取消＝两边都不动；右切换＝把当前通道整条断开再交接"
   ]
 }
