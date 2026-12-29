@@ -1,3 +1,10 @@
+## 0.5.15-cluster297
+- url: https://aka.doubaocdn.com/s/WT2d2TUUHQ
+- size: 16875746
+- sha256: bbbdde0dc6adcea267e09fc7c35fc89c29f5656b097f91b3f390ea0dcda7c6ce
+- 撤掉 292/293/295 三处我自己加的地址判断：不许拨本机、hasLiveSession 收紧、忽略本机来源广播，全部还原成原来的连接逻辑。
+- 只保留纯故障修复：后台线程断链写不再崩进程、网卡枚举不再卡住连接、常驻监听端口不被会话路径关掉。
+
 ## 0.5.15-cluster295
 - url: https://aka.doubaocdn.com/s/UhtYUCEzqq
 - size: 16872891
