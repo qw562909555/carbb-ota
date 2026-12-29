@@ -1,11 +1,11 @@
 {
-  "versionCode": 3467,
-  "versionName": "0.5.15-cluster291",
-  "url": "https://aka.doubaocdn.com/s/rdoiDfqVfC",
-  "size": 16876442,
-  "sha256": "65dfdb4a7f5546f8c546baf803b2182c9e801eeca07f4eb930f407af1cf2d6f9",
+  "versionCode": 3468,
+  "versionName": "0.5.15-cluster292",
+  "url": "https://aka.doubaocdn.com/s/mQrbmyMAtF",
+  "size": 16873304,
+  "sha256": "d454bf1ab0272de7208d66da9c1cf8ff9c59b4ff8924e483e2e9e5d58a33dc80",
   "notes": [
-    "修「第二次连不上」：连接阶段枚举网卡没有超时，WiFi 刚断开时阻塞，界面永远停在 stage 3/6。",
-    "网卡枚举改到独立线程，最多等 800 毫秒，拿不到就跳过，绝不挡住连接。"
+    "修「重连拨到自己」：重连时目标地址变成了车机本机 IP，socket 绑自己再连自己必然 ECONNREFUSED。现在拨号前先判地址，是本机就丢弃并回被动等待。",
+    "修连不上时的两秒一轮重连风暴：每次失败先压 5 秒，不再「stage 1/6 → 拒绝 → 回首页 → 再 stage 1/6」连闪。"
   ]
 }

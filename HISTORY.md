@@ -1,3 +1,10 @@
+## 0.5.15-cluster292
+- url: https://aka.doubaocdn.com/s/mQrbmyMAtF
+- size: 16873304
+- sha256: d454bf1ab0272de7208d66da9c1cf8ff9c59b4ff8924e483e2e9e5d58a33dc80
+- 修「重连拨到自己」：重连时目标地址变成了车机本机 IP，socket 绑自己再连自己必然 ECONNREFUSED。现在拨号前先判地址，是本机就丢弃并回被动等待。
+- 修连不上时的两秒一轮重连风暴：每次失败先压 5 秒，不再「stage 1/6 → 拒绝 → 回首页 → 再 stage 1/6」连闪。
+
 ## 0.5.15-cluster291
 - url: https://aka.doubaocdn.com/s/rdoiDfqVfC
 - size: 16876442
