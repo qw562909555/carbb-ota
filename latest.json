@@ -1,13 +1,15 @@
 {
-  "versionCode": 3407,
-  "versionName": "0.5.15-cluster231",
-  "url": "https://aka.doubaocdn.com/s/gunpjjtmU6",
-  "size": 16840712,
-  "sha256": "69ddff5ee1c58e917a0608b68975c42c5918cb09a3f16ce77fa41c67f62f382c",
+  "versionCode": 3410,
+  "versionName": "0.5.15-cluster234",
+  "url": "https://aka.doubaocdn.com/s/HSo9ngDK1N",
+  "size": 16857238,
+  "sha256": "063e53fd8411dd9a2c26cf6cf70b0fa6d3cd008c4d57eb4e4cc1e8a6d1936521",
   "notes": [
-    "协议互斥：CarLife 建链前先申请同一把投屏租约，被 CarPlay 占用时直接拒绝并提示「CarPlay 正在投屏，请先断开再连」，不再抢蓝牙",
-    "修复两套互斥互不感知：MirroringSessionCoordinator 与 ProjectionLease 统一到一把锁，release 时归还",
-    "修复 /command modesChanged 回空 body（iPhone 连发 4 次后 RST 断链）",
-    "画面层常驻 + 海报帧兜底：断链时显示最后一帧静态图，不黑屏、不露首页"
+    "新增 USB 入口面板：点首页「USB线」弹面板，三个入口（CarPlay 有线 / CarLife 有线 / 播放车载U盘），按 USB 上实际插入的设备决定哪项可点",
+    "新增车载 U 盘播放：扫描可移动卷的音频文件，列表点播，上一首/下一首/暂停，走系统 MediaPlayer 不抢投屏资源",
+    "通道互斥统一租约：CarLife 与 CarPlay 共用同一把 ProjectionLease，CarLife 不再抢占",
+    "协议切换必须过确认弹窗（左取消 / 右切换），配色跟随首页日夜主题；取消零副作用，切换瞬间释放旧通道",
+    "画面层常驻 + 海报帧兜底：断链时保留最后一帧静态图，不黑屏、不露首页",
+    "修复 /command modesChanged 回空 body 导致 iPhone 重发 4 次后 RST 断链"
   ]
 }

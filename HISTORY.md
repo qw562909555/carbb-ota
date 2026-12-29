@@ -1,3 +1,4 @@
+- 3410 / 0.5.15-cluster234：USB 入口面板 + 车载U盘播放 + 协议互斥统一租约 + 切换确认弹窗 + 画面层常驻海报帧 + modesChanged 回 body
 - 3407 / 0.5.15-cluster231：协议互斥统一租约（CarLife 被 CarPlay 占用即拒绝）、modesChanged 回 body、画面层常驻+海报帧
 - 3406 / 0.5.15-cluster230：/command modesChanged 回 appStates body、画面层常驻、海报层抓帧兜底、握手宽限 12s
 ## 0.5.15-cluster229 (3405)
