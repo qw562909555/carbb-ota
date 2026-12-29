@@ -1,3 +1,8 @@
+## cluster287 (vc3463)
+
+- 修第二次连不上：CarLife 建链完成后 5 秒进程被杀，重启后 CarPlay 抢占
+- FGS 只用 connectedDevice；崩溃三路上报 + 启动补报 FATAL-PREV
+
 ## cluster286 (vc3462)
 
 - CarPlay 握手期算占用（starting 标记），手机发起 CarLife 必弹窗
