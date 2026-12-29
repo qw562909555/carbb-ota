@@ -1,3 +1,9 @@
+## cluster288 (vc3464)
+
+- 修 FATAL：stopService 在 startForegroundService 5 秒窗口内停服务被系统判超时；改 ACTION_STOP
+- FGS 只用 connectedDevice
+- Android 4.2.2 通知构造器兼容
+
 ## cluster287 (vc3463)
 
 - 修第二次连不上：CarLife 建链完成后 5 秒进程被杀，重启后 CarPlay 抢占

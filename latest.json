@@ -1,15 +1,14 @@
 {
-  "versionCode": 3463,
-  "versionName": "0.5.15-cluster287",
-  "url": "https://aka.doubaocdn.com/s/jJ0GOrZgcW",
-  "size": 16874521,
-  "sha256": "0790ce363ad24e2f59af0db4b7ed17ce057abab65a1af005e9f92e9b9643837e",
+  "versionCode": 3464,
+  "versionName": "0.5.15-cluster288",
+  "url": "https://aka.doubaocdn.com/s/iBkvuK8y79",
+  "size": 16873837,
+  "sha256": "22a430b23d94688025f8bce78c8924991935a6e619949c086d74363cbe7dc432",
   "notes": [
-    "修「第二次连不上」的真因：CarLife 六条通道全通之后 5 秒进程被系统杀（19:29:24 建链完成 → 19:29:30.168 重启），重启后内存里的「用户断开」标记丢失，CarPlay 立刻自动发起抢走画面",
-    "前台服务只用 connectedDevice 类型，不再带 microphone/location（Android 14+ 从后台启动这两类会抛 SecurityException，是 5 秒被杀的高发点）",
-    "崩溃改为三条路上报：会话日志 + 直接写日志通道（ntfy）+ 落盘等下次启动补报；启动时补报 FATAL-PREV，且这一次不自动拉起 CarPlay",
-    "CarPlay 握手期算占用；手机发起 CarLife 必弹窗（换取消/切换）",
-    "手机敲 CarLife 的门 120 秒 + 按 CarLife 界面存活判断",
-    "磁贴锁只按住不跟随，修切屏三下闪退"
+    "修闪退真因（19:38:36 抓到 FATAL）：forceStop/stopIfOwner 用 stopService 停服务，而它前面 5 秒内刚 startForegroundService 过，系统按「启动了没进前台」结算超时并杀进程；改为发 ACTION_STOP 让服务自己先进前台再 stopSelf",
+    "前台服务只用 connectedDevice 类型，不再带 microphone/location（后台启动这两类会抛 SecurityException）",
+    "Android 4.2.2 兼容：通知构造器按版本分支（API 26 以下没有双参重载，直接写会 NoSuchMethodError）",
+    "崩溃三路上报 + 启动补报 FATAL-PREV，且这一次不自动拉起 CarPlay",
+    "CarPlay 握手期算占用，手机发起 CarLife 必弹窗"
   ]
 }
