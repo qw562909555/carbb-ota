@@ -1,12 +1,13 @@
 {
-  "versionCode": 3419,
-  "versionName": "0.5.15-cluster243",
-  "url": "https://aka.doubaocdn.com/s/n3uWDGNKQQ",
-  "size": 16856079,
-  "sha256": "e0364a8ce307f6d16f94dfd08dd756557c043d6657aec07009c40a93136a6ab1",
+  "versionCode": 3421,
+  "versionName": "0.5.15-cluster245",
+  "url": "https://aka.doubaocdn.com/s/O8HDSaPGgN",
+  "size": 16860392,
+  "sha256": "573846e18665d260fa1dd9ef6d4afb1040891875efd03adce1d9acc90b7263f8",
   "notes": [
-    "切换弹窗统一成一句问句：CarPlay 正在运行，是否切换到 CarLife？下面左取消右切换",
-    "两个方向共用同一句话，只换链路名，不再另加解释段落",
-    "左取消＝两边都不动；右切换＝把当前通道整条断开再交接"
+    "更新下载支持断点续传：断网/退出后再点更新，从已下的位置接着下，不再从头来",
+    "下好没装的包会被复用：校验过就直接进安装，不再重复下载",
+    "更新下载改 4 段并发（服务器不支持 Range 时自动退回单路），16MB 的包明显更快",
+    "并发 302 跳转后仍然带 Range，避免落到整包 200 后整段作废"
   ]
 }
