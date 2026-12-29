@@ -1,10 +1,12 @@
 {
-  "versionCode": 3467,
-  "versionName": "0.5.15-cluster291",
-  "url": "https://aka.doubaocdn.com/s/CG5TfQ1YUf",
-  "size": 16876442,
-  "sha256": "65dfdb4a7f5546f8c546baf803b2182c9e801eeca07f4eb930f407af1cf2d6f9",
+  "versionCode": 3476,
+  "versionName": "0.5.15-cluster249r",
+  "url": "https://aka.doubaocdn.com/s/AqPc92uYYU",
+  "size": 16864012,
+  "sha256": "5eb0bc6e7cc1de76ccd76f112f1698c5fdfdc22e51bd71199dec4feb7e986288",
   "notes": [
-    "回退到 cluster291：这是我开始动连接逻辑（292 的拨号地址判断）之前的最后一版，只含网卡探针 800ms 超时和后台线程断链不崩两处故障修复。"
+    "源码整体回到 249 那条线（存档快照 12:19 的 cluster255，即 249 之后只做了 250/251/253/255 四处互斥收紧与闪退修复），256~298 期间所有改动全部丢弃。",
+    "已删净：ChannelArbiter 整套准入判断、ChannelIntent、policy 与单测；我自己加的 holdOff 自我抑制、拨号地址判断、忽略本机广播、网段扫描、correctDialTarget，全部不在包里（解包核对命中 0）。",
+    "连接逻辑回到 249 的状态：车机常驻监听等手机拨入，不再自己拨、不再拦、不再压。"
   ]
 }
