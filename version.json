@@ -1,12 +1,10 @@
 {
-  "versionCode": 3474,
-  "versionName": "0.5.15-cluster298",
-  "url": "https://aka.doubaocdn.com/s/JuIF2sVbHg",
-  "size": 16876548,
-  "sha256": "1a9e4a50826ac4f6819e4b3d5f2a231be02e4380205c5dc5c3c583262ef3d45a",
+  "versionCode": 3467,
+  "versionName": "0.5.15-cluster291",
+  "url": "https://aka.doubaocdn.com/s/CG5TfQ1YUf",
+  "size": 16876442,
+  "sha256": "65dfdb4a7f5546f8c546baf803b2182c9e801eeca07f4eb930f407af1cf2d6f9",
   "notes": [
-    "回到 292 之前的连接逻辑：删掉我自己加的失败后压 5 秒（onSessionFailed 里的 holdOff），这行会让连接失败一次就把自己压住，手机再广播也不理。",
-    "删掉 295 遗留的本机地址判断死代码、296 的临时 body 日志，以及我上一版加的网段扫描，一行判断都没多。",
-    "保留已验证有效的三项：后台断链写不再崩进程、网卡枚举 800ms 超时不再卡连接、常驻监听端口不被会话收尾关掉。"
+    "回退到 cluster291：这是我开始动连接逻辑（292 的拨号地址判断）之前的最后一版，只含网卡探针 800ms 超时和后台线程断链不崩两处故障修复。"
   ]
 }
