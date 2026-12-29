@@ -1,12 +1,12 @@
 {
-  "versionCode": 3476,
-  "versionName": "0.5.15-cluster249r",
-  "url": "https://aka.doubaocdn.com/s/AqPc92uYYU",
-  "size": 16864012,
-  "sha256": "5eb0bc6e7cc1de76ccd76f112f1698c5fdfdc22e51bd71199dec4feb7e986288",
+  "versionCode": 3477,
+  "versionName": "0.5.15-cluster249r2",
+  "url": "https://aka.doubaocdn.com/s/UVmHtS2X5w",
+  "size": 16865798,
+  "sha256": "f58b72af5a1defff2dd8ca715c0f57478d046e72261c1f6ce43ff711caf95acd",
   "notes": [
-    "源码整体回到 249 那条线（存档快照 12:19 的 cluster255，即 249 之后只做了 250/251/253/255 四处互斥收紧与闪退修复），256~298 期间所有改动全部丢弃。",
-    "已删净：ChannelArbiter 整套准入判断、ChannelIntent、policy 与单测；我自己加的 holdOff 自我抑制、拨号地址判断、忽略本机广播、网段扫描、correctDialTarget，全部不在包里（解包核对命中 0）。",
-    "连接逻辑回到 249 的状态：车机常驻监听等手机拨入，不再自己拨、不再拦、不再压。"
+    "用你给的 cluster249 APK 反汇编比对，把 250/251/253/255 加的逻辑按 APK 里的实际代码撤掉，不是猜的。",
+    "撤掉六处：CarLife 出画面时真停 CarPlay（改回只让标记，249 原文 CarPlay yields the screen to CarLife）；切换时 shutdownAll + 等租约（249 没有 awaitLeaseFree，直接起）；startCarPlay 与 maybeStartCarPlay 两道租约准入闸（249 反汇编里没有这两个字符串）；7999 广播的 8 秒弹窗去重（249 没有这个常量）。",
+    "核对结果：249 原版与这一版在 8 个特征字符串上完全一致——真停/fully stopped/handover to CarPlay/lease free/stands down/refused/CONFLICT_ASK 全部为 0，让画面那句为 1。"
   ]
 }
