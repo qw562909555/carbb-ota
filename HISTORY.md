@@ -1560,3 +1560,6 @@ RFCOMM 直连 channel 3 优先
 
 ## 0.5.15-cluster282 (vc3458) 2026-12-29
 - 宿主缺失时撤画面层；断开清 active
+
+## 0.5.15-cluster283 (vc3459) 2026-12-29
+- 断开持久化；弹窗回退首页；CarLife 活着时 CarPlay 硬闸

@@ -1,11 +1,13 @@
 {
-  "versionCode": 3458,
-  "versionName": "0.5.15-cluster282",
-  "url": "https://aka.doubaocdn.com/s/YSsww9rUuU",
-  "size": 16872366,
-  "sha256": "15625e0dbd36a376b9c9939358cf282ba02f36215831a55c1b08dec9a5588693",
+  "versionCode": 3459,
+  "versionName": "0.5.15-cluster283",
+  "url": "https://aka.doubaocdn.com/s/jSE3DxGxDP",
+  "size": 16871925,
+  "sha256": "ebf8749953ca3d7d7ae25be2064ba80e5e5541e2cb7a746112d96ff9f84f7f38",
   "notes": [
-    "修「点了断开画面还在」：宿主已销毁时没人撤画面层，现在直接让首页撤层",
-    "断开后清 active 标记，诊断/主题不再误判 CarPlay 仍在运行"
+    "断开不再被「离开首页5秒回来」自动解除，手动断开只能手点连接恢复",
+    "手机发起 CarLife 时弹窗载体补首页，CarPlay 宿主被回收也能弹「取消/切换」",
+    "CarLife 活着时 CarPlay 一律不启动（不看 byUser），不再抢解码器吃帧率",
+    "宿主缺失时断开要真撤画面层，并清 active"
   ]
 }
