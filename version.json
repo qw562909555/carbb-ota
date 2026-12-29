@@ -1,15 +1,14 @@
 {
-  "versionCode": 3416,
-  "versionName": "0.5.15-cluster240",
-  "url": "https://aka.doubaocdn.com/s/Ceh7XoGb2W",
-  "size": 16856483,
-  "sha256": "4ab60ba7194a42b000589e1f9447a1930853d1444a628cd3f0221a2ac0e558f2",
+  "versionCode": 3418,
+  "versionName": "0.5.15-cluster242",
+  "url": "https://aka.doubaocdn.com/s/viVrk5PS42",
+  "size": 16856329,
+  "sha256": "3e5240dc84ce6fb8c1a0b7fa66cdae75cb18374c7bace35377847fca15c3cd59",
   "notes": [
-    "手动断开真正生效：断开标记落盘、不再10分钟自动过期，只有手动点连接才解除",
-    "自动连接统一总闸：蓝牙认出iPhone、首页兜底复查、回前台、USB自动全部先过这一道",
-    "切到 CarLife 通道也算一次表态，CarPlay 不再抢蓝牙；网络抖动/RST 等意外断线仍照常重连",
-    "通道互斥落到会话层：会话建立本身要过租约，不再只是按按钮时拦",
-    "切换确认弹窗改为窗口 attach 后再弹（之前 onCreate 里弹，出来的是一张看不见的对话框）",
-    "宿主被自动拉起时若用户已断开，直接退回首页"
+    "手动断开只在本次运行内有效，不再落盘；熄火/冷启动后照设置恢复自动连（iPhone 蓝牙还在就照常连）",
+    "CarLife 在跑时点 CarPlay，一定弹切换弹窗；CarPlay 在跑时手机发起 CarLife，也一定弹",
+    "弹窗文案改成先问误触：取消＝两边都不动，切换＝把对方整条断开再交接",
+    "防乱弹：同一目标 1.5 秒内只弹一次；手机持续喊 CarLife 也只在一场 CarPlay 会话里问一次",
+    "意外断线（RST/WiFi 掉/超时）不置断开标记，照常自动重连"
   ]
 }
