@@ -1,12 +1,13 @@
 {
-  "versionCode": 3429,
-  "versionName": "0.5.15-cluster253",
-  "url": "https://aka.doubaocdn.com/s/27oTjAY0Uh",
-  "size": 16859248,
-  "sha256": "bb499c712784eaa2b2af582ccd79e60e9bcf6d313cd47ef0b24b8ebb6f889cb6",
+  "versionCode": 3431,
+  "versionName": "0.5.15-cluster255",
+  "url": "https://aka.doubaocdn.com/s/3iIFybUKLU",
+  "size": 16860611,
+  "sha256": "bc12a79b5224e3e2e3f3eafc7b6118e7e00cb1759027906c41b6f8526b14c7e1",
   "notes": [
-    "修「切来切去都连不上」：通道没人持有时被自己当成「被别人占着」拒掉了，CarPlay 一旦丢了通道就再也起不来（日志里 stands down: 无人 正在占用通道）",
-    "补「切换后卡死」：没有会话可停时故意不还通道，导致 CarLife 被自己那把没还的通道拒掉，切过去又断开",
-    "保留上一版：点切换闪退（回调跑在 teardown 线程）、返回回桌面（首页叫不回来）"
+    "CarLife 出画面时**真正停掉 CarPlay**：以前只清「在投屏」标记，CarPlay 的会话/iAP2/AirPlay/蓝牙全留着，所以它界面一直显示「已连接」、两边同时吃解码器",
+    "CarPlay 出画面时同样真停 CarLife，谁出画谁独占，不再两边各留一份以为自己还连着",
+    "停对方走的是会话 stop（不置「用户主动停止」），所以之后照样能自动连回来",
+    "顺带修掉首页手势层残留：CarLife 占屏时不再挂全屏 clickable 层，首页卡片能按了"
   ]
 }
