@@ -1,7 +1,12 @@
 {
-  "versionCode": 3473,
-  "versionName": "0.5.15-cluster297",
-  "url": "https://aka.doubaocdn.com/s/WT2d2TUUHQ",
-  "size": 16875746,
-  "sha256": "bbbdde0dc6adcea267e09fc7c35fc89c29f5656b097f91b3f390ea0dcda7c6ce"
+  "versionCode": 3474,
+  "versionName": "0.5.15-cluster298",
+  "url": "https://aka.doubaocdn.com/s/JuIF2sVbHg",
+  "size": 16876548,
+  "sha256": "1a9e4a50826ac4f6819e4b3d5f2a231be02e4380205c5dc5c3c583262ef3d45a",
+  "notes": [
+    "回到 292 之前的连接逻辑：删掉我自己加的失败后压 5 秒（onSessionFailed 里的 holdOff），这行会让连接失败一次就把自己压住，手机再广播也不理。",
+    "删掉 295 遗留的本机地址判断死代码、296 的临时 body 日志，以及我上一版加的网段扫描，一行判断都没多。",
+    "保留已验证有效的三项：后台断链写不再崩进程、网卡枚举 800ms 超时不再卡连接、常驻监听端口不被会话收尾关掉。"
+  ]
 }
