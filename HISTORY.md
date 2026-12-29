@@ -1,3 +1,13 @@
+## 0.5.15-cluster261 (3437)
+
+- 修闪退：弹窗取 decorView 是否挂窗口时改了 API19 才有的 isAttachedToWindow，真机抛 NoSuchMethodError 直接打死主线程；改用从 API1 就有的 windowToken
+- 修闪退：前台服务进 5 秒窗口超时（ForegroundServiceDidNotStartInTime）—— 进 onStartCommand 立刻用 connectedDevice 类型挂最简通知，完整通知改为 notify 更新，不再二次 startForeground
+- 修两边抢：用户点了 CarLife 之后，租约还空的瞬间车机自己又把 CarPlay 拉起来。新增 ChannelIntent（用户此刻想去哪条通道），自动发起遇到意图指向对方就静默放弃
+- 修真停：CarPlay 握手期没有 stopAction 时，stop() 以前只还租约不关链，链路继续占蓝牙/射频；现在会当场 close 控制器
+- 切换不再置「用户主动停止」标记：切到 CarLife 只是换路，用户回头点 CarPlay 正常进
+- 下载：https://aka.doubaocdn.com/s/xCZENA6jtO
+- sha256：fa78b07b1c3e29e2dc05ff8f59bde2834b80cf620d1cfd3f9418a9c745a8775b
+
 ## 0.5.15-cluster260 (3436)
 
 - 修复：CarLife 退出不还租约，导致 CarPlay 之后每次发起都被 REFUSE（切来切去都连不上）
