@@ -1,13 +1,15 @@
 {
-  "versionCode": 3459,
-  "versionName": "0.5.15-cluster283",
-  "url": "https://aka.doubaocdn.com/s/jSE3DxGxDP",
-  "size": 16871925,
-  "sha256": "ebf8749953ca3d7d7ae25be2064ba80e5e5541e2cb7a746112d96ff9f84f7f38",
+  "versionCode": 3460,
+  "versionName": "0.5.15-cluster284",
+  "url": "https://aka.doubaocdn.com/s/Gkvfa0lZlv",
+  "size": 16871643,
+  "sha256": "3d7c91034977c09edd7cc3dd7c37c2a6489e60ec0cdaf39c0c06611bfb43718a",
   "notes": [
-    "断开不再被「离开首页5秒回来」自动解除，手动断开只能手点连接恢复",
-    "手机发起 CarLife 时弹窗载体补首页，CarPlay 宿主被回收也能弹「取消/切换」",
-    "CarLife 活着时 CarPlay 一律不启动（不看 byUser），不再抢解码器吃帧率",
-    "宿主缺失时断开要真撤画面层，并清 active"
+    "CarLife 不再被流控降档：锅满只本地丢帧，不再向手机要 24/40fps（实测会让它一路砍到 10fps 回不来）",
+    "表面销毁先等 800ms 再离屏，不再每次布局重建都把分辨率降到 1280x720",
+    "CarPlay 画面层在 CarLife 活着时一律不 reveal，首帧也一样",
+    "系统侧拉起 CarPlay 的入口收敛成一个 openFromSystem，先判通道再 startActivity",
+    "切换后磁贴方向锁 4 秒，不被对方残留状态拽回去",
+    "断开不再被「离开首页 5 秒回来」自动解除"
   ]
 }
