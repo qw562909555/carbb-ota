@@ -1,3 +1,12 @@
+## 0.5.15-cluster264 (3440)
+- 重做：点了切换就立刻停掉当前通道的一切再开目标通道（不再「等出画面才让位」）
+- 修：CarLife 一发起就占住通道，CarPlay 申请一律被拒 —— 根治「连 CarLife 出 CarPlay 画面」
+- 修：让位改同步硬停（close 控制器 + 关 sink + 当场还租约），CarPlay 不再在后台握手抢帧率
+- 修：租约空着也判对方会话是否活着
+- 修：CarPlay 后台自动重连走同一裁决点，租约写着自己也不再放行
+- 修：CarLife 让位立即 stopSession（socket/端口/解码/音频/租约/前台服务全停）
+- 修：首页磁贴按真实链路状态每秒双向对齐
+
 ## 0.5.15-cluster263 (3439)
 
 - 修：从 CarLife 切到 CarPlay，画面是 CarPlay 但左侧磁贴/顶部 pill 还停在 CarLife。现在切换成功会同步首页模式（saveHomeMode + cover.mode + 重绘）

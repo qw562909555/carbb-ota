@@ -1,12 +1,16 @@
 {
-  "versionCode": 3439,
-  "versionName": "0.5.15-cluster263",
-  "url": "https://aka.doubaocdn.com/s/R442Mz5A7l",
-  "size": 16862277,
-  "sha256": "a2b477401f54612fd637e4e06ef55ead7dabd15178145bf07692b5e592cdbb1c",
+  "versionCode": 3440,
+  "versionName": "0.5.15-cluster264",
+  "url": "https://aka.doubaocdn.com/s/mci33drKkE",
+  "size": 16864650,
+  "sha256": "00c35f6c39564b87c8b305e212ae4b3ee545b3637a57a2a23a3d33f0f9d5c462",
   "notes": [
-    "修：从 CarLife 切到 CarPlay，画面是 CarPlay 但左侧磁贴/顶部 pill 还停在 CarLife。现在切换成功会同步首页模式（saveHomeMode + cover.mode + 重绘）",
-    "修：让位时只 park 不解码，CarPlay 的 sink 还占着硬件解码器，CarLife 期间被抢帧率。现在 standDown 会连 sink 一起关掉，下次 CarPlay 起来重新建",
-    "自检日志：CarLife 发起后 CarPlay 的 acquire 直接被拒（refused: CARLIFE 持有中），不再有任何连接动作"
+    "重做：点了切换就立刻停掉当前通道的一切，再开目标通道，不等出画面才让位",
+    "修：CarLife 一发起就占住通道（LiveSessions.carLife 立刻置位），CarPlay 的申请一律被拒，不再出现「连 CarLife 出 CarPlay 画面」",
+    "修：让位改成同步硬停 —— 直接 close 控制器 + 关 sink + 清会话记录 + 当场还租约，不再把收尾丢给宿主 UI 线程，CarPlay 不会在后台继续握手抢帧率",
+    "修：租约空着也判对方会话是否还活着，空租约不再等于通道空闲",
+    "修：CarPlay 的后台自动重连（restartCarPlay）改走同一裁决点，租约写着自己也不再无条件放行",
+    "修：CarLife 让位改成立即 stopSession（socket/监听端口/解码器/音频/租约/前台服务全停），不再 post 到主线程「等会儿收」",
+    "修：首页磁贴改由真实链路状态每秒双向对齐，谁在跑亮谁，不再依赖切换回调"
   ]
 }
