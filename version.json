@@ -1,12 +1,12 @@
 {
-  "versionCode": 3454,
-  "versionName": "0.5.15-cluster278",
-  "url": "https://aka.doubaocdn.com/s/LV0iHigj7Y",
-  "size": 16868795,
-  "sha256": "fa65ead1daabf4084fe9831cad642a77def30a27bab9eb11eba086b06dddbd5a",
+  "versionCode": 3456,
+  "versionName": "0.5.15-cluster280",
+  "url": "https://aka.doubaocdn.com/s/fOyrYyGNUo",
+  "size": 16867880,
+  "sha256": "d308fad6524f319a945e01fac3b5f0d814aefedbc9e04714eb46baf0b6e5bf7c",
   "notes": [
-    "自动发起加闸：CarLife 在跑/持有通道/手机正在接入/本通道已让位时，CarPlay 连宿主都不拉",
-    "断开时不再只 finish 宿主：改由宿主走完整收尾真关控制器与无线栈（原来 hardStop 拿到的是空引用）",
-    "前台服务第一句就占位，堵掉 ForegroundServiceDidNotStartInTime 闪退（CarLife 建链途中崩的那条）"
+    "把散在 6 处的切换弹窗收敛成唯一入口 ChannelArbiter.gate：取消零副作用，切换即真停对方",
+    "CarPlay 能不能起收敛成唯一判据 carPlayMayStart：宿主准入、首页 connect、startCarPlay 都只问这一句",
+    "删掉宿主准入里重复的三套判据，不再出现两处说法不一致"
   ]
 }

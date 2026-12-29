@@ -1551,3 +1551,6 @@ RFCOMM 直连 channel 3 优先
 ## 0.5.15-cluster278 (vc3454) 2026-12-29
 - 自动发起加闸（CarLife 占用时不拉宿主）
 - hardStop 交给宿主真收尾；前台服务首句占位
+
+## 0.5.15-cluster280 (vc3456) 2026-12-29
+- 弹窗收敛为唯一 gate；判据收敛为 carPlayMayStart
