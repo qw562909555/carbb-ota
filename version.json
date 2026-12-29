@@ -1,13 +1,14 @@
 {
-  "versionCode": 3421,
-  "versionName": "0.5.15-cluster245",
-  "url": "https://aka.doubaocdn.com/s/O8HDSaPGgN",
-  "size": 16860392,
-  "sha256": "573846e18665d260fa1dd9ef6d4afb1040891875efd03adce1d9acc90b7263f8",
+  "versionCode": 3422,
+  "versionName": "0.5.15-cluster246",
+  "url": "https://aka.doubaocdn.com/s/ECEjVS0vzf",
+  "size": 16860816,
+  "sha256": "6bc2472dcf861cd5561289205be0fe868940152589416fa3c69222a8ebea867c",
   "notes": [
-    "更新下载支持断点续传：断网/退出后再点更新，从已下的位置接着下，不再从头来",
-    "下好没装的包会被复用：校验过就直接进安装，不再重复下载",
-    "更新下载改 4 段并发（服务器不支持 Range 时自动退回单路），16MB 的包明显更快",
-    "并发 302 跳转后仍然带 Range，避免落到整包 200 后整段作废"
+    "修弹窗切换点下去闪退：原来在 onCreate 里 super 之前 finish，抛 SuperNotCalledException",
+    "修弹窗切来闪去：只在首页弹一个，宿主被拒时安静退回，不再两个窗口各弹一个",
+    "点 CarPlay 前先判通道：CarLife 在跑就直接弹，不再先拉起 CarPlay 宿主",
+    "切换/取消两个按钮改成左右平分、中间留缝，对称不再挤右下角",
+    "切换按钮改成品牌蓝底白字（原来是深灰底压近黑字，看着像禁用）"
   ]
 }
