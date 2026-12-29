@@ -1,3 +1,10 @@
+## 0.5.15-cluster291
+- url: https://aka.doubaocdn.com/s/rdoiDfqVfC
+- size: 16876442
+- sha256: 65dfdb4a7f5546f8c546baf803b2182c9e801eeca07f4eb930f407af1cf2d6f9
+- 修「第二次连不上」：连接阶段枚举网卡没有超时，WiFi 刚断开时阻塞，界面永远停在 stage 3/6。
+- 网卡枚举改到独立线程，最多等 800 毫秒，拿不到就跳过，绝不挡住连接。
+
 ## 0.5.15-cluster290
 - url: https://aka.doubaocdn.com/s/khDzhnE1Ls
 - size: 16874580

@@ -1,12 +1,11 @@
 {
-  "versionCode": 3466,
-  "versionName": "0.5.15-cluster290",
-  "url": "https://aka.doubaocdn.com/s/khDzhnE1Ls",
-  "size": 16874580,
-  "sha256": "4316330075b09b5fdaacbeba190f8277444553be84d21fba39140927a7551222",
+  "versionCode": 3467,
+  "versionName": "0.5.15-cluster291",
+  "url": "https://aka.doubaocdn.com/s/rdoiDfqVfC",
+  "size": 16876442,
+  "sha256": "65dfdb4a7f5546f8c546baf803b2182c9e801eeca07f4eb930f407af1cf2d6f9",
   "notes": [
-    "首次出画面前的催帧从 300ms 延后到 2.5 秒：手机自己 init 编码器要 1 秒左右，300ms 就催等于打断它。",
-    "VIDEO_ENCODER_START 整场只发一次：以前认证回包、前台通知、0 帧催帧、编码器确认各发一遍，同一会话里最少三次。",
-    "删掉认证结果和前台通知里提前催编码器那两条，只等手机自己报 INIT_DONE。"
+    "修「第二次连不上」：连接阶段枚举网卡没有超时，WiFi 刚断开时阻塞，界面永远停在 stage 3/6。",
+    "网卡枚举改到独立线程，最多等 800 毫秒，拿不到就跳过，绝不挡住连接。"
   ]
 }
