@@ -1,3 +1,10 @@
+## 0.5.15-cluster293
+- url: https://aka.doubaocdn.com/s/re9YRaRxsC
+- size: 16873409
+- sha256: cf24c3d3394495714e2d56223134ad7fc048099dcc60d1445c9ba1ff3f5c27b1
+- 修「每两秒 skip 一次、永远连不上」：hasLiveSession 把等手机的监听端口算成了有会话，拒绝一次之后就一直判 live，后面每一条 7999 都丢掉。
+- 拨到本机地址时不再只是放弃，改为问一圈网关和 ARP 邻居，找到 7240 通的就去连。
+
 ## 0.5.15-cluster292
 - url: https://aka.doubaocdn.com/s/mQrbmyMAtF
 - size: 16873304
