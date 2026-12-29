@@ -1554,3 +1554,6 @@ RFCOMM 直连 channel 3 优先
 
 ## 0.5.15-cluster280 (vc3456) 2026-12-29
 - 弹窗收敛为唯一 gate；判据收敛为 carPlayMayStart
+
+## 0.5.15-cluster281 (vc3457) 2026-12-29
+- 修 gate 同步递归；CarLife 询问重入锁
