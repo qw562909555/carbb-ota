@@ -1,3 +1,10 @@
+## 0.5.15-cluster295
+- url: https://aka.doubaocdn.com/s/UhtYUCEzqq
+- size: 16872891
+- sha256: e0f5ed8db4a5b1c0a0585de0ab8103ed2c38a7405f1b9ce43cfba6092bc2135c
+- 常驻监听不再被自己关掉：以前连上一次就 close，车机 7240/8240 这些端口全拆，手机下次发起连接没人接（bound 在 0/1/2/3/5/7 之间乱跳就是这来的）。
+- 7999 广播源是本机地址时直接忽略：实测源地址和车机 WiFi 地址是同一个，照着拨就是拨自己，还会打断等手机拨入。
+
 ## 0.5.15-cluster293
 - url: https://aka.doubaocdn.com/s/re9YRaRxsC
 - size: 16873409
