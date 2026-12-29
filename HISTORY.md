@@ -1,3 +1,12 @@
+## 0.5.15-cluster260 (3436)
+
+- 修复：CarLife 退出不还租约，导致 CarPlay 之后每次发起都被 REFUSE（切来切去都连不上）
+- 租约归还移到 stopSession 之后按真实会话状态判断，不再被残留 transport 挡住
+- CarPlay 正在等手机应答时不再被判成陈旧租约让 CarLife 抢走（新增 hasHost，且只在真在连/已出画时算占用）
+- 模拟器实测：CarLife 无画面退出 → release(CARLIFE) → CarPlay 再发起 GRANT，闭环通过
+- 下载：https://aka.doubaocdn.com/s/NVzKVboPem
+- sha256：577805b3fa11113f103bd1fd1d7f5b3c686ecbc287b07e0bb6acd7cb51629d66
+
 ## 0.5.15-cluster258 (3434) — 从 249 基线重做
 - 准入判断收敛为唯一裁决点 ChannelArbiter（policy + 6 条单测）
 - CarLife 占屏：CarPlay 自动发起静默拒，手动按才弹窗
