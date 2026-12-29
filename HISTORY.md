@@ -1530,3 +1530,10 @@ RFCOMM 直连 channel 3 优先
 ## 0.5.15-cluster223 (vc3399, 2026-12-28)
 - 回首页零重建：TextureView 路径不 park 不 unpark
 - sha256 9d49a96aaeca12de82a08be3df51984a59a26b333f4b17ab1df43cab49e012f8
+
+## 0.5.15-cluster271 (vc3447) 2026-12-29
+- clear() 改为真 close：控制器与渲染器当场关掉，不再出现「只摘表不关」的空壳链路
+- 让位同时 finish CarPlay 宿主；CarPlay 不再在 CarLife 运行期抢帧率
+- 修 SuperNotCalledException 导致的「连 CarLife 闪切两三下后闪退」
+- 首页不再登记为 CarPlay 宿主、不再占 CarPlay 租约（消除误弹窗）
+- hardStop / clear / tearDownForHandover 三套收尾合并为一套
