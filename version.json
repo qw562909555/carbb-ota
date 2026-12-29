@@ -1,16 +1,14 @@
 {
-  "versionCode": 3461,
-  "versionName": "0.5.15-cluster285",
-  "url": "https://aka.doubaocdn.com/s/9tVm5DCg7x",
-  "size": 16871729,
-  "sha256": "41dc43180636590c02c9d243aa7e483a6d3c7409ff6a35d664bdf6e24620240c",
+  "versionCode": 3462,
+  "versionName": "0.5.15-cluster286",
+  "url": "https://aka.doubaocdn.com/s/AR1NAiSLF9",
+  "size": 16873062,
+  "sha256": "56f49ecc7fd295be3f211d2701e8a25bd229fcf888bedc42a84de756c50916f3",
   "notes": [
-    "修「进首页切屏三下然后闪退」：磁贴方向锁只按住不跟随，不再每次 sync 强行改磁贴并重排整屏（两处互相覆盖会造成重绘循环）",
-    "手机发起 CarLife 不再 200ms 自动退到首页等首帧：那会让窗口每 1~2 秒抖一次、收到 0 帧、手机端 Connection reset 退出；现在直接占屏显示 6 步进度，出画面就地揭示",
-    "撤掉 park/让位到后台那条路（实测同样让手机连不上），CarLife 窗口不再来回切",
-    "CarLife 不再被流控降档：锅满只本地丢帧，不向手机要 24/40fps",
-    "表面销毁先等 800ms 再离屏，不再每次布局重建都降分辨率",
-    "CarPlay 画面层在 CarLife 活着时一律不 reveal",
-    "断开不再被「离开首页 5 秒回来」自动解除；切换 = 手动断开，不重连"
+    "修「CarPlay 正在握手时不算占用」：车机自发起的连接从进入 startCarPlay 那一刻就标记 starting（热点/蓝牙/iAP2/AirPlay 十几秒的盲区），手机此时发起 CarLife 一定会弹「取消/切换」，不再闷声抢先出画面",
+    "修闪退：前台服务 foregroundUp 标记在 stopSelf 后残留，导致后续 startForegroundService 没调 startForeground，5 秒后系统杀进程（日志 19:08:16 FATAL ForegroundServiceDidNotStartInTime）；现在每次 onStartCommand 都真调，stopSelf/onDestroy 复位",
+    "手机敲 CarLife 的门从 30 秒放宽到 120 秒，并改为按「CarLife 界面是否还活着」判断，不再依赖建链快慢",
+    "磁贴方向锁只按住不跟随，修「进首页切屏三下然后闪退」的重绘循环",
+    "CarLife 不再被流控降档；表面销毁延时 800ms 离屏；断开不被自动解除"
   ]
 }

@@ -1,3 +1,10 @@
+## cluster286 (vc3462)
+
+- CarPlay 握手期算占用（starting 标记），手机发起 CarLife 必弹窗
+- 修 FGS 超时闪退（foregroundUp 残留）
+- 7999 门 30s→120s + 按 CarLife 界面存活判断
+- 磁贴锁只按住不跟随，修切屏三下闪退
+
 ## cluster285 (vc3461)
 
 - 修「进首页切屏三下然后闪退」：磁贴方向锁只按住不跟随
