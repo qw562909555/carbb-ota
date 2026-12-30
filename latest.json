@@ -1,15 +1,13 @@
 {
-  "versionCode": 3498,
-  "versionName": "0.5.15-cluster305r4",
-  "url": "https://aka.doubaocdn.com/s/ZlyAmffEOO",
-  "size": 17834339,
-  "sha256": "c15a6459b878907efdf42d57b84ede09d2f4304ce2ae6d42ce69eb6618c47021",
+  "versionCode": 3499,
+  "versionName": "0.5.15-cluster305r5",
+  "url": "https://aka.doubaocdn.com/s/ZugvDKkjTH",
+  "size": 17834360,
+  "sha256": "2e48653aed946c7f4860a92de014b7236cff6ffd3716b760242ee5e95d24ec4f",
   "notes": [
-    "切换=换通道：ChannelGate 只保留一个通道事实，切换确认那一刻当前通道就是目标那条，磁贴/顶栏直接读它",
-    "修：选 CarPlay 时手机自己发起 CarLife 连接，磁贴不跳 CarLife（现在 CarLife 宿主一起来即记成当前通道）",
-    "修：CarLife 出画面后点 CarPlay 并确认切换，CarLife 断了磁贴却留在 CarLife（切换即拨磁贴，不等目标 active）",
-    "首页对位轮询改成前台常驻，任何来源的通道变化 1 秒内跟上",
-    "沿用 3497 的蓝牙口径：iAP2 只对真连上本机的 iPhone 发起，不动别人的蓝牙",
-    "沿用 3497 的网络口径：热点/局域网按现场自适应，热点常驻不拆，手选连接方式不被覆盖，网络名称识别后锁定只填密码"
+    "修：CarLife 出画面时铺底的首页快照是旧通道（CarPlay）的，看着像「磁贴又跳回 CarPlay」；换通道即作废旧快照，现场重抓",
+    "换通道时标题/步骤/提示按新通道当场重算，面板 WiFi/热点/蓝牙/USB 卡片一并刷新",
+    "切换按换通道实现（3498 起）：单一通道事实，真在跑优先，否则用最后换过去的那条",
+    "沿用：iAP2 只对真连上本机的 iPhone 发起；热点/局域网按现场自适应、热点常驻；网络名称识别后锁定只填密码"
   ]
 }
