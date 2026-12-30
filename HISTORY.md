@@ -1,3 +1,9 @@
+## 0.5.15-cluster305r7 (3501)
+- 清理：删除「热点失败后跳过收音机重载」假开关（只喂给零实例化的老热点后端）
+- 清理：三条手机拨入路径收成单一入口（CarLife 在跑→忽略 / CarPlay 出画面→问 / 空→换通道）
+- 修复：换通道作废旧首页快照被提前 return 跳过；删掉第三套通道判据，显示只认 ChannelGate
+- APK: https://aka.doubaocdn.com/s/I1fTwdcVen sha256 988bb8d1…
+
 ## 0.5.15-cluster305r6 (3500)
 - 修：手机拨入 CarLife 时按「换通道」拉起（让位→记通道→起宿主），不再直接 startActivity
 - 修：首页快照带通道标记，铺底对不上就作废重抓
