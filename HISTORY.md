@@ -1,3 +1,10 @@
+## 0.5.15-cluster305r4 (3498)
+- 切换按「换通道」实现：ChannelGate 单一通道事实（真在跑优先，否则用最后换过去的那条）
+- 修磁贴不跳：手机自发 CarLife 连接、弹窗确认切换后 CarLife 断掉两种情况都当场对位
+- 首页对位轮询前台常驻，任何来源的通道变化 1 秒内跟上
+- 保留 3497 的蓝牙（只认在线 iPhone、不动别人蓝牙）与网络（自适应/热点常驻/名称锁定）口径
+- APK: https://aka.doubaocdn.com/s/ZlyAmffEOO sha256 c15a6459…
+
 ## 0.5.15-cluster305r3 (3497)
 - 蓝牙：iAP2 只对「此刻真连上本机的 iPhone」发起，配对表/候选/手填 MAC 不再敲；删掉为 CarPlay 释放 HFP 与 adapter.disable()，不再收走 CarLife 的安卓蓝牙
 - 蓝牙：启动/重试前先判 iPhone 已连车机蓝牙，没连就提示并停手，不再空转开热点；在线判定改公开 API 三档 profile
