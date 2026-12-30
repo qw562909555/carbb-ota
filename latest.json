@@ -1,11 +1,14 @@
 {
-  "versionCode": 3494,
-  "versionName": "0.5.15-cluster311r2",
-  "url": "https://aka.doubaocdn.com/s/FG37hISLZX",
-  "size": 17836594,
-  "sha256": "27aeb44c824f393f2a0bd4cf363ad2342785d17a67c1adf5a662de7f42df7517",
+  "versionCode": 3496,
+  "versionName": "0.5.15-cluster305r2",
+  "url": "https://aka.doubaocdn.com/s/vXBn52QYe2",
+  "size": 17835832,
+  "sha256": "106797605f23d8b80663b7a7a48d2901b9f9cf50bffa124be5069063768d86bc",
   "notes": [
-    "回到 cluster311 干净基线（312/313/314 全部撤除）",
-    "修：CarLife 出画面后点 CarPlay、弹窗点切换，让位一结束就收回 CarLife 的租约，CarPlay 不会再被「刚抢走租约」挡住、界面不会再停在「正在连接 CarLife…」"
+    "互斥判定按 cluster305 的 APK 反编译逐函数复原（弹窗、让位、判据与 305 一致）",
+    "CarLife 正在投屏时 CarPlay 一律不建链：不扑蓝牙、不开热点、不起 controller",
+    "CarLife 正在投屏时 CarPlay 的 24 秒慢重试作废，不再把蓝牙/热点抢回去",
+    "点切换后 CarPlay 立即停止全部占用（controller/蓝牙/热点/租约），只留 CarLife 的接收端口",
+    "取消后 6 秒内不再弹同一个窗（单测 56 项全绿，含 5999ms/6001ms 边界）"
   ]
 }

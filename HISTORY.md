@@ -1,3 +1,9 @@
+## 0.5.15-cluster305r2 (3496)
+- 互斥逻辑按 cluster305 APK 反编译复原（ChannelGate 逐函数对齐 305）
+- CarLife 投屏中 CarPlay 完全静止（startCarPlay 门禁 + 慢重试作废）
+- 切换即停 CarPlay 全部占用，只留 CarLife 接收端口
+- 取消后 6 秒不重复弹窗（单测 56 项全绿）
+
 ## 0.5.15-cluster311r2 (3494)
 - 回到 cluster311 干净基线（312/313/314 全部撤除）
 - 修：CarLife 出画面后点 CarPlay 并确认切换，让位结束即收回 CarLife 租约，CarPlay 不再被「刚抢走租约」拦下，界面不再卡「正在连接 CarLife…」
