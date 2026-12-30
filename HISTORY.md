@@ -1,3 +1,9 @@
+## 0.5.15-cluster306r8 (3512)
+- 修缩放误抢滑动：不再在 onScaleBegin 立刻 pinchActive+补发 UP，只有真到缩放阈值才切断（画面冻住 700ms 再跳、得多划一次的根因）
+- 滑动点按序全发，不再只留最新坐标
+- 触摸日志加 moves=N
+- APK: https://aka.doubaocdn.com/s/UEKuooUHbQ sha256 68d82ef2…
+
 ## 0.5.15-cluster306r7 (3511)
 - 渲染改照官方 CarLife 4.0：解码→SurfaceTexture，GLSurfaceView 按需渲染（WHEN_DIRTY+requestRender），每帧前把积压全部吃掉只显示最新一张
 - 删掉固定节拍泵与 gap/jank 埋点，取到帧立刻喂解码器，不再摊平/补历史

@@ -1,13 +1,13 @@
 {
-  "versionCode": 3511,
-  "versionName": "0.5.15-cluster306r7",
-  "url": "https://aka.doubaocdn.com/s/Cl01bNDWRV",
-  "size": 17838408,
-  "sha256": "c62895fe488bc10939d5fa904c152e3c34468cab1951f34ca1b6606f4b11342d",
+  "versionCode": 3512,
+  "versionName": "0.5.15-cluster306r8",
+  "url": "https://aka.doubaocdn.com/s/UEKuooUHbQ",
+  "size": 17838542,
+  "sha256": "68d82ef23fa4014342711af0507163100920777e84d72ea19a79f6225176675e",
   "notes": [
-    "渲染改为照百度官方 CarLife 4.0 车机端：解码输出到 SurfaceTexture，由 GLSurfaceView 按需渲染（WHEN_DIRTY + onFrameAvailable 里 requestRender），每次画之前把积压的帧全部吃掉、只显示最新一张",
-    "删掉固定节拍泵与 out gap/jank 埋点：取到帧立刻喂解码器，不再摊平、不再补历史帧",
-    "日志改为 gl drawn / consumed / dry：consumed 远大于 drawn 说明正在丢历史帧（正常）",
-    "三档兜底、800×480 编码尺寸、仪表通路全部不动"
+    "滑动被缩放误伤的问题修掉了：车机触摸屏单指划会抖出第二根 pointer，ScaleGestureDetector 误判开缩放，旧代码当场 pinchActive=true 并给手机补一个 UP，滑动被掐断、之后 MOVE 全吞——这正是「画面冻住几百毫秒再跳过去、得多划一次」的来源。现在只有真到缩放阈值才切断",
+    "滑动点改为按序全发（和官方一致），不再「只留最新一个坐标」；以前滑动快时中间点全丢，手机拿到的是稀疏跳跃轨迹",
+    "触摸日志加 moves=N，能直接看一次滑动实际发了几个点",
+    "渲染链路沿用 3511（SurfaceTexture + GL 按需渲染）"
   ]
 }
