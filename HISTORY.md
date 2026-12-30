@@ -1,3 +1,8 @@
+## cluster304 (vc3482) 2026-12-30
+- 目标通道自己已在跑时不再弹「是否切换」（修「总是弹」）；busy 判据去掉 LiveSessions 残记账，stop 加 8s 宽限。
+- CarLife 三处入口在自家已连时直接忽略；CarLife 运行期间 CarPlay 三处自动入口全部前置 return，不做蓝牙/WiFi 探测。
+- APK: https://aka.doubaocdn.com/s/hJ8KuCsSYB sha256 0b807e75…
+
 ## cluster303 (vc3481) 2026-12-30
 - 首页不再冒充 CarPlay 投屏宿主（不拿租约/不进 live 槽位），修「磁贴不对位」「继续观看弹切换到 CarPlay」。
 - 继续观看：CarLife 在跑就只回 CarLife 画面；磁贴/顶栏跟随真实通道；两侧弹出判据对称。

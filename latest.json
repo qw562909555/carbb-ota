@@ -1,15 +1,14 @@
 {
-  "versionCode": 3481,
-  "versionName": "0.5.15-cluster303",
-  "url": "https://aka.doubaocdn.com/s/oqfVktGDAK",
-  "size": 17835360,
-  "sha256": "0f42f24a157990644ae134a6b83e18484b76d11c9cf9f3b95875796ff016100f",
+  "versionCode": 3482,
+  "versionName": "0.5.15-cluster304",
+  "url": "https://aka.doubaocdn.com/s/hJ8KuCsSYB",
+  "size": 17834584,
+  "sha256": "0b807e75ced484023e61d476380179881edb9984524a29ed34317cb0102ceb4f",
   "notes": [
-    "修实车反馈「磁贴的变化不对位」+「点继续观看却弹切到 CarPlay」：根因是首页 DiPlayActivity 本身继承 CarPlayHostActivity，它一 onCreate 就把自己登记进 HostLaunch.live 并 acquire(CarPlay 租约)，于是 connectingOf(CarPlayHostActivity) 永远为真——首页的所有判据都被自己带偏。现在首页不再冒充投屏宿主：不拿租约、不进 live 槽位、onDestroy 也不还别人的租约。",
-    "「继续观看 / 开始连接」判据重写：先看 CarLife 是否真占着通道（在跑就只把 CarLife 画面叫回前台，绝不发起 CarPlay 连接），再看有没有 CarPlay 会话，最后才看要不要重连。实车那次就是被第一支条件判成「重连 CarPlay」才弹出的切换窗。",
-    "磁贴/顶栏/标题改为跟随真实通道（会话优先，其次 ChannelGate 判定的实际占用），不再停在用户上次点的那一项：切到 CarPlay 后 CarLife 卡立刻落高亮，切回 CarLife 同理。",
-    "两侧切换判据对称：点 CarPlay 卡（CarLife 在跑）与点 CarLife 卡（CarPlay 在跑，含正在握手那段）都先弹同一个「取消 / 切换」窗，取消＝什么都不发生，6 秒内不重复弹。",
-    "云端日志白名单补上 gate / handover / one tap / suppressed / mode follow / behind home / front again 等判定行——以前这些行上不来，远端只有协议帧，查一次磁贴要猜半天。",
-    "模拟器实测（800×480 / Android 4.2.2，cluster303）：CarLife 占用下点「继续观看」→ tap oneTap -> carlife_live->front + carlife: resume: back to the picture by user tap，全程无弹窗、无 CarPlay 连接；点 CarPlay 卡 → 弹「CarLife 正在运行，是否切换到 CarPlay？」→ 取消保持 CarLife → 点切换 0.5s 内 CarLife 让出并 onDestroy、随后 CarPlay 连接、磁贴与顶栏一起跳到 CarPlay；反向（CarPlay 占用点 CarLife 卡）同样先弹「CarPlay 正在运行，是否切换到 CarLife？」，点切换 12ms 让出后 CarLife 起 stage 1/6、端口 7 个已绑。冷启无 FATAL。"
+    "修「总是弹」：目标通道自己已经在跑时（CarLife 已连接 6/6），任何入口再来请求同一条通道一律直接放行、绝不弹「是否切换」。以前判据先看对方占不占，另一条链路的残记账就让它反复弹——手机每次广播/7999 报活都会弹一次。",
+    "判据收紧：busy 不再拿 LiveSessions 这类「出过首帧」的历史布尔单独当证据，只认宿主窗口/后台会话/租约；CarPlayBackgroundSession.hasSession() 给 stop 过程 8 秒宽限，收尾回调万一没回来也不会永久冒充「CarPlay 还在」。",
+    "CarLife 侧的三个入口（首页 poke、手 机拨入、7999 广播）在 CarLife 自己已经连着时直接忽略，不 probe、不拨号、不弹窗。",
+    "CarPlay 在 CarLife 运行期间彻底不做功：首页 12 秒自动复查、蓝牙 ACL_CONNECTED、回首页自动连接三处都加了「CarLife 占着通道就先 return」，蓝牙 MAC 探测、取 WiFi 地址、建链准备一步都不走。",
+    "实测（模拟器 800x480 / Android 4.2.2）：只有首页 40.1MB/37 线程；CarLife 宿主在跑 42.3MB/40 线程，线程表里只有 carlife-decode，没有任何 airplay/aap/audio 线程；此时强行拉 CarPlay 宿主 → 42.6MB、线程不增，日志 host dropped before drawing。"
   ]
 }
