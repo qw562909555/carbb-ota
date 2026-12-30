@@ -1,3 +1,9 @@
+## cluster303 (vc3481) 2026-12-30
+- 首页不再冒充 CarPlay 投屏宿主（不拿租约/不进 live 槽位），修「磁贴不对位」「继续观看弹切换到 CarPlay」。
+- 继续观看：CarLife 在跑就只回 CarLife 画面；磁贴/顶栏跟随真实通道；两侧弹出判据对称。
+- 云端日志白名单补 gate/handover/one tap/mode follow 等判定行。
+- APK: https://aka.doubaocdn.com/s/oqfVktGDAK sha256 0f42f24a…
+
 ## 0.5.15-cluster302 (3480) — 2026-12-30
 
 - 回到 249r2 干净基线，重做 CarPlay / CarLife 严格双向互斥：唯一判定点 ChannelGate + 纯逻辑核心 ChannelPolicy（13 条矩阵单测全绿）。

@@ -1,14 +1,15 @@
 {
-  "versionCode": 3480,
-  "versionName": "0.5.15-cluster302",
-  "url": "https://aka.doubaocdn.com/s/qs0FAJH5zG",
-  "size": 17834238,
-  "sha256": "a3ed31000d98e5dce0f8f463076a6bcc86022f175f0710b846b48f595f5ead3a",
+  "versionCode": 3481,
+  "versionName": "0.5.15-cluster303",
+  "url": "https://aka.doubaocdn.com/s/oqfVktGDAK",
+  "size": 17835360,
+  "sha256": "0f42f24a157990644ae134a6b83e18484b76d11c9cf9f3b95875796ff016100f",
   "notes": [
-    "回到 249r2 干净基线重做互斥：CarPlay / CarLife 判据收成一个 ChannelPolicy（纯逻辑）+ ChannelGate（唯一判定点），不再各入口各写一布尔。原来四套互不一致的判据（LiveSessions、HostLaunch.connectingOf、CarPlayBackgroundSession.hasSession、ProjectionLease）全部并入这一处。",
-    "自动入口一律静默：对方在跑就一步都不做、不弹窗。只有用户亲手发起（点首页连接、手机那头主动拨入）才弹「取消 / 切换」；取消＝什么都不发生，同一条链路 6 秒内不重复弹；点切换＝把会话、解码器、音频焦点、前台服务、热点/Wi-Fi 射频、窗口、租约全部让出，等判据确认一点不占了才交给新通道，只留常开的监听端口（CarLife 7240/7999）。",
-    "修掉三处只有在模拟器上跑才暴露的真问题：①CarPlay 忙不忙以前读 HostLaunch.live 这个共用槽位，CarLife 宿主的 onCreate 会把它覆盖，导致 CarLife 一进来就抢通道——改用 CarPlayHostActivity.liveInstance；②6 秒去重命中时调用方仍继续建链，等于「取消一次变成直接放行」——ask() 现在返回是否真弹，命中去重就当没发生、不建链；③弹窗挂到后台窗口会「建出来但不显示」且回调不来，把判据里「正在问」的位置永久占死（之后两条通道都问不了）——弹窗改挂当前最前面的 Activity，并加宿主消失/超时的看门狗自动归位。",
-    "设置页遥控器修复重新加回：非首页时方向/确认键不再转发给 CarLife 宿主，进页面后自动把焦点落到第一个可聚焦控件（日志 key: focus seeded on page=…）。",
-    "模拟器实测（800×480 / Android 4.2.2）：冷启无崩溃；CarPlay 忙时拨入 CarLife 弹窗正确、取消后 CarPlay 一个字节没动、6 秒内再拨不弹也不建链、点切换后 0.1s 内 CarPlay 让出并释放租约、CarLife 走到 stage 2/6 端口开；反向同理（拉 CarPlay 时宿主在画第一帧前就被挡下）。ChannelPolicy 13 条矩阵单测全绿。"
+    "修实车反馈「磁贴的变化不对位」+「点继续观看却弹切到 CarPlay」：根因是首页 DiPlayActivity 本身继承 CarPlayHostActivity，它一 onCreate 就把自己登记进 HostLaunch.live 并 acquire(CarPlay 租约)，于是 connectingOf(CarPlayHostActivity) 永远为真——首页的所有判据都被自己带偏。现在首页不再冒充投屏宿主：不拿租约、不进 live 槽位、onDestroy 也不还别人的租约。",
+    "「继续观看 / 开始连接」判据重写：先看 CarLife 是否真占着通道（在跑就只把 CarLife 画面叫回前台，绝不发起 CarPlay 连接），再看有没有 CarPlay 会话，最后才看要不要重连。实车那次就是被第一支条件判成「重连 CarPlay」才弹出的切换窗。",
+    "磁贴/顶栏/标题改为跟随真实通道（会话优先，其次 ChannelGate 判定的实际占用），不再停在用户上次点的那一项：切到 CarPlay 后 CarLife 卡立刻落高亮，切回 CarLife 同理。",
+    "两侧切换判据对称：点 CarPlay 卡（CarLife 在跑）与点 CarLife 卡（CarPlay 在跑，含正在握手那段）都先弹同一个「取消 / 切换」窗，取消＝什么都不发生，6 秒内不重复弹。",
+    "云端日志白名单补上 gate / handover / one tap / suppressed / mode follow / behind home / front again 等判定行——以前这些行上不来，远端只有协议帧，查一次磁贴要猜半天。",
+    "模拟器实测（800×480 / Android 4.2.2，cluster303）：CarLife 占用下点「继续观看」→ tap oneTap -> carlife_live->front + carlife: resume: back to the picture by user tap，全程无弹窗、无 CarPlay 连接；点 CarPlay 卡 → 弹「CarLife 正在运行，是否切换到 CarPlay？」→ 取消保持 CarLife → 点切换 0.5s 内 CarLife 让出并 onDestroy、随后 CarPlay 连接、磁贴与顶栏一起跳到 CarPlay；反向（CarPlay 占用点 CarLife 卡）同样先弹「CarPlay 正在运行，是否切换到 CarLife？」，点切换 12ms 让出后 CarLife 起 stage 1/6、端口 7 个已绑。冷启无 FATAL。"
   ]
 }
