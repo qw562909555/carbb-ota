@@ -1,14 +1,13 @@
 {
-  "versionCode": 3482,
-  "versionName": "0.5.15-cluster304",
-  "url": "https://aka.doubaocdn.com/s/hJ8KuCsSYB",
-  "size": 17834584,
-  "sha256": "0b807e75ced484023e61d476380179881edb9984524a29ed34317cb0102ceb4f",
+  "versionCode": 3483,
+  "versionName": "0.5.15-cluster305",
+  "url": "https://aka.doubaocdn.com/s/8eGcj5mkHX",
+  "size": 17834422,
+  "sha256": "5bb1bc3388f7b3897edb6e96187e7a168565becf93669328b873b126229dc049",
   "notes": [
-    "修「总是弹」：目标通道自己已经在跑时（CarLife 已连接 6/6），任何入口再来请求同一条通道一律直接放行、绝不弹「是否切换」。以前判据先看对方占不占，另一条链路的残记账就让它反复弹——手机每次广播/7999 报活都会弹一次。",
-    "判据收紧：busy 不再拿 LiveSessions 这类「出过首帧」的历史布尔单独当证据，只认宿主窗口/后台会话/租约；CarPlayBackgroundSession.hasSession() 给 stop 过程 8 秒宽限，收尾回调万一没回来也不会永久冒充「CarPlay 还在」。",
-    "CarLife 侧的三个入口（首页 poke、手 机拨入、7999 广播）在 CarLife 自己已经连着时直接忽略，不 probe、不拨号、不弹窗。",
-    "CarPlay 在 CarLife 运行期间彻底不做功：首页 12 秒自动复查、蓝牙 ACL_CONNECTED、回首页自动连接三处都加了「CarLife 占着通道就先 return」，蓝牙 MAC 探测、取 WiFi 地址、建链准备一步都不走。",
-    "实测（模拟器 800x480 / Android 4.2.2）：只有首页 40.1MB/37 线程；CarLife 宿主在跑 42.3MB/40 线程，线程表里只有 carlife-decode，没有任何 airplay/aap/audio 线程；此时强行拉 CarPlay 宿主 → 42.6MB、线程不增，日志 host dropped before drawing。"
+    "修：手机蓝牙 MAC 被判成 CarLife 安卓端后，CarPlay 不再无限重排重连（以前 2/4/8/16/30s 永动机，每轮都会重开热点+走 MFi）",
+    "修：「CarPlay 是否在跑」只认真的 AirPlay 会话（onSessionActive 置位），不再把「正在试连的 controller/宿主窗口」当会话",
+    "修：7999 广播与 poke 改用「真在跑」判据，空转连接不再触发「是否切换」弹窗",
+    "修：CarLife 表面重建/离屏往返回来，出过画面后第 1 帧就认画面，不再重攒 3 帧（实测曾从 1.2s 拖到 86s）"
   ]
 }
