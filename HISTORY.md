@@ -1,3 +1,7 @@
+## 0.5.15-cluster311r2 (3494)
+- 回到 cluster311 干净基线（312/313/314 全部撤除）
+- 修：CarLife 出画面后点 CarPlay 并确认切换，让位结束即收回 CarLife 租约，CarPlay 不再被「刚抢走租约」拦下，界面不再卡「正在连接 CarLife…」
+
 ## cluster304 (vc3482) 2026-12-30
 - 目标通道自己已在跑时不再弹「是否切换」（修「总是弹」）；busy 判据去掉 LiveSessions 残记账，stop 加 8s 宽限。
 - CarLife 三处入口在自家已连时直接忽略；CarLife 运行期间 CarPlay 三处自动入口全部前置 return，不做蓝牙/WiFi 探测。

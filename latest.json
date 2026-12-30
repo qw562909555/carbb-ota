@@ -1,12 +1,11 @@
 {
-  "versionCode": 3491,
-  "versionName": "0.5.15-cluster313",
-  "url": "https://aka.doubaocdn.com/s/qOpf2LYE5x",
-  "size": 17837816,
-  "sha256": "1b24fd1721e02f277bbaa667618ce1eadaa8202c9fe49578ed489ef26b39fcb9",
+  "versionCode": 3494,
+  "versionName": "0.5.15-cluster311r2",
+  "url": "https://aka.doubaocdn.com/s/FG37hISLZX",
+  "size": 17836594,
+  "sha256": "27aeb44c824f393f2a0bd4cf363ad2342785d17a67c1adf5a662de7f42df7517",
   "notes": [
-    "修：点了 CarLife 还没出画面时改点 CarPlay，两条会同时活着（「只停了 CarLife 没切过去」）",
-    "修：用户手选 CarPlay 后，手机自己拨进来的 CarLife 请求静默挡掉，不再弹窗把他刚选的打断",
-    "加：点通道登记 intent，宿主还没建出来那 8 秒也算占通道"
+    "回到 cluster311 干净基线（312/313/314 全部撤除）",
+    "修：CarLife 出画面后点 CarPlay、弹窗点切换，让位一结束就收回 CarLife 的租约，CarPlay 不会再被「刚抢走租约」挡住、界面不会再停在「正在连接 CarLife…」"
   ]
 }
