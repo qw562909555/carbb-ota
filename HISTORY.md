@@ -1684,3 +1684,9 @@ RFCOMM 直连 channel 3 优先
 - CarLifeActivity.startFrom: 只有握手的 CarPlay 静默让位直接建链；真会话仍弹窗
 - ChannelGate.awaitHandover: 让位期间排队，不重复弹
 - CarPlayHostActivity: iAP2 连续两轮 receivedBytes=0 停无线重连
+
+## 0.5.15-cluster311 (3489)
+- CarLife 首帧：CarPlay 未 active 时把残留的 IOS 记录纠正为 ANDROID
+- connect(byUser=false)：保存的蓝牙对端是安卓则不起 CarPlay
+- ChannelGate.awaitHostGone：让位等宿主销毁再交租约
+- ChannelGate.noteUserPick/userPickedRecently：手选通道 180s 保护窗
