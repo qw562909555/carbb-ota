@@ -1,12 +1,12 @@
 {
-  "versionCode": 3490,
-  "versionName": "0.5.15-cluster312",
-  "url": "https://aka.doubaocdn.com/s/hfGUzHmH1p",
-  "size": 17838887,
-  "sha256": "2b7c51bceaf531280ff8b117927342b74b8f11a87e1ff0b8a7c5fbf77d9e3fdb",
+  "versionCode": 3491,
+  "versionName": "0.5.15-cluster313",
+  "url": "https://aka.doubaocdn.com/s/qOpf2LYE5x",
+  "size": 17837816,
+  "sha256": "1b24fd1721e02f277bbaa667618ce1eadaa8202c9fe49578ed489ef26b39fcb9",
   "notes": [
-    "修：切到 CarPlay 时租约判活还看 CarLife 的历史布尔，导致已让出仍报「CarLife 刚抢走租约」，界面停在「正在连接 CarLife…」",
-    "修：交接改为等宿主销毁且租约真的归还（最多 2 秒，超时强制收）",
-    "加：用户手点切换后租约忙则 150ms×6 重试，不再一次失败就放弃"
+    "修：点了 CarLife 还没出画面时改点 CarPlay，两条会同时活着（「只停了 CarLife 没切过去」）",
+    "修：用户手选 CarPlay 后，手机自己拨进来的 CarLife 请求静默挡掉，不再弹窗把他刚选的打断",
+    "加：点通道登记 intent，宿主还没建出来那 8 秒也算占通道"
   ]
 }

@@ -1695,3 +1695,9 @@ RFCOMM 直连 channel 3 优先
 - ProjectionLease.isAlive(CARLIFE): 只认活窗口，不再信 LiveSessions 历史布尔
 - ChannelGate.awaitHostGone: 等宿主销毁 + 租约归还，超时强制释放
 - DiPlayActivity.connect: 手点切换时租约忙 -> 150ms x6 重试
+
+## 0.5.15-cluster313 (3491)
+- ChannelGate: noteIntent/clearIntent/intentActive(8s)，busy(CARLIFE) 计入「刚点还没建宿主」那一段
+- DiPlayActivity: launchCarLife 登记 intent；点 CarPlay 时 CarLife 若只在等手机 -> 静默让开不弹窗
+- CarLifeActivity.startFrom: 用户刚手选 CarPlay -> 静默不抢
+- CarLifeInboundHub.watch/poke: 同上静默忽略
