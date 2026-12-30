@@ -1,14 +1,16 @@
 {
-  "versionCode": 3496,
-  "versionName": "0.5.15-cluster305r2",
-  "url": "https://aka.doubaocdn.com/s/vXBn52QYe2",
-  "size": 17835832,
-  "sha256": "106797605f23d8b80663b7a7a48d2901b9f9cf50bffa124be5069063768d86bc",
+  "versionCode": 3497,
+  "versionName": "0.5.15-cluster305r3",
+  "url": "https://aka.doubaocdn.com/s/jHmq9vjePW",
+  "size": 17836418,
+  "sha256": "0395e8d7adca9497e58eb2f20a99ee7d237dec5e9f2e9811ecb39acae7a6487f",
   "notes": [
-    "互斥判定按 cluster305 的 APK 反编译逐函数复原（弹窗、让位、判据与 305 一致）",
-    "CarLife 正在投屏时 CarPlay 一律不建链：不扑蓝牙、不开热点、不起 controller",
-    "CarLife 正在投屏时 CarPlay 的 24 秒慢重试作废，不再把蓝牙/热点抢回去",
-    "点切换后 CarPlay 立即停止全部占用（controller/蓝牙/热点/租约），只留 CarLife 的接收端口",
-    "取消后 6 秒内不再弹同一个窗（单测 56 项全绿，含 5999ms/6001ms 边界）"
+    "无线 CarPlay 的 iAP2 只对「此刻确实连上本机的 iPhone」发起：配对表/候选/手填 MAC 一律不敲",
+    "拿掉为 CarPlay 释放 HFP、关蓝牙适配器那段：CarPlay 不再收走 CarLife 的安卓蓝牙",
+    "启动/重试前先判 iPhone 是否已连车机蓝牙，没连就提示「请先连接 iPhone」，不再空转开热点",
+    "蓝牙在线判定改用公开 API 三档 profile，修 Android 12+ 把真在线 iPhone 判成离线",
+    "网络自适应：车机自己在当热点就走 5G 热点复用它，连着路由器/手机热点就走局域网，不再每轮自建热点顶掉 WiFi",
+    "热点常驻：会话结束/失败/断开/切 CarLife 都不拆，只有换连接方式或你关掉开关才真关",
+    "设置页网络名称自动识别后锁定只读，只需填密码；手选过的连接方式不再被自动识别改掉"
   ]
 }

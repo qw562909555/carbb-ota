@@ -1,3 +1,10 @@
+## 0.5.15-cluster305r3 (3497)
+- 蓝牙：iAP2 只对「此刻真连上本机的 iPhone」发起，配对表/候选/手填 MAC 不再敲；删掉为 CarPlay 释放 HFP 与 adapter.disable()，不再收走 CarLife 的安卓蓝牙
+- 蓝牙：启动/重试前先判 iPhone 已连车机蓝牙，没连就提示并停手，不再空转开热点；在线判定改公开 API 三档 profile
+- 网络：车机自己在当热点走 5G 热点复用，连着路由器/手机热点走局域网，不再每轮自建热点顶掉 WiFi
+- 网络：热点常驻，会话结束/失败/断开/切 CarLife 都不拆；手选的连接方式不再被自动识别覆盖
+- 设置页网络名称自动识别后锁定只读，只需填密码
+
 ## 0.5.15-cluster305r2 (3496)
 - 互斥逻辑按 cluster305 APK 反编译复原（ChannelGate 逐函数对齐 305）
 - CarLife 投屏中 CarPlay 完全静止（startCarPlay 门禁 + 慢重试作废）
