@@ -1690,3 +1690,8 @@ RFCOMM 直连 channel 3 优先
 - connect(byUser=false)：保存的蓝牙对端是安卓则不起 CarPlay
 - ChannelGate.awaitHostGone：让位等宿主销毁再交租约
 - ChannelGate.noteUserPick/userPickedRecently：手选通道 180s 保护窗
+
+## 0.5.15-cluster312 (3490)
+- ProjectionLease.isAlive(CARLIFE): 只认活窗口，不再信 LiveSessions 历史布尔
+- ChannelGate.awaitHostGone: 等宿主销毁 + 租约归还，超时强制释放
+- DiPlayActivity.connect: 手点切换时租约忙 -> 150ms x6 重试

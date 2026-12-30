@@ -1,13 +1,12 @@
 {
-  "versionCode": 3489,
-  "versionName": "0.5.15-cluster311",
-  "url": "https://aka.doubaocdn.com/s/K0wyroUrBW",
-  "size": 17838895,
-  "sha256": "76a5d541058604de6b52a82547b17ee3786f2e57dbb08edff223a0c367c2d3bd",
+  "versionCode": 3490,
+  "versionName": "0.5.15-cluster312",
+  "url": "https://aka.doubaocdn.com/s/hfGUzHmH1p",
+  "size": 17838887,
+  "sha256": "2b7c51bceaf531280ff8b117927342b74b8f11a87e1ff0b8a7c5fbf77d9e3fdb",
   "notes": [
-    "修：安卓机被误记为 iOS 手机，导致 CarPlay 反复拿它敲 iAP2（receivedBytes=0）永不成功并每 20 秒挤掉 CarLife；CarLife 出画面且 CarPlay 未运行时自动纠正记录",
-    "修：自动连接前先校验保存的蓝牙对端，记为安卓就不再自动起 CarPlay（等用户手点）",
-    "修：切换后等 CarLife 宿主真正销毁再交出租约，不再出现 CARPLAY_CONNECT blocked: CarLife 刚抢走租约 白等 5 秒",
-    "修：用户亲手选的通道有 180 秒保护窗，握手期间不会被手机端 CarLife 请求静默抢走"
+    "修：切到 CarPlay 时租约判活还看 CarLife 的历史布尔，导致已让出仍报「CarLife 刚抢走租约」，界面停在「正在连接 CarLife…」",
+    "修：交接改为等宿主销毁且租约真的归还（最多 2 秒，超时强制收）",
+    "加：用户手点切换后租约忙则 150ms×6 重试，不再一次失败就放弃"
   ]
 }
