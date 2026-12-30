@@ -1,13 +1,12 @@
 {
-  "versionCode": 3499,
-  "versionName": "0.5.15-cluster305r5",
-  "url": "https://aka.doubaocdn.com/s/ZugvDKkjTH",
-  "size": 17834360,
-  "sha256": "2e48653aed946c7f4860a92de014b7236cff6ffd3716b760242ee5e95d24ec4f",
+  "versionCode": 3500,
+  "versionName": "0.5.15-cluster305r6",
+  "url": "https://aka.doubaocdn.com/s/RVXwlRn0VS",
+  "size": 17841001,
+  "sha256": "246db4ac6ed9581abb15ecc9b541a34378b4567bbcb8f692de71e95dd5228959",
   "notes": [
-    "修：CarLife 出画面时铺底的首页快照是旧通道（CarPlay）的，看着像「磁贴又跳回 CarPlay」；换通道即作废旧快照，现场重抓",
-    "换通道时标题/步骤/提示按新通道当场重算，面板 WiFi/热点/蓝牙/USB 卡片一并刷新",
-    "切换按换通道实现（3498 起）：单一通道事实，真在跑优先，否则用最后换过去的那条",
-    "沿用：iAP2 只对真连上本机的 iPhone 发起；热点/局域网按现场自适应、热点常驻；网络名称识别后锁定只填密码"
+    "修：车机收到安卓手机拨入 CarLife 时，直接拉起宿主改为走「换通道」——先让 CarPlay 交出 controller/租约/网络/画面，通道记成 CarLife 再起宿主",
+    "修：首页快照带通道标记，铺底时对不上当前通道就当作废重抓，出画面不再显示上一条通道的磁贴/提示词",
+    "沿用：切换=换通道（单一通道事实）；iAP2 只对真连上本机的 iPhone 发起；网络自适应+热点常驻；名称锁定只填密码"
   ]
 }
