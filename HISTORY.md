@@ -1679,3 +1679,8 @@ RFCOMM 直连 channel 3 优先
 - CarPlayHostActivity: DISPOSE_FOREIGN 加 2s/6 次看门狗，防主线程空转
 - ChannelGate: handoverInFlight/awaitHandover，让位期间不重复弹窗
 - CrvHomeView: 磁贴只跟 running 通道
+
+## 0.5.15-cluster309 (3487)
+- CarLifeActivity.startFrom: 只有握手的 CarPlay 静默让位直接建链；真会话仍弹窗
+- ChannelGate.awaitHandover: 让位期间排队，不重复弹
+- CarPlayHostActivity: iAP2 连续两轮 receivedBytes=0 停无线重连

@@ -1,13 +1,13 @@
 {
-  "versionCode": 3484,
-  "versionName": "0.5.15-cluster306",
-  "url": "https://aka.doubaocdn.com/s/AAEMkFvEU2",
-  "size": 17835359,
-  "sha256": "bda18cb241760e8b4cb19c63be14a0976ede88d474c757d01d32fe71457b573f",
+  "versionCode": 3487,
+  "versionName": "0.5.15-cluster309",
+  "url": "https://aka.doubaocdn.com/s/VqjZM6q4zF",
+  "size": 17838202,
+  "sha256": "f8c314abb2417b542d528310e59470c892ccc555be066b152b08ff3157bc1f62",
   "notes": [
-    "修：CarPlay 会话由首页记账、宿主后到时不再互判「外来会话」，消灭主线程每秒 60 次 disposing foreign session 空转（弹窗闪切的真因）",
-    "加：2 秒内连判 6 次外来即停手提示重试，不再把主线程灌满",
-    "修：用户点过「切换」后 CarPlay 让位期间，同方向请求排队等它停完，不再连问三次弹窗",
-    "修：首页磁贴只跟「真在跑」的通道，正在握手的那条不再把磁贴抢走（实测 10 秒后跳回）"
+    "修：CarPlay 只有握手、没出画面时不再挡手机端 CarLife（不弹窗、静默让位后直接建链），手机端 5 秒等待窗口内能连上",
+    "保持：CarPlay 真有会话（出过画面）时仍然弹窗，用户点切换才让位（对称互斥不变）",
+    "修：用户点过切换、CarPlay 让位期间，同方向请求排队等它停完，不再二次弹窗",
+    "修：iAP2 连续两轮无应答即停止无线重连，不再每 20 秒开热点绑 7000 把 CarLife 挤掉"
   ]
 }
