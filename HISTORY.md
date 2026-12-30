@@ -1,3 +1,9 @@
+## 0.5.15-cluster306r7 (3511)
+- 渲染改照官方 CarLife 4.0：解码→SurfaceTexture，GLSurfaceView 按需渲染（WHEN_DIRTY+requestRender），每帧前把积压全部吃掉只显示最新一张
+- 删掉固定节拍泵与 gap/jank 埋点，取到帧立刻喂解码器，不再摊平/补历史
+- 日志改为 gl drawn / consumed / dry
+- APK: https://aka.doubaocdn.com/s/Cl01bNDWRV sha256 c62895fe…
+
 ## 0.5.15-cluster306r6 (3510)
 - 请求帧率 90 回退 60（实测报 90 峰值仍 54，硬顶在 60）
 - 删除追落后补抽（53 窗仅 5 次触发，锅恒 0 时无效）

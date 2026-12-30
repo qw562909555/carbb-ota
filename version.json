@@ -1,13 +1,13 @@
 {
-  "versionCode": 3510,
-  "versionName": "0.5.15-cluster306r6",
-  "url": "https://aka.doubaocdn.com/s/haI1OYU0vm",
-  "size": 17830102,
-  "sha256": "966263b68eb0b1d5240145592728819ce9ab1e4a813f98a4df7acfce245182ab",
+  "versionCode": 3511,
+  "versionName": "0.5.15-cluster306r7",
+  "url": "https://aka.doubaocdn.com/s/Cl01bNDWRV",
+  "size": 17838408,
+  "sha256": "c62895fe488bc10939d5fa904c152e3c34468cab1951f34ca1b6606f4b11342d",
   "notes": [
-    "请求帧率 90 回退为 60：实测报 90 时 rx 峰值仍是 54，与报 60 完全一致，手机硬顶就在 60 附近",
-    "删除追落后补抽：53 个窗口只触发 5 次（共 16 帧），锅恒 0 时该逻辑没有机会生效，按无效代码清理",
-    "节拍泵、三档兜底、800×480 编码尺寸、仪表通路全部保持不动",
-    "日志恢复为 out gap / jank / dry 三项，去掉 catchup"
+    "渲染改为照百度官方 CarLife 4.0 车机端：解码输出到 SurfaceTexture，由 GLSurfaceView 按需渲染（WHEN_DIRTY + onFrameAvailable 里 requestRender），每次画之前把积压的帧全部吃掉、只显示最新一张",
+    "删掉固定节拍泵与 out gap/jank 埋点：取到帧立刻喂解码器，不再摊平、不再补历史帧",
+    "日志改为 gl drawn / consumed / dry：consumed 远大于 drawn 说明正在丢历史帧（正常）",
+    "三档兜底、800×480 编码尺寸、仪表通路全部不动"
   ]
 }
