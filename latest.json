@@ -1,13 +1,13 @@
 {
-  "versionCode": 3483,
-  "versionName": "0.5.15-cluster305",
-  "url": "https://aka.doubaocdn.com/s/8eGcj5mkHX",
-  "size": 17834422,
-  "sha256": "5bb1bc3388f7b3897edb6e96187e7a168565becf93669328b873b126229dc049",
+  "versionCode": 3484,
+  "versionName": "0.5.15-cluster306",
+  "url": "https://aka.doubaocdn.com/s/AAEMkFvEU2",
+  "size": 17835359,
+  "sha256": "bda18cb241760e8b4cb19c63be14a0976ede88d474c757d01d32fe71457b573f",
   "notes": [
-    "修：手机蓝牙 MAC 被判成 CarLife 安卓端后，CarPlay 不再无限重排重连（以前 2/4/8/16/30s 永动机，每轮都会重开热点+走 MFi）",
-    "修：「CarPlay 是否在跑」只认真的 AirPlay 会话（onSessionActive 置位），不再把「正在试连的 controller/宿主窗口」当会话",
-    "修：7999 广播与 poke 改用「真在跑」判据，空转连接不再触发「是否切换」弹窗",
-    "修：CarLife 表面重建/离屏往返回来，出过画面后第 1 帧就认画面，不再重攒 3 帧（实测曾从 1.2s 拖到 86s）"
+    "修：CarPlay 会话由首页记账、宿主后到时不再互判「外来会话」，消灭主线程每秒 60 次 disposing foreign session 空转（弹窗闪切的真因）",
+    "加：2 秒内连判 6 次外来即停手提示重试，不再把主线程灌满",
+    "修：用户点过「切换」后 CarPlay 让位期间，同方向请求排队等它停完，不再连问三次弹窗",
+    "修：首页磁贴只跟「真在跑」的通道，正在握手的那条不再把磁贴抢走（实测 10 秒后跳回）"
   ]
 }

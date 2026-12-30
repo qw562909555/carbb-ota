@@ -1673,3 +1673,9 @@ RFCOMM 直连 channel 3 优先
 
 ## 0.5.15-cluster284 (vc3460) 2026-12-29
 - 流控不降档；离屏延时；CP层reveal闸；系统入口收敛；磁贴锁
+
+## 0.5.15-cluster306 (3484)
+- CarPlayBackgroundSession.ownedByHome(): 首页与宿主同属一套 UI，不再互判外来会话
+- CarPlayHostActivity: DISPOSE_FOREIGN 加 2s/6 次看门狗，防主线程空转
+- ChannelGate: handoverInFlight/awaitHandover，让位期间不重复弹窗
+- CrvHomeView: 磁贴只跟 running 通道
