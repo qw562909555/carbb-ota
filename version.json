@@ -1,14 +1,15 @@
 {
-  "versionCode": 3524,
-  "versionName": "0.5.15-cluster306r7",
-  "url": "https://aka.doubaocdn.com/s/J743rlDeUA",
-  "size": 17837178,
-  "sha256": "2bfe90aa68eb24d1ef2a20a5a22495becb606a3aa7df90908d348ac9dc89412d",
+  "versionCode": 3525,
+  "versionName": "0.5.15-cluster306r8",
+  "url": "https://aka.doubaocdn.com/s/k4oV6jxiRu",
+  "size": 17837880,
+  "sha256": "acf4284809aba3c4d69ddf4b1d67abf5fcc4a1cfb75adc26375293cf249fc55f",
   "notes": [
-    "3523 的 33 次实测确认位移早就够：向右拖拽真实位移最大 753px，几乎横穿整块 800 宽的屏 —— 「滑不到」的前提彻底推翻",
-    "唯一稳定差别是终点：想进卡片页那 20 多次全部止步在 719 或 799（离右边缘 1px），而没贴边的滑动全部成功",
-    "799 换算到手机 2400 宽是 x≈2397，正好压在系统侧滑返回手势区上。手指一进这圈，后面几个 MOVE/UP 被系统消费掉，手机收到的是一条断了的手势，自然不翻页",
-    "改动：拖拽轨迹的 x 统一收在离左右边缘 80px 以内，砍掉的只是本来就没送到手机的那一段，总位移不变（起点 400 划到 720 仍有 320px，换算手机 960px）",
-    "点按和长按路径不受影响：位移没超过 72px 门槛时坐标原样发送，导航栏靠边的按钮不会被挪位"
+    "3524 的 171 次触摸里，滑动坐标已经不再贴边（向上划精确停在 720），但点按那 30 多次全部 drift=0、坐标完全重合，手机端仍然不理 —— 坐标不是原因，消息类型才是",
+    "对照官方车机端源码：单击走 GestureListenerImp.onSingleTapUp → sendSingleClickEvent，发的是 MSG_TOUCH_SINGLE_CLICK (0x00068005)，而不是 DOWN+UP",
+    "官方每次 onDown 还会先报一条 BEGIN，消息号 CommonParams.MSG_TOUCH_ACTION_BEGIN = 0x0006800A，手机端拿它当「同一次手势」的界标",
+    "Carbb 此前只有 DOWN/MOVE/UP 三种，BEGIN 和 SINGLE_CLICK 一条都没发过 —— 手机端的手势状态机既没有起点，也收不到单击",
+    "改动 1：按下后紧跟一条 BEGIN；改动 2：点按（位移≤72px、按住≤900ms）改发 SINGLE_CLICK，不再发 UP。拖拽仍是 DOWN→BEGIN→MOVE…→UP，与官方一致",
+    "顺带解释为什么方向盘/车机硬键切卡片页一直正常：那条路走 CAR_HARD_KEY_CODE (0x00068008)，不经过触摸状态机"
   ]
 }
