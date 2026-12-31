@@ -1,16 +1,17 @@
 {
-  "versionCode": 3515,
-  "versionName": "0.5.15-cluster306r11",
-  "url": "https://aka.doubaocdn.com/s/I4VZiViK0b",
-  "size": 17837259,
-  "sha256": "b2f44b76759fdbaf2f0fc931d4f6f1871e762e2ef5e3e2374f7516b5b76d6c37",
+  "versionCode": 3516,
+  "versionName": "0.5.15-cluster306r12",
+  "url": "https://aka.doubaocdn.com/s/ZP0R2y4DNK",
+  "size": 17837159,
+  "sha256": "026ec1e86468ee096c97a8c6715a9bac28cce9ffd6750560ee2a1018e2c69722",
   "notes": [
-    "滑动中断兜底：滑过之后 150ms 没有新 MOVE，就替系统补一个 UP 收尾（对齐官方车机端 GestureListenerImp.SEND_ACTION_UP_TIMEOUT_MS=150）",
-    "治的是「手指滑出屏幕边缘/View 边界，系统不再派发 UP，手机端卡在按下状态」——表现就是划不动、得多划两三次",
-    "点按、长按从不启动这个兜底，不会被抢先松手",
-    "把 r10 的快划增益摘回来了：位移≥100px、横向占优、400ms 内的快划，抬手前补 3 个线性插值点，收尾补到过半屏（最多 4 倍）",
-    "过程 MOVE 仍是真实坐标，跟手不突跳；慢拖、点击、双指缩放不受影响",
-    "日志 tap 行恢复 moves=N boost=1/0，兜底收尾打 UP-auto",
-    "协议两处对齐官方 protobuf（CarlifeStatisticsInfo 补 connectCount/connectSuccessCount/connectTime，CarlifeVideoFrameRate 改为只发 frameRate 单字段）"
+    "主修「手动划要两三次才翻页」：快划增益原来的触发条件是「按下 400ms 内划到 100px」，但手动在 800 宽屏上划一下本来就要 400~700ms，正好卡在临界点——有时补、有时不补。时间窗放宽到 1500ms，位移门槛降到 60px",
+    "滑动中断兜底从 150ms 放到 400ms：150ms 是官方 GestureListenerImp 配它自己 onScroll 用的值，这块屏 MOVE 间隔偶尔超过 150ms，会把正常滑动提前截断成「划不动」",
+    "放大下限从 80px 降到 50px，50px 以下仍按点击处理（点按容差 40px），留 10px 余量",
+    "补点目标不变：等效位移到视频宽 58%（890 宽算 516px），覆盖实测 400~450px 的翻页阈值；最多放大 4 倍",
+    "过程 MOVE 保持真实坐标，只在抬手前补 3 个线性插值点，跟手不突跳；慢拖、点击、双指缩放不受影响",
+    "按键切卡片页不受影响：那条走的是硬按键通道，本来就不经过触摸链路",
+    "1500ms 上限保留，是为了不干扰长按后再拖地图、拖滑块这类需要精度的操作",
+    "日志 tap 行保留 drift / held / moves / boost，能一眼看出是没触发增益还是位移真不够"
   ]
 }
