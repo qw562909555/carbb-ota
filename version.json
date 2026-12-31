@@ -1,15 +1,16 @@
 {
-  "versionCode": 3525,
-  "versionName": "0.5.15-cluster306r8",
-  "url": "https://aka.doubaocdn.com/s/k4oV6jxiRu",
-  "size": 17837880,
-  "sha256": "acf4284809aba3c4d69ddf4b1d67abf5fcc4a1cfb75adc26375293cf249fc55f",
+  "versionCode": 3526,
+  "versionName": "0.5.15-cluster306r9",
+  "url": "https://aka.doubaocdn.com/s/myCyvomg7Y",
+  "size": 17837851,
+  "sha256": "7a4645858e357fe7e9e4cf5fd78661da85a9cb3f321acfd5607fb24d4819f089",
   "notes": [
-    "3524 的 171 次触摸里，滑动坐标已经不再贴边（向上划精确停在 720），但点按那 30 多次全部 drift=0、坐标完全重合，手机端仍然不理 —— 坐标不是原因，消息类型才是",
-    "对照官方车机端源码：单击走 GestureListenerImp.onSingleTapUp → sendSingleClickEvent，发的是 MSG_TOUCH_SINGLE_CLICK (0x00068005)，而不是 DOWN+UP",
-    "官方每次 onDown 还会先报一条 BEGIN，消息号 CommonParams.MSG_TOUCH_ACTION_BEGIN = 0x0006800A，手机端拿它当「同一次手势」的界标",
-    "Carbb 此前只有 DOWN/MOVE/UP 三种，BEGIN 和 SINGLE_CLICK 一条都没发过 —— 手机端的手势状态机既没有起点，也收不到单击",
-    "改动 1：按下后紧跟一条 BEGIN；改动 2：点按（位移≤72px、按住≤900ms）改发 SINGLE_CLICK，不再发 UP。拖拽仍是 DOWN→BEGIN→MOVE…→UP，与官方一致",
-    "顺带解释为什么方向盘/车机硬键切卡片页一直正常：那条路走 CAR_HARD_KEY_CODE (0x00068008)，不经过触摸状态机"
+    "在 API17 模拟器上真机跑起来后立刻就崩：启动约 15 秒，FATAL EXCEPTION，进程被杀回桌面",
+    "崩溃栈落到 DiPlayUpdateClient.legacyTls：Android 4.2 没有 conscrypt_jni，Conscrypt.newProvider() 抛 UnsatisfiedLinkError",
+    "UnsatisfiedLinkError 是 Error 不是 Exception，原来 catch(Exception) 抓不住，线程未捕获异常把整个进程带走",
+    "改动 1：legacyTls 里改用 runCatching 取 Conscrypt，取不到就退回平台 TLSv1.2（再退 TLS），不再抛 Error",
+    "改动 2：latest() 的 feed 线程 catch(Exception) 改成 catch(Throwable)，失败只记日志，任何 Error 都不再杀进程",
+    "这条在真车机上同样成立：车机是 Android 4.2.2，realSdkInt()<24 走的正是同一条 legacyHttp 路径，诊断里反复出现的 reason=java_crash 就是它",
+    "本版未改触摸逻辑"
   ]
 }
