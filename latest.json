@@ -1,16 +1,15 @@
 {
-  "versionCode": 3526,
-  "versionName": "0.5.15-cluster306r9",
-  "url": "https://aka.doubaocdn.com/s/myCyvomg7Y",
-  "size": 17837851,
-  "sha256": "7a4645858e357fe7e9e4cf5fd78661da85a9cb3f321acfd5607fb24d4819f089",
+  "versionCode": 3527,
+  "versionName": "0.5.15-cluster306r10",
+  "url": "https://aka.doubaocdn.com/s/qUuVph23px",
+  "size": 17837677,
+  "sha256": "d6047dc2e5df43082142377e4f589567078e818d284c788cbbe6acc46e10a7e0",
   "notes": [
-    "在 API17 模拟器上真机跑起来后立刻就崩：启动约 15 秒，FATAL EXCEPTION，进程被杀回桌面",
-    "崩溃栈落到 DiPlayUpdateClient.legacyTls：Android 4.2 没有 conscrypt_jni，Conscrypt.newProvider() 抛 UnsatisfiedLinkError",
-    "UnsatisfiedLinkError 是 Error 不是 Exception，原来 catch(Exception) 抓不住，线程未捕获异常把整个进程带走",
-    "改动 1：legacyTls 里改用 runCatching 取 Conscrypt，取不到就退回平台 TLSv1.2（再退 TLS），不再抛 Error",
-    "改动 2：latest() 的 feed 线程 catch(Exception) 改成 catch(Throwable)，失败只记日志，任何 Error 都不再杀进程",
-    "这条在真车机上同样成立：车机是 Android 4.2.2，realSdkInt()<24 走的正是同一条 legacyHttp 路径，诊断里反复出现的 reason=java_crash 就是它",
-    "本版未改触摸逻辑"
+    "在 API17 模拟器上用假手机把 CarLife 完整跑通后，第一次能直接看 Carbb 往触摸通道发什么",
+    "实测：300ms 划 400px，只出去 6 个 MOVE，间隔约 58px；官方车机端走系统 GestureDetector，是每 16ms 一个点",
+    "原因是 MOVE 分支上还有一条「坐标和上次一样就跳过」的去重，叠加 16ms 节流",
+    "改动：去掉坐标去重，节流 16ms → 8ms。同一次手势现在出 8~10 个点，间隔 37~45px",
+    "模拟器实测：单次点按稳定是 DOWN+BEGIN+SINGLE_CLICK 三条，坐标精确；连点 10 次 30 条一条不丢；进程无崩溃",
+    "本版只改这一处，触摸消息类型、坐标映射、安全边距都没动"
   ]
 }
