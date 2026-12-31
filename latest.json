@@ -1,15 +1,16 @@
 {
-  "versionCode": 3527,
-  "versionName": "0.5.15-cluster306r10",
-  "url": "https://aka.doubaocdn.com/s/qUuVph23px",
-  "size": 17837677,
-  "sha256": "d6047dc2e5df43082142377e4f589567078e818d284c788cbbe6acc46e10a7e0",
+  "versionCode": 3528,
+  "versionName": "0.5.15-cluster306r11",
+  "url": "https://aka.doubaocdn.com/s/KDujbGBGtI",
+  "size": 17837517,
+  "sha256": "ea86318a617f7d72b24f41625540c74c817d72f0b3b8f36b3e819043a42a9483",
   "notes": [
-    "在 API17 模拟器上用假手机把 CarLife 完整跑通后，第一次能直接看 Carbb 往触摸通道发什么",
-    "实测：300ms 划 400px，只出去 6 个 MOVE，间隔约 58px；官方车机端走系统 GestureDetector，是每 16ms 一个点",
-    "原因是 MOVE 分支上还有一条「坐标和上次一样就跳过」的去重，叠加 16ms 节流",
-    "改动：去掉坐标去重，节流 16ms → 8ms。同一次手势现在出 8~10 个点，间隔 37~45px",
-    "模拟器实测：单次点按稳定是 DOWN+BEGIN+SINGLE_CLICK 三条，坐标精确；连点 10 次 30 条一条不丢；进程无崩溃",
-    "本版只改这一处，触摸消息类型、坐标映射、安全边距都没动"
+    "把官方车机端的触摸源码逐项核完了：走的是 MG_CHANNEL_ID_TOUCH 那条 9340 socket、消息号 0x68002/0x6800A/0x68004/0x68003/0x68005、protobuf x=1 y=2、8 字节头，Carbb 全对",
+    "官方 GestureListenerImp.onFling 只是补发一条 UP，CommonParams 里也没有 FLING/SCROLL 的消息号，所以不存在「少发 FLING 导致翻不动」这回事",
+    "真机日志反向核对：105 次滑动位移中位数 500px、最大 721px，没有一次低于 72px；CTRL 通道 connected 192.168.31.14:9340 共 45 次全部成功。Carbb 发出去的东西是完整的",
+    "唯一还和官方不同的地方：官方 onScroll 每来一个事件就写一次 socket，从不合并；Carbb 以前队列里只留最新一个点，中间点全丢",
+    "本版改动：MOVE 不再合并，每个采样点都原样发出去，和官方一致。删掉 pendingMove/moveScheduled 两个字段及 DOWN 里的清理",
+    "积压保护交给已有的 8ms 采样节流（产生速率上限 125/s，局域网写一条 1~3ms 跟得上）",
+    "模拟器实测：一次划 420px 出 DOWN+BEGIN+9 个 MOVE+SINGLE_CLICK，坐标 200→581 均匀，进程稳定"
   ]
 }
