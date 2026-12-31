@@ -1,13 +1,16 @@
 {
-  "versionCode": 3514,
-  "versionName": "0.5.15-cluster306r10",
-  "url": "https://aka.doubaocdn.com/s/izILW1UUlo",
-  "size": 17839918,
-  "sha256": "ee3b953e7bc36af83d27a6e0d7ac8763270fdfc1916135f2d9423cc2a2829d25",
+  "versionCode": 3515,
+  "versionName": "0.5.15-cluster306r11",
+  "url": "https://aka.doubaocdn.com/s/I4VZiViK0b",
+  "size": 17837259,
+  "sha256": "b2f44b76759fdbaf2f0fc931d4f6f1871e762e2ef5e3e2374f7516b5b76d6c37",
   "notes": [
-    "滑动改法：过程 MOVE 全部发真实坐标（跟手不突跳），只在抬手前补 3 个线性延伸点 + 一个够远的收尾点，让一次快划等效过半屏（车机 800 宽，阈值约 400~450px）",
-    "目标点自适应：位移越小补得越多，最多放大 4 倍，保证 162~672px 的快划都能落到 490px 以上",
-    "只在快、横、够远（≥100px、横向占优、400ms 内）时触发；慢拖、点击、缩放不受影响",
-    "日志 tap 行带 boost=1/0"
+    "滑动中断兜底：滑过之后 150ms 没有新 MOVE，就替系统补一个 UP 收尾（对齐官方车机端 GestureListenerImp.SEND_ACTION_UP_TIMEOUT_MS=150）",
+    "治的是「手指滑出屏幕边缘/View 边界，系统不再派发 UP，手机端卡在按下状态」——表现就是划不动、得多划两三次",
+    "点按、长按从不启动这个兜底，不会被抢先松手",
+    "把 r10 的快划增益摘回来了：位移≥100px、横向占优、400ms 内的快划，抬手前补 3 个线性插值点，收尾补到过半屏（最多 4 倍）",
+    "过程 MOVE 仍是真实坐标，跟手不突跳；慢拖、点击、双指缩放不受影响",
+    "日志 tap 行恢复 moves=N boost=1/0，兜底收尾打 UP-auto",
+    "协议两处对齐官方 protobuf（CarlifeStatisticsInfo 补 connectCount/connectSuccessCount/connectTime，CarlifeVideoFrameRate 改为只发 frameRate 单字段）"
   ]
 }
