@@ -1,14 +1,14 @@
 {
-  "versionCode": 3577,
-  "versionName": "0.5.15-cluster306r60",
-  "url": "https://aka.doubaocdn.com/s/bF4ttfguiB",
-  "size": 17843700,
-  "sha256": "d048277fe0b54650b4713ee97f9da80381441219c24f61190412023935f2b3db",
+  "versionCode": 3578,
+  "versionName": "0.5.15-cluster306r61",
+  "url": "https://aka.doubaocdn.com/s/nZjNVOEYvX",
+  "size": 17843395,
+  "sha256": "9cb95d5d019fc288228482fe016764846cb64069b00b9e5fb71af30f6b24c31f",
   "notes": [
     "热点与 WiFi 互斥：Carbb 5G 热点开着的时候，如果有人把 WiFi 拉起来连别的网络，以前只是把设置项 wifi_on 改成 0（WiFi 本身照跑），于是 wlan0 一头做 AP 一头做 STA，地址和默认路由踩成一团，表现就是「热点还在、WiFi 显示已连、但没网」。现在改成真正断开（svc wifi disable），2 秒内核对一次，热点优先。",
     "这台车机只有一块 wlan0，热点和客户端只能有一个。想连外网请先在 Carbb 里把网络方式切到 WiFi（会先关热点）。",
     "沿用 r58：手机断开投屏后车机自动回首页；manufacturer 与 brand 一致；返回只认用户真实点击；CarPlay 去掉 4.2 上必然为空的蓝牙硬闸门。"
   ],
-  "changelog": "0.5.15-cluster306r60 开WiFi自动让热点：热点开着时你点开 WiFi，只要它真的连上某个 AP，Carbb 会自动收掉自己的 5G 热点、把 wlan0 交回给 WiFi 并重跑 DHCP；没连上之前热点不会被掐，也不会去改你的 WiFi 开关。另含 r58 断开回首页、r57 返回不回弹、CarPlay 解除蓝牙误拦。",
-  "desc": "0.5.15-cluster306r60 开WiFi自动让热点：热点开着时你点开 WiFi，只要它真的连上某个 AP，Carbb 会自动收掉自己的 5G 热点、把 wlan0 交回给 WiFi 并重跑 DHCP；没连上之前热点不会被掐，也不会去改你的 WiFi 开关。另含 r58 断开回首页、r57 返回不回弹、CarPlay 解除蓝牙误拦。"
+  "changelog": "0.5.15-cluster306r61：把上一版里「画面层自己判断要不要退回后台」的两段守卫整段删除——它们把用户点「已连接」「继续观看」的点击也当成自动拉起吞掉了，表现就是点了进不去画面。现在只有两条路：首页侧带 !userLeftToHome 决定要不要自动进画面；用户点击走 EXTRA_RESUME 无条件放行。返回键 600ms 去重（按一次只响一声）保留。热点侧同 r60：热点开着时你点开 WiFi，真连上 AP 才自动让位。",
+  "desc": "0.5.15-cluster306r61：把上一版里「画面层自己判断要不要退回后台」的两段守卫整段删除——它们把用户点「已连接」「继续观看」的点击也当成自动拉起吞掉了，表现就是点了进不去画面。现在只有两条路：首页侧带 !userLeftToHome 决定要不要自动进画面；用户点击走 EXTRA_RESUME 无条件放行。返回键 600ms 去重（按一次只响一声）保留。热点侧同 r60：热点开着时你点开 WiFi，真连上 AP 才自动让位。"
 }
