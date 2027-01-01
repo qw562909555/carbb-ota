@@ -1,14 +1,13 @@
 {
-  "versionCode": 3537,
-  "versionName": "0.5.15-cluster306r20",
-  "url": "https://aka.doubaocdn.com/s/svr8w1u5UI",
-  "size": 17836371,
-  "sha256": "727678107c31c118cff1439a77c22d1f203d36f64d0e9162e96c9f9206cb8aff",
+  "versionCode": 3539,
+  "versionName": "0.5.15-cluster306r22",
+  "url": "https://aka.doubaocdn.com/s/K4rkGAZPyu",
+  "size": 17837567,
+  "sha256": "83bbe6b9a389ddd5e8d04c0f49fbf14af2767ff3",
   "notes": [
-    "拉起界面改成两步：先 startActivity（带手机 IP），再把已经存在的 CarLife 任务用 moveTaskToFront 提到前台。原厂 4.2 固件会静默吞掉「后台启动界面」——startActivity 不抛异常也不真起来，这一步就是绕开它",
-    "新增 GET_TASKS 权限（提升已有任务到前台需要）",
-    "日志加一行 launch host=... start=... front=...：手机广播来了、dial 也打了之后，到底界面起没起、哪一步成的，看得见",
-    "含上一版：车机蓝牙名改成 CR-V（手机通知栏「已连接奥迪」取的是车机蓝牙设备名，不是 CarLife 协议字段）",
-    "含更早：HU_INFO 全部车名字段写死 Honda/CR-V、入站不躲后台、CarLifeStandbyService 保活、WiFi 变化自动挂监听"
+    "身份上报完全照官方：HU_INFO 逐字段 Build.* 原样透传，btaddress 写死 \"unknow\"（官方 HuSession.p 就是 const-string \"unknow\" 再 setBtaddress）——手机端拿这个蓝牙地址去查配对名，发真实地址就显示奥迪，发 unknow 才回落成 CarLife",
+    "撤掉上一版自创的「OEM 品牌名按空串上报」，改为官方写法，不再自己设计逻辑",
+    "拉起界面用官方同样的 flag：NEW_TASK | 0x20000000（SINGLE_INSTANCE），并保留 moveTaskToFront 兜底",
+    "撤掉蓝牙改名 CR-V（不再冒充任何车企）"
   ]
 }
