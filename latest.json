@@ -1,13 +1,13 @@
 {
-  "versionCode": 3574,
-  "versionName": "0.5.15-cluster306r57",
-  "url": "https://aka.doubaocdn.com/s/01nDYK0q0C",
-  "size": 17843506,
-  "sha256": "8a3b003a6cd38a6bfe0a904cca2b543e17a31127c6803b3f82f5507070ca1e29",
+  "versionCode": 3575,
+  "versionName": "0.5.15-cluster306r58",
+  "url": "https://aka.doubaocdn.com/s/suUg4Lip33",
+  "size": 17842484,
+  "sha256": "c2181776fbfe5044206135c91b8053014c263f55e415cf27acc1c9617da96b62",
   "notes": [
-    "返回被拉回：真机 20:40:49 收住了，20:40:56 又放过去了。原因是本 Activity 是 singleTask，实例一直复用，getIntent() 返回的永远是当初那个带 EXTRA_RESUME 的 intent，守卫每次都被当成「用户点回来的」。现在改成只认 onNewIntent 真的收到点击（4 秒窗口），并额外挡住首页自己发起的那次拉起。",
-    "留痕：谁清掉「用户待在首页」这道闸门，日志会打 returnToPicture clears <来源> by <类.方法:行>，下次能直接点名。",
-    "CarPlay：去掉了「读不到 iPhone 蓝牙就不建链」的硬闸门。这台车是 Android 4.2，没有 BluetoothManager（API 18 才有），判定必然为空，于是点几次都是 connected=none 直接挡回。现在读不到也照常建链，并打印 bt diag: enabled/scanMode/bonded/headset/a2dp 真实状态。",
-    "cuid 仍按固件指纹生成，车机身份按新车机重新建档。"
+    "手机那头断开投屏后，车机不再杵在画面上：立刻回首页显示连接进度（日志 session end: bring the Carbb home forward）。回首页刻意不立「用户要待在首页」的闸门，所以手机再连上来时画面还会自动回来。",
+    "车机身份修正：这台本田车机固件里 Build.MANUFACTURER 是代工厂 MITSUBISHI ELECTRIC，Build.BRAND 才是 Honda。现在 manufacturer 跟 brand 一致，上报的身份不再自相矛盾。",
+    "返回：只认 onNewIntent 里用户真实点击（4 秒窗口），首页自己发起的那次拉起会被识别并退回后台。",
+    "CarPlay：去掉 4.2 上必然为空的蓝牙硬闸门，并打印 bt diag 真实状态。"
   ]
 }
