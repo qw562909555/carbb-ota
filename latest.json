@@ -1,14 +1,14 @@
 {
-  "versionCode": 3534,
-  "versionName": "0.5.15-cluster306r17",
-  "url": "https://aka.doubaocdn.com/s/v5OMfkc6RJ",
-  "size": 17836262,
-  "sha256": "4e5614b4ca2f53b3c4ec8e1eeea0010e737731e79cecb2a82c5eeee099a3f1b5",
+  "versionCode": 3537,
+  "versionName": "0.5.15-cluster306r20",
+  "url": "https://aka.doubaocdn.com/s/svr8w1u5UI",
+  "size": 17836371,
+  "sha256": "727678107c31c118cff1439a77c22d1f203d36f64d0e9162e96c9f9206cb8aff",
   "notes": [
-    "新增「自动连接」开关，位置：设置 → CarLife → 无线连接卡片里，默认开（刚需项：不开就回到「必须手动打开 Carbb 才能连」）",
-    "配套新增 WifiChangeReceiver：车机一连上热点/WiFi 就自动把 CarLife 的「等手机拨进来」监听挂上，并确保前台服务常驻。这是照官方车机端 v3.2.216 的做法补的——它设置页「自动连接」的说明原文是「打开 APP / 开机 / 连上 WiFi 后自动启动服务」，对应 BootStartReceiver + WifiChangeReceiver + LinkService 前台服务",
-    "Carbb 以前只有开机自启这一个入口，手机连上热点时车机 7999 没人监听，手机扫不到车机，所以既不弹「发现汽车，是否连接」卡片，也只能手动打开 Carbb。补上这一条后手机可直接连",
-    "开关关掉时，开机和 WiFi 变化都不再自动起监听（保持旧行为，需手动打开 Carbb）",
-    "仍含：入站不躲后台（首帧 24 秒→0.7 秒）、CarLifeStandbyService 保活、HU_INFO 全部车名相关字段写死 Honda/CR-V、env 诊断日志"
+    "拉起界面改成两步：先 startActivity（带手机 IP），再把已经存在的 CarLife 任务用 moveTaskToFront 提到前台。原厂 4.2 固件会静默吞掉「后台启动界面」——startActivity 不抛异常也不真起来，这一步就是绕开它",
+    "新增 GET_TASKS 权限（提升已有任务到前台需要）",
+    "日志加一行 launch host=... start=... front=...：手机广播来了、dial 也打了之后，到底界面起没起、哪一步成的，看得见",
+    "含上一版：车机蓝牙名改成 CR-V（手机通知栏「已连接奥迪」取的是车机蓝牙设备名，不是 CarLife 协议字段）",
+    "含更早：HU_INFO 全部车名字段写死 Honda/CR-V、入站不躲后台、CarLifeStandbyService 保活、WiFi 变化自动挂监听"
   ]
 }
