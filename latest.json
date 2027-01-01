@@ -1,14 +1,14 @@
 {
-  "versionCode": 3544,
-  "versionName": "0.5.15-cluster306r27",
-  "url": "https://aka.doubaocdn.com/s/0wQKnGVV9E",
-  "size": 17837963,
-  "sha256": "0963a96ef15a5ebbb35846e7ab6efffa48e039433704c085f921ea1de155bb5c",
+  "versionCode": 3546,
+  "versionName": "0.5.15-cluster306r29",
+  "url": "https://aka.doubaocdn.com/s/hmVPH6m8yh",
+  "size": 17838139,
+  "sha256": "898d9ed3c5d068de54ee40ba2987f457835c4a77ca551ad6e334e36948606220",
   "notes": [
-    "身份上报：不再把固件里的 OEM 冒充值递给手机。之前的 Build.* 透传在这台车上等于把别人的牌子（audi / vivo）报过去，手机据此自动识别；现在品牌、厂商、型号、设备、主板、显示、硬件一律不发，只报系统/ABI/SDK/蓝牙地址（btaddress 仍按官方写死 unknow）",
-    "日志加 overlay 与 sdk 读数：用来一次性判定「后台拉起界面是否被系统拦」，不用再猜",
-    "含 r26：CarLifeActivity 去掉 taskAffinity（官方没有这一项，界面与主界面同栈）",
-    "含 r25：收到手机 MD_CAR_DATA_SUBSCRIBE(0x10031) 回一条空车型列表(0x18032, cnt=0)，照官方 setCnt(0) 写",
-    "含 r23：检查更新通道改为 raw/gh-proxy/ghproxy 优先，jsDelivr 降为兜底"
+    "断开投屏不再关掉界面：只停会话、回到「等手机连进来」，界面实例留在后台。以前点断开就把界面销毁了，之后手机再发起必须从后台重新启动一个界面，那条路会被系统静默吞掉（startActivity 不抛异常、界面不出现），结果就是第二次连接一条链路日志都没有。",
+    "手机广播来了，如果界面实例还活着，同进程直接把「手机来了」交给它去建链，不再经过系统启动界面：后台就能连上，你打开软件看到的就是画面。",
+    "修一个自己上一版引入的阻塞：界面常驻后，通道闸门会把广播判成「CarLife 已在跑」直接忽略，导致连拨号都不发；现在待连接状态优先把广播交给界面。",
+    "含 r27：身份不再上报固件里的 OEM 冒充值（只报系统/ABI/SDK/蓝牙地址）",
+    "含 r25：收到 0x10031 回空车型列表；含 r23：检查更新通道 raw/gh-proxy 优先"
   ]
 }
