@@ -1,15 +1,14 @@
 {
-  "versionCode": 3531,
-  "versionName": "0.5.15-cluster306r14",
-  "url": "https://aka.doubaocdn.com/s/VUbrrsUwM7",
-  "size": 17836949,
-  "sha256": "6b7303d6c1851a29e32ca169a2480ae5e21b204fa467de86b4e030368b31fb6b",
+  "versionCode": 3532,
+  "versionName": "0.5.15-cluster306r15",
+  "url": "https://aka.doubaocdn.com/s/ngg3r0BeG2",
+  "size": 17836566,
+  "sha256": "b738b743b18d91a0eaf131e5fbb1381e0be3128f937c665d0f8de6fb31bba8ab",
   "notes": [
-    "核心修复（真机实测定位）：手机自己拨进来时，CarLifeActivity 原来会主动躲到首页后面——一躲，SurfaceView 的表面就被系统收走，没有表面就解不出首帧，首帧不出来又永远不切回前台，死锁。手机等两秒见不到画面就把连接 reset，于是第一轮必挂、第二轮才连上，前后 24 秒",
-    "现象就是「每次都要打开 Carbb 盯着看才连得上、要等二十多秒」",
-    "改动 1：入站（手机拨入）不再 goBehindHome，直接待在前台，用首页快照铺底（不是黑屏），首帧一到淡出。模拟器+假手机实测：首次入站 709ms 出首帧，二次重连 348ms，全程无 surface destroyed",
-    "改动 2：新增 CarLifeStandbyService 常驻前台服务（低优先级通知「CarLife 待机中」），进程在后台时保持 CarLife 监听不断线；开机由 BootReceiver 拉起。手机可直接连，不用先打开 Carbb",
-    "互斥照旧生效：CarLife 出首帧时 CarPlay standDownForCarLife，前台 Activity 确认切到 CarLifeActivity",
-    "不动触摸、不动帧率、不动协议上报（HU_INFO 仍是 Honda/CR-V）"
+    "奥迪来源定论：11 月 18 日那次「适配 Android 4.2」的提交(7e608476)把协议里的车名从写死的 brand=\"BYD\"/model=\"DiLink\" 改成透传 Build.*。这台车机是奥迪公版固件（车机自带「车机桌面」App 图标就是奥迪四环），透传之后手机端才开始显示「已连接奥迪」。以前显示的是「比亚迪」，两个都是 Carbb 报的名字，不是真连过奥迪车",
+    "改动 1：HU_INFO 里所有可能被手机端拿去显示车名的字段全部写死——brand/manufacturer=Honda，model/board/device/display/product=CR-V，hardware=honda，不再有任何字段透传 Build.*",
+    "改动 2：新增诊断日志 env: ver/BRAND/MANUFACTURER/MODEL/DEVICE/PRODUCT/BOARD/HARDWARE/DISPLAY/FINGERPRINT/btName，一次把真实固件值和蓝牙名打全，装上去连一次就能对照确认车名到底取哪一项",
+    "注意：车机桌面那个「车机桌面」App 的奥迪四环图标属于系统 Launcher 的图标资源，不是 Carbb 画的，改它要动 /system 里的 APK，本版不涉及",
+    "本版仍含 3531 的静默连接修复（入站不躲后台）+ CarLifeStandbyService 保活"
   ]
 }
