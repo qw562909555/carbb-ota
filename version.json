@@ -1,13 +1,14 @@
 {
-  "versionCode": 3543,
-  "versionName": "0.5.15-cluster306r26",
-  "url": "https://aka.doubaocdn.com/s/2rUe32sxdv",
-  "size": 17837699,
-  "sha256": "f8a11c16b930a3a6ee17f034b0986a4e3c685b8c5a2edda619f57a4c7a59070e",
+  "versionCode": 3544,
+  "versionName": "0.5.15-cluster306r27",
+  "url": "https://aka.doubaocdn.com/s/0wQKnGVV9E",
+  "size": 17837963,
+  "sha256": "0963a96ef15a5ebbb35846e7ab6efffa48e039433704c085f921ea1de155bb5c",
   "notes": [
-    "手机已连接但车机不出画面：CarLifeActivity 去掉 taskAffinity。官方车机端 CarlifeActivity 没有这一项，界面与主界面同一个任务栈；我们原来给了独立栈，从后台按 SINGLE_INSTANCE 拉起时系统当成另一个任务处理，现场就是 startActivity 不报错、getRunningTasks 找不到它（launch start=true front=false），手机那头显示已投屏、车机这头没画面",
-    "只改这一处（manifest 去掉 android:taskAffinity），代码逻辑没有依赖它，两处相关注释同步更新",
-    "含 r25：收到手机的 MD_CAR_DATA_SUBSCRIBE(0x10031) 回一条空的 HU_CAR_DATA_SUBSCRIBE_DONE(0x18032)，车型列表 cnt=0（照官方 setCnt(0)）",
-    "含 r23：HU_INFO 逐字段 Build.* 透传、btaddress 写死 \"unknow\"；检查更新通道改为 raw/gh-proxy/ghproxy 优先"
+    "身份上报：不再把固件里的 OEM 冒充值递给手机。之前的 Build.* 透传在这台车上等于把别人的牌子（audi / vivo）报过去，手机据此自动识别；现在品牌、厂商、型号、设备、主板、显示、硬件一律不发，只报系统/ABI/SDK/蓝牙地址（btaddress 仍按官方写死 unknow）",
+    "日志加 overlay 与 sdk 读数：用来一次性判定「后台拉起界面是否被系统拦」，不用再猜",
+    "含 r26：CarLifeActivity 去掉 taskAffinity（官方没有这一项，界面与主界面同栈）",
+    "含 r25：收到手机 MD_CAR_DATA_SUBSCRIBE(0x10031) 回一条空车型列表(0x18032, cnt=0)，照官方 setCnt(0) 写",
+    "含 r23：检查更新通道改为 raw/gh-proxy/ghproxy 优先，jsDelivr 降为兜底"
   ]
 }
