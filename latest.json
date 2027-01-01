@@ -1,14 +1,13 @@
 {
-  "versionCode": 3542,
-  "versionName": "0.5.15-cluster306r25",
-  "url": "https://aka.doubaocdn.com/s/FRliaXu5iP",
-  "size": 17837713,
-  "sha256": "56d246dfdde9e879ef7ae66141250f8b74753a9b37383429868cc3e1c82f2f58",
+  "versionCode": 3543,
+  "versionName": "0.5.15-cluster306r26",
+  "url": "https://aka.doubaocdn.com/s/2rUe32sxdv",
+  "size": 17837699,
+  "sha256": "f8a11c16b930a3a6ee17f034b0986a4e3c685b8c5a2edda619f57a4c7a59070e",
   "notes": [
-    "车名车标的真正原因找到并照官方补上：手机连上后会发 MD_CAR_DATA_SUBSCRIBE (0x10031) 订阅车身数据，官方回 HU_CAR_DATA_SUBSCRIBE_DONE (0x18032)，payload 是一个 cnt=0 的空车型列表（HuSession 里 setCnt(0)，一个车型都不报）。我们以前直接把这个消息丢进 unhandled，手机等不到答复就一直沿用它自己记的旧档案名，所以一直显示「奥迪」",
-    "这一版只加这一处：新增两个消息号常量 + 握手分支收到 0x10031 时回一条空的 0x18032",
-    "撤销上一版的蓝牙改名尝试（实测改成 CR-V 手机仍显示奥迪，证明不是蓝牙名决定的），相关代码已全部删除，没有和现有逻辑并存",
-    "身份上报仍按官方：HU_INFO 逐字段 Build.* 透传、btaddress 写死 \"unknow\"",
-    "含 r23：检查更新通道改为 raw → gh-proxy → ghproxy 优先，jsDelivr 降为兜底，不再出现远端永远返回旧版本号"
+    "手机已连接但车机不出画面：CarLifeActivity 去掉 taskAffinity。官方车机端 CarlifeActivity 没有这一项，界面与主界面同一个任务栈；我们原来给了独立栈，从后台按 SINGLE_INSTANCE 拉起时系统当成另一个任务处理，现场就是 startActivity 不报错、getRunningTasks 找不到它（launch start=true front=false），手机那头显示已投屏、车机这头没画面",
+    "只改这一处（manifest 去掉 android:taskAffinity），代码逻辑没有依赖它，两处相关注释同步更新",
+    "含 r25：收到手机的 MD_CAR_DATA_SUBSCRIBE(0x10031) 回一条空的 HU_CAR_DATA_SUBSCRIBE_DONE(0x18032)，车型列表 cnt=0（照官方 setCnt(0)）",
+    "含 r23：HU_INFO 逐字段 Build.* 透传、btaddress 写死 \"unknow\"；检查更新通道改为 raw/gh-proxy/ghproxy 优先"
   ]
 }
