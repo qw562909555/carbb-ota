@@ -1,16 +1,15 @@
 {
-  "versionCode": 3529,
-  "versionName": "0.5.15-cluster306r12",
-  "url": "https://aka.doubaocdn.com/s/eFetlkmAMb",
-  "size": 17837012,
-  "sha256": "374d2b21e2e6a614a9175b3f1d1fb29d3b8f034756591ada9c3be4614fd737f1",
+  "versionCode": 3531,
+  "versionName": "0.5.15-cluster306r14",
+  "url": "https://aka.doubaocdn.com/s/VUbrrsUwM7",
+  "size": 17836949,
+  "sha256": "6b7303d6c1851a29e32ca169a2480ae5e21b204fa467de86b4e030368b31fb6b",
   "notes": [
-    "奥迪的来源查清了：手机端显示的车名和车标，读的是 CarLife 协议 HU_INFO(0x00018003) 里的 brand/manufacturer/model，而这三个字段以前全部透传车机 ROM 的 Build.*，这台本田车机是公版固件、Build.BRAND 里就是 Audi",
-    "改动 1：协议上报的 brand 和 manufacturer 直接写 Honda，model 写 CR-V，不再透传 Build.*",
-    "改动 2：预设车标列表里去掉奥迪（24 项 → 23 项）",
-    "改动 3：历史上点过奥迪预设的，会把 audi.png 原样存成自定义图标一直显示；加载时逐字节比对，确认是奥迪图案就作废删文件，回落默认本田标（用户自己选的照片不受影响）",
-    "另加一行 carlife hu identity 日志，把实际上报的 brand/mfr/model 打出来，真机上可以直接核对",
-    "实测：假手机抓到的 HU_INFO 166 字节，解析后 field4=Honda、field13=Honda、field14=CR-V，奥迪字段已经不存在",
-    "本版不动触摸、不动帧率、不动通道互斥"
+    "核心修复（真机实测定位）：手机自己拨进来时，CarLifeActivity 原来会主动躲到首页后面——一躲，SurfaceView 的表面就被系统收走，没有表面就解不出首帧，首帧不出来又永远不切回前台，死锁。手机等两秒见不到画面就把连接 reset，于是第一轮必挂、第二轮才连上，前后 24 秒",
+    "现象就是「每次都要打开 Carbb 盯着看才连得上、要等二十多秒」",
+    "改动 1：入站（手机拨入）不再 goBehindHome，直接待在前台，用首页快照铺底（不是黑屏），首帧一到淡出。模拟器+假手机实测：首次入站 709ms 出首帧，二次重连 348ms，全程无 surface destroyed",
+    "改动 2：新增 CarLifeStandbyService 常驻前台服务（低优先级通知「CarLife 待机中」），进程在后台时保持 CarLife 监听不断线；开机由 BootReceiver 拉起。手机可直接连，不用先打开 Carbb",
+    "互斥照旧生效：CarLife 出首帧时 CarPlay standDownForCarLife，前台 Activity 确认切到 CarLifeActivity",
+    "不动触摸、不动帧率、不动协议上报（HU_INFO 仍是 Honda/CR-V）"
   ]
 }
