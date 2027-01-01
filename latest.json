@@ -1,14 +1,14 @@
 {
-  "versionCode": 3532,
-  "versionName": "0.5.15-cluster306r15",
-  "url": "https://aka.doubaocdn.com/s/ngg3r0BeG2",
-  "size": 17836566,
-  "sha256": "b738b743b18d91a0eaf131e5fbb1381e0be3128f937c665d0f8de6fb31bba8ab",
+  "versionCode": 3534,
+  "versionName": "0.5.15-cluster306r17",
+  "url": "https://aka.doubaocdn.com/s/v5OMfkc6RJ",
+  "size": 17836262,
+  "sha256": "4e5614b4ca2f53b3c4ec8e1eeea0010e737731e79cecb2a82c5eeee099a3f1b5",
   "notes": [
-    "奥迪来源定论：11 月 18 日那次「适配 Android 4.2」的提交(7e608476)把协议里的车名从写死的 brand=\"BYD\"/model=\"DiLink\" 改成透传 Build.*。这台车机是奥迪公版固件（车机自带「车机桌面」App 图标就是奥迪四环），透传之后手机端才开始显示「已连接奥迪」。以前显示的是「比亚迪」，两个都是 Carbb 报的名字，不是真连过奥迪车",
-    "改动 1：HU_INFO 里所有可能被手机端拿去显示车名的字段全部写死——brand/manufacturer=Honda，model/board/device/display/product=CR-V，hardware=honda，不再有任何字段透传 Build.*",
-    "改动 2：新增诊断日志 env: ver/BRAND/MANUFACTURER/MODEL/DEVICE/PRODUCT/BOARD/HARDWARE/DISPLAY/FINGERPRINT/btName，一次把真实固件值和蓝牙名打全，装上去连一次就能对照确认车名到底取哪一项",
-    "注意：车机桌面那个「车机桌面」App 的奥迪四环图标属于系统 Launcher 的图标资源，不是 Carbb 画的，改它要动 /system 里的 APK，本版不涉及",
-    "本版仍含 3531 的静默连接修复（入站不躲后台）+ CarLifeStandbyService 保活"
+    "新增「自动连接」开关，位置：设置 → CarLife → 无线连接卡片里，默认开（刚需项：不开就回到「必须手动打开 Carbb 才能连」）",
+    "配套新增 WifiChangeReceiver：车机一连上热点/WiFi 就自动把 CarLife 的「等手机拨进来」监听挂上，并确保前台服务常驻。这是照官方车机端 v3.2.216 的做法补的——它设置页「自动连接」的说明原文是「打开 APP / 开机 / 连上 WiFi 后自动启动服务」，对应 BootStartReceiver + WifiChangeReceiver + LinkService 前台服务",
+    "Carbb 以前只有开机自启这一个入口，手机连上热点时车机 7999 没人监听，手机扫不到车机，所以既不弹「发现汽车，是否连接」卡片，也只能手动打开 Carbb。补上这一条后手机可直接连",
+    "开关关掉时，开机和 WiFi 变化都不再自动起监听（保持旧行为，需手动打开 Carbb）",
+    "仍含：入站不躲后台（首帧 24 秒→0.7 秒）、CarLifeStandbyService 保活、HU_INFO 全部车名相关字段写死 Honda/CR-V、env 诊断日志"
   ]
 }
