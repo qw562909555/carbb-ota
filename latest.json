@@ -1,16 +1,16 @@
 {
-  "versionCode": 3528,
-  "versionName": "0.5.15-cluster306r11",
-  "url": "https://aka.doubaocdn.com/s/KDujbGBGtI",
-  "size": 17837517,
-  "sha256": "ea86318a617f7d72b24f41625540c74c817d72f0b3b8f36b3e819043a42a9483",
+  "versionCode": 3529,
+  "versionName": "0.5.15-cluster306r12",
+  "url": "https://aka.doubaocdn.com/s/eFetlkmAMb",
+  "size": 17837012,
+  "sha256": "374d2b21e2e6a614a9175b3f1d1fb29d3b8f034756591ada9c3be4614fd737f1",
   "notes": [
-    "把官方车机端的触摸源码逐项核完了：走的是 MG_CHANNEL_ID_TOUCH 那条 9340 socket、消息号 0x68002/0x6800A/0x68004/0x68003/0x68005、protobuf x=1 y=2、8 字节头，Carbb 全对",
-    "官方 GestureListenerImp.onFling 只是补发一条 UP，CommonParams 里也没有 FLING/SCROLL 的消息号，所以不存在「少发 FLING 导致翻不动」这回事",
-    "真机日志反向核对：105 次滑动位移中位数 500px、最大 721px，没有一次低于 72px；CTRL 通道 connected 192.168.31.14:9340 共 45 次全部成功。Carbb 发出去的东西是完整的",
-    "唯一还和官方不同的地方：官方 onScroll 每来一个事件就写一次 socket，从不合并；Carbb 以前队列里只留最新一个点，中间点全丢",
-    "本版改动：MOVE 不再合并，每个采样点都原样发出去，和官方一致。删掉 pendingMove/moveScheduled 两个字段及 DOWN 里的清理",
-    "积压保护交给已有的 8ms 采样节流（产生速率上限 125/s，局域网写一条 1~3ms 跟得上）",
-    "模拟器实测：一次划 420px 出 DOWN+BEGIN+9 个 MOVE+SINGLE_CLICK，坐标 200→581 均匀，进程稳定"
+    "奥迪的来源查清了：手机端显示的车名和车标，读的是 CarLife 协议 HU_INFO(0x00018003) 里的 brand/manufacturer/model，而这三个字段以前全部透传车机 ROM 的 Build.*，这台本田车机是公版固件、Build.BRAND 里就是 Audi",
+    "改动 1：协议上报的 brand 和 manufacturer 直接写 Honda，model 写 CR-V，不再透传 Build.*",
+    "改动 2：预设车标列表里去掉奥迪（24 项 → 23 项）",
+    "改动 3：历史上点过奥迪预设的，会把 audi.png 原样存成自定义图标一直显示；加载时逐字节比对，确认是奥迪图案就作废删文件，回落默认本田标（用户自己选的照片不受影响）",
+    "另加一行 carlife hu identity 日志，把实际上报的 brand/mfr/model 打出来，真机上可以直接核对",
+    "实测：假手机抓到的 HU_INFO 166 字节，解析后 field4=Honda、field13=Honda、field14=CR-V，奥迪字段已经不存在",
+    "本版不动触摸、不动帧率、不动通道互斥"
   ]
 }
