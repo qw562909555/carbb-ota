@@ -1,13 +1,13 @@
 {
-  "versionCode": 3539,
-  "versionName": "0.5.15-cluster306r22",
-  "url": "https://aka.doubaocdn.com/s/K4rkGAZPyu",
-  "size": 17837567,
-  "sha256": "83bbe6b9a389ddd5e8d04c0f49fbf14af2767ff3",
+  "versionCode": 3540,
+  "versionName": "0.5.15-cluster306r23",
+  "url": "https://aka.doubaocdn.com/s/6aXEI7ZLXp",
+  "size": 17837594,
+  "sha256": "53992c798b4c907d55b7ccbb53d6602e2ff048930932b0eeefd6e64e865792c8",
   "notes": [
-    "身份上报完全照官方：HU_INFO 逐字段 Build.* 原样透传，btaddress 写死 \"unknow\"（官方 HuSession.p 就是 const-string \"unknow\" 再 setBtaddress）——手机端拿这个蓝牙地址去查配对名，发真实地址就显示奥迪，发 unknow 才回落成 CarLife",
-    "撤掉上一版自创的「OEM 品牌名按空串上报」，改为官方写法，不再自己设计逻辑",
-    "拉起界面用官方同样的 flag：NEW_TASK | 0x20000000（SINGLE_INSTANCE），并保留 moveTaskToFront 兜底",
-    "撤掉蓝牙改名 CR-V（不再冒充任何车企）"
+    "检查更新通道修复：以前 jsDelivr 排在前面，它对 @main 分支的内容缓存 12 小时、t= 时间戳也破不掉，远端永远返回旧版本号（实测 cdn 3531 / fastly 3534 / gcore 3526），于是「新包装了十版，检查更新还说已是最新」。现在改成 raw → gh-proxy.com → ghproxy.net 优先（三者带时间戳实测都回源到最新），jsDelivr 降为兜底",
+    "身份上报照官方：HU_INFO 逐字段 Build.* 原样透传，btaddress 写死 \"unknow\"（官方 HuSession.p 就是 const-string \"unknow\" 再 setBtaddress），手机端拿这个蓝牙地址查配对名，发真实地址就显示奥迪，发 unknow 才回落成 CarLife",
+    "拉起界面用官方同样的 flag：NEW_TASK | 0x20000000（SINGLE_INSTANCE），保留 moveTaskToFront 兜底",
+    "撤掉自创的「OEM 品牌名按空串上报」逻辑，不再自己设计替代写法；也撤掉蓝牙改名 CR-V"
   ]
 }
