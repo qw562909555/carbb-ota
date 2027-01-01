@@ -1,13 +1,13 @@
 {
-  "versionCode": 3572,
-  "versionName": "0.5.15-cluster306r55",
-  "url": "https://aka.doubaocdn.com/s/57m7BIddqz",
-  "size": 17843600,
-  "sha256": "9cab90a5a3d4a810448a8dcadcfdcb8a2049581a6ff4ec23fe673cad6e42d58a",
+  "versionCode": 3574,
+  "versionName": "0.5.15-cluster306r57",
+  "url": "https://aka.doubaocdn.com/s/01nDYK0q0C",
+  "size": 17843506,
+  "sha256": "8a3b003a6cd38a6bfe0a904cca2b543e17a31127c6803b3f82f5507070ca1e29",
   "notes": [
-    "返回真机日志已定位并修掉：按返回后首页确实被顶到前台（home task 81 moved to front），但 0.9 秒后画面 Activity 又被系统 onResume 拉回前台盖住首页。现在只要你亲手按过返回还停在首页，任何非你本人触发的 onResume 都会立刻把自己退回后台。",
-    "按键响两声的根因找到了：车机固件把一次按下投递两遍（真机 20:13:26.948 与 20:13:27.207 两次 down=4 只隔 259ms），两遍都被当成一次按键，于是系统各播一声，第一遍弹提示第二遍直接走。现在 600ms 内的重复 BACK 直接吞掉。",
-    "车机身份台账换新：手机端一直是按 cuid 给车机建档的，cuid 以前写死成 DiPlay-HU-01，那份档案挂的是奥迪，之后报什么都不改。现在 cuid 按固件指纹生成（重启不变、每台车不同），手机会当成一台没见过的车机重新建档。首次连接手机可能要求再授权一次，属正常。",
-    "实际发给手机的 HU_INFO 字节已在真机上抓到：brand 字段就是 Honda（2205 486f6e6461），整串没有 audi。"
+    "返回被拉回：真机 20:40:49 收住了，20:40:56 又放过去了。原因是本 Activity 是 singleTask，实例一直复用，getIntent() 返回的永远是当初那个带 EXTRA_RESUME 的 intent，守卫每次都被当成「用户点回来的」。现在改成只认 onNewIntent 真的收到点击（4 秒窗口），并额外挡住首页自己发起的那次拉起。",
+    "留痕：谁清掉「用户待在首页」这道闸门，日志会打 returnToPicture clears <来源> by <类.方法:行>，下次能直接点名。",
+    "CarPlay：去掉了「读不到 iPhone 蓝牙就不建链」的硬闸门。这台车是 Android 4.2，没有 BluetoothManager（API 18 才有），判定必然为空，于是点几次都是 connected=none 直接挡回。现在读不到也照常建链，并打印 bt diag: enabled/scanMode/bonded/headset/a2dp 真实状态。",
+    "cuid 仍按固件指纹生成，车机身份按新车机重新建档。"
   ]
 }
